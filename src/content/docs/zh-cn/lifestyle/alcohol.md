@@ -152,6 +152,7 @@ sources:
 - [睡眠](/zh-cn/lifestyle/sleep/)
 - [睡眠呼吸暂停与家庭睡眠检测](/zh-cn/quantified-self/sleep-apnea-home-testing/)
 - [生活方式概览](/zh-cn/lifestyle/)
+- [咖啡因：睡眠、运动表现与健康](/zh-cn/lifestyle/caffeine-and-sleep/)
 
 [^wo]: Wood AM 等，Lancet 2018;391:1513–1523。
 [^gbd]: GBD 2016 Alcohol Collaborators，Lancet 2018;392:1015–1035。

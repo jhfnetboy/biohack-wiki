@@ -177,6 +177,7 @@ Cappuccio 等（2010）合并了 16 项前瞻性研究的 27 个队列，共 1,3
 - [睡眠呼吸暂停与家庭睡眠检测](/zh-cn/quantified-self/sleep-apnea-home-testing/)
 - [Emideltide（DSIP）](/zh-cn/peptides/emideltide-dsip/)
 - [睡眠时贴口](/zh-cn/lifestyle/mouth-taping/)
+- [咖啡因：睡眠、运动表现与健康](/zh-cn/lifestyle/caffeine-and-sleep/)
 
 [^spi]: Spiegel K 等，Lancet 1999;354:1435–1439。
 [^van]: Van Dongen HP 等，Sleep 2003;26:117–126。

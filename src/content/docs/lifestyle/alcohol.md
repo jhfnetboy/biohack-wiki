@@ -152,6 +152,7 @@ This page does not recommend drinking levels for individuals, give protocols for
 - [Sleep](/lifestyle/sleep/)
 - [Sleep apnea and home sleep testing](/quantified-self/sleep-apnea-home-testing/)
 - [Lifestyle overview](/lifestyle/)
+- [Caffeine: sleep, performance and health](/lifestyle/caffeine-and-sleep/)
 
 [^wo]: Wood AM et al., Lancet 2018;391:1513–1523.
 [^gbd]: GBD 2016 Alcohol Collaborators, Lancet 2018;392:1015–1035.

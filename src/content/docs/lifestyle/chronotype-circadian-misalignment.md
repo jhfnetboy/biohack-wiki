@@ -153,6 +153,7 @@ This page does not give doses, supplement protocols or timing prescriptions. It 
 - [Time-restricted eating](/lifestyle/time-restricted-eating/)
 - [Sleep tracking](/quantified-self/sleep-tracking/)
 - [Lifestyle overview](/lifestyle/)
+- [Caffeine: sleep, performance and health](/lifestyle/caffeine-and-sleep/)
 
 [^kn]: Knutson KL, von Schantz M, Chronobiol Int 2018;35:1045–1053.
 [^jo]: Jones SE et al., Nat Commun 2019;10:343.

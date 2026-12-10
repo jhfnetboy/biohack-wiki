@@ -153,6 +153,7 @@ Wittmann 等（2006）提出这个术语，指工作日与休息日睡眠时间�
 - [限时进食](/zh-cn/lifestyle/time-restricted-eating/)
 - [睡眠追踪](/zh-cn/quantified-self/sleep-tracking/)
 - [生活方式概览](/zh-cn/lifestyle/)
+- [咖啡因：睡眠、运动表现与健康](/zh-cn/lifestyle/caffeine-and-sleep/)
 
 [^kn]: Knutson KL，von Schantz M，Chronobiol Int 2018;35:1045–1053。
 [^jo]: Jones SE 等，Nat Commun 2019;10:343。
