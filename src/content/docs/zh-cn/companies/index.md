@@ -46,6 +46,10 @@ sidebar:
 - [MeiraGTx](/zh-cn/companies/meiragtx/)
 - [4D Molecular Therapeutics](/zh-cn/companies/four-d-mt/)
 
+- [Rocket Pharmaceuticals](/zh-cn/companies/rocket-pharmaceuticals/)
+- [Abeona Therapeutics](/zh-cn/companies/abeona-therapeutics/)
+- [Ultragenyx](/zh-cn/companies/ultragenyx/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

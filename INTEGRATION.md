@@ -64,6 +64,12 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | 4D Molecular Therapeutics | 4D-710 CF / 4D-110 | `companies/four-d-mt.md` (**written**) |
 
+| Rocket Pharmaceuticals | RP-A501 Danon AAV9 | `companies/rocket-pharmaceuticals.md` (**written**) |
+
+| Abeona Therapeutics | EB-101 / prademagene RDEB | `companies/abeona-therapeutics.md` (**written**) |
+
+| Ultragenyx | DTX401 GSDIa | `companies/ultragenyx.md` (**written**) |
+
 ## Glossary terms (for later glossary page — do not edit glossary here)
 
 | en | zh | one-line definition | source |
@@ -131,6 +137,8 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | Beremagene / Vyjuvek | beremagene / Vyjuvek | Topical COL7A1 gene therapy for DEB | Guide 2022; FDA 19 May 2023 |
 
+| Prademagene / EB-101 | prademagene / EB-101 | Autologous COL7A1-corrected epidermal graft for RDEB | Lesiak 2026; NCT04227106 |
+
 ## Proposed new groups (owner approval needed)
 
 None required for these pages. Optional future subsection under Cyborg: “Medical ID & payments” vs “Grinder culture” — propose only.
@@ -145,6 +153,6 @@ None required for these pages. Optional future subsection under Cyborg: “Medic
 
 ## Overnight company tally (enrich/cyborg-genetic)
 
-Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou, Allogene, Tessera, Krystal Biotech, Precision BioSciences, MeiraGTx, 4DMT.
+Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou, Allogene, Tessera, Krystal Biotech, Precision BioSciences, MeiraGTx, 4DMT, Rocket, Abeona, Ultragenyx.
 
 Neuro stubs unchanged: Neuralink, Precision Neuroscience, Blackrock.

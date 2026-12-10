@@ -1124,3 +1124,15 @@ No edits to `astro.config.mjs`, `studies/`, `trials/`. No deploy.
 ### Frangoul 2021 spot-check (casgevy lineage)
 
 PMID 33283989 abstract: ~80% alleles at BCL11A enhancer edited; transfusion independence; SCD patient elimination of vaso-occlusive episodes — matches early-report framing on Casgevy page (Locatelli 2024 remains larger CLIMB cohort).
+
+### Batch addendum — Rocket / Abeona / Ultragenyx + clocks
+
+| Page | Sources checked | Failures | Fixes |
+| --- | --- | --- | --- |
+| companies/rocket-pharmaceuticals (+zh) | NCT06092034/03882437/04069533/03814408 all 200; Assaf 203 | none | Registry-only; no invented Danon efficacy |
+| companies/abeona-therapeutics (+zh) | NCT04227106/05708677/07717736 200; Lesiak 41764660 203 | FDA product pages 401/404 this pass | Explicitly **did not** assert approval-letter date from marketing; Phase 4 “prescribed” language noted |
+| companies/ultragenyx (+zh) | NCT03517085/03970278/05139316 200 | none | DTX401 registry-only |
+| genetic/epigenetic-clocks (+zh) | Fitzgerald/Horvath already verified prior | — | Added consumer kit caveats section |
+| genetic/zinc-finger-talens (+zh) | — | — | See-also Precision BioSciences |
+
+URL JSON: `notes-cyborg-genetic/urlcheck_rocket_abeona_ultra.json` — **21/21** OK.

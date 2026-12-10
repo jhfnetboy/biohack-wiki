@@ -121,6 +121,7 @@ ZFN 与 TALEN 每个新靶点都需重新设计蛋白；CRISPR 用向导 RNA 重
 
 ## 另见
 
+- [Precision BioSciences](/zh-cn/companies/precision-biosciences/)（ARCUS 对比）
 - [Sangamo Therapeutics](/zh-cn/companies/sangamo-therapeutics/)
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
 - [碱基编辑与先导编辑](/zh-cn/genetic/base-and-prime-editing/)

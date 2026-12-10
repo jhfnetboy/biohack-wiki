@@ -93,6 +93,18 @@ Clocks are regression models over CpG subsets. They do not by themselves identif
 
 Lu et al. (2020) used partial OSK reprogramming in mice to recover youthful epigenetic information and restore vision after injury—mechanistic biology, not a consumer protocol.
 
+
+## Consumer kit caveats
+
+Retail “biological age” reports often use a single saliva or blood array and one proprietary or public clock. Horvath (2013) and later clocks were developed as research estimators—not as cleared diagnostic devices for treatment decisions. Fitzgerald et al. (2021) showed that an **8-week** multimodal lifestyle programme shifted Horvath DNAmAge in a **small, male-only** pilot; that does **not** license consumer kits as lifespan therapies.
+
+Practical caveats for readers evaluating kits or “age reversal” marketing:
+
+- **Tissue and cell-type composition** can move scores without changing organismal aging.
+- **Short interventions** may shift methylation noise or immune composition more than “reprogramming.”
+- **Surrogate ≠ outcome:** a younger clock score without hard clinical endpoints is not evidence of added healthspan.
+- **Conflicts:** Fitzgerald 2021 authors noted practice and patent ties to the intervention—read disclosures.
+
 ## Controversies and open questions
 
 - Consumer “biological age” kits without validated clinical utility for treatment decisions.
