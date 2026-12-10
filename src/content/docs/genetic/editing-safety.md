@@ -23,6 +23,14 @@ sources:
     title: "Tsai SQ et al. (2015). GUIDE-seq enables genome-wide profiling of off-target cleavage… Nat Biotechnol 33(2):187-197"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28459458/"
+    title: "Tsai SQ et al. (2017). CIRCLE-seq: a highly sensitive in vitro screen for genome-wide CRISPR-Cas9 nuclease off-targets. Nat Methods"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32541958/"
+    title: "Lazzarotto CR et al. (2020). CHANGE-seq reveals genetic and epigenetic effects on CRISPR-Cas9 genome-wide activity. Nat Biotechnol"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/30010673/"
     title: "Kosicki M et al. (2018). Repair of DSBs induced by CRISPR-Cas9 leads to large deletions and complex rearrangements. Nat Biotechnol 36(8):765-771"
     accessed: "2026-12-10"
@@ -81,6 +89,17 @@ Genome editors fail in more ways than “wrong base.” Off-target cuts, large d
 ## Off-target detection
 
 Tsai et al. (2015) introduced **GUIDE-seq**, tagging DSBs to map Cas9 off-target sites genome-wide in living cells. Modern programmes combine GUIDE-seq-like methods, in silico nomination, and orthogonal assays. Freedman et al. (2026) review monitoring biological effects of somatic editing.
+
+
+
+## Biochemical genome-wide screens (CIRCLE-seq / CHANGE-seq)
+
+Beyond GUIDE-seq in living cells, **in vitro** biochemical screens scale off-target discovery:
+
+- **CIRCLE-seq** (Tsai et al., *Nat Methods* 2017; PMID 28459458) circularises genomic DNA and reports Cas9 cleavage sites by sequencing—highly sensitive and sequencing-efficient versus prior cell-based or biochemical approaches in that report.
+- **CHANGE-seq** (Lazzarotto et al., *Nat Biotechnol* 2020; PMID 32541958) is a tagmentation-based, scalable/automatable in vitro method. Applied to **110** sgRNA targets across **13** therapeutically relevant loci in human primary T cells, it identified **201,934** off-target sites and supported a machine-learning predictor of off-target activity.
+
+These assays inform IND-grade off-target packages; they do **not** replace clinical monitoring—and DIY kits do not run them.
 
 ## On-target messiness
 
