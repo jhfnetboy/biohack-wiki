@@ -37,6 +37,9 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Intellia Therapeutics | In-vivo CRISPR TTR | `companies/intellia.md` (**written**) |
 | Senseonics | Eversense | `companies/senseonics.md` (**written**) |
 | Prime Medicine | PM359 p47-CGD Gori 2026 | `companies/prime-medicine.md` (**written**) |
+| Alnylam | Onpattro / patisiran | `companies/alnylam.md` (**written**) |
+| Sangamo Therapeutics | Tebas CCR5 ZFN | `companies/sangamo-therapeutics.md` (**written**) |
+| Sarepta Therapeutics | Elevidys 2025 liver label | `companies/sarepta-therapeutics.md` (**written**) |
 | Editas Medicine | EDIT-101 LCA10 Pierce 2024 | `companies/editas-medicine.md` (**written**) |
 | Beam Therapeutics | BEAM-101 / BEACON SCD | `companies/beam-therapeutics.md` (**written**) |
 

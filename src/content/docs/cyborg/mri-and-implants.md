@@ -69,6 +69,15 @@ Strong magnetic fields and radiofrequency energy in MRI scanners interact badly 
 
 Baker et al. (2011) tested three commercial veterinary microchips at **1 T**: translational force, torque, heating, artefact, and function. Force/torque exceeded normal gravitational expectations; heating was not significant; signal voids could hide pathology; devices kept working. Authors emphasised capsule formation and warned results may not translate across field strengths.
 
+
+## Label vocabulary (medical devices)
+
+Regulated implants are often labelled **MR Safe**, **MR Conditional**, or **MR Unsafe** under ASTM-style test frameworks (device labelling practice). **MR Conditional** always means “safe only under stated field strength, coil, and SAR conditions”—not a blank cheque for every scanner. Hobby NFC/RFID glass tags and neodymium magnets almost never ship with those reports. FDA’s cochlear-implant MRI safety page is a useful **regulated contrast**: even approved neural prostheses require specific magnet/scan protocols.
+
+## Baker 2011 numbers (1 T veterinary chips)
+
+Baker & MacDonald tested three commercial veterinary RFID devices at **1 T** for translational force, torque, heating, artefact, and post-scan function. Translation and torque exceeded normal gravitational expectations; heating was not significant; signal-void artefacts could obscure nearby pathology; device function survived routine clinical imaging. The authors argued capsule formation after implantation helps counteract force/torque and suggested waiting an interval of **3 months** post-implantation before imaging on that 1 T system—while warning that results may **not** translate to other field strengths. DIY human implants lack equivalent controlled series at 1.5 T/3 T.
+
 ## Human DIY gap
 
 Consumer NFC/RFID and neodymium magnet implants rarely carry ASTM/ISO MR Conditional labels. Battery-bearing experiments (Circadia) add heating and force hazards. Clinicians in ABC’s 2025 piece stressed unknown long-term interactions and diagnostic blind spots when imaging is impossible.
@@ -84,6 +93,7 @@ Consumer NFC/RFID and neodymium magnet implants rarely carry ASTM/ISO MR Conditi
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Passive RFID chips experience force/torque in 1 T MRI | C (animal devices) | Baker 2011 |
+| Capsule formation may mitigate force/torque after ~3 months (1 T vet chips) | C | Baker 2011 |
 | DIY magnets/chips can preclude MRI access | E + clinical caution | ABC; Fram |
 | All NFC implants are formally MR Conditional at 3 T | No evidence found | — |
 
@@ -91,6 +101,8 @@ Consumer NFC/RFID and neodymium magnet implants rarely carry ASTM/ISO MR Conditi
 
 - Can manufacturers of lifestyle NFC implants publish ASTM-style MRI test reports without implying medical clearance?
 - How often do undeclared hand chips cause cancelled MRI scans in real radiology workflows?
+- Do glass-coated neodymium finger magnets fail differently at 1.5 T vs 3 T in controlled phantoms?
+- Should radiology intake forms explicitly prompt for “body-mod / NFC / magnet” implants alongside medical devices?
 
 
 ## Limits

@@ -989,3 +989,17 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
 - FDA Hemgenix product URL returned **401** on recheck (content previously fetched with approval letter date); EMA Hemgenix EPAR **200** kept as stable EU anchor.
 - Beam corporate site historically Cloudflare-blocked; registry remains primary.
 
+## 2026-12-10 ~17:52 UTC+7 — companies Sarepta/CRISPRTx/Sangamo/Alnylam + MRI/ZFN deepen
+
+| Page | Sources checked | Result |
+| --- | --- | --- |
+| companies/sarepta-therapeutics | FDA Elevidys press (prior 200; intermittent 401); sarepta.com 200; Assaf 39576022 | OK; Elevidys numbers from FDA announcement text already used on AAV page |
+| companies/crispr-therapeutics | Frangoul 38661449/33283989; Locatelli 38657265; EMA Casgevy 200; crisprtx.com 200; NCT03745287/03655678 | OK; efficacy numbers match Casgevy topic |
+| companies/sangamo-therapeutics | Tebas 24597865 abstract (12 pts; 11–28%; CD4 448→1517; 1/4 undetectable); NCT00842634 200; sangamo.com 403 secondary | OK |
+| companies/alnylam | Adams 29972753 (225 rand; mNIS+7 −6.0 vs +28.0); EMA Onpattro 200; Drugs@FDA 210922 200; alnylam.com 200 | OK |
+| cyborg/mri-and-implants | Baker 21388467 numbers (1 T; 3-mo capsule note); FDA cochlear MRI 200 | OK |
+| genetic/zinc-finger-talens | Tebas table added; PMID 24597865 | OK |
+
+### Flakes
+- FDA Elevidys press URL intermittent 401 (documented earlier).
+- sangamo.com 403 — registry/PubMed primary.

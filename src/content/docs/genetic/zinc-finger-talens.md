@@ -84,6 +84,18 @@ ZFNs fuse engineered Cys2His2 zinc-finger DNA-binding arrays to the FokI nucleas
 
 ZFN/TALEN programmes entered humans before CRISPR scaled. Many pipelines later switched platforms for design speed, but protein-guided editors remain relevant where IP, specificity, or manufacturing history favour them. See [CRISPR-Cas9](/genetic/crispr-cas9/) and [editing safety](/genetic/editing-safety/).
 
+
+## Clinical ZFN signal (Tebas 2014)
+
+Tebas et al. (*NEJM* 2014; NCT00842634) infused ZFN-disrupted *CCR5* autologous CD4 T cells into **12** people with HIV on ART. About **11–28%** of the ~10 billion infused cells were modified. One infusion-related SAE (transfusion reaction). Median CD4 rose **448 → 1517**/mm³ at week 1. During analytical treatment interruption, modified cells declined more slowly than unmodified (−1.81 vs −7.25 cells/day; P=0.02). HIV RNA became undetectable in **1/4** evaluable patients. This is a safety/proof-of-concept signal, not a curative standard of care.
+
+| Item | Value | Source |
+| --- | --- | --- |
+| N | 12 | Tebas 2014 |
+| Modified fraction infused | 11–28% | Tebas 2014 |
+| Week-1 median CD4 | 1517 /mm³ (from 448) | Tebas 2014 |
+| Undetectable HIV RNA in ATI | 1 of 4 evaluable | Tebas 2014 |
+
 ## Evidence summary
 
 | Claim | Grade | Basis |
