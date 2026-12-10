@@ -134,6 +134,7 @@ This page does not give doses, titration schedules, injection technique, prepara
 - [Ipamorelin](/peptides/ipamorelin/)
 - [MOTS-c](/peptides/mots-c/)
 - [Melanotan II](/peptides/melanotan-ii/)
+- [Elamipretide (SS-31)](/peptides/elamipretide-ss-31/)
 
 [^brief]: FDA, Briefing Document for MOTS-c-Related Bulk Drug Substances, PCAC meeting of 23–24 July 2026.
 [^mpt]: Frieden J, MedPage Today, 23 July 2026, "FDA Panel Endorses Lifting Restrictions on Peptides Backed by RFK Jr."

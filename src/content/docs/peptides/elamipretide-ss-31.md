@@ -1,0 +1,102 @@
+---
+title: "Elamipretide (SS-31)"
+titleZh: "Elamipretide（SS-31）"
+description: "Elamipretide (SS-31) is a mitochondria-targeted peptide. It has FDA accelerated approval only for Barth syndrome; a phase 3 trial in primary mitochondrial myopathy missed its endpoints."
+entityType: "compound"
+domain: "peptides"
+domains:
+  - "peptides"
+aliases:
+  - "elamipretide"
+  - "SS-31"
+  - "SS31"
+  - "Forzinity"
+  - "Bendavia"
+evidenceLevel: "D"
+layer: "intervene"
+goals:
+  - restore
+maturity: "clinical-partial"
+compoundClass:
+  - "mitochondrial-peptide"
+regulatoryStatus: "FDA granted accelerated approval to Forzinity (elamipretide) on 19 September 2025 as the first treatment for Barth syndrome, in patients weighing at least 30 kg, based on improved knee-extensor muscle strength; FDA requires a post-approval randomised placebo-controlled trial to confirm patient benefit. No approval for healthy-user or anti-ageing use."
+riskNotes: "Evidence is in ultra-rare genetic disease with open-label data; the randomised Barth phase and the phase 3 mitochondrial myopathy trial did not beat placebo on their main measures. Injection-site reactions are the most common adverse events."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41335372/"
+    title: "Shirley M (2026). Elamipretide: First Approval. Drugs 86:377-383"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37268435/"
+    title: "Karaa A et al. (2023). Efficacy and Safety of Elamipretide in Individuals With Primary Mitochondrial Myopathy: The MMPOWER-3 Randomized Clinical Trial. Neurology 101:e238-e252"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38602181/"
+    title: "Thompson WR et al. (2024). Long-term efficacy and safety of elamipretide in patients with Barth syndrome: 168-week open-label extension results of TAZPOWER. Genet Med 26:101138"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome"
+    title: "FDA Grants Accelerated Approval to First Treatment for Barth Syndrome (press release, 19 September 2025)"
+    accessed: "2026-12-10"
+    type: "primary"
+sidebar:
+  order: 37
+---
+
+Elamipretide, also called SS-31, is a small peptide that binds cardiolipin in the inner mitochondrial membrane and is being developed for diseases of mitochondrial dysfunction. In September 2025 FDA gave it accelerated approval, as Forzinity, for Barth syndrome, an ultra-rare genetic disease. It is also sold online and by some clinics to healthy people for energy, recovery and ageing. This page separates the rare-disease evidence from those consumer claims. It gives no doses or injection steps and is not medical advice.
+
+## At a glance
+
+| Question | Short answer | Source basis |
+| --- | --- | --- |
+| What is it? | A mitochondrial cardiolipin binder, injected under the skin. | Shirley 2026; FDA 2025 |
+| Is it approved? | Yes, accelerated approval in the USA on 19 September 2025 for Barth syndrome in patients weighing at least 30 kg; continued approval may depend on a confirmatory trial. | FDA 2025 |
+| Did randomised trials beat placebo? | The phase 3 MMPOWER-3 trial in primary mitochondrial myopathy did not meet its primary endpoints. The long-term Barth data come from an open-label extension without a control group. | Karaa 2023; Thompson 2024 |
+| Does it help healthy people? | No trial in healthy people was found for this page. | — |
+
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Karaa 2023, MMPOWER-3 (*Neurology*) | Phase 3, randomised, double-blind, placebo-controlled; 218 participants with genetically confirmed primary mitochondrial myopathy; 24 weeks | Did not meet its primary endpoints: difference in 6-minute walk distance −3.2 m (95% CI −18.7 to 12.3; p = 0.69) and in fatigue score −0.07 (p = 0.37); well tolerated, most adverse events mild to moderate.[^k23] | Mixed genetic causes; negative. |
+| Thompson 2024, TAZPOWER open-label extension (*Genet Med*) | Open-label extension after a 28-week randomised, double-blind, placebo-controlled period; 10 patients with Barth syndrome entered, 8 reached week 168 | Significant improvements from extension baseline in 6-minute walk test at all time points (cumulative 96.1 m at week 168); fatigue scores improved; some heart-volume measures improved; injection-site reactions most common.[^t24] | Open-label, no control group; several authors are employees of or funded by the manufacturer. |
+| Shirley 2026, "First Approval" (*Drugs*) | Drug-development summary | Reports the September 2025 US accelerated approval for improving muscle strength in Barth syndrome and phase 3 development in dry age-related macular degeneration and mitochondrial myopathies.[^sh] | Summary article. |
+| FDA press release, 19 September 2025 | Regulatory announcement | Accelerated approval is based on improved strength of the knee-extensor muscle, which FDA considers reasonably likely to predict patient benefit; FDA requires a post-approval randomised, double-blind, placebo-controlled trial to confirm that this translates into patient benefit; serious reactions have also been reported.[^fda] | Announcement, not a trial. |
+
+[^k23]: Karaa A et al., Neurology 2023;101:e238–e252.
+[^t24]: Thompson WR et al., Genet Med 2024;26:101138.
+[^sh]: Shirley M, Drugs 2026;86:377–383.
+[^fda]: FDA, "FDA Grants Accelerated Approval to First Treatment for Barth Syndrome", 19 September 2025.
+
+## Regulation
+
+- FDA's 19 September 2025 press release says it granted accelerated approval to Forzinity (elamipretide) injection as the first treatment for Barth syndrome, in patients weighing at least 30 kg. Accelerated approval rests on a measure reasonably likely to predict benefit, and FDA is requiring a confirmatory randomised, double-blind, placebo-controlled trial.[^fda]
+- The approval covers Barth syndrome only. It is not an approval for anti-ageing, energy or performance use, and products sold online under the SS-31 name are not the approved product.
+
+## Controversies and open questions
+
+- **Open-label versus randomised evidence.** The long-term improvements reported for Barth syndrome come from an open-label extension, where expectation effects cannot be separated from drug effects, in a very small group (10 entered, 8 reached week 168).
+- **Negative phase 3 in another mitochondrial disease.** MMPOWER-3 in primary mitochondrial myopathy was negative, which limits how far the mitochondrial mechanism can be assumed to translate into benefit.
+- **Accelerated approval is conditional.** Benefit to patients still has to be confirmed in the required trial.
+- **Consumer use.** No trials in healthy people were found; the approved indication is a severe genetic disease.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Improves muscle strength in Barth syndrome | C (accelerated approval) | Approval based on knee-extensor strength; confirmatory trial required |
+| Improves walking or fatigue in primary mitochondrial myopathy | Not supported | MMPOWER-3 negative |
+| Energy, recovery or anti-ageing benefit in healthy people | E | No trials found |
+
+Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
+
+## Not stated here
+
+This page does not give doses, schedules, injection technique, preparation steps, prices or places to buy a product.
+
+## See also
+
+- [MOTS-c](/peptides/mots-c/)
+- [Peptides overview](/peptides/)
+- [FDA Category 2 and withdrawn nominations](/regulation/fda-503a-category-2/)

@@ -1,0 +1,102 @@
+---
+title: "Elamipretide（SS-31）"
+titleZh: "Elamipretide（SS-31）"
+description: "Elamipretide（SS-31）是一种靶向线粒体的肽，在网上被以提升能量和抗衰老名义出售。它仅就 Barth 综合征获得 FDA 加速批准，一项原发性线粒体肌病 3 期试验未达到终点。"
+entityType: "compound"
+domain: "peptides"
+domains:
+  - "peptides"
+aliases:
+  - "elamipretide"
+  - "SS-31"
+  - "SS31"
+  - "Forzinity"
+  - "Bendavia"
+evidenceLevel: "D"
+layer: "intervene"
+goals:
+  - restore
+maturity: "clinical-partial"
+compoundClass:
+  - "mitochondrial-peptide"
+regulatoryStatus: "FDA 于 2025 年 9 月 19 日对 Forzinity（elamipretide）给予加速批准，作为 Barth 综合征的首个治疗药物，适用于体重至少 30 kg 的患者，依据是膝关节伸肌肌力改善；FDA 要求进行批准后的随机安慰剂对照试验以确认患者获益。没有针对健康人群或抗衰老用途的批准。"
+riskNotes: "证据来自超罕见遗传病和开放标签数据；Barth 随机阶段和线粒体肌病 3 期试验在主要指标上均未优于安慰剂。注射部位反应是最常见的不良事件。"
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41335372/"
+    title: "Shirley M (2026). Elamipretide: First Approval. Drugs 86:377-383"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37268435/"
+    title: "Karaa A et al. (2023). Efficacy and Safety of Elamipretide in Individuals With Primary Mitochondrial Myopathy: The MMPOWER-3 Randomized Clinical Trial. Neurology 101:e238-e252"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38602181/"
+    title: "Thompson WR et al. (2024). Long-term efficacy and safety of elamipretide in patients with Barth syndrome: 168-week open-label extension results of TAZPOWER. Genet Med 26:101138"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/news-events/press-announcements/fda-grants-accelerated-approval-first-treatment-barth-syndrome"
+    title: "FDA Grants Accelerated Approval to First Treatment for Barth Syndrome (press release, 19 September 2025)"
+    accessed: "2026-12-10"
+    type: "primary"
+sidebar:
+  order: 37
+---
+
+Elamipretide，又称 SS-31，是一种与线粒体内膜心磷脂结合的小肽，正被开发用于线粒体功能障碍相关疾病。2025 年 9 月，FDA 以 Forzinity 之名对其给予 Barth 综合征（一种超罕见遗传病）的加速批准。它也被网上和一些诊所出售给健康人群，用于提升能量、恢复和抗衰老。本页把罕见病证据与这些消费者说法区分开来。不提供剂量或注射步骤，也不是医疗建议。
+
+## 一览
+
+| 问题 | 简短回答 | 来源依据 |
+| --- | --- | --- |
+| 它是什么？ | 一种线粒体心磷脂结合剂，皮下注射。 | Shirley 2026；FDA 2025 |
+| 获批了吗？ | 是，2025 年 9 月 19 日在美国获得 Barth 综合征（体重至少 30 kg 的患者）的加速批准；是否继续批准可能取决于确证性试验。 | FDA 2025 |
+| 随机试验优于安慰剂吗？ | 原发性线粒体肌病 3 期 MMPOWER-3 试验未达到主要终点。Barth 的长期数据来自没有对照组的开放标签延长期。 | Karaa 2023；Thompson 2024 |
+| 对健康人有帮助吗？ | 本页未找到健康人群的试验。 | — |
+
+## 主要研究
+
+| 研究 | 设计 | 报告的结果 | 主要局限 |
+| --- | --- | --- | --- |
+| Karaa 2023，MMPOWER-3（*Neurology*） | 3 期、随机、双盲、安慰剂对照；218 名基因确诊的原发性线粒体肌病患者；24 周 | 未达到主要终点：6 分钟步行距离差异 −3.2 m（95% CI −18.7 至 12.3；p = 0.69），疲劳评分差异 −0.07（p = 0.37）；耐受良好，多数不良事件为轻至中度。[^k23] | 遗传病因混杂；阴性。 |
+| Thompson 2024，TAZPOWER 开放标签延长期（*Genet Med*） | 在 28 周随机、双盲、安慰剂对照期之后的开放标签延长期；10 名 Barth 综合征患者进入，8 名到达第 168 周 | 所有时间点 6 分钟步行测试较延长期基线显著改善（第 168 周累计 96.1 m）；疲劳评分改善；部分心脏容积指标改善；注射部位反应最常见。[^t24] | 开放标签，无对照组；多名作者是生产商员工或获其资助。 |
+| Shirley 2026，“首次批准”（*Drugs*） | 药物开发概述 | 报道 2025 年 9 月美国加速批准用于改善 Barth 综合征患者肌力，以及干性年龄相关性黄斑变性和线粒体肌病的 3 期开发。[^sh] | 概述性文章。 |
+| FDA 新闻稿，2025 年 9 月 19 日 | 监管公告 | 加速批准基于膝关节伸肌肌力改善，FDA 认为这合理可能预测患者获益；FDA 要求进行批准后的随机、双盲、安慰剂对照试验，以确认这能转化为患者获益；也报告了严重反应。[^fda] | 公告，不是试验。 |
+
+[^k23]: Karaa A 等，Neurology 2023;101:e238–e252。
+[^t24]: Thompson WR 等，Genet Med 2024;26:101138。
+[^sh]: Shirley M，Drugs 2026;86:377–383。
+[^fda]: FDA，“FDA Grants Accelerated Approval to First Treatment for Barth Syndrome”，2025 年 9 月 19 日。
+
+## 监管
+
+- FDA 2025 年 9 月 19 日的新闻稿称，其对 Forzinity（elamipretide）注射液给予加速批准，作为 Barth 综合征的首个治疗药物，适用于体重至少 30 kg 的患者。加速批准基于合理可能预测获益的指标，FDA 要求进行确证性的随机、双盲、安慰剂对照试验。[^fda]
+- 该批准仅涵盖 Barth 综合征，不是对抗衰老、能量或运动表现用途的批准；网上以 SS-31 名义出售的产品不是获批产品。
+
+## 争议与悬而未决的问题
+
+- **开放标签与随机证据。** Barth 综合征报告的长期改善来自开放标签延长期，无法把期望效应与药物效应分开，且样本很小（10 人进入，8 人到达第 168 周）。
+- **另一种线粒体疾病的阴性 3 期。** 原发性线粒体肌病的 MMPOWER-3 为阴性，这限制了线粒体机制能在多大程度上被假定转化为获益。
+- **加速批准是有条件的。** 患者获益仍需在所要求的试验中确认。
+- **消费者用途。** 未找到健康人群的试验；获批适应症是一种严重的遗传病。
+
+## 证据小结
+
+| 说法 | 等级 | 依据 |
+| --- | --- | --- |
+| 改善 Barth 综合征的肌力 | C（加速批准） | 基于膝关节伸肌肌力的批准；需确证性试验 |
+| 改善原发性线粒体肌病的步行或疲劳 | 不支持 | MMPOWER-3 阴性 |
+| 健康人群的能量、恢复或抗衰老获益 | E | 未找到试验 |
+
+等级遵循本维基的[证据等级](/zh-cn/overview/evidence-and-safety/)。
+
+## 本页不涉及
+
+本页不提供剂量、用药方案、注射方法、配制步骤、价格或购买渠道。
+
+## 另见
+
+- [MOTS-c](/zh-cn/peptides/mots-c/)
+- [肽概览](/zh-cn/peptides/)
+- [FDA 第 2 类与撤回提名](/zh-cn/regulation/fda-503a-category-2/)

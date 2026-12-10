@@ -134,6 +134,7 @@ MOTS-c 是一种由 16 个氨基酸组成的肽，据报道由线粒体 DNA（12
 - [Ipamorelin](/zh-cn/peptides/ipamorelin/)
 - [MOTS-c](/zh-cn/peptides/mots-c/)
 - [Melanotan II](/zh-cn/peptides/melanotan-ii/)
+- [Elamipretide（SS-31）](/zh-cn/peptides/elamipretide-ss-31/)
 
 [^brief]: FDA，MOTS-c 相关原料药简报文件，PCAC 2026 年 7 月 23–24 日会议。
 [^mpt]: Frieden J，MedPage Today，2026 年 7 月 23 日，“FDA Panel Endorses Lifting Restrictions on Peptides Backed by RFK Jr.”。
