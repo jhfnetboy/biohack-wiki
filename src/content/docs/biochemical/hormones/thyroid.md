@@ -57,6 +57,10 @@ sources:
     title: "ClinicalTrials.gov search: subclinical hypothyroidism (110 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34491268/"
+    title: "van Vliet NA et al. (2021). Thyroid dysfunction and cognitive function: IPD analysis. JAMA Intern Med 181(11):1440-1450"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -78,6 +82,7 @@ Levothyroxine transformed myxoedema care; "optimise TSH" wellness culture later 
 
 ## Human evidence
 
+- **van Vliet et al. (2021).** Individual-participant data analysis of >74 000 adults: subclinical hypo- and hyperthyroidism were **not** associated with cognitive function, cognitive decline or incident dementia. Authors conclude findings do **not** support screening for subclinical thyroid dysfunction for cognitive decline in older adults — aligns with TRUST’s null symptom treatment results.
 - **TRUST (Stott et al. 2017).** Older adults (mean age 74.4) with subclinical hypothyroidism were randomised to levothyroxine or placebo. TSH fell more with levothyroxine, but at one year there was no difference in Hypothyroid Symptoms score (difference 0.0, 95% CI −2.0 to 2.1) or Tiredness score (0.4, −2.1 to 2.9), and no benefit on secondary outcomes.
 - **Age 80 and older (Mooijaart et al. 2019).** In 251 participants (mean age 85) from two trials, levothyroxine did not change hypothyroid symptoms (difference 1.3, −2.7 to 5.2) or tiredness (−0.1, −4.5 to 4.3).
 - **Stuber et al. (2020; nested TRUST).** Among 230 older adults with mild subclinical hypothyroidism, levothyroxine lowered TSH as expected but produced **no** between-group difference at 1 year in physical or mental fatigability scores (adjusted differences near zero; null also in high-baseline-fatigability subgroups). Complements TRUST’s null Hypothyroid Symptoms/Tiredness results with a more specific fatigability instrument.

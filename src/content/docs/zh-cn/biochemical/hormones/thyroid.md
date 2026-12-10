@@ -57,6 +57,10 @@ sources:
     title: "ClinicalTrials.gov search: subclinical hypothyroidism (110 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34491268/"
+    title: "van Vliet NA et al. (2021). Thyroid dysfunction and cognitive function: IPD analysis. JAMA Intern Med 181(11):1440-1450"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -80,6 +84,7 @@ sidebar:
 - **Stuber 等（2020；TRUST 嵌套）。** 230 名轻度亚临床甲减老年人，左旋甲状腺素如预期降低 TSH，但 1 年体力/脑力易疲劳评分组间**无**差异（校正差值近零；基线高易疲劳亚组亦阴性）。以更特异的易疲劳工具补充 TRUST 甲减症状/疲倦阴性。
 - **Wildisen 等（2021；TRUST 附属）。** 427 名亚临床甲减老年人，左旋甲状腺素如预期降低 TSH，但 12 个月老年抑郁量表评分相对安慰剂**无**差异（校正差值 0.15，95% CI −0.15 to 0.46）；高基线 GDS 与人口学亚组亦阴性。补齐 TRUST 症状/易疲劳/抑郁阴性三件套。
 
+- **van Vliet 等（2021）。** >74 000 成人个体参与者数据分析：亚临床甲减与甲亢与认知功能、认知下降或新发痴呆**无**关联。作者结论：不支持为老年认知下降筛查亚临床甲状腺功能异常——与 TRUST 症状治疗阴性一致。
 - **TRUST（Stott 等 2017）。** 亚临床甲减老年人（平均 74.4 岁）随机接受左甲状腺素或安慰剂。左甲状腺素组 TSH 下降更多，但一年时甲减症状评分无差异（差值 0.0，95% CI −2.0 至 2.1），疲倦评分亦无（0.4，−2.1 至 2.9），次要结局无获益。
 - **≥80 岁（Mooijaart 等 2019）。** 两项试验共 251 人（平均 85 岁），左甲状腺素未改变甲减症状（差值 1.3，−2.7 至 5.2）或疲倦（−0.1，−4.5 至 4.3）。
 - **TRUST 附属分析** 关注抑郁症状（Wildisen 2021）与易疲劳性（Stuber 2020）；本页仅在标题层面打开。

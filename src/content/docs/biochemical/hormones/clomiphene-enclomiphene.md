@@ -61,6 +61,10 @@ sources:
     title: "ClinicalTrials.gov search: enclomiphene (287 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39434750/"
+    title: "Saffati G et al. (2024). Safety and efficacy of enclomiphene and clomiphene for hypogonadal men. Transl Androl Urol 13(9):1984-1990"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -87,6 +91,7 @@ Clomiphene and enclomiphene are selective estrogen receptor modulators. By reduc
 ## Human evidence
 
 - **Huijben et al. (2022).** 19 studies (4 RCTs, 15 observational; 1,642 men). In the meta-analysis (1,279 men), total testosterone rose by a pooled mean difference of 2.60 (95% CI 1.82–3.38; the PubMed abstract does not restate the unit). Free testosterone, LH, FSH, SHBG and estradiol also rose. Side effects were reported in under 10% of study populations; no serious adverse events were reported in the included studies. Male use remains off-label.
+- **Saffati et al. (2024).** Single-centre retrospective crossover-style comparison in men prescribed clomiphene then enclomiphene for hypogonadism (n=66). Enclomiphene showed a numerically larger median testosterone rise with a significantly smaller estradiol increase vs clomiphene, and fewer reported adverse effects (libido, energy, mood). **Non-randomised, small, sequential design** — hypothesis-generating isomer comparison beside Hohl 2025 RCT meta; **not** a protocol. **No regimen amounts reproduced.**
 - **Hohl et al. (2025).** Meta-analysis of RCTs of clomiphene or enclomiphene vs controls. SERM therapy improved total testosterone vs placebo (MD 273.76 ng/dL, 95% CI 191.87–355.66), and also LH and FSH. No significant TT difference vs testosterone gel; SERMs raised LH/FSH more than gel.
 - **Kim et al. (2016), Wiehle et al. (2014), Kaminetsky et al. (2013).** Randomized comparisons of oral enclomiphene with topical testosterone in secondary/obese hypogonadism. Both raised TT; enclomiphene raised LH/FSH and conserved sperm concentration, while gel reduced spermatogenesis.
 

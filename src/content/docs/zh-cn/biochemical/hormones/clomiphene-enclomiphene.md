@@ -61,6 +61,10 @@ sources:
     title: "ClinicalTrials.gov search: enclomiphene (287 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39434750/"
+    title: "Saffati G et al. (2024). Safety and efficacy of enclomiphene and clomiphene for hypogonadal men. Transl Androl Urol 13(9):1984-1990"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -87,6 +91,7 @@ sidebar:
 ## 人体证据
 
 - **Huijben 等（2022）。** 19 项研究（4 项 RCT，15 项观察性；1,642 名男性）。荟萃分析（1,279 人）中，总睾酮汇总均数差升高 2.60（95% CI 1.82–3.38；PubMed 摘要未重述单位）。游离睾酮、LH、FSH、SHBG 与雌二醇亦升高。研究报告的副作用发生率低于 10%；纳入研究未报告严重不良事件。男性使用仍属超说明书。
+- **Saffati 等（2024）。** 单中心回顾：性腺功能减退男性先用氯米芬后用恩氯米芬（n=66）。恩氯米芬睾酮中位升幅数值更大、雌二醇升幅显著更小，报告不良效应（性欲、精力、情绪）更少。**非随机、小样本、序贯设计**——在 Hohl 2025 RCT 荟萃旁生成异构体比较假说；**不是**方案。**不复述用量。**
 - **Hohl 等（2025）。** 克罗米芬或恩氯米芬对照的 RCT 荟萃分析。SERM 相对安慰剂改善总睾酮（MD 273.76 ng/dL，95% CI 191.87–355.66），并升高 LH、FSH。与睾酮凝胶相比 TT 无显著差异；SERM 比凝胶更能升高 LH/FSH。
 - **Kim 等（2016）、Wiehle 等（2014）、Kaminetsky 等（2013）。** 口服恩氯米芬与外用睾酮在继发性/肥胖性腺功能减退中的随机比较。二者均升高 TT；恩氯米芬升高 LH/FSH 并维持精子浓度，凝胶则降低精子生成。
 
