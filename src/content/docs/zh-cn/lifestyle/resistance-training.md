@@ -141,3 +141,4 @@ sidebar:
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [营养基础](/zh-cn/lifestyle/nutrition-basics/)
 - [久坐行为与打断久坐](/zh-cn/lifestyle/sedentary-behaviour/)
+- [太极](/zh-cn/lifestyle/tai-chi/)

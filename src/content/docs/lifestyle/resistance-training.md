@@ -141,3 +141,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Nutrition basics](/lifestyle/nutrition-basics/)
 - [Sedentary behaviour and sitting breaks](/lifestyle/sedentary-behaviour/)
+- [Tai chi](/lifestyle/tai-chi/)

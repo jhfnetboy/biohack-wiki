@@ -117,3 +117,4 @@ This page does not prescribe a yoga routine or style and is not a substitute for
 - [Breathwork](/lifestyle/breathwork/)
 - [Sleep](/lifestyle/sleep/)
 - [Resistance training](/lifestyle/resistance-training/)
+- [Tai chi](/lifestyle/tai-chi/)

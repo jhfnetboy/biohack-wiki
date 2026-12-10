@@ -117,3 +117,4 @@ sources:
 - [呼吸训练](/zh-cn/lifestyle/breathwork/)
 - [睡眠](/zh-cn/lifestyle/sleep/)
 - [抗阻训练](/zh-cn/lifestyle/resistance-training/)
+- [太极](/zh-cn/lifestyle/tai-chi/)
