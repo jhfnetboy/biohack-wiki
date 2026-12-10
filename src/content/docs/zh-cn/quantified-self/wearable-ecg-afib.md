@@ -84,6 +84,22 @@ sources:
     title: "ClinicalTrials.gov NCT04276441: Heartline study record (status checked 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41569211/"
+    title: "van Steijn NJ et al. (2026). Enhanced Detection and Prompt Diagnosis of Atrial Fibrillation Using Apple Watch: A Randomized Controlled Trial. J Am Coll Cardiol 87:1714-1728"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42033454/"
+    title: "Haase CB et al. (2026). Overdiagnosis in atrial fibrillation screening with wearables. Scand J Prim Health Care 44:2656694"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42551497/"
+    title: "Davies M et al. (2026). Smartwatch and wearable detection of atrial fibrillation: Current evidence and clinical implications. Trends Cardiovasc Med :"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.medpagetoday.com/cardiology/arrhythmias/119535"
+    title: "Lou N. Apple Watch Raises Afib Diagnoses in High-Risk Patients. MedPage Today 22 Jan 2026"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 5
 ---
@@ -132,7 +148,7 @@ sidebar:
 - **STROKESTOP（Svennberg 等 2021，《Lancet》）。** 28,768 名 75–76 岁瑞典人被随机分为受邀参加两周间歇心电图筛查或不邀请。中位 6.9 年后，筛查组的复合终点（卒中、栓塞、出血住院、死亡）略低（HR 0.96，95% CI 0.92–1.00；p = 0.045）。
 - **Heartline。** 一项美国随机、基于 App 的试验，纳入 65 岁及以上成人，比较带心律不齐提示和心电图的 Apple Watch 与仅用 iPhone App，主要终点为确诊房颤的时间（设计论文，Gibson 2023）。ClinicalTrials.gov 显示其已于 2025 年 1 月完成。2026 年 12 月 10 日，登记处没有发布结果，PubMed 上也没有查到结果论文。
 
-除结果尚未公布的 Heartline 外，这些试验都没有使用消费级可穿戴设备作为筛查工具。
+除结果尚未公布的 Heartline 外，这些较早的试验都没有使用消费级可穿戴设备作为筛查工具。下文的 EQUAL 试验（2026）是目前发现的首个在高卒中风险人群中进行的智能手表筛查随机试验。
 
 ## 监管
 
@@ -143,6 +159,14 @@ sidebar:
 ## 产业与商业格局
 
 房颤检测现已是高端手表和部分戒指、手环的标准功能，也是少数带医疗器械标签的可穿戴功能之一。2026 年 12 月 10 日，openFDA API 列出了上文引用的 QDA（非处方心电图软件）许可。本页没有打开具名研究机构的市场规模估计。不列价格。
+
+## 较新的随机与综述证据
+
+| 研究 | 设计 | 报告的结果 | 主要局限 |
+| --- | --- | --- | --- |
+| EQUAL（van Steijn 2026，*JACC*） | 荷兰两个中心 437 名 65 岁及以上、CHA2DS2-VASc 评分男性 ≥2、女性 ≥3 的门诊患者，随机接受六个月 Apple Watch 监测（PPG 加单导联心电图，24 小时内远程判读）或常规护理 | 新发房颤：219 人中 21 例（9.6%）对 218 人中 5 例（2.3%）；风险差 7.3 个百分点（95% CI 2.9–11.7）；风险比 4.40（1.66–11.66）。部分无症状发作仅在手表组被发现。[^eq] | 开放标签、无假对照；事件少；未按临床结局设计检验效能。MedPage Today 报道手表算法的阳性预测值约 54%，六个月时急诊就诊和主要心血管事件无显著差异。[^mp] |
+| Haase 2026（Scand J Prim Health Care） | 对用类可穿戴心电技术筛查无症状高危人群的 RCT 做的假设生成性汇总分析 | 持续监测使房颤诊断增加近两倍（OR 2.84；95% CI 1.61–5.02），抗凝药使用翻倍；结局无明确改善（不良事件汇总比值比 0.94，95% CI 0.90–0.99）；作者按方法估计过度诊断为 8–29% 或 47–65%。[^haa] | 不是系统综述；作者称其为假设生成性。 |
+| Davies 2026（Trends Cardiovasc Med） | 对从检测到结局的证据链的叙述性综述 | 人群规模研究显示了可行性但未测量敏感性；随机试验显示诊断更快（过程指标），但没有任何一项证明可穿戴设备检测的房颤筛查能减少卒中、栓塞或死亡；治疗证据来自植入式设备人群。[^dav] | 叙述性综述。 |
 
 ## 争议与风险
 
@@ -158,7 +182,8 @@ sidebar:
 | 智能手表 PPG 提示能识别可能患房颤的人 | B（大型前瞻性单臂研究） | Apple、Fitbit 和华为心脏研究 |
 | 手表单导联心电图对照 12 导联能准确分类房颤 | 诊断准确性证据，异质性高 | Shahid 2025、Barrera 2025 |
 | 房颤筛查能减少卒中 | 尚未确立；非可穿戴筛查 RCT 效应小或不显著 | LOOP、STROKESTOP、USPSTF 2022 |
-| 基于可穿戴设备的筛查能改善结局 | 尚无 RCT 结果 | Heartline（结果未发布） |
+| 基于可穿戴设备的筛查能提高检出率 | B（一项 RCT，开放标签） | EQUAL 2026 |
+| 基于可穿戴设备的筛查能改善临床结局 | 未证实 | Heartline（结果未发布）；EQUAL 未按结局设计检验效能 |
 
 等级采用本维基的[证据分级](/zh-cn/overview/evidence-and-safety/)。
 
@@ -173,3 +198,8 @@ sidebar:
 - [消费级可穿戴设备：Oura、WHOOP、Apple Watch](/zh-cn/quantified-self/consumer-wearables/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+
+[^eq]: van Steijn NJ 等，J Am Coll Cardiol 2026;87:1714–1728（NCT05686330）。
+[^mp]: Lou N，MedPage Today，2026 年 1 月 22 日，关于 EQUAL 试验。
+[^haa]: Haase CB 等，Scand J Prim Health Care 2026;44:2656694。
+[^dav]: Davies M 等，Trends Cardiovasc Med 2026。
