@@ -52,6 +52,10 @@ sources:
     title: "FDA. Testosterone Information (male product labeling context; content current as of 23 Jun 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33814355/"
+    title: "Parish SJ et al. (2021). ISSWSH clinical practice guideline: systemic testosterone for HSDD in women. J Sex Med 18(5):849-867"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 19
 ---
@@ -70,6 +74,7 @@ Testosterone is sometimes prescribed to women for low sexual desire after menopa
 ## Human evidence
 
 - **Islam et al. (2019).** 36 RCTs, 8,480 participants. Versus placebo or comparator, testosterone increased satisfactory sexual event frequency (MD 0.85, 95% CI 0.52–1.18), sexual desire (SMD 0.36, 95% CI 0.22–0.50), pleasure, arousal, orgasm, responsiveness and self-image, and reduced sexual distress, in postmenopausal women. Oral testosterone changed lipids (higher LDL, lower total/HDL cholesterol and triglycerides); non-oral routes did not show those lipid shifts in the meta-analysis. Weight increased overall. No effects were reported for body composition, musculoskeletal or cognitive outcomes in the data summarised (abstract truncated mid-sentence in PubMed; lipid and sexual findings above are from the abstract text that was retrieved).
+- **Parish et al. ISSWSH guideline (2021).** Clinical practice guideline focused on systemic testosterone for HSDD in women — complements the 2019 global consensus with society-level practice detail.
 - **Davis et al. Global Consensus (2019).** "The only evidence-based indication for the use of testosterone in women is for the treatment of postmenopausal women who have been diagnosed as having HSDD after formal biopsychosocial assessment" (Level I, Grade A). A blood total testosterone level should not be used to diagnose HSDD. Long-term safety is not established. There are insufficient data for any other symptom, clinical condition or disease prevention. Compounded "bioidentical" testosterone "cannot be recommended for the treatment of HSDD, due to the lack of evidence for efficacy and safety, unless an authorized equivalent preparation is not available." Injectables, pellets or any preparation that produces supraphysiologic concentrations are not recommended. Where no approved female product exists, off-label use of an approved male formulation at physiologic female concentrations may be considered (Expert Opinion).
 
 ## Regulation

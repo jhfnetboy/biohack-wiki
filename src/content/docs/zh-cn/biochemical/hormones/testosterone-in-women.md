@@ -51,6 +51,10 @@ sources:
     title: "FDA. Testosterone Information (male product labeling context; content current as of 23 Jun 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33814355/"
+    title: "Parish SJ et al. (2021). ISSWSH clinical practice guideline: systemic testosterone for HSDD in women. J Sex Med 18(5):849-867"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 19
 ---

@@ -117,3 +117,7 @@ Built `dist/goals/longevity/nia-itp/index.html` and zh twin both include `<meta 
 - Script: `/workspace/biohack-enrich/notes-biochem/verify_sources.py`
 - PMID: NCBI E-utilities esummary; DOI: Crossref (unused — citations are PubMed URLs); NCT: clinicaltrials.gov API v2
 - Abstract match: spot-check landmark numbers when writing/editing
+
+## Follow-up PMIDs (~18:01 +07)
+
+Batch-checked OK via esummary: 28615996, 33865376, 38016844, 36190980, 35029144, 11279722, 32990681, 42559151.
