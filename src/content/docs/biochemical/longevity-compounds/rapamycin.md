@@ -79,7 +79,8 @@ Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppress
 | Question | Short answer | Evidence |
 | --- | --- | --- |
 | Extends mouse lifespan (ITP)? | Yes — even when started late (Harrison 2009). | Multi-site mouse RCT-like design |
-| Human aging outcome proven? | Not for lifespan; immune function signals in Mannick trials. | RCTs of immune endpoints |
+| Human aging outcome proven? | Not for lifespan; immune signals in Mannick; PEARL 48-wk safety/healthspan metrics. | RCTs |
+| PEARL primary visceral adiposity? | No significant change at 48 weeks (Moel 2025). | RCT |
 | RTB101 phase 3 symptomatic RTI? | Null (OR 1.07); phase 2b lab-confirmed RTI signal in one analysis. | Phase 2b/3 |
 | Approved indication? | Renal transplant rejection prophylaxis (label). | FDA label |
 | Boxed warning? | Immunosuppression, infection, malignancy risk. | Label |
@@ -95,6 +96,8 @@ Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppress
 - **Mannick et al. (2018).** Phase 2a RCT in 264 elderly subjects: low-dose TORC1 inhibition (BEZ235 + RAD001) for 6 weeks was associated with fewer reported infections over a year and improved vaccine responses in that treatment group.
 - **Mannick et al. (2021).** Phase 2b and phase 3 programme of oral RTB101 (mTOR inhibitor) in adults ≥65 over winter seasons. In a phase 2b pooled analysis, one once-daily RTB101 regimen reduced laboratory-confirmed RTIs vs pooled placebo (34/176 vs 50/180; OR 0.60, 90% CI 0.39–0.92; p=0.02). Phase 3 (n=1024) **did not** reduce clinically symptomatic respiratory illness (26% vs 25%; OR 1.07, p=0.65). IFN-induced antiviral genes were upregulated vs placebo; drug was described as well tolerated. Authors call for refined endpoints/populations. **Not a lifespan trial; no regimen amounts reproduced here.**
 
+- **PEARL (Moel et al. 2025).** Decentralised double-blind RCT (NCT04488601) of intermittent low-dose compounded rapamycin vs placebo over 48 weeks in healthy normative-aging adults. Adverse and serious adverse events were similar across arms. Primary visceral adiposity (DXA) did **not** change significantly; routine blood biomarkers stayed within normal ranges. Authors reported significant lean-tissue and pain improvements in women in one active arm, plus some self-reported well-being/general-health gains in another — **exploratory healthspan metrics**, not lifespan. Industry-affiliated authors (AgelessRx). Does **not** establish longevity indication; boxed transplant risks still apply. **No regimen amounts reproduced here.**
+
 On 10 December 2026, ClinicalTrials.gov listed 39 records for "rapamycin aging".
 
 ## Regulation
@@ -103,6 +106,7 @@ Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13
 
 ## Controversies
 
+- **PEARL ≠ longevity proof.** Industry-linked 48-week safety/healthspan RCT with null primary visceral adiposity; exploratory sex-specific lean/pain signals need independent replication before clinic protocols.
 - **"Longevity clinics" dosing** extrapolates from mice and short human immune trials; hard aging outcomes in humans are not established.
 - **Immunosuppression risk** is why the labelled product carries a boxed warning.
 - Combination strategies (e.g. with acarbose) remain mouse ITP findings ([NIA ITP](/goals/longevity/nia-itp/)).
@@ -113,6 +117,7 @@ Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13
 | --- | --- | --- |
 | Rapamycin extends lifespan in heterogeneous mice | C (animal) but multi-site ITP | Harrison 2009; Strong 2022 |
 | mTOR inhibition improves elderly vaccine/infection endpoints | A | Mannick 2014, 2018, 2021 |
+| PEARL: safe-ish 48-wk intermittent low-dose; visceral fat primary null | A (safety/exploratory) | Moel 2025 |
 | Proven to extend human lifespan | Not supported | — |
 
 ## Limits
