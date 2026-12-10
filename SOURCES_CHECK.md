@@ -972,3 +972,20 @@ Re-check after URL/title fixes: remaining flags should be zero for bot-reachable
 ### Notes on residual FDA 401
 Some FDA URLs return 401 to certain clients intermittently while `curl` from this box returns 200. After remediation, prefer paths that returned 200 on both curl and urllib in the re-check. Re-run verifier after this log.
 
+## 2026-12-10 ~17:50 UTC+7 — deepen + companies wave (post-3974342)
+
+### New/updated pages verified this pass
+| Page | Sources checked | Result |
+| --- | --- | --- |
+| companies/beam-therapeutics (en+zh) | NCT05456880 (200); CT count BEAM-101=2; Gaudelli/Komor PMIDs | OK; beamtx.com Cloudflare-blocked historically — registry primary |
+| companies/editas-medicine (en+zh) | PMID 38709228 abstract numbers (12 adults+2 children; 9/14=64%; NCT03872479); EDIT-101 count=1 | OK |
+| companies/prime-medicine (en+zh) | PMID 41358590 (2 pts; NADPH ≤1 mo; NCT06559176 200); PM359 count=1 | OK; irUrl set to NCT |
+| genetic/aav-gene-therapy (en+zh) | Added Hemgenix FDA product (intermittent 401; EMA EPAR 200; approval letter date 22 Nov 2022 from page text); Assaf PMID 39576022 (203); Elevidys/EMA Zolgensma rechecked 200 | OK; FDA product 401 flake documented |
+| germline-editing-ethics zh | Removed duplicate 治理主题 intro | editorial |
+| cyborg magnet/payment/workplace/verichip | Timeline deepen already in working tree; Wishnitzer PMID 7276478 title/year OK | OK |
+| INTEGRATION.md | Beam/Editas/Prime company rows + glossary terms | n/a |
+
+### Failures / flakes
+- FDA Hemgenix product URL returned **401** on recheck (content previously fetched with approval letter date); EMA Hemgenix EPAR **200** kept as stable EU anchor.
+- Beam corporate site historically Cloudflare-blocked; registry remains primary.
+

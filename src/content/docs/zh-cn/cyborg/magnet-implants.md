@@ -69,6 +69,18 @@ sidebar:
 
 使用者描述感觉电机、电线或磁场梯度。这是感觉增强主张，不是医疗适应证。
 
+## 历史快照
+
+| 年份 | 说明 | 来源 |
+| --- | --- | --- |
+| 1981 | Wishnitzer 等病例报告：职业赌徒指尖皮下磁体 | *J Hand Surg Am* PMID 7276478 |
+| 2010 | Hameed 等 IEEE UKRICIS 论文：皮下磁体作为人机接口 | Crossref 10.1109/UKRICIS.2010.5898141 |
+| 2012 | WIRED UK 记录 grinder 磁体文化 | WIRED |
+| 2018 | Harrison、Warwick 与 Ruiz 皮下磁体实验研究 | *Cybernetics and Systems* |
+| 2022–2025 | 新闻继续把磁体与支付芯片并列；临床医生警告 MRI | BBC；ABC Grindfest |
+
+Wishnitzer（1981）是医学病例笔记，不是“新感官”疗效试验。后来的人机接口论文把磁体当作工程传感器。两条文献线都不支持临床健康宣称。
+
 ## 研究与演示
 
 人机交互论文测量辨别与任务绩效。样本小，终点为工程性而非临床。社区实践见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)。

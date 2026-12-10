@@ -79,6 +79,16 @@ Halamka et al. (2006) showed VeriChip signals could be cloned: an attacker who s
 
 Foster & Jaeger (2008) reviewed medical and proposed nonmedical uses, urging a national conversation before misuse. Network World (2006) recorded VeriChip leadership agreeing in principle with Wisconsin’s forced-implant ban while promoting voluntary medical uses—foreshadowing later [workplace microchipping](/cyborg/workplace-microchipping/) fights.
 
+## Timeline
+
+| Year | Snapshot | Source |
+| --- | --- | --- |
+| 2004 | FDA Class II special-controls guidance for implantable RF patient-ID systems | FDA guidance |
+| 2006 | Halamka et al. demonstrate VeriChip cloning / spoofing | JAMIA |
+| 2006 | Wisconsin bans forced microchip implants | Network World reporting |
+| 2008 | Foster & Jaeger ethics essay on implantable RFID | AJOB |
+| 2017+ | Workplace and payment chips revive the same consent themes | AP; BBC |
+
 ## Continuity with grinders
 
 Hand surgeons still meet patients with web-space chips (Fram 2020). Lifestyle NFC products inherit the same physics and many of the same privacy questions without VeriMed’s clinical framing.

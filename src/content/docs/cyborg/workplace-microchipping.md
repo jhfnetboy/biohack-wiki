@@ -71,6 +71,20 @@ Workplace microchipping means employers offering (or hypothetically requiring) s
 
 AP reporting (archived Press Herald) stated about **85** people worked at 32M and that more than **50** employees volunteered for implants; the company partnered with Sweden’s BioHax, hosting a voluntary implant event, and executives framing chips as convenience. Privacy scholar Michael Zimmer warned about **function creep**—today’s snack badge becoming tomorrow’s surveillance channel—even when GPS is absent.
 
+## Key figures (AP archive)
+
+From the 25 Jul 2017 Associated Press piece preserved in the Portland Press Herald Wayback snapshot opened for this page:
+
+- Company: Three Square Market (32M), River Falls, Wisconsin
+- Event framing: “chip party” on **1 Aug 2017**
+- Volunteers: **more than 50** employees
+- Workforce size stated: about **85** people at 32M
+- Chip cost framed as about **$300**; company paying for employee chips
+- Partner: BioHax International (Sweden)
+- Use cases named: doors, computers, break-room snacks
+
+Those figures are journalism, not a clinical trial.
+
 ## Law and ethics
 
 Wisconsin’s early ban on forced implantation shows legislatures separated **voluntary** from **compelled** chipping. Foster & Jaeger (2008) flagged coercion and privacy for VeriChip-era tags. Gangadharbatla (2020) found age, gender, usefulness, ease, self-efficacy, risk and privacy all predicted embedded-tech adoption intent.

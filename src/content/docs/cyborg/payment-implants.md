@@ -75,6 +75,17 @@ Medical implantable RF transponders (21 CFR 880.6300) store a pointer to health 
 
 BBC (2022) profiles users paying in shops with a wave of the hand and quotes Walletmor’s CEO on beach-to-grocery universality wherever contactless works. Independent (2018) covered Swedish lifestyle RFID including rail tickets via Biohax. Workplace snack payments (AP 2017) were an earlier organisational use case.
 
+## Timeline
+
+| Year | Snapshot | Source |
+| --- | --- | --- |
+| 2004–2008 | Medical ID RFID pathway and spoofing literature (VeriChip era) | 21 CFR; Halamka 2006 |
+| 2017 | Workplace chips at Three Square Market (AP) blur payment/access use-cases | Wayback AP |
+| 2018 | Biohax scale claims in Sweden reporting | Independent |
+| 2022 | Walletmor / BioTeq payment-implant figures in BBC reporting | BBC |
+
+Payment implants inherit the **cloneability lesson** from medical RFID IDs (Halamka 2006) unless tokenisation and cryptography are independently audited—company marketing claims are not such audits.
+
 ## Controversies
 
 - Revocation after relationship or account changes.

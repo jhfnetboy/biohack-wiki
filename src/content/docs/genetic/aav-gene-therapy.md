@@ -59,6 +59,18 @@ sources:
     title: "EMA EPAR: Zolgensma (onasemnogene abeparvovec)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.fda.gov/vaccines-blood-biologics/vaccines/hemgenix"
+    title: "FDA. HEMGENIX (etranacogene dezaparvovec-drlb) — approval letter dated 22 Nov 2022"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.ema.europa.eu/en/medicines/human/EPAR/hemgenix"
+    title: "EMA EPAR: Hemgenix (etranacogene dezaparvovec)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39576022/"
+    title: "Assaf BT (2024). Systemic Toxicity of Recombinant Adeno-Associated Virus Gene Therapy Vectors. Toxicol Pathol 52(8):523-530"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -73,6 +85,7 @@ Adeno-associated virus (AAV) vectors deliver a therapeutic gene to target cells 
 | Phase 3 vision endpoint | Mean bilateral MLMT change +1.8 (SD 1.1) light levels at 1 year vs controls. | Russell 2017 *Lancet* |
 | Zolgensma | AAV9 SMN1 gene replacement for SMA; FDA approved 24 May 2019 for children &lt;2 years. | FDA 2019 |
 | Early SMA1 trial | All 15 treated infants event-free at 20 months vs 8% historical survival; high-dose cohort gained motor milestones. | Mendell 2017 |
+| Hemgenix | AAV factor IX gene therapy for adult hemophilia B; FDA approval letter **22 Nov 2022**. | FDA product page |
 | Elevidys 2025 update | Boxed warning for acute liver failure; indication limited to ambulatory DMD patients ≥4 years (14 Nov 2025). | FDA 2025 |
 | Trial volume | 330 ClinicalTrials.gov studies for “adeno-associated virus” on 10 Dec 2026. | API |
 
@@ -90,9 +103,25 @@ Russell et al. (*Lancet* 2017, NCT00999609): randomised open-label Phase 3 at tw
 
 Mendell et al. (*NEJM* 2017): 15 SMA1 infants received intravenous AAV9-*SMN*; as of the 7 Aug 2017 cutoff all were alive and event-free at 20 months of age versus **8%** survival in a historical cohort; high-dose patients showed rapid CHOP INTEND gains. FDA approved Zolgensma on **24 May 2019** for SMA in children under two, with a boxed warning for acute serious liver injury. Day et al. (2021) reviewed clinical and postmarketing safety, including hepatotoxicity managed with corticosteroids and postmarketing thrombotic microangiopathy reports.
 
+### Hemgenix (etranacogene dezaparvovec)
+
+FDA approved Hemgenix on **22 Nov 2022** for adults with hemophilia B (product page lists the approval letter of that date). EMA maintains an authorised EPAR for Hemgenix (etranacogene dezaparvovec). Together with ocular and SMA products, hemophilia AAV therapies illustrate systemic liver-targeted gene replacement outside CRISPR editing. This page does not quote prices or dosing.
+
 ### Elevidys (delandistrogene moxeparvovec) — safety lesson
 
 On **14 Nov 2025** FDA approved labeling that adds a **Boxed Warning** for serious liver injury and acute liver failure (including fatal outcomes), limits the indication to **ambulatory** DMD patients **4 years and older**, and removes the non-ambulatory indication after fatal acute liver failure reports in non-ambulatory pediatric males. Weekly liver tests for ≥3 months and proximity to medical care for ≥2 months post-infusion are among the labeled monitoring themes. A postmarketing observational study of about 200 patients was required.
+
+
+## Mechanism and constraints
+
+AAV vectors are typically engineered as **replication-defective** particles carrying a therapeutic expression cassette in place of viral genes. After transduction, many clinical products rely on **episomal** expression rather than intentional genomic integration. Practical constraints include:
+
+- **Cargo size** (~4.7 kb for single-stranded AAV cassettes, with dual-vector or dual-AAV strategies for larger genes).
+- **Serotype tropism** (AAV2 retina; AAV9 CNS/muscle themes in SMA designs; liver-tropic capsids for hemophilia programmes).
+- **Pre-existing anti-AAV antibodies** that can block transduction and complicate redosing.
+- **Dose–toxicity relationship** for systemic administration.
+
+Assaf (2024) reviews systemic rAAV toxicities that can appear acutely or in a delayed fashion at high vector doses, highlighting hepatotoxicity, thrombotic microangiopathy linked to complement/endothelial injury, and incomplete concordance between human and nonhuman-primate safety profiles. The review flags particular concern for dose levels **>1×10¹⁴ vg/kg**. Those themes align with labeled liver warnings on Zolgensma and the 2025 Elevidys restriction after fatal acute liver failure reports.
 
 ## Industry picture
 
@@ -111,6 +140,8 @@ AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscula
 | --- | --- | --- |
 | Subretinal AAV-RPE65 improves low-light mobility | A | Russell 2017 |
 | Systemic AAV9-SMN1 improves SMA1 survival/milestones vs natural history | A | Mendell 2017; FDA 2019 |
+| Hemgenix authorised as adult hemophilia B AAV gene therapy | A (regulatory) | FDA 22 Nov 2022; EMA EPAR |
+| High-dose systemic AAV associated with hepatotoxicity/TMA risk themes | B (review) | Assaf 2024 |
 | AAV gene therapy can cause fatal acute liver failure in some settings | Regulatory + case reports | FDA Elevidys 2025 |
 
 ## Open questions
@@ -118,6 +149,8 @@ AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscula
 - Can liver toxicity of high-dose systemic AAV be lowered without losing efficacy?
 - Will empty/full capsid manufacturing gains materially change immune and safety curves?
 - Which redosing or alternate-serotype strategies work for patients with pre-existing anti-AAV antibodies?
+- How transferable are NHP toxicity findings to humans when Assaf (2024) notes bidirectional discordance?
+- Will hemophilia AAV durability and inhibitor risk profiles remain acceptable over decade-scale follow-up?
 
 
 ## Limits

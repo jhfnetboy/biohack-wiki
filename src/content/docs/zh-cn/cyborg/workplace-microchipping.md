@@ -68,6 +68,20 @@ sidebar:
 
 AP 报道公司“芯片派对”，与 BioHax 合作，芯片用于开门、电脑与零食购买。报道强调自愿，但批评者质疑职场权力下的同意。
 
+## 关键数字（AP 存档）
+
+为本页打开的 2017-07-25 Associated Press 稿（Portland Press Herald Wayback 快照）写明：
+
+- 公司：威斯康星 River Falls 的 Three Square Market（32M）
+- 活动：“芯片派对”，定于 **2017-08-01**
+- 自愿者：**逾 50** 名员工
+- 公司规模表述：约 **85** 人
+- 芯片费用约 **300 美元**；公司为员工支付
+- 合作方：瑞典 BioHax International
+- 点名用途：门禁、电脑、休息室零食
+
+这些数字来自新闻报道，不是临床试验。
+
 ## 法律与伦理
 
 即使在自愿试点出现之前，州法已针对强制植入。英国等司法辖区的身体改性判例（R v BM）提醒：同意并不自动使非医疗严重身体干预合法。详见[植入生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)与[赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)。

@@ -57,6 +57,14 @@ sources:
     title: "FDA. Information About Self-Administration of Gene Therapy"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.who.int/publications/i/item/9789240030381"
+    title: "WHO (12 Jul 2021). Human genome editing: recommendations (ISBN 9789240030381)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.nature.com/articles/d41586-019-00726-5"
+    title: "Nature (2019). Lander et al. moratorium comment (HTML)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -86,7 +94,23 @@ sidebar:
 
 ## 治理主题（WHO 与暂停）
 
-WHO 2021 框架强调透明、问责、公众参与，以及对体细胞与生殖系用途的区分。2019 年暂停呼吁针对的是可遗传临床使用，而非一切基础研究。各国刑法与专业规范差异很大，但临床生殖系编辑在主要司法辖区仍被广泛禁止或严格限制。
+**2021-07-12** WHO 发布两份配套文件：
+
+1. ***Human genome editing: a framework for governance***（ISBN **9789240030060**）——体细胞与生殖系用途的治理框架，含透明、尽职调查、问责与公众参与等主题。
+2. ***Human genome editing: recommendations***（ISBN **9789240030381**）——面向成员国及其他行动者的政策建议。
+
+**Lander 等**（*Nature* 2019；PMID 30867611）评论——Baylis、Zhang、Charpentier 等共同署名——敦促在安全、疗效与广泛社会共识标准满足之前，对**临床可遗传基因组编辑暂停**。该声明不同于 WHO 后来的机构框架，但同属贺建奎事件后的治理转向。
+
+各国法律不同；许多司法辖区直接禁止生殖系生殖编辑。本站不提供分国法律意见。
+
+## 关键文件表
+
+| 文件 | 日期 | 角色 |
+| --- | --- | --- |
+| Lander 等暂停评论 | 2019-03 | 科学界主导的暂停临床可遗传编辑呼吁 |
+| WHO 治理框架 | 2021-07-12 | 机构治理框架（ISBN 9789240030060） |
+| WHO 建议 | 2021-07-12 | 配套建议（ISBN 9789240030381） |
+| Casgevy 批准 | 2023–2024 | 体细胞 CRISPR 药物路径——不是生殖系 |
 
 ## 争议
 

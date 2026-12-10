@@ -73,6 +73,17 @@ sidebar:
 
 BBC（2022）报道支付芯片创业公司与早期采用者。数字多为公司自述。
 
+## 时间线
+
+| 年份 | 快照 | 来源 |
+| --- | --- | --- |
+| 2004–2008 | 医用身份 RFID 路径与仿冒文献（VeriChip 时代） | 21 CFR；Halamka 2006 |
+| 2017 | Three Square Market 职场芯片（AP）模糊支付/门禁用例 | Wayback AP |
+| 2018 | Biohax 瑞典规模宣称 | Independent |
+| 2022 | BBC 报道中的 Walletmor / BioTeq 支付植入数字 | BBC |
+
+支付植入继承医用 RFID 身份的**可克隆教训**（Halamka 2006），除非令牌化与密码学经过独立审计——公司营销宣称不是这类审计。
+
 ## 争议
 
 - 胁迫与职场捆绑（见[职场微芯片](/zh-cn/cyborg/workplace-microchipping/)）。

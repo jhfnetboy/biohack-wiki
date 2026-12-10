@@ -71,6 +71,18 @@ Small neodymium magnets implanted under fingertip skin are used by some grinders
 
 A biocompatible-coated magnet in soft tissue moves slightly in changing magnetic fields; mechanoreceptors register that motion as a novel sensation. Hobbyists use this to detect live wires, transformers, or purpose-built transmitters. Heffernan et al. (2022) frame such “insertables” as socially contested technologies.
 
+## History snapshot
+
+| Year | Note | Source |
+| --- | --- | --- |
+| 1981 | Wishnitzer et al. case report: subcutaneous fingertip magnets in professional gamblers | *J Hand Surg Am* PMID 7276478 |
+| 2010 | Hameed et al. IEEE UKRICIS paper on subdermal magnets as a human–machine interface | Crossref 10.1109/UKRICIS.2010.5898141 |
+| 2012 | WIRED UK documents grinder magnet culture (Lepht Anonym / Grindhouse Wetware) | WIRED |
+| 2018 | Harrison, Warwick & Ruiz experimental study of subdermal magnetic implants | *Cybernetics and Systems* |
+| 2022–2025 | Journalism continues to note magnets alongside payment chips; clinicians warn about MRI | BBC; ABC Grindfest |
+
+Wishnitzer (1981) is a medical case note, not an efficacy trial for a “new sense.” Later HCI papers treat magnets as engineering sensors. Neither literature stream supports clinical health claims.
+
 ## Research and demos
 
 - Wishnitzer et al. (1981) case report on gamblers’ fingertip magnets.

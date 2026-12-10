@@ -36,6 +36,9 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Vertex / CRISPR Therapeutics | Casgevy sponsors | `companies/vertex-crispr-casgevy.md` (**written**) |
 | Intellia Therapeutics | In-vivo CRISPR TTR | `companies/intellia.md` (**written**) |
 | Senseonics | Eversense | `companies/senseonics.md` (**written**) |
+| Prime Medicine | PM359 p47-CGD Gori 2026 | `companies/prime-medicine.md` (**written**) |
+| Editas Medicine | EDIT-101 LCA10 Pierce 2024 | `companies/editas-medicine.md` (**written**) |
+| Beam Therapeutics | BEAM-101 / BEACON SCD | `companies/beam-therapeutics.md` (**written**) |
 
 ## Glossary terms (for later glossary page — do not edit glossary here)
 
@@ -65,6 +68,16 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Annex XVI | 附件 XVI | EU MDR list of certain non-medical device-like products | MDR 2017/745 |
 | ISO 10993 | ISO 10993 | Biocompatibility evaluation framework | ISO 10993-1 |
 | Cyborg | 赛博格 | Term coined 1960 for artificially adapted human | Clynes & Kline 1960 |
+
+| Base editor | 碱基编辑器 | CRISPR-derived single-base converter without classical DSB | Komor 2016 |
+
+| Prime editor | 先导编辑器 | Nickase-Cas9 + RT programmed by pegRNA | Anzalone 2019 |
+
+| In-vivo LNP CRISPR | 体内 LNP CRISPR | Lipid-nanoparticle delivery of CRISPR inside the patient | Gillmore 2021 |
+
+| Class II RF transponder | II 类射频应答器 | US device category for implantable patient-ID chips | 21 CFR 880.6300 |
+
+| Myeloablation | 清髓 | Conditioning that wipes marrow before autologous edited infusion | Casgevy labels |
 
 ## Proposed new groups (owner approval needed)
 

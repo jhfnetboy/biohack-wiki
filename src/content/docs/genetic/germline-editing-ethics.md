@@ -57,6 +57,14 @@ sources:
     title: "FDA. Information About Self-Administration of Gene Therapy"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.who.int/publications/i/item/9789240030381"
+    title: "WHO (12 Jul 2021). Human genome editing: recommendations (ISBN 9789240030381)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.nature.com/articles/d41586-019-00726-5"
+    title: "Nature (2019). Lander et al. moratorium comment (HTML)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -87,7 +95,23 @@ He’s stated HIV-resistance rationale targeted *CCR5*. Subsequent literature un
 
 ## Governance themes (WHO and moratorium)
 
-WHO’s 2021 framework addresses responsible stewardship of somatic and germline editing, including transparency, due diligence, and global cooperation. The Lander et al. moratorium statement argued that clinical heritable editing should not proceed until safety, efficacy, and societal consensus criteria are met. National laws differ; many ban reproductive germline editing outright. This wiki does not provide a jurisdiction-by-jurisdiction legal opinion.
+On **12 Jul 2021** WHO published two companion documents:
+
+1. ***Human genome editing: a framework for governance*** (ISBN **9789240030060**) — stewardship themes for somatic and germline uses, including transparency, due diligence, accountability, and engagement.
+2. ***Human genome editing: recommendations*** (ISBN **9789240030381**) — policy recommendations aimed at Member States and other actors.
+
+The **Lander et al.** (*Nature* 2019; PMID 30867611) comment — co-authored by Baylis, Zhang, Charpentier and others — urged a **moratorium on clinical heritable genome editing** until safety, efficacy, and broad societal consensus criteria could be met. That statement is distinct from WHO’s later institutional framework but is part of the same post–He Jiankui governance turn.
+
+National laws differ; many jurisdictions ban reproductive germline editing outright. This wiki does not provide jurisdiction-by-jurisdiction legal advice.
+
+## Key documents table
+
+| Document | Date | Role |
+| --- | --- | --- |
+| Lander et al. moratorium comment | Mar 2019 | Scientist-led call to pause clinical heritable editing |
+| WHO governance framework | 12 Jul 2021 | Institutional stewardship framework (ISBN 9789240030060) |
+| WHO recommendations | 12 Jul 2021 | Companion recommendations (ISBN 9789240030381) |
+| Casgevy approvals | 2023–2024 | Somatic CRISPR path under drug/device regulation — not germline |
 
 ## Controversies
 
