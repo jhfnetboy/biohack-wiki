@@ -20,6 +20,10 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging: An expanding universe. Cell (PMID 36599349)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36374766/"
+    title: "Qiu Y et al. (2023). Exercise sustains the hallmarks of health (with López-Otín/Kroemer). J Sport Health Sci 12(1):8-35"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/36599298/"
     title: "López-Otín C et al. (2023). Meta-hallmarks of aging and cancer. Cell Metab 35(1):12-35"
     accessed: "2026-12-10"
@@ -103,6 +107,8 @@ The rows below are an editorial map for navigation. The 2023 paper does not sort
 Wiki compound pages (rapamycin, senolytics, NAD precursors, etc.) illustrate **possible** experimental touchpoints. They are not proof that taking a named compound “fixes” the matching hallmark in humans. Geroscience translational reviews (e.g. Kritchevsky 2025) stress hard clinical endpoints over biomarker scoreboards.
 
 ## Controversies
+- **Qiu et al. (2023).** Narrative synthesis (co-authored with López-Otín and Kroemer among others) arguing that exercise sustains proposed “hallmarks of health” / counters aging hallmarks across organ systems. Useful bridge from the Cell hallmarks framework to a non-pharmacologic intervention with far stronger outcome evidence than most compounds on this wiki — **not** a compound stack substitute.
+
 
 - **Checklist thinking:** treating hallmarks as a shopping list of pills is not what López-Otín et al. argue.
 - **Biomarker scoreboards** for hallmark "reversal" inherit clock noise and validation gaps ([Blueprint critique](/goals/longevity/blueprint-bryan-johnson/); Moqri 2023).
