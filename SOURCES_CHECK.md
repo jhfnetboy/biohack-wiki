@@ -1086,3 +1086,7 @@ Spot-checked page numbers against previously fetched abstracts / known sources:
 - Flakes (**9**): beamtx.com / editasmedicine.com / intelliatx.com / primemedicine.com **403** (Cloudflare/bot); EMA EPAR libmeldy/onpattro/roctavian/spinraza/zolgensma **429** rate-limit.
 - Policy: keep registry + PubMed/EMA when previously verified 200; corporate sites remain secondary.
 - Artifact: `notes-cyborg-genetic/urlcheck_companies_1807.json`
+
+## 2026-12-10 ~18:10 UTC+7 — Locatelli Casgevy TDT number recheck
+
+- Locatelli 38657265 abstract: transfusion independence 32/35 (91%); during independence mean total Hb **13.1** g/dL and mean fetal Hb **11.9** g/dL — matches casgevy.md.

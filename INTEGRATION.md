@@ -127,6 +127,10 @@ None required for these pages. Optional future subsection under Cyborg: “Medic
 
 `studies/` and `trials/` owned by another writer — not edited in this branch.
 
+| Allogeneic CAR-T | 异体 CAR-T | Donor-derived CAR-T (vs autologous) | Allogene/Caribou registries |
+
+| Soft coercion | 软胁迫 | Career pressure making “voluntary” implants feel mandatory | ethics literature |
+
 ## Overnight company tally (enrich/cyborg-genetic)
 
 Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou.
