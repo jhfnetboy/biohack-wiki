@@ -64,6 +64,10 @@ sources:
     title: "Sandoval-Caballero C et al. (2026). Clinical translation of fisetin for age-related diseases: current evidence and future opportunities. Nutrients 18(18)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30279143/"
+    title: "Yousefzadeh MJ et al. (2018). Fisetin is a senotherapeutic that extends health and lifespan. EBioMedicine 36:18-28"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -79,6 +83,7 @@ sidebar:
 | 已证明延长人类寿命？ | 否。 | — |
 
 ## 人体证据
+- **Yousefzadeh 等（2018）。** 小鼠/细胞工作将非瑟酮鉴定为可延长报告模型健康与寿命的衰老治疗剂——奠定后续临床兴趣。**动物证据**；Sandoval-Caballero 2026 有限/异质的人体试验图谱是当前临床清醒检查。**此处不复述方案用量。**
 - **Sandoval-Caballero 等（2026）。** 非瑟酮增龄炎症相关疾病的转化/临床结构化综述：梳理 34 项注册试验；综合 **4 项有结果的已完成试验**。临床证据仍**有限且异质**——部分代谢/炎症信号有利，另一些无明确获益；小样本、多模式干预与非对照/探索设计限制疗效主张。将非瑟酮定位为比 D+Q 生物标志试点更早/更弱的临床转化——非消费者衰老细胞清除方案。**不复述方案用量。**
 
 

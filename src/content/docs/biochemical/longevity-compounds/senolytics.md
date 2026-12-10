@@ -64,6 +64,10 @@ sources:
     title: "Sandoval-Caballero C et al. (2026). Clinical translation of fisetin for age-related diseases: current evidence and future opportunities. Nutrients 18(18)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30279143/"
+    title: "Yousefzadeh MJ et al. (2018). Fisetin is a senotherapeutic that extends health and lifespan. EBioMedicine 36:18-28"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -80,6 +84,7 @@ Senolytics are agents proposed to selectively clear senescent cells — a hallma
 | Proven to extend human lifespan? | No. | — |
 
 ## Human evidence
+- **Yousefzadeh et al. (2018).** Mouse/cell programme identifying fisetin as a senotherapeutic that extended health and lifespan in the reported models — foundational for later fisetin clinical interest. **Animal evidence**; Sandoval-Caballero 2026’s limited/heterogeneous human trial map is the current clinical sobriety check. **No regimen amounts reproduced.**
 - **Sandoval-Caballero et al. (2026).** Structured review of fisetin translational/clinical work for age-related inflammatory diseases: mapped 34 registered trials; synthesised **4 completed trials with results**. Clinical evidence remains **limited and heterogeneous** — some favourable metabolic/inflammatory signals, others no clear benefit; small samples, multimodal interventions and uncontrolled/exploratory designs limit efficacy claims. Positions fisetin as earlier/weaker clinical translation than D+Q biomarker pilots — not a consumer senolytic protocol. **No regimen amounts reproduced.**
 
 - **Bian et al. (2026).** Murine diabetic kidney disease: dasatinib+quercetin reduced kidney inflammation, senescent-cell abundance and injury while restoring selected geroprotective factors — animal mechanistic follow-on to the Hickson human DKD pilot. Reinforces the D+Q research lane; does **not** establish human aging or CKD outcome benefit. **No regimen amounts reproduced.**
