@@ -90,6 +90,16 @@ Forzano et al. (2022, European Society of Human Genetics-associated authors) arg
 
 FDA’s **22 Nov 2013** warning letter ordered 23andMe to stop marketing Personal Genome Service disease claims without authorisation. On **6 Apr 2017** FDA allowed marketing of the first DTC tests providing genetic risk information for certain conditions (ten diseases in contemporaneous coverage). After 23andMe’s March 2025 Chapter 11 filing, **TTAM Research Institute** announced on **14 Jul 2025** that it completed acquisition of the Personal Genome Service and Research Services lines; services continued under TTAM’s statement.
 
+## Key evidence table
+
+| Claim area | Snapshot | Source |
+| --- | --- | --- |
+| Adult CAD PRS prevalence | Khera 2018: 8.0% at &gt;3× CAD risk — ~20× more people than comparable monogenic CAD mutations | *Nat Genet* |
+| Embryo PRS (PGT-P) | Forzano et al. 2022 (ESHG): unproven/unethical; ACMG 2024 does not recommend clinical offering | EJHG; ACMG |
+| DTC regulation arc | FDA warning to 23andMe 22 Nov 2013; first DTC genetic health risk authorisations 6 Apr 2017 | FDA |
+| Ownership 2025 | TTAM completed acquisition of 23andMe PGS/research assets 14 Jul 2025 after Chapter 11 | Nasdaq PR |
+| Registry volume | 154 ClinicalTrials.gov hits for PRS-tagged queries on 10 Dec 2026 | API |
+
 ## Controversies and risks
 
 - **Ancestry bias** — scores trained in European cohorts transfer poorly.
