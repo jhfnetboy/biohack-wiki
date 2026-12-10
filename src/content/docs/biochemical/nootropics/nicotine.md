@@ -69,6 +69,10 @@ sources:
     title: "Hartmann-Boyce J et al. (2018). Nicotine replacement therapy versus control for smoking cessation. Cochrane Database Syst Rev 5(5):CD000146"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28859996/"
+    title: "Gandelman JA et al. (2018). Nicotine and networks: mood and cognition in late-life depression. Neurosci Biobehav Rev 84:152-162"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -121,6 +125,7 @@ NRT products were developed for smoking cessation. Separate "cognitive enhanceme
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| nAChR agonists hypothesized for late-life depression mood/cognition | C (narrative) | Gandelman 2018 |
 | Licensed NRT increases long-term quit rates | A | Hartmann-Boyce 2018 Cochrane |
 | Transdermal nicotine can improve attention in studied samples | A | Majdi 2021; Heishman 2010 |
 | MCI pilot cognitive signals | B/C | Newhouse 2012 |

@@ -81,6 +81,10 @@ sources:
     title: "Caldwell JA et al. (2000). Modafinil for sustaining alertness/performance of aviators: helicopter simulator DBPC. Psychopharmacology (Berl) 150(3):272-82"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15460629/"
+    title: "Caldwell JA et al. (2004). Modafinil effects on F-117 simulator performance/mood during 37 h wakefulness. Aviat Space Environ Med 75(9):777-784"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -129,6 +133,8 @@ Franke et al. (2014) reviewed surveys of drug use for cognitive enhancement in h
 - Long-term psychiatric and CV surveillance in off-label student/professional use
 - Armodafinil vs modafinil head-to-heads on cognition (not just wakefulness)
 
+- **Caldwell et al. (2004).** Quasi-experimental single-blind counterbalanced study of modafinil in 10 Air Force F-117 pilots during 37 h continuous wakefulness. Modafinil attenuated decrements on six of eight simulator maneuvers (flight accuracy roughly within 15–30% of baseline vs up to 60–100% decline without drug); improved vigor/alertness/confidence ratings and lowered depression/anger self-ratings, with clearest benefits after ~24–32 h awake. Complements the 2000 helicopter-simulator Caldwell work — still sleep-deprivation performance evidence, not rested neuroenhancement. **No regimen amounts** (PMID: 15460629).
+
 - **Caldwell et al. (2000).** Double-blind placebo-controlled helicopter-simulator study in six pilots across ~40 h continuous wakefulness: modafinil attenuated sleep-deprivation decrements on several flight maneuvers, reduced slow-wave EEG activity, and lessened self-reported mood/alertness problems vs placebo, with clearest benefits during the overnight/morning circadian trough; side effects included vertigo, nausea and dizziness (possibly motion/simulator-related). **Sleep-deprivation performance** lane — complementary to Repantis/Battleday healthy-rested neuroenhancement syntheses, not a rested “smart drug” proof (PMID: 10923755). **No amounts.**
 
 ## Controversies and risks
@@ -142,6 +148,7 @@ Franke et al. (2014) reviewed surveys of drug use for cognitive enhancement in h
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Modafinil attenuates F-117 simulator decrements over 37 h wake | B/C | Caldwell 2004 |
 | Modafinil attenuates sleep-loss flight decrements (tiny n) | C | Caldwell 2000 |
 | Improves wakefulness in narcolepsy, OSA and shift work disorder | A | Approval trials summarised in label |
 | Improves cognition in rested healthy adults | A, small effect | Roberts 2020 meta-analysis (SMD 0.12) |

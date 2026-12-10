@@ -70,6 +70,10 @@ sources:
     title: "Hartmann-Boyce J et al. (2018). Nicotine replacement therapy versus control for smoking cessation. Cochrane Database Syst Rev 5(5):CD000146"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28859996/"
+    title: "Gandelman JA et al. (2018). Nicotine and networks: mood and cognition in late-life depression. Neurosci Biobehav Rev 84:152-162"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -120,6 +124,7 @@ NRT 产品为戒烟开发。从未吸烟者与 MCI（Newhouse 2012）中的“�
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| nAChR 激动剂假说用于晚发性抑郁情绪/认知 | C（叙事） | Gandelman 2018 |
 | 获批 NRT 提高长期戒烟率 | A | Hartmann-Boyce 2018 Cochrane |
 | 透皮尼古丁可改善注意 | A | Majdi 2021 |
 | MCI 预试验认知信号 | B/C | Newhouse 2012 |
