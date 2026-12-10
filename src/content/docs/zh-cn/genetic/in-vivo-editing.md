@@ -143,6 +143,10 @@ Musunuru 等（*NEJM* 2025）描述为重度 CPS1 缺乏快速开发并两次输
 
 ## 另见
 
+- [Intellia](/zh-cn/companies/intellia/)
+- [Regeneron](/zh-cn/companies/regeneron/)
+- [Verve Therapeutics](/zh-cn/companies/verve-therapeutics/)
+- [Beam Therapeutics](/zh-cn/companies/beam-therapeutics/)
 - [碱基编辑与先导编辑](/zh-cn/genetic/base-and-prime-editing/)
 - [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)

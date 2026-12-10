@@ -116,6 +116,7 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Sangamo Therapeutics](/companies/sangamo-therapeutics/)
 - [CRISPR-Cas9](/genetic/crispr-cas9/)
 - [Base and prime editing](/genetic/base-and-prime-editing/)
 - [Editing safety](/genetic/editing-safety/)

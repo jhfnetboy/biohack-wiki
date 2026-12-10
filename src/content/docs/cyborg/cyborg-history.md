@@ -108,8 +108,10 @@ Cochlear implants and retinal prostheses are life-changing medical sensory devic
 
 ## Open questions
 
-- How should museums and historians archive grinder artefacts without glamorising unsafe practice?
-- Where does “medical cyborg” (CI, pacemaker) rhetoric help or harm elective implant advocacy?
+- How should museums and journalists periodise “cyborg” from Clynes & Kline (1960) without collapsing cochlear medicine into grinder culture?
+- Which wartime/prosthetics milestones belong in a cyborg timeline versus a general disability-tech history?
+- Do public surveys (Gangadharbatla 2020) track the same population as Grindfest attendees?
+
 
 ## Limits
 

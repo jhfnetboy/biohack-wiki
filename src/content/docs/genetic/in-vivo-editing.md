@@ -145,6 +145,10 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Intellia](/companies/intellia/)
+- [Regeneron](/companies/regeneron/)
+- [Verve Therapeutics](/companies/verve-therapeutics/)
+- [Beam Therapeutics](/companies/beam-therapeutics/)
 - [Base and prime editing](/genetic/base-and-prime-editing/)
 - [AAV gene therapy](/genetic/aav-gene-therapy/)
 - [CRISPR-Cas9](/genetic/crispr-cas9/)

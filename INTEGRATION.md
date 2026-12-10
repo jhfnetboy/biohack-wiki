@@ -101,6 +101,20 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | Valoctocogene / Roctavian | valoctocogene / Roctavian | AAV hemophilia A gene therapy | Ozelo 2022 |
 
+| Arsa-cel / Libmeldy / Lenmeldy | arsa-cel / Libmeldy / Lenmeldy | Lentiviral HSPC gene therapy for MLD | Fumagalli 2022; FDA 2024 |
+
+| Onasemnogene / Zolgensma | onasemnogene / Zolgensma | AAV9 SMN1 gene therapy for SMA | Mendell 2017; FDA 2019 |
+
+| Etranacogene / Hemgenix | etranacogene / Hemgenix | AAV hemophilia B gene therapy | FDA 22 Nov 2022 |
+
+| Delandistrogene / Elevidys | delandistrogene / Elevidys | AAV DMD gene therapy | FDA 2025 label revision |
+
+| NTLA-2001 / nex-z | NTLA-2001 / nex-z | In-vivo CRISPR for ATTR | Gillmore 2021 |
+
+| Annex XVI (MDR) | 附件 XVI | EU non-medical products under device-like rules | MDR 2017/745 |
+
+| MR Unsafe | MR 不安全 | Device posing unacceptable MRI hazards | ASTM labelling |
+
 ## Proposed new groups (owner approval needed)
 
 None required for these pages. Optional future subsection under Cyborg: “Medical ID & payments” vs “Grinder culture” — propose only.

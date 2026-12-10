@@ -135,6 +135,8 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Beam Therapeutics](/companies/beam-therapeutics/)
+- [Prime Medicine](/companies/prime-medicine/)
 - [CRISPR-Cas9](/genetic/crispr-cas9/)
 - [In-vivo gene editing](/genetic/in-vivo-editing/)
 - [Casgevy](/genetic/casgevy/)

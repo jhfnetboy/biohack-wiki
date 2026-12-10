@@ -125,6 +125,9 @@ Cas9 由向导 RNA 带到 PAM 旁的互补 DNA，HNH 与 RuvC 样结构域切开
 
 ## 另见
 
+- [CRISPR Therapeutics](/zh-cn/companies/crispr-therapeutics/)
+- [Vertex / CRISPR Casgevy](/zh-cn/companies/vertex-crispr-casgevy/)
+- [Editas Medicine](/zh-cn/companies/editas-medicine/)
 - [基因概览](/zh-cn/genetic/)
 - [碱基编辑与先导编辑](/zh-cn/genetic/base-and-prime-editing/)
 - [Casgevy](/zh-cn/genetic/casgevy/)

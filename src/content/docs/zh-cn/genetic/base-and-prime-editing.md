@@ -119,6 +119,8 @@ sidebar:
 
 ## 另见
 
+- [Beam Therapeutics](/zh-cn/companies/beam-therapeutics/)
+- [Prime Medicine](/zh-cn/companies/prime-medicine/)
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
 - [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
 - [Casgevy](/zh-cn/genetic/casgevy/)

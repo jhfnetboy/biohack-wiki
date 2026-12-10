@@ -146,6 +146,9 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [CRISPR Therapeutics](/companies/crispr-therapeutics/)
+- [Vertex / CRISPR Casgevy](/companies/vertex-crispr-casgevy/)
+- [Editas Medicine](/companies/editas-medicine/)
 - [Genetic overview](/genetic/)
 - [Base and prime editing](/genetic/base-and-prime-editing/)
 - [Casgevy](/genetic/casgevy/)
