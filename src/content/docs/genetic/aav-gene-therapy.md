@@ -59,6 +59,10 @@ sources:
     title: "FDA (14 Nov 2025). Elevidys boxed warning and ambulatory-only indication after fatal liver injury"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.fda.gov/news-events/press-announcements/fda-requests-sarepta-therapeutics-suspend-distribution-elevidys-and-places-clinical-trials-hold"
+    title: "FDA (18 Jul 2025). Requests suspend Elevidys distribution; LGMD trials on hold after 3 deaths; revokes AAVrh74 platform designation"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/42944976/"
     title: "Three-Year Follow-Up of Delandistrogene Moxeparvovec… Long-Term Phase 3 EMBARK (2026). PMID 42944976"
     accessed: "2026-12-10"
@@ -140,7 +144,12 @@ Shieh et al. (*Lancet Neurol* 2023; NCT03199469) reported AAV8-*MTM1* (resamirig
 
 ### Elevidys (delandistrogene moxeparvovec) — safety lesson
 
-On **14 Nov 2025** FDA approved labeling that adds a **Boxed Warning** for serious liver injury and acute liver failure (including fatal outcomes), limits the indication to **ambulatory** DMD patients **4 years and older**, and removes the non-ambulatory indication after fatal acute liver failure reports in non-ambulatory pediatric males. Weekly liver tests for ≥3 months and proximity to medical care for ≥2 months post-infusion are among the labeled monitoring themes. A postmarketing observational study of about 200 patients was required.
+**Timeline (FDA primary communications, 2025):**
+- **24 Jun 2025** — FDA safety communication: two reports of **fatal acute liver failure** in **non-ambulatory** pediatric males with DMD after Elevidys (AAVrh74 vector); patients hospitalized with elevated transaminases **&lt;2 months** post-infusion.
+- **18 Jul 2025** — FDA announced a clinical hold on Sarepta investigational **limb-girdle** gene-therapy trials after **three** deaths attributed to acute liver failure with Elevidys or the same **AAVrh74** platform (two DMD non-ambulatory; one adult LGMD trial participant who died **80 days** after investigational infusion per companion safety note). FDA **revoked** Sarepta’s AAVrh74 **platform technology designation**, requested voluntary stop of all Elevidys shipments (company refused that day), and notified that the indication should be restricted to ambulatory patients.
+- **14 Nov 2025** — FDA approved labeling with a **Boxed Warning** for serious liver injury and acute liver failure (including fatal outcomes); indication limited to **ambulatory** DMD patients **≥4 years** with confirmed *DMD* mutation; **non-ambulatory indication removed**. Monitoring themes include weekly liver tests for ≥3 months and proximity to medical care for ≥2 months post-infusion. A postmarketing observational study of about **200** patients (≥12 months follow-up) was required. FDA also noted a serious non-fatal acute liver injury case with complications including mesenteric vein thrombosis / bowel ischemia and portal hypertension.
+
+Elevidys is an **AAVrh74** gene therapy designed to produce a shortened **micro-dystrophin** (product communications cite ~**138 kDa** vs ~**427 kDa** full-length dystrophin). That product-design fact does **not** license DIY vectors or self-administration.
 
 
 
@@ -183,6 +192,7 @@ AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscula
 | High-dose systemic AAV associated with hepatotoxicity/TMA risk themes | B (review) | Assaf 2024 |
 | NHP high-dose IV AAV (≥1×10¹⁴ GC/kg) injures liver sinusoids with day-3 complement/platelet signals | A (tox) | Hordeaux 2024 |
 | AAV gene therapy can cause fatal acute liver failure in some settings | Regulatory + case reports | FDA Elevidys 2025 |
+| 2025 Elevidys path: Jun deaths → Jul hold/platform revoke → Nov boxed ambulatory-only label | Regulatory timeline | FDA Jun/Jul/Nov 2025 |
 | High-dose AAV8-MTM1 associated with fatal cholestatic liver failure in ASPIRO | A (trial safety) | Shieh 2023 |
 
 ## Open questions

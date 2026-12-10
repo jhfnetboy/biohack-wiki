@@ -23,6 +23,14 @@ regulatoryStatus: "Consumer sensory anchors (e.g. North Sense titanium piercings
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/5818337/"
+    title: "Bach-y-Rita P et al. (1969). Vision substitution by tactile image projection. Nature 221:963-964"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://doi.org/10.1016/j.tics.2003.10.013"
+    title: "Bach-y-Rita P, Kercel SW (2003). Sensory substitution and the human–machine interface. Trends Cogn Sci 7(12):541-546"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://newatlas.com/cyborg-nest-north-sense/47282/"
     title: "New Atlas (11 Jan 2017). Cyborg Nest North Sense — magnetic north vibration"
     accessed: "2026-12-10"
@@ -65,10 +73,12 @@ sidebar:
 
 | 项目 | 宣称的感官 | 来源类型 |
 | --- | --- | --- |
+| Bach-y-Rita 触觉视觉替代是奠基性感官替代演示 | B（经典方法） | 《Nature》1969 |
 | North Sense（Cyborg Nest，2017-01） | 火柴盒防水模块朝磁北振动；锁骨下**穿孔杆**；USB；**无 GPS/网络**；Haworth 新闻称约 **6 个月**适应 | New Atlas; WIRED |
 | Neil Harbisson / Eyeborg | 天线将颜色频率转为声音；自称赛博格艺术家 | cyborgarts.com; Alfaro 2015 |
 | Moon Ribas | 在线地震传感器在手臂振动；表演艺术 | WIRED 2017 |
 | Alfaro 等 2015 | 连续使用约 8 年后色盲 Eyeborg 使用者的 fMRI/DTI/MRS 个案——讨论可塑性信号 | *Front Syst Neurosci* |
+| Bach-y-Rita TVSS（1969） | 触觉视觉替代——摄像头→皮肤阵列；感官替代奠基论文 | 《Nature》PMID 5818337 |
 | 指尖磁体 | 相关 DIY 磁感应谱系 | Wishnitzer 1981; Harrison 2018 |
 
 ## North Sense（Cyborg Nest）
@@ -82,6 +92,10 @@ Harbisson 的天线（Eyeborg）把颜色映射为可听频率；Ribas 的实践
 Alfaro 等用 **fMRI**、**DTI** 与 **¹H-MRS** 将该长期 Eyeborg 使用者与对照比较，报告视觉与听觉皮层的功能模式、结构连接与皮层拓扑变化，并明确写明**不能声称**持续使用 Eyeborg 是唯一原因。对把单例影像论文当作消费级「第六感」产品证明的读者，这一保留很重要。
 
 
+
+## 感官替代谱系（Bach-y-Rita）
+
+在 North Sense 营销之前很久，**Paul Bach-y-Rita** 等人就提出**感官替代**：让一条感觉通道承载另一条的信息。Bach-y-Rita 等（《Nature》1969；PMID 5818337）描述了**触觉图像投影的视觉替代**——把摄像头图像映射到皮肤触觉阵列，使盲人受试者可解读空间结构。Bach-y-Rita 与 Kercel（《Trends in Cognitive Sciences》2003；DOI 10.1016/j.tics.2003.10.013）将感官替代综述为**人机接口**问题（脑可塑性 + 仪器）。该谱系属于**实验室 / 辅助技术研究**，并非消费级“第六感”植入的通关证明。North Sense / Eyeborg 借用可塑性叙事；它们**并不**继承 Bach-y-Rita 的实验对照或医疗器械路径。
 
 ## 与磁体植入、磨床文化的关系
 

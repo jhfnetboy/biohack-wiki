@@ -59,6 +59,10 @@ sources:
     title: "FDA (14 Nov 2025). Elevidys boxed warning and ambulatory-only indication after fatal liver injury"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.fda.gov/news-events/press-announcements/fda-requests-sarepta-therapeutics-suspend-distribution-elevidys-and-places-clinical-trials-hold"
+    title: "FDA (18 Jul 2025). Requests suspend Elevidys distribution; LGMD trials on hold after 3 deaths; revokes AAVrh74 platform designation"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/42944976/"
     title: "Three-Year Follow-Up of Delandistrogene Moxeparvovec… Long-Term Phase 3 EMBARK (2026). PMID 42944976"
     accessed: "2026-12-10"
@@ -139,7 +143,12 @@ Shieh 等（*Lancet Neurol* 2023；NCT03199469）报告在依赖呼吸机男孩�
 
 ### Elevidys（delandistrogene moxeparvovec）——安全课
 
-**2025-11-14** FDA 批准的标签增加严重肝损伤与急性肝衰竭（含致命结局）的**黑框警告**，将适应证限于 **≥4 岁可步行** DMD 患者，并在非步行男童致命急性肝衰竭报告后撤销非步行适应证。标签监测主题包括输注后 ≥3 个月每周肝检、≥2 个月靠近医疗机构等。并要求约 200 例患者的上市后观察研究。
+**时间线（FDA 主渠道，2025）：**
+- **2025-06-24** — FDA 安全通报：两例 **非步行** DMD 男童在接受 Elevidys（**AAVrh74**）后发生**致命急性肝衰竭**；转氨酶显著升高并在输注后 **&lt;2 个月**住院。
+- **2025-07-18** — FDA 因三例归因于急性肝衰竭的死亡（两例非步行 DMD；一例肢体带状肌营养不良 LGMD 试验成人，同伴安全说明称输注后约 **80 天**死亡）对 Sarepta 试验性 LGMD 基因治疗试验实施临床搁置；**撤销** AAVrh74 **平台技术认定**；当日要求自愿停运全部 Elevidys（公司拒绝）；并通知适应证应限于可步行患者。
+- **2025-11-14** — FDA 批准标签增加严重肝损伤与急性肝衰竭（含致命结局）的**黑框警告**；适应证限于 **≥4 岁可步行**、已确认 *DMD* 突变的患者；**撤销非步行适应证**。监测主题包括 ≥3 个月每周肝检、输注后 ≥2 个月靠近医疗机构。并要求约 **200** 例、随访 ≥12 个月的上市后观察研究。FDA 亦提及一例严重非致命急性肝损伤，并发症包括肠系膜静脉血栓/肠缺血与门脉高压。
+
+Elevidys 为 **AAVrh74** 基因治疗，设计用于产生缩短的 **微抗肌萎缩蛋白**（产品沟通常对比约 **138 kDa** 与全长约 **427 kDa**）。产品设计事实**不**构成 DIY 载体或自我给药许可。
 
 
 
@@ -181,6 +190,7 @@ AAV 仍是视网膜、神经肌肉及其他罕见适应证中占主导的体内�
 | 高剂量全身 AAV 与肝毒性/TMA 风险主题相关 | B（综述） | Assaf 2024 |
 | NHP 高剂量静脉 AAV（≥1×10¹⁴ GC/kg）损伤肝窦，伴第 3 日补体/血小板信号 | A（毒理） | Hordeaux 2024 |
 | AAV 基因治疗在某些情形可致致命急性肝衰竭 | 监管 + 病例报告 | FDA Elevidys 2025 |
+| 2025 Elevidys 路径：6 月死亡 → 7 月搁置/平台撤销 → 11 月黑框仅限可步行 | 监管时间线 | FDA 2025-06/07/11 |
 
 ## 未决问题
 

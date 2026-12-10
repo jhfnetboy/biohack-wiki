@@ -1511,3 +1511,10 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 ## Wave20 append — cochlear FDA MRI pathway detail (2026-12-10 ~20:35 +07)
 
 - `cyborg/cochlear-implants` (+zh): FDA CI MRI safety page (HTTP 200) — MR Conditional card; magnet reorient vs surgical removal vs bandaging kits; example field strengths 0.2/1.5/3.0T; contrast to unlabelled lifestyle implants.
+
+
+## Wave21 append — Elevidys FDA timeline + Bach-y-Rita + ISSCR Clark SEM (2026-12-10 ~20:40 +07)
+
+- `genetic/aav-gene-therapy` (+zh): FDA Jun 24 / Jul 18 / Nov 14 2025 Elevidys path — 2 non-ambulatory fatal ALF → 3 deaths + AAVrh74 platform revoke + LGMD hold → boxed warning ambulatory-only + ~200-patient PMR (FDA pages HTTP 200).
+- `cyborg/sensory-augmentation` (+zh): Bach-y-Rita et al. *Nature* 1969 PMID 5818337 tactile vision substitution; Bach-y-Rita & Kercel *Trends Cogn Sci* 2003 DOI 10.1016/j.tics.2003.10.013 (PubMed/Crossref).
+- `genetic/stem-cell-embryo-models` (+zh): Clark et al. *Stem Cell Reports* 2021 PMID 34048690 / PMC8190666 — Category 1B/2 integrated vs non-integrated; 14-day removed from blanket Cat 3; Cat 3B uterine transfer of human SEMs prohibited.

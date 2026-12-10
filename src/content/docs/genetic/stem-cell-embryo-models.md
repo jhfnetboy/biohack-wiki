@@ -36,6 +36,10 @@ sources:
     title: "Liu X, Tan JP, Schroder J, Polo JM (2022). Stem Cell-Based Embryo Models: En Route to a Programmable Future. J Mol Biol 434(3):167353"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34048690/"
+    title: "Clark AT et al. (2021). Human embryo research, stem cell-derived embryo models and IVG: Considerations leading to the revised ISSCR guidelines. Stem Cell Reports 16(6):1416-1424"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/34048692/"
     title: "Lovell-Badge R et al. (2021). ISSCR Guidelines for Stem Cell Research and Clinical Translation: The 2021 update. Stem Cell Reports 16(6):1398-1408"
     accessed: "2026-12-10"
@@ -65,7 +69,7 @@ sidebar:
 | Yanagida blastoid (2021) | Naive stem-cell blastocyst-like structures in ~3 days; three lineage layers with exclusive markers; scRNA-seq fidelity to human embryo lineages | *Cell Stem Cell* |
 | Oldak complete SEM (2023) | Fully integrated post-implantation SEMs from genetically unmodified human naive ES cells; lineages through Carnegie stage ~6a (~13–14 days post-fertilisation hallmarks) | *Nature* |
 | Review framing | Most models rely on self-organisation; controllability/reproducibility/fidelity limits remain | Liu/Polo 2022 |
-| Governance | ISSCR 2021 guidelines update addresses stem-cell research ethics including emerging embryo models | Lovell-Badge 2021; ISSCR |
+| Governance | ISSCR 2021 + Clark working group: integrated SEMs → Category 2 review; **uterine transfer of SEMs = Category 3B prohibited** | Lovell-Badge; Clark 2021 |
 
 ## Why they exist
 
@@ -83,7 +87,14 @@ Oldak et al. (*Nature* 2023) reported **complete** human structured embryo model
 
 ## Governance (not reproductive use)
 
-The **ISSCR 2021** guidelines update (Lovell-Badge et al.) is a primary scientific-society instrument for stem-cell research oversight as science advanced beyond the 2016 edition—including more complex embryo models. National laws on embryo research still apply; models do not automatically inherit IVF clinic pathways such as UK [mitochondrial donation](/genetic/mitochondrial-replacement-therapy/) under HFEA. WHO genome-editing recommendations address heritable nuclear editing, a related but distinct policy lane from SEM research.
+The **ISSCR 2021** guidelines update (Lovell-Badge et al.) is a primary scientific-society instrument for stem-cell research oversight as science advanced beyond the 2016 edition—including more complex embryo models. Clark et al. (*Stem Cell Reports* 2021; PMID 34048690)—the companion working-group paper on embryo research, stem-cell-derived embryo models, and in vitro gametogenesis—explains the revised **review categories**:
+
+- **Integrated vs non-integrated models:** non-integrated models that mimic only specific tissues (often without associated extra-embryonic membranes) are framed as reportable but normally exempt from specialised review (**Category 1B**); **integrated** models that combine embryonic and extra-embryonic cell types and could realistically show further integrated development if cultured longer require full specialised review (**Category 2**).
+- **14-day rule:** culture of human embryos or organised embryo-like structures beyond **14 days** or primitive-streak formation was **removed** from blanket Category 3 “prohibited” status in the 2021 update—while Clark et al. note many jurisdictions still ban extended culture by law. Removal of a society-level blanket ban is **not** a license to culture or transfer models.
+- **Category 3A (not permitted at this time)** includes, among examples, using stem-cell-derived human gametes for fertilisation/reproduction, and transferring nuclear-genome-modified human embryos into a human uterus.
+- **Category 3B (prohibited)** includes **transfer of human stem-cell-based embryo models to the uterus of a human or animal host**; breeding animal chimeras that could form human gametes with each other; and transferring human embryos into an animal uterus.
+
+National laws still apply; models do not inherit IVF clinic pathways such as UK [mitochondrial donation](/genetic/mitochondrial-replacement-therapy/) under HFEA. WHO genome-editing recommendations address heritable nuclear editing—a related but distinct policy lane.
 
 **Hard boundary:** these models must not be transferred into a uterus; this wiki does not describe how to make them.
 
@@ -101,6 +112,7 @@ The **ISSCR 2021** guidelines update (Lovell-Badge et al.) is a primary scientif
 | Naive ES-derived complete SEMs can recapitulate many day-14 post-implantation hallmarks | B | Oldak 2023 |
 | SEMs are approved for reproductive transfer | No evidence found | — |
 | ISSCR guidelines address stem-cell research governance including emerging models | Documented | Lovell-Badge 2021 |
+| ISSCR 2021 Category 3B prohibits transferring human SEMs to a uterus (human or animal) | Governance primary | Clark 2021 PMID 34048690 |
 
 ## Open questions
 

@@ -36,6 +36,10 @@ sources:
     title: "Liu X, Tan JP, Schroder J, Polo JM (2022). Stem Cell-Based Embryo Models: En Route to a Programmable Future. J Mol Biol 434(3):167353"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34048690/"
+    title: "Clark AT et al. (2021). Human embryo research, stem cell-derived embryo models and IVG: Considerations leading to the revised ISSCR guidelines. Stem Cell Reports 16(6):1416-1424"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/34048692/"
     title: "Lovell-Badge R et al. (2021). ISSCR Guidelines for Stem Cell Research and Clinical Translation: The 2021 update. Stem Cell Reports 16(6):1398-1408"
     accessed: "2026-12-10"
@@ -66,6 +70,7 @@ sidebar:
 | Oldak 完整 SEM（2023） | 遗传未修饰人幼稚 ES 细胞形成完整着床后 SEM；复现至 Carnegie ~6a（受精后约 13–14 天标志）的谱系 | *Nature* |
 | 综述框架 | 多数模型依赖自组织；可控性/可重复性/保真度仍有限 | Liu/Polo 2022 |
 | 治理 | ISSCR 2021 指南更新覆盖干细胞研究伦理，含新兴胚胎模型 | Lovell-Badge 2021; ISSCR |
+| ISSCR 2021 类别 3B 禁止将人类 SEM 转入子宫（人或动物） | 治理一手 | Clark 2021 PMID 34048690 |
 
 ## 为何存在
 
@@ -83,9 +88,16 @@ Oldak 等（《Nature》2023）报告由遗传未修饰幼稚胚胎干细胞形�
 
 ## 治理（非生殖用途）
 
-**ISSCR 2021** 指南更新（Lovell-Badge 等）是干细胞研究监督的主要学会文件。各国胚胎研究法律仍适用；模型不会自动进入英国 HFEA [线粒体捐献](/zh-cn/genetic/mitochondrial-replacement-therapy/) 一类临床 ART 路径。WHO 基因组编辑建议针对可遗传核编辑，与 SEM 研究相关但不同。
+**ISSCR 2021** 指南更新（Lovell-Badge 等）是干细胞研究监督的主要科学学会工具。Clark 等（《Stem Cell Reports》2021；PMID 34048690）——关于胚胎研究、干细胞胚胎模型与体外配子发生的工作组配套论文——说明修订后的**审查类别**：
 
-**硬边界：** 这些模型不得移入子宫；本维基不描述如何制作。
+- **整合型 vs 非整合型模型：** 仅模拟特定组织（常无胚外膜）的非整合型模型通常可报告但一般免于专项审查（**类别 1B**）；同时包含胚胎与胚外细胞类型、若继续培养可能现实地进一步整合发育的**整合型**模型需完整专项审查（**类别 2**）。
+- **14 天规则：** 2021 更新将人类胚胎或有组织的类胚胎结构培养超过 **14 天**或原条形成，从笼统的类别 3“禁止”中**移除**——Clark 等同时指出许多法域仍以法律禁止延长培养。学会层面取消笼统禁止**不等于**许可培养或移植模型。
+- **类别 3A（现阶段不允许）** 示例包括：用干细胞分化的人类配子进行受精/生殖；将核基因组被修饰的人类胚胎转入人类子宫。
+- **类别 3B（禁止）** 包括将**人类干细胞胚胎模型转入人或动物宿主子宫**；使可能形成人类配子的动物嵌合体相互繁殖；将人类胚胎转入动物子宫。
+
+各国法律仍适用；模型不继承如英国 HFEA 下[线粒体捐赠](/zh-cn/genetic/mitochondrial-replacement-therapy/)的 IVF 路径。WHO 基因组编辑建议针对可遗传核编辑——相关但不同的政策轨道。
+
+**硬边界：** 这些模型不得转入子宫；本站不描述制作方法。
 
 ## 争议
 
