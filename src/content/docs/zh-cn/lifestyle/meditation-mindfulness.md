@@ -41,6 +41,10 @@ sources:
     title: "Lee EK et al. (2026). Mindfulness based interventions for blood pressure reduction: systematic and umbrella review of existing meta-analyses. J Hum Hypertens 40:689-701"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40100065/"
+    title: "Li Y et al. (2025). The Effect of Meditation-Based Mind-Body Interventions on Older Adults with Poor Sleep Quality: A Meta-Analysis of Randomized Controlled Trials. Behav Sleep Med 23:341-359"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 冥想和正念课程被广泛用于缓解压力、焦虑、改善睡眠和幸福感，并被集成到许多消费者应用和可穿戴设备中。研究数量多但不均衡：对某些心理结局的益处最清晰，对其他结局较弱或没有，并且有不良影响的报告。本页概述系统综述，不是医疗建议。
@@ -64,12 +68,14 @@ sources:
 | Shi 2017（*J Hypertens*） | 19 项冥想与血压随机试验的荟萃分析 | 动态血压监测研究：非超觉冥想收缩压变化 −3.77 mmHg，超觉冥想 −2.49 mmHg（不显著）；诊室测量的收缩压下降幅度更大。[^shi] | 样本小；因测量方法而异。 |
 | Goldberg 2022（*Psychother Res*） | 美国人群调查；470 人报告曾接触冥想，434 人完成不良影响随访 | 32.3% 认可一般不良影响条目，50.0% 认可至少一个具体条目；10.4% 报告影响持续一个月或更久；最常见的是焦虑、创伤再体验和情绪敏感；10.6% 报告一定程度的功能损害；童年逆境与更高风险相关。[^gol] | 自报调查，不是试验。 |
 | Lee 2026（*J Hum Hypertens*） | 关于正念干预降低血压的 11 项系统综述和荟萃分析的系统综述与伞形综述 | 大多数综述报告收缩压和舒张压降低，但异质性大、置信区间宽；除一项高质量的 Cochrane 综述外，所有综述的方法学质量均被评为低或极低；该 Cochrane 综述发现与积极对照相比收缩压 −6.08 mmHg（95% CI −12.79 至 0.63）；不良事件报告有限。[^lee] | 综述的综述；人群异质。 |
+| Li 2025（*Behav Sleep Med*） | 11 项随机试验的荟萃分析，1,052 名睡眠质量差的老年人 | 与对照组相比，基于冥想的身心干预改善了睡眠质量（SMD −0.66，95% CI −0.894 至 −0.426）和抑郁；对压力无显著效果；作者表示需要更多证据。[^liy] | 睡眠质量差的老年人；抑郁和焦虑的置信区间非常宽。 |
 
 [^goy]: Goyal M 等，JAMA Intern Med 2014;174:357–368。
 [^rus]: Rusch HL 等，Ann N Y Acad Sci 2019;1445:5–16。
 [^shi]: Shi L 等，J Hypertens 2017;35:696–706。
 [^gol]: Goldberg SB 等，Psychother Res 2022;32:291–305。
 [^lee]: Lee EK 等，J Hum Hypertens 2026;40:689–701。
+[^liy]: Li Y 等，Behav Sleep Med 2025;23:341–359。
 
 ## 争议与悬而未决的问题
 
