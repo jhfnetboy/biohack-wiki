@@ -57,6 +57,10 @@ sources:
     title: "NIA Interventions Testing Program"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42794511/"
+    title: "Chmielewski PP, Strzelec B. (2026). The hallmarks of aging: from molecular mechanisms to clinical translation. Int J Mol Sci 27(18)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 2
 pmid: "36599349"
@@ -94,6 +98,8 @@ López-Otín 等（2023）提出成为标志的三前提：与年龄相关的表
 | 线粒体 / NAD | [NAD+ 前体](/zh-cn/biochemical/longevity-compounds/nad-precursors/)、[尿石素 A](/zh-cn/biochemical/longevity-compounds/urolithin-a/)、[GlyNAC](/zh-cn/biochemical/longevity-compounds/glynac/) |
 | 细胞衰老 | [衰老细胞清除剂](/zh-cn/biochemical/longevity-compounds/senolytics/) |
 | 自噬 | [亚精胺](/zh-cn/biochemical/longevity-compounds/spermidine/)、[间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/) |
+
+- **Chmielewski 与 Strzelec（2026）。** 对 López-Otín 2023 全部十二项衰老标志的转化综述：肯定该框架的实验可操作性，指出模式生物工作支持若干标志的因果角色，但强调**因果优先级、必要性、充分性与组织特异性**仍未解决，并将 RNA 加工缺陷与细胞外基质重塑讨论为候选过程而**不**升格为新标志。与本页 Meta-hallmarks 及 Qiu 运动框架并列的临床转化谨慎读物（PMID: 42794511）。
 
 ## 标志到药丸映射的限度
 

@@ -56,6 +56,10 @@ sources:
     title: "NIA Interventions Testing Program"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42794511/"
+    title: "Chmielewski PP, Strzelec B. (2026). The hallmarks of aging: from molecular mechanisms to clinical translation. Int J Mol Sci 27(18)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 2
 pmid: "36599349"
@@ -101,6 +105,8 @@ The rows below are an editorial map for navigation. The 2023 paper does not sort
 | Cellular senescence | [Senolytics](/biochemical/longevity-compounds/senolytics/) |
 | Autophagy | [Spermidine](/biochemical/longevity-compounds/spermidine/), [Intermittent fasting](/biochemical/metabolic/intermittent-fasting/) |
 | Framework limits | Mapping is pedagogical — one drug ≠ one hallmark |
+
+- **Chmielewski & Strzelec (2026).** Translational review of all twelve López-Otín 2023 hallmarks: affirms the framework’s experimental tractability, notes that model-organism work supports causal roles for several hallmarks, yet stresses unresolved **causal priority, necessity, sufficiency and tissue specificity**, and discusses RNA-processing defects and extracellular-matrix remodeling as candidate processes **without** elevating them to new hallmarks. Useful clinical-translation caution beside Meta-hallmarks and Qiu exercise framing on this page (PMID: 42794511).
 
 ## Limits of hallmark-to-pill mapping
 

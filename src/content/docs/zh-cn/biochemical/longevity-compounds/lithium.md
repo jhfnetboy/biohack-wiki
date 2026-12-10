@@ -67,6 +67,14 @@ sources:
     title: "Damiano RF et al. (2023). Cognitive/functional state 13 years after lithium MCI trial: cross-sectional recall. Braz J Psychiatry 45(1):46-49"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21525519/"
+    title: "Forlenza OV et al. (2011). Disease-modifying properties of long-term lithium treatment for amnestic MCI: RCT. Br J Psychiatry 198(5):351-6"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26892289/"
+    title: "Forlenza OV et al. (2016). Lithium, a therapy for AD: current evidence from clinical trials of neurodegenerative disorders. Curr Alzheimer Res 13(8):879-86"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 32
 ---
@@ -102,6 +110,10 @@ Fraiha-Pegado 等（2024）综述五项饮用水研究。若干论文报告痕�
 
 Duthie 等（2023）随访 37 597 人（3605 例痴呆）。平均锂极低（匹配站点约 1.3 µg/L）。结果**不支持**保护关联；女性中间带相对最低十分位痴呆风险**更高**。绝对水平过低限制了检测高暴露获益的能力。
 
+### 更早的 aMCI RCT 与神经退行综述（Forlenza 2011；2016）
+
+Forlenza 等（2011）将 45 名遗忘型 MCI 成人随机分为低剂量锂 vs 安慰剂，双盲 12 个月。作者报告 CSF 磷酸化 tau 更低、ADAS-Cog 与注意力任务更好、总体耐受良好且依从性高，并框定为 AD 预防的疾病修饰潜力（PMID: 21525519）。**单中心小样本**——下文 Forlenza 2019 与 Damiano 长期回访属同一项目延伸；并非独立重复确认。Forlenza 等（2016）综述 2004–2014 神经退行疾病中的对照锂试验：aMCI/AD 有支持性认知/生物标志信号（其计数为三项），而 ALS 试验持续阴性，HD/MSA/CSI 研究不确定或阴性。强调疾病修饰仍未满足，并呼吁任何神经保护窗口的谨慎剂量探索——**此处不背书超说明书微剂量方案**（PMID: 26892289）。精神科标签与毒性监测仍属另一证据车道。
+
 ## 临床 MCI 试验（Forlenza 2019）
 
 Forlenza 等（2019）随机遗忘型 MCI 老年人：2 年内安慰剂接受者认知/功能下降，而锂治疗参与者更稳定；报告 24 个月记忆/注意更好，36 个月 CSF Aβ1-42 升高。作者框定为 MCI–AD 连续体中的疾病修饰特性——仍是需重复的单次试验；**不是**自行补充指南。任何临床使用仍适用精神科锂监测标准。
@@ -123,6 +135,7 @@ Nunes 等（2013）报告微剂量锂方案在小型阿尔茨海默研究中稳�
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 低剂量锂 aMCI 12 个月 RCT（CSF P-tau/认知信号） | C（小样本） | Forlenza 2011 |
 | 痕量水锂与痴呆风险相关（方向有争议） | C | Kessing 2017；Duthie 2023；Fraiha-Pegado 2024 |
 | 微剂量锂已证实可预防 AD | 未确立 | 仅小型研究 |
 | 锂改变 MCI 下降（单次 RCT） | B/C | Forlenza 2019 |

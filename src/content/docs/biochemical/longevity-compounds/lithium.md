@@ -67,6 +67,14 @@ sources:
     title: "Damiano RF et al. (2023). Cognitive/functional state 13 years after lithium MCI trial: cross-sectional recall. Braz J Psychiatry 45(1):46-49"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21525519/"
+    title: "Forlenza OV et al. (2011). Disease-modifying properties of long-term lithium treatment for amnestic MCI: RCT. Br J Psychiatry 198(5):351-6"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26892289/"
+    title: "Forlenza OV et al. (2016). Lithium, a therapy for AD: current evidence from clinical trials of neurodegenerative disorders. Curr Alzheimer Res 13(8):879-86"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 32
 ---
@@ -102,6 +110,10 @@ Fraiha-Pegado et al. (2024) reviewed five drinking-water studies. Associations w
 
 Duthie et al. (2023) followed 37 597 people (3605 dementia cases). Mean lithium was very low (~1.3 µg/L matched sites). Results **did not support** a protective association; in women, mid-range bands associated with **higher** dementia risk versus the lowest decile. Low absolute levels limited detection of any high-exposure benefit.
 
+### Earlier aMCI RCT and neurodegenerative review (Forlenza 2011; 2016)
+
+Forlenza et al. (2011) randomised 45 adults with amnestic MCI to low-dose lithium vs placebo for 12 months (double-blind). Authors reported lower CSF phospho-tau, better ADAS-Cog and attention-task performance, good overall tolerability and high adherence, framing disease-modifying potential for AD prevention (PMID: 21525519). **Small single-centre trial** — later Forlenza 2019 (below) and Damiano long-term recall extend the same programme; this is not a replication-independent confirmation. Forlenza et al. (2016) reviewed controlled lithium trials across neurodegenerative diseases (2004–2014): noted supportive cognitive/biomarker signals in aMCI/AD (three studies in their count) while ALS trials were consistently negative and HD/MSA/CSI studies were inconclusive or null. They emphasise unmet disease-modification need and call for careful dose-finding for any neuroprotective window — **without endorsing off-label microdose protocols here** (PMID: 26892289). Psychiatric labelling and toxicity monitoring remain a separate lane.
+
 ## Clinical MCI trial (Forlenza 2019)
 
 Forlenza et al. (2019) randomised older adults with amnestic MCI: over 2 years, placebo recipients declined cognitively/functionally while lithium-treated participants remained more stable; better memory/attention at 24 months and CSF Aβ1-42 increase at 36 months were reported. Authors frame disease-modifying properties in the MCI–AD continuum — still one trial needing replication; **not** a self-supplementation guide. Psychiatric lithium monitoring standards still apply to any clinical use.
@@ -124,6 +136,7 @@ Nunes et al. (2013) reported that a microdose lithium regimen stabilized cogniti
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Low-dose Li aMCI 12-mo RCT (CSF P-tau / cognition signals) | C (small) | Forlenza 2011 |
 | Trace water Li associated with dementia risk (direction debated) | C | Kessing 2017; Duthie 2023; Fraiha-Pegado 2024 |
 | Microdose Li proven to prevent AD | Not established | Small studies only |
 | Lithium modifies MCI decline (single RCT) | B/C | Forlenza 2019 |
