@@ -72,6 +72,14 @@ sources:
     title: "Aiuti A et al. (2013). Lentiviral hematopoietic stem cell gene therapy in patients with Wiskott-Aldrich syndrome. Science 341(6148):1233151"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20660403/"
+    title: "Hacein-Bey-Abina S et al. (2010). Efficacy of gene therapy for X-linked severe combined immunodeficiency. N Engl J Med 363(4):355-364"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18688286/"
+    title: "Howe SJ et al. (2008). Insertional mutagenesis combined with acquired somatic mutations causes leukemogenesis following gene therapy of SCID-X1 patients. J Clin Invest 118(9):3143-3150"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -86,6 +94,8 @@ Two early disasters still frame how regulators and clinicians talk about gene th
 | Dose context | Same trial’s pilot cohorts used half-log escalating doses from **2×10⁹** to **6×10¹¹** particles/kg; flu-like illness, transaminase rises, thrombocytopenia reported in earlier subjects | Raper 2002 |
 | SCID-X1 / LMO2 | After successful γc gene transfer into CD34 cells (9/10 corrected), the **two youngest** patients developed uncontrolled clonal T-cell proliferation ~3 years later with vector integration near the **LMO2** promoter | Hacein-Bey-Abina *Science* 2003 |
 | NEJM letter | First serious AE after successful SCID-X1 gene therapy published as *NEJM* correspondence (2003) | PMID 12529469 |
+| French long-term | Median **9 y** follow-up (n=9): 8 alive; leukemia in **4** (1 death); sustained immune reconstitution in **7** | Hacein-Bey-Abina *NEJM* 2010 |
+| UK SCID-X1 T-ALL | n=10 trial; LMO2 insertional T-ALL plus NOTCH1 / CDKN2A / STIL-TAL1 cooperating hits | Howe 2008 |
 | Oversight aftermath | Wrongful-death suit themes and ethics critiques in post-Gelsinger literature | Smith 2002; Carmen 2001 |
 | ALD lentiviral (Cartier) | Two boys with cerebral X-ALD; autologous CD34 cells + lentiviral *ABCD1*; **9–14%** ALD-protein+ lineages at 24–30 mo; progressive cerebral demyelination stopped from **14–16** mo | Cartier 2009 |
 | β-thalassaemia / HMGA2 | Adult β<sup>E</sup>/β<sup>0</sup>; transfusion-independent **21** of **33** mo post lentiviral β-globin transfer; Hb **9–10** g/dL (~⅓ vector-encoded); dominant myeloid-biased clone with **HMGA2** activation / truncated let-7–insensitive mRNA | Cavazzana-Calvo 2010 |
@@ -102,11 +112,15 @@ Post-event commentary (Carmen 2001; Smith & Byers 2002) documents the political 
 
 **Reader takeaway:** early systemic adenovirus gene transfer could trigger catastrophic innate immune activation even in a “partial” metabolic phenotype—and that lesson still echoes in modern high-dose viral-vector risk discussions.
 
-## SCID-X1 success and insertional oncogenesis (2002–2003)
+## SCID-X1 success and insertional oncogenesis (2002–2010)
 
 Hacein-Bey-Abina et al. had shown correction of X-linked severe combined immunodeficiency (SCID-X1 / γc deficiency) in **9 of 10** patients by retrovirus-mediated γc gene transfer into autologous CD34 bone-marrow cells. Almost **three years** later, the **two youngest** patients developed uncontrolled exponential clonal proliferation of mature T cells. Both clones showed retrovirus vector integration near the **LMO2** proto-oncogene promoter with aberrant LMO2 transcription (*Science* 2003). A concurrent *NEJM* letter (2003) announced a serious adverse event after otherwise successful therapy.
 
-**Reader takeaway:** clinical benefit and genotoxic risk can coexist. Integrating γ-retroviral vectors can activate nearby oncogenes via enhancer activity—the classic insertional-oncogenesis lesson that pushed the field toward safer vector architectures (self-inactivating LTRs, lentiviral designs, non-integrating AAV for many in vivo uses).
+Longer follow-up of the French cohort (*NEJM* 2010) covered **nine** patients treated **1999–2002**. After a median **9 years** (range 8–11), **eight** were alive; gene therapy initially corrected immune dysfunction in **eight of nine**. **Acute leukemia developed in four**, and **one died**. Transduced T cells persisted up to **10.7 years**. **Seven** patients—including three leukemia survivors—had sustained immune reconstitution; three still needed immunoglobulin replacement. The authors concluded nearly a decade of immunodeficiency correction was possible for patients without an HLA-identical donor, **but with a recognised acute-leukemia risk**.
+
+A completed UK SCID-X1 trial of **10** patients (Howe et al., *J Clin Invest* 2008) likewise reported clonal **T-ALL** driven by insertional mutagenesis: vector integration in antisense orientation **35 kb upstream of LMO2** with LMO2 overexpression, plus cooperating somatic hits (**NOTCH1** gain-of-function, **CDKN2A** deletion, TCR-β→**STIL-TAL1** translocation). That paper framed leukemogenesis as γ-retroviral enhancer toxicity **combined with** acquired mutations—important for risk stratification beyond “integration near LMO2” alone.
+
+**Reader takeaway:** clinical benefit and genotoxic risk can coexist across cohorts and countries. Integrating γ-retroviral vectors can activate nearby oncogenes via enhancer activity, and leukaemias may require secondary somatic hits—the classic insertional-oncogenesis lesson that pushed the field toward safer vector architectures (self-inactivating LTRs, lentiviral designs, non-integrating AAV for many in vivo uses).
 
 ## Lentiviral era: clinical wins and residual clonal caution (2009–2014)
 
@@ -129,6 +143,8 @@ High-dose systemic AAV programmes still confront dose-related **hepatotoxicity**
 | Hepatic Ad5 OTC infusion caused fatal SIRS/MOF in Gelsinger | A | Raper 2003 |
 | OTCD adenovirus pilot showed dose-related inflammatory lab signals before the fatal case | A | Raper 2002 |
 | SCID-X1 γ-retroviral therapy can cause LMO2-driven clonal T-cell proliferation | A | Hacein-Bey-Abina 2003 *Science* |
+| French SCID-X1 cohort: durable immune correction with multi-patient leukemia risk over ~10 years | A | Hacein-Bey-Abina 2010 *NEJM* |
+| UK SCID-X1 T-ALL involved LMO2 insertion plus cooperating somatic mutations | A | Howe 2008 |
 | Insertional oncogenesis is a recognised integrating-vector risk class | A | Same + field practice |
 | Post-Gelsinger era reshaped oversight politics and trial ethics discourse | Documented | Carmen 2001; Smith 2002 |
 | Lentiviral HSC gene therapy can halt cerebral ALD demyelination progression | A | Cartier 2009 |

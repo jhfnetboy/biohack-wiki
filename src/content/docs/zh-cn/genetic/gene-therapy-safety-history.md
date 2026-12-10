@@ -72,6 +72,14 @@ sources:
     title: "Aiuti A et al. (2013). Lentiviral hematopoietic stem cell gene therapy in patients with Wiskott-Aldrich syndrome. Science 341(6148):1233151"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20660403/"
+    title: "Hacein-Bey-Abina S et al. (2010). Efficacy of gene therapy for X-linked severe combined immunodeficiency. N Engl J Med 363(4):355-364"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18688286/"
+    title: "Howe SJ et al. (2008). Insertional mutagenesis combined with acquired somatic mutations causes leukemogenesis following gene therapy of SCID-X1 patients. J Clin Invest 118(9):3143-3150"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -86,6 +94,8 @@ sidebar:
 | 剂量背景 | 同试验先导队列剂量从 **2×10⁹** 半对数递增至 **6×10¹¹** particles/kg；早期受试者有流感样反应、转氨酶升高等 | Raper 2002 |
 | SCID-X1 / LMO2 | γc 基因转入 CD34 细胞成功矫正 9/10 后，**最年幼两名**患者约 3 年后出现失控的克隆性 T 细胞增殖，整合位点靠近 **LMO2** 启动子 | Hacein-Bey-Abina *Science* 2003 |
 | NEJM 通讯 | 成功治疗后的严重不良事件以 *NEJM* 通讯发表（2003） | PMID 12529469 |
+| 法国长期随访 | 中位 **9 年**（n=9）：8 人存活；**4** 人白血病（1 人死亡）；**7** 人持续免疫重建 | Hacein-Bey-Abina *NEJM* 2010 |
+| 英国 SCID-X1 T-ALL | n=10 试验；LMO2 插入性 T-ALL + NOTCH1 / CDKN2A / STIL-TAL1 协作打击 | Howe 2008 |
 | 监管余波 | 不当死亡诉讼主题与伦理批评见后 Gelsinger 文献 | Smith 2002; Carmen 2001 |
 | ALD 慢病毒（Cartier） | 两名脑型 X-ALD 男孩；自体 CD34 + 慢病毒 *ABCD1*；24–30 月时 **9–14%** 谱系表达 ALD 蛋白；自 **14–16** 月起进行性脑脱髓鞘停止 | Cartier 2009 |
 | β-地贫 / HMGA2 | 成人 β<sup>E</sup>/β<sup>0</sup>；慢病毒 β-珠蛋白转移后 **33** 月中 **21** 月无需输血；Hb **9–10** g/dL（约 ⅓ 载体编码）；显性髓系偏倚克隆伴 **HMGA2** 激活 / 截短且抗 let-7 的 mRNA | Cavazzana-Calvo 2010 |
@@ -102,11 +112,15 @@ Raper 等（《Mol Genet Metab》2003）报告致命病程：一名 **18 岁**�
 
 **读者要点：**即使是“部分”代谢表型，早期系统性腺病毒基因转移也可触发灾难性固有免疫激活——这一教训仍回响于现代高剂量病毒载体风险讨论。
 
-## SCID-X1 成功与插入致癌（2002–2003）
+## SCID-X1 成功与插入致癌（2002–2010）
 
 Hacein-Bey-Abina 等曾显示通过逆转录病毒介导的 γc 基因转入自体 CD34 骨髓细胞，**10 人中 9 人**矫正 X 连锁重症联合免疫缺陷（SCID-X1）。近**三年**后，**最年幼两名**患者出现成熟 T 细胞失控指数克隆增殖。两例克隆均显示载体整合于 **LMO2** 原癌基因启动子附近并伴异常转录（《Science》2003）。同期 *NEJM* 通讯（2003）公布成功治疗后的严重不良事件。
 
-**读者要点：**临床获益与基因毒性风险可以并存。整合型 γ-逆转录病毒载体可通过增强子活性激活邻近癌基因——这一经典插入致癌教训推动领域转向更安全的载体架构。
+法国队列更长随访（《NEJM》2010）覆盖 **1999–2002** 治疗的**九名**患者。中位随访 **9 年**（范围 8–11）后，**八人**存活；基因治疗最初在**九人中八人**矫正免疫功能障碍。**四人发生急性白血病，一人死亡**。转导 T 细胞可持续至 **10.7 年**。**七人**——包括三名白血病幸存者——维持免疫重建；三人仍需免疫球蛋白替代。作者结论：近十年可矫正 SCID-X1 免疫缺陷（无 HLA 全相合供者时），**但伴有明确的急性白血病风险**。
+
+英国完成的 **10** 人 SCID-X1 试验（Howe 等，《J Clin Invest》2008）同样报告插入诱变促进的克隆性 **T-ALL**：载体以反义方向整合于 **LMO2** 上游 **35 kb** 并致 LMO2 过表达，同时伴有协作体细胞改变（**NOTCH1** 功能获得、**CDKN2A** 缺失、TCR-β→**STIL-TAL1** 易位）。该文将白血病发生框架为 γ-逆转录病毒增强子毒性**叠加**获得性突变——对风险分层的意义超出“整合靠近 LMO2”本身。
+
+**读者要点：**跨队列、跨国家，临床获益与基因毒性风险可以并存。整合型 γ-逆转录病毒载体可通过增强子激活邻近癌基因，且白血病可能需要二次体细胞打击——这一经典插入致癌教训推动领域转向更安全的载体架构。
 
 ## 慢病毒时代：临床胜利与残留克隆谨慎（2009–2014）
 
@@ -129,6 +143,8 @@ Braun 等（《Sci Transl Med》2014）对德国 **γ-逆转录病毒** WAS 试�
 | 肝脏 Ad5 OTC 输注导致 Gelsinger 致命 SIRS/MOF | A | Raper 2003 |
 | OTCD 腺病毒先导试验在致命病例前已有剂量相关炎症信号 | A | Raper 2002 |
 | SCID-X1 γ-逆转录病毒治疗可致 LMO2 驱动的克隆性 T 细胞增殖 | A | Hacein-Bey-Abina 2003 |
+| 法国 SCID-X1 队列：约 10 年持久免疫矫正伴随多人白血病风险 | A | Hacein-Bey-Abina 2010 *NEJM* |
+| 英国 SCID-X1 T-ALL 涉及 LMO2 插入加协作体细胞突变 | A | Howe 2008 |
 | 插入致癌是整合型载体的已知风险类别 | A | 同上 + 领域实践 |
 | 后 Gelsinger 时代重塑监督政治与试验伦理话语 | 有记载 | Carmen 2001; Smith 2002 |
 | 慢病毒造血干细胞基因治疗可停止脑型 ALD 脱髓鞘进展 | A | Cartier 2009 |

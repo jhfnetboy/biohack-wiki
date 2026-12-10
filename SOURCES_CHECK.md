@@ -1451,3 +1451,8 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - `genetic/gene-therapy-safety-history` (+zh): Cartier 2009 ALD lentiviral (PMID 19892975); Cavazzana-Calvo 2010 β-thalassaemia HMGA2 clone (PMID 20844535); Braun 2014 WAS γ-retroviral leukemias 7/10 (PMID 24622513); Aiuti 2013 lentiviral WAS polyclonal (PMID 23845947). All PubMed HTTP 203.
 - `genetic/gene-doping` (+zh): Baoutina 2010 EPO exon/exon-junction PCR (PMID 20463760); Beiter 2011 AAV blood detection 20 µl/56 d mouse, 200 µl human, n=327 field samples (PMID 20811468). PubMed HTTP 203. Deduped redundant Mesonzhnik paragraphs.
+
+
+## Wave11 append — SCID-X1 long-term cohorts (2026-12-10 ~19:25 +07)
+
+- `genetic/gene-therapy-safety-history` (+zh): Hacein-Bey-Abina *NEJM* 2010 PMID 20660403 — French n=9, median 9y, leukemia in 4 (1 death), sustained reconstitution in 7; Howe *JCI* 2008 PMID 18688286 — UK n=10 LMO2 T-ALL + NOTCH1/CDKN2A/STIL-TAL1. PubMed HTTP 203.
