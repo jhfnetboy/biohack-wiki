@@ -18,6 +18,10 @@ sources:
     title: "Kraus WE et al. (2019). 2 years of calorie restriction and cardiometabolic risk (CALERIE). Lancet Diabetes Endocrinol 7(9):673-683"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37118425/"
+    title: "Waziry R et al. (2023). Long-term CR and DNA-methylation biological aging measures in CALERIE. Nat Aging 3(3):248-257"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/37823711/"
     title: "Das JK et al. (2023). Calorie restriction modulates stress-response and longevity-related genes in human muscle: CALERIE. Aging Cell 22(12):e13963"
     accessed: "2026-12-10"
@@ -69,6 +73,7 @@ CALERIE 的人体价值在于无营养不良的受控能量限制，以心脏代
 - **Kraus 等（2019）— CALERIE 2 期探索结局。** 218 名成人开始 25% CR（n=143）或随意对照（n=75）。实际摄入减少 11.9% vs 0.8%；体重 −7.5 kg vs +0.1 kg。2 年内 LDL-C、总/HDL 比值、收缩/舒张压、CRP 与胰岛素敏感性指数持续改善。
 - **Das 等（2023）。** CALERIE 肌肉转录组——CR 调节应激反应与长寿相关基因转录。
 - **Dorling 等（2025）。** CALERIE 2 期关于长期 CR 期间身体活动能量消耗与健康寿命相关标志的分析——限制下活动适应的行为/能耗色彩（非寿命终点）。
+- **Waziry 等（2023）。** CALERIE 中长期 CR vs 对照的 DNA 甲基化“生物衰老”测量分析——时钟朝作者解读为更慢衰老的方向移动。须带[表观遗传时钟噪声警告](/zh-cn/goals/longevity/blueprint-bryan-johnson/)（Higgins-Chen 2022；Moqri 2023）：有前景的机制色彩，**非**已证明延寿。
 
 ## 简史
 
