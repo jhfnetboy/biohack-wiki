@@ -71,6 +71,7 @@ The National Institute on Aging Interventions Testing Program (ITP) is a peer-re
 | What does ITP test? | Agents that may delay aging as measured by lifespan and/or late-life pathology. | NIA program description |
 | Flagship positive? | Rapamycin — including late-life start (Harrison 2009). | Multi-site mouse study |
 | Combinations? | Rapamycin + acarbose showed added male lifespan benefit vs prior rapamycin-only cohorts (Strong 2022). | ITP cohort paper |
+| Canagliflozin? | Male median survival +14%; no female lifespan benefit (Miller 2020). | ITP |
 
 ## Program
 

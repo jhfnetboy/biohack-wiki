@@ -257,3 +257,7 @@ Deepened senolytics (Hickson DKD), apoB physiology (Glavinovic), GLP-1 bridge (S
 ## Evening note 19:25 +07
 
 Rhodiola Olsson SHR-5 added with Punja negative contrast retained. Thin ZH magnesium and CALERIE pages expanded to match EN. Continuing ZH twin catch-up and EN deepen; no deploy.
+
+## Evening note 19:26 +07
+
+ZH catch-up: ketosis, intermittent fasting, NIA ITP, berberine, SGLT2, taurine expanded to EN depth. EN ITP glance +canagliflozin row. npm check OK.
