@@ -136,3 +136,4 @@ sidebar:
 - [WHO 辅助技术](/zh-cn/regulation/who-assistive-technology/)
 - [编辑方针](/zh-cn/policies/editorial/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [外骨骼与动力假肢：研究测量了什么](/zh-cn/studies/exoskeletons-and-powered-prostheses/)

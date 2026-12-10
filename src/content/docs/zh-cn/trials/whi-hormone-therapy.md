@@ -124,3 +124,4 @@ sidebar:
 - [TRAVERSE：睾酮安全性](/zh-cn/trials/traverse/)
 - [激素](/zh-cn/biochemical/hormones/)
 - [临床试验库](/zh-cn/trials/)
+- [绝经激素治疗](/zh-cn/biochemical/hormones/menopausal-hormone-therapy/)

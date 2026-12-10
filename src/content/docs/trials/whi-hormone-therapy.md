@@ -124,3 +124,4 @@ No prescribing, dosing or sourcing advice is given.
 - [TRAVERSE: testosterone safety](/trials/traverse/)
 - [Hormones](/biochemical/hormones/)
 - [Clinical trials library](/trials/)
+- [Menopausal hormone therapy](/biochemical/hormones/menopausal-hormone-therapy/)

@@ -116,3 +116,4 @@ No sleep supplements or drug advice is given.
 - [Lifestyle](/lifestyle/)
 - [Studies library](/studies/)
 - [Quantified self](/quantified-self/)
+- [Sleep](/lifestyle/sleep/)

@@ -121,3 +121,4 @@ No device settings or system choices are given.
 - [Personalised glucose responses](/studies/personalized-glycemic-responses/)
 - [Cyborg](/cyborg/)
 - [Quantified self](/quantified-self/)
+- [Bionic pancreas and automated insulin delivery](/bionic/bionic-pancreas/)

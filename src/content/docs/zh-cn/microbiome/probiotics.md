@@ -118,3 +118,4 @@ Zmora 等（2018）给人服用一种常见益生菌组合，随后通过内镜�
 - [消费级微生物组检测](/zh-cn/microbiome/microbiome-testing/)
 - [粪菌移植](/zh-cn/microbiome/fmt/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [饮食、发酵食品与益生菌：什么能改变肠道微生物组](/zh-cn/studies/diet-fermented-foods-probiotics/)

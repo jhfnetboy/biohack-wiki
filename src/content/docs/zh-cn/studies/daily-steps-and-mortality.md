@@ -109,3 +109,4 @@ sidebar:
 - [量化自我](/zh-cn/quantified-self/)
 - [研究库](/zh-cn/studies/)
 - [生活方式](/zh-cn/lifestyle/)
+- [步数计数](/zh-cn/quantified-self/step-counting/)

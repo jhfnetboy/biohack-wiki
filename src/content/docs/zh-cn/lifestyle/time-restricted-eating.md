@@ -136,3 +136,5 @@ TRE 通过禁食追踪 App、书籍以及长寿和减重项目推广。没有打
 - [光照与昼夜节律](/zh-cn/lifestyle/light-circadian/)
 - [GLP-1 受体激动剂](/zh-cn/peptides/glp-1-agonists/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [限时进食：进食时间窗的随机试验](/zh-cn/studies/time-restricted-eating/)
+- [间歇性禁食与限时进食](/zh-cn/biochemical/metabolic/intermittent-fasting/)

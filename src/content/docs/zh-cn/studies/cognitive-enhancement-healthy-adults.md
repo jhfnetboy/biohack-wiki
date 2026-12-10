@@ -125,3 +125,4 @@ sidebar:
 - [神经黑客](/zh-cn/neurohacking/)
 - [生化](/zh-cn/biochemical/)
 - [睡眠时长与健康](/zh-cn/studies/sleep-duration-and-health/)
+- [认知增强](/zh-cn/biochemical/nootropics/)

@@ -111,3 +111,4 @@ sidebar:
 - [仿生肢体中的感觉反馈](/zh-cn/studies/sensory-feedback-bionic-limbs/)
 - [研究库](/zh-cn/studies/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [靶向肌肉神经移植与骨整合](/zh-cn/bionic/tmr-osseointegration/)

@@ -131,3 +131,4 @@ This page gives no temperatures, durations, protocols or product information.
 - [Lifestyle overview](/lifestyle/)
 - [Heart rate variability](/quantified-self/hrv/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Sauna and heat exposure](/lifestyle/sauna/)

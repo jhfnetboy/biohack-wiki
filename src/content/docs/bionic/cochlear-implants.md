@@ -132,3 +132,5 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Retinal prostheses](/bionic/retinal-prostheses/)
 - [Sensory feedback for prostheses](/bionic/sensory-feedback/)
 - [Medical disclaimer](/disclaimer/)
+- [Cochlear implants: the most successful neural prosthesis](/studies/cochlear-implants/)
+- [Cochlear implants (boundary)](/cyborg/cochlear-implants/)

@@ -144,3 +144,5 @@ NIDCD 列出典型部件：麦克风、言语处理器、发射与接收/刺激�
 - [仿生概览](/zh-cn/bionic/)
 - [赛博格概览](/zh-cn/cyborg/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [人工耳蜗：最成功的神经假体](/zh-cn/studies/cochlear-implants/)
+- [人工耳蜗](/zh-cn/bionic/cochlear-implants/)

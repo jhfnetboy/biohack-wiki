@@ -131,3 +131,4 @@ Harrison 等（2009）在三个试验点从 600 日龄起给遗传异质小鼠�
 - [长寿化合物](/zh-cn/biochemical/longevity-compounds/)
 - [长寿目标](/zh-cn/goals/longevity/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [NIA 干预测试计划](/zh-cn/goals/longevity/nia-itp/)

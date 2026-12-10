@@ -115,3 +115,5 @@ No device selection or training programs are given.
 - [Targeted muscle reinnervation](/studies/targeted-muscle-reinnervation/)
 - [Sensory feedback in bionic limbs](/studies/sensory-feedback-bionic-limbs/)
 - [Bionics](/bionic/)
+- [Exoskeletons](/bionic/exoskeletons/)
+- [Powered lower-limb prostheses](/bionic/powered-lower-limb-prostheses/)

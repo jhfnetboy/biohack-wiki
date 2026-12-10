@@ -132,3 +132,5 @@ sidebar:
 - [视网膜假体](/zh-cn/bionic/retinal-prostheses/)
 - [假肢感觉反馈](/zh-cn/bionic/sensory-feedback/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [人工耳蜗：最成功的神经假体](/zh-cn/studies/cochlear-implants/)
+- [人工耳蜗（边界词条）](/zh-cn/cyborg/cochlear-implants/)

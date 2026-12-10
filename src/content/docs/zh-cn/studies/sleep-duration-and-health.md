@@ -116,3 +116,4 @@ sidebar:
 - [生活方式](/zh-cn/lifestyle/)
 - [研究库](/zh-cn/studies/)
 - [量化自我](/zh-cn/quantified-self/)
+- [睡眠](/zh-cn/lifestyle/sleep/)

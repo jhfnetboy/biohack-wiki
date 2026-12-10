@@ -129,3 +129,4 @@ This page gives no doses, products, routes to obtain testosterone or protocols.
 - [Clinical trials library](/trials/)
 - [Hormones](/biochemical/hormones/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Testosterone therapy (TRT)](/biochemical/hormones/testosterone/)

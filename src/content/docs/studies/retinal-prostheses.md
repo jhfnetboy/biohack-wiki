@@ -118,3 +118,4 @@ No device or surgical advice is given.
 - [Cochlear implants](/studies/cochlear-implants/)
 - [Cyborg and implants](/cyborg/)
 - [Studies library](/studies/)
+- [Retinal and visual prostheses](/bionic/retinal-prostheses/)

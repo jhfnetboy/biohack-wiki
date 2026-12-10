@@ -109,3 +109,4 @@ No temperature, duration or frequency protocols are given.
 - [Sauna and mortality](/studies/laukkanen-2015-sauna/)
 - [Lifestyle](/lifestyle/)
 - [Studies library](/studies/)
+- [Cold exposure](/lifestyle/cold-exposure/)

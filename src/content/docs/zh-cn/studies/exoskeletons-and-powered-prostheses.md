@@ -115,3 +115,5 @@ sidebar:
 - [靶向肌肉神经移植](/zh-cn/studies/targeted-muscle-reinnervation/)
 - [仿生肢体中的感觉反馈](/zh-cn/studies/sensory-feedback-bionic-limbs/)
 - [仿生](/zh-cn/bionic/)
+- [外骨骼](/zh-cn/bionic/exoskeletons/)
+- [动力下肢假肢](/zh-cn/bionic/powered-lower-limb-prostheses/)

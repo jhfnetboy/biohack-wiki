@@ -128,3 +128,5 @@ No eating-window schedules are prescribed.
 - [CALERIE: calorie restriction](/trials/calerie/)
 - [Personalised glucose responses](/studies/personalized-glycemic-responses/)
 - [Lifestyle](/lifestyle/)
+- [Time-restricted eating](/lifestyle/time-restricted-eating/)
+- [Intermittent fasting and time-restricted eating](/biochemical/metabolic/intermittent-fasting/)

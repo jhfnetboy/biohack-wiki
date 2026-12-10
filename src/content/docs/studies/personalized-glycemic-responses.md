@@ -115,3 +115,4 @@ No product recommendations or dietary protocols are given.
 - [Continuous glucose monitors](/quantified-self/cgm/)
 - [Diabetes Prevention Program](/trials/diabetes-prevention-program/)
 - [Studies library](/studies/)
+- [Personalized nutrition and glycemic response](/microbiome/personalized-nutrition/)

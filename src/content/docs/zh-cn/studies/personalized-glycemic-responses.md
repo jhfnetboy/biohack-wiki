@@ -115,3 +115,4 @@ sidebar:
 - [连续血糖监测](/zh-cn/quantified-self/cgm/)
 - [糖尿病预防计划](/zh-cn/trials/diabetes-prevention-program/)
 - [研究库](/zh-cn/studies/)
+- [个性化营养与血糖反应](/zh-cn/microbiome/personalized-nutrition/)

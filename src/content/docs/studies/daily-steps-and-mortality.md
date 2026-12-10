@@ -109,3 +109,4 @@ No individualised exercise prescription is given.
 - [Quantified self](/quantified-self/)
 - [Studies library](/studies/)
 - [Lifestyle](/lifestyle/)
+- [Step counting](/quantified-self/step-counting/)

@@ -128,3 +128,5 @@ sidebar:
 - [CALERIE：热量限制](/zh-cn/trials/calerie/)
 - [个体化血糖反应](/zh-cn/studies/personalized-glycemic-responses/)
 - [生活方式](/zh-cn/lifestyle/)
+- [限时进食](/zh-cn/lifestyle/time-restricted-eating/)
+- [间歇性禁食与限时进食](/zh-cn/biochemical/metabolic/intermittent-fasting/)

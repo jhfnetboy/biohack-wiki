@@ -116,3 +116,4 @@ sidebar:
 - [代谢健康](/zh-cn/biochemical/metabolic/)
 - [临床试验库](/zh-cn/trials/)
 - [CALERIE](/zh-cn/trials/calerie/)
+- [胰岛素抵抗与 HOMA-IR](/zh-cn/biochemical/metabolic/insulin-resistance/)

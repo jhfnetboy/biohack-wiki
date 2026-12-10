@@ -104,3 +104,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Cold exposure](/lifestyle/cold-exposure/)
 - [Zone 2 and VO2max training](/lifestyle/zone-2-training/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Laukkanen 2015: sauna bathing and mortality in Finnish men](/studies/laukkanen-2015-sauna/)

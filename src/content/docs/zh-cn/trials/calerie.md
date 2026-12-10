@@ -129,3 +129,4 @@ CALERIE 2 是针对非肥胖者的最长的热量限制（CR）随机试验。�
 - [生活方式概览](/zh-cn/lifestyle/)
 - [长寿目标](/zh-cn/goals/longevity/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [热量限制（CALERIE）](/zh-cn/goals/longevity/calorie-restriction/)

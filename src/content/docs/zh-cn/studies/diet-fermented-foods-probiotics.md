@@ -110,3 +110,4 @@ sidebar:
 - [肠道微生物组与肥胖](/zh-cn/studies/gut-microbiome-and-obesity/)
 - [个体化血糖反应](/zh-cn/studies/personalized-glycemic-responses/)
 - [微生物组](/zh-cn/microbiome/)
+- [益生菌：证据](/zh-cn/microbiome/probiotics/)

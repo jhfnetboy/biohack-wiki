@@ -1,7 +1,7 @@
 ---
 title: "Epigenetic clocks"
 titleZh: "表观遗传时钟"
-description: "DNA-methylation clocks that estimate biological age: Horvath 2013 origins, what associations show, reprogramming experiments, and limits for consumer anti-aging claims."
+description: "Short pointer: DNA-methylation clocks are covered in full on the canonical Cellular page; this genetic entry explains why they sit next to genetics."
 entityType: "topic"
 domain: "genetic"
 domains:
@@ -58,78 +58,21 @@ sources:
 sidebar:
   order: 18
 ---
-Epigenetic clocks estimate “DNA methylation age” from CpG sites. They are powerful research biomarkers and easy to oversell as personal anti-aging dashboards. This page covers founding work, second-generation mortality clocks, a small lifestyle RCT, reprogramming experiments, and limits.
 
-## At a glance
+:::note[Canonical page]
+The full entry on epigenetic clocks now lives at **[Epigenetic clocks (Cellular)](/cellular/epigenetic-clocks/)**. This page is a short pointer so that links from the genetic domain still work.
+:::
 
-| Question | Short answer | Evidence |
-| --- | --- | --- |
-| Founding multi-tissue clock | Horvath (2013) trained a pan-tissue methylation age predictor. | *Genome Biol* |
-| Blood clock (parallel) | Hannum et al. (2013) published a blood-based methylation aging model. | *Mol Cell* |
-| PhenoAge | Levine et al. (2018): clinical+methylation “PhenoAge” for lifespan/healthspan outcomes. | *Aging* |
-| GrimAge | Lu et al. (2019): DNAm GrimAge consolidates methylation surrogates; strong lifespan prediction after age adjustment. | *Aging* |
-| Lifestyle pilot RCT | Fitzgerald et al. (2021): 8-week diet/lifestyle vs control in 43 men; −3.23 years DNAmAge vs controls (p=0.018). | *Aging* |
-| Animal reprogramming | Lu et al. (2020) OSK partial reprogramming restored youthful marks/vision in mice. | *Nature* |
-| ClinicalTrials.gov | 57 studies for “epigenetic clock” on 10 Dec 2026. | API |
-| FDA-approved clock to guide longevity drugs | None found for this page. | — |
+Epigenetic clocks estimate "biological age" from DNA-methylation patterns, starting with the multi-tissue clock of Horvath (2013) and the blood clock of Hannum et al. (2013), followed by second-generation clocks such as PhenoAge (Levine et al. 2018) and GrimAge (Lu et al. 2019). They read chemical marks on DNA, not the DNA sequence itself, which is why this wiki files them under the Cellular domain rather than Genetic.
 
-## History and mechanism (non-protocol)
+Why the genetic domain still links here:
 
-**2013.** Horvath showed that DNA methylation patterns track chronological age across many human tissues and cell types, enabling a multi-tissue “epigenetic clock.” Hannum et al. published a parallel blood-based model the same year.
+- Clocks are often sold alongside consumer genome tests and polygenic scores, but they answer a different question. See [Polygenic scores](/genetic/polygenic-scores/).
+- Reprogramming experiments (for example Lu et al. 2020 in mouse retina) use epigenetic age as a read-out. See [Partial epigenetic reprogramming](/cellular/partial-reprogramming/) and the [study deep dive](/studies/partial-reprogramming/).
+- No FDA-approved epigenetic-clock test for guiding anti-aging treatment was found as of 10 December 2026. A single reading from a consumer test means little on its own.
 
-**2018–2019.** Second-generation clocks moved from chronological age fitting toward morbidity and mortality. Levine et al. (2018) introduced DNAm PhenoAge, reporting stronger predictions for aging outcomes including all-cause mortality relative to earlier measures. Lu et al. (2019) introduced DNAm GrimAge, built from methylation surrogates (including a smoking pack-year estimator) and described as outstanding among clocks for lifespan prediction after adjusting for chronological age.
+## Go deeper
 
-**Methods literature continues.** Jacques et al. (2026) meta-analysed methylation aging signatures across 17 human tissues—illustrating active comparative work rather than a single settled “true age.”
-
-Clocks are regression models over CpG subsets. They do not by themselves identify a single causal “aging switch,” and cell-type composition can confound saliva or blood estimates.
-
-## Human evidence highlight
-
-**Observational.** Methylation age acceleration associates with disease and mortality endpoints; magnitude depends on which clock and cohort (PhenoAge/GrimAge literature emphasises outcome prediction).
-
-**Intervention (pilot).** Fitzgerald et al. (2021) randomised 43 healthy men aged 50–72 to an 8-week diet, sleep, exercise, relaxation, probiotic and phytonutrient programme versus no intervention. Saliva Illumina EPIC arrays fed the online Horvath (2013) DNAmAge calculator. The treatment arm was associated with a **3.23-year** decrease in DNAmAge versus controls (p=0.018); within-treatment mean change was −1.96 years (p=0.066). Triglycerides fell 25% (p=0.009). Authors and errata note conflicts (intervention used in practice; patent application). **This is a small, short, single-sex pilot on one clock—not proof that healthspan increased.**
-
-## Reprogramming experiments
-
-Lu et al. (2020) used partial OSK reprogramming in mice to recover youthful epigenetic information and restore vision after injury—mechanistic biology, not a consumer protocol.
-
-
-## Consumer kit caveats
-
-Retail “biological age” reports often use a single saliva or blood array and one proprietary or public clock. Horvath (2013) and later clocks were developed as research estimators—not as cleared diagnostic devices for treatment decisions. Fitzgerald et al. (2021) showed that an **8-week** multimodal lifestyle programme shifted Horvath DNAmAge in a **small, male-only** pilot; that does **not** license consumer kits as lifespan therapies.
-
-Practical caveats for readers evaluating kits or “age reversal” marketing:
-
-- **Tissue and cell-type composition** can move scores without changing organismal aging.
-- **Short interventions** may shift methylation noise or immune composition more than “reprogramming.”
-- **Surrogate ≠ outcome:** a younger clock score without hard clinical endpoints is not evidence of added healthspan.
-- **Conflicts:** Fitzgerald 2021 authors noted practice and patent ties to the intervention—read disclosures.
-
-## Controversies and open questions
-
-- Consumer “biological age” kits without validated clinical utility for treatment decisions.
-- Confounding by cell-type composition and tissue choice (saliva vs blood vs multi-tissue).
-- Editing or drug claims that cite clock drops without hard clinical outcomes.
-- Will GrimAge/PhenoAge changes in trials track hard endpoints better than Horvath 2013?
-- How large and long must RCTs be before a clock is accepted as a surrogate endpoint by regulators?
-
-## Evidence summary
-
-| Claim | Grade | Basis |
-| --- | --- | --- |
-| Methylation patterns track chronological age across tissues | B | Horvath 2013; Hannum 2013 |
-| Some clocks predict mortality/healthspan beyond chronological age | B | Levine 2018; Lu 2019 |
-| An 8-week lifestyle programme can shift Horvath DNAmAge in a small male RCT | Early A (pilot) | Fitzgerald 2021 |
-| Partial reprogramming can reverse some epigenetic age marks in mice | C | Lu 2020 |
-| Lowering a consumer clock score improves human lifespan | No evidence found | — |
-
-## Limits
-
-This page does not give doses, titration schedules, injection or implantation technique, preparation steps, diet prescriptions, or places to purchase a product.
-
-## See also
-
-- [Polygenic scores](/genetic/polygenic-scores/)
-- [Genetic overview](/genetic/)
-- [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
-- [Medical disclaimer](/disclaimer/)
+- [Epigenetic clocks (canonical Cellular page)](/cellular/epigenetic-clocks/)
+- [Horvath 2013 epigenetic clock (study deep dive)](/studies/horvath-2013-epigenetic-clock/)
+- [Genetic domain overview](/genetic/)

@@ -116,3 +116,4 @@ No dosing or protocol advice is given.
 - [Metabolic health](/biochemical/metabolic/)
 - [Clinical trials library](/trials/)
 - [CALERIE](/trials/calerie/)
+- [Insulin resistance and HOMA-IR](/biochemical/metabolic/insulin-resistance/)

@@ -118,3 +118,4 @@ sidebar:
 - [van Nood 2013：供体粪便输注](/zh-cn/studies/van-nood-2013-fmt/)
 - [饮食、发酵食品与益生菌](/zh-cn/studies/diet-fermented-foods-probiotics/)
 - [微生物组](/zh-cn/microbiome/)
+- [粪菌移植（FMT）与获批产品](/zh-cn/microbiome/fmt/)

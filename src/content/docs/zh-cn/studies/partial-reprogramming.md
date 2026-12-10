@@ -120,3 +120,4 @@ sidebar:
 - [Takahashi 与 Yamanaka 2006](/zh-cn/studies/yamanaka-2006/)
 - [表观遗传时钟](/zh-cn/studies/horvath-2013-epigenetic-clock/)
 - [细胞](/zh-cn/cellular/)
+- [部分表观遗传重编程](/zh-cn/cellular/partial-reprogramming/)

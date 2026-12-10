@@ -129,3 +129,4 @@ TRAVERSE（NCT03518034）是由 AbbVie 申办的多中心、随机、双盲、�
 - [临床试验库](/zh-cn/trials/)
 - [激素](/zh-cn/biochemical/hormones/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [睾酮替代治疗（TRT）](/zh-cn/biochemical/hormones/testosterone/)

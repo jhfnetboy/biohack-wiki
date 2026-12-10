@@ -115,3 +115,5 @@ This page gives no device or surgical advice.
 - [Retinal prostheses](/studies/retinal-prostheses/)
 - [Cyborg and implants](/cyborg/)
 - [Studies library](/studies/)
+- [Cochlear implants](/bionic/cochlear-implants/)
+- [Cochlear implants (boundary)](/cyborg/cochlear-implants/)

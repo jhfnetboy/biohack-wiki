@@ -111,3 +111,4 @@ No surgical technique instructions or device selection advice are given.
 - [Sensory feedback in bionic limbs](/studies/sensory-feedback-bionic-limbs/)
 - [Studies library](/studies/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Targeted muscle reinnervation and osseointegration](/bionic/tmr-osseointegration/)

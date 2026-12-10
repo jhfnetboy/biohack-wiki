@@ -113,3 +113,7 @@ sidebar:
 - [Evidence and safety](/overview/evidence-and-safety/)
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
+
+## Related pages
+
+- [Cognitive enhancement in healthy adults: stimulants, modafinil, creatine, caffeine with L-theanine, and brain training](/studies/cognitive-enhancement-healthy-adults/)

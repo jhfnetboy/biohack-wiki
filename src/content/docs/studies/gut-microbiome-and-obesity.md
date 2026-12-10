@@ -118,3 +118,4 @@ No FMT or probiotic instructions are given.
 - [van Nood 2013: donor-stool infusion](/studies/van-nood-2013-fmt/)
 - [Diet, fermented foods and probiotics](/studies/diet-fermented-foods-probiotics/)
 - [Microbiome](/microbiome/)
+- [Fecal microbiota transplantation (FMT) and approved products](/microbiome/fmt/)

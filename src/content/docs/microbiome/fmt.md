@@ -126,3 +126,4 @@ This page gives no FMT procedure, donor-screening protocol, preparation method, 
 - [Probiotics: the evidence](/microbiome/probiotics/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)
+- [Does the gut microbiome cause obesity? Mouse transfer to human FMT trials](/studies/gut-microbiome-and-obesity/)

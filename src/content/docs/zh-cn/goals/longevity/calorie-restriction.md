@@ -80,3 +80,4 @@ CALERIE 的人体价值是无营养不良的受控能量限制，以心血管代
 - [间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)
 - [NIA ITP](/zh-cn/goals/longevity/nia-itp/)
 - [延寿目标](/zh-cn/goals/longevity/)
+- [CALERIE：健康成人两年热量限制](/zh-cn/trials/calerie/)

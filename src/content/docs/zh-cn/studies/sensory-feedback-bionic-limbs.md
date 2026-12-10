@@ -113,3 +113,4 @@ sidebar:
 - [靶向肌肉神经移植](/zh-cn/studies/targeted-muscle-reinnervation/)
 - [仿生](/zh-cn/bionic/)
 - [研究库](/zh-cn/studies/)
+- [假肢感觉反馈](/zh-cn/bionic/sensory-feedback/)

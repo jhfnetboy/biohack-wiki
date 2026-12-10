@@ -109,3 +109,4 @@ sidebar:
 - [桑拿与死亡率](/zh-cn/studies/laukkanen-2015-sauna/)
 - [生活方式](/zh-cn/lifestyle/)
 - [研究库](/zh-cn/studies/)
+- [冷暴露](/zh-cn/lifestyle/cold-exposure/)

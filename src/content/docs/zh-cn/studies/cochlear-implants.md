@@ -115,3 +115,5 @@ Wilson 等比较了标准的压缩模拟处理器（同时向所有电极发送�
 - [视网膜假体](/zh-cn/studies/retinal-prostheses/)
 - [赛博格与植入](/zh-cn/cyborg/)
 - [研究库](/zh-cn/studies/)
+- [人工耳蜗](/zh-cn/bionic/cochlear-implants/)
+- [人工耳蜗（边界词条）](/zh-cn/cyborg/cochlear-implants/)

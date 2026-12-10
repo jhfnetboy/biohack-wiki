@@ -107,3 +107,5 @@ No fasting windows, "autophagy protocols", or medical fasting advice.
 - [Ketosis and ketone esters](/biochemical/metabolic/ketosis-ketone-esters/)
 - [Insulin resistance](/biochemical/metabolic/insulin-resistance/)
 - [Metabolic health overview](/biochemical/metabolic/)
+- [Time-restricted eating: randomised trials of eating windows](/studies/time-restricted-eating/)
+- [Time-restricted eating](/lifestyle/time-restricted-eating/)

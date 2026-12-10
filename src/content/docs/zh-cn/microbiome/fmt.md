@@ -126,3 +126,4 @@ DeFilipp 等（2019）报告两名免疫受损患者因 FMT 传播的产超广�
 - [益生菌：证据](/zh-cn/microbiome/probiotics/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [肠道微生物组会导致肥胖吗？从小鼠移植到人体 FMT 试验](/zh-cn/studies/gut-microbiome-and-obesity/)

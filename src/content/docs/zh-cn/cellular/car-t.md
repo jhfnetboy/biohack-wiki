@@ -152,3 +152,4 @@ Gross、Waks 和 Eshhar（1989）通过把抗体可变区与 T 细胞受体恒�
 - [基因领域](/zh-cn/genetic/)
 - [衰老的标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [CAR-T 细胞疗法：白血病、淋巴瘤和骨髓瘤的关键试验，以及早期自身免疫数据](/zh-cn/trials/car-t-pivotal-trials/)

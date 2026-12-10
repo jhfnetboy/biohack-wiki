@@ -151,3 +151,4 @@ Horvath 与 Raj（2018）综述把时钟定位为将发育与维持过程和衰�
 - [衰老的标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
 - [端粒与端粒检测](/zh-cn/cellular/telomeres/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [Horvath 2013 与表观遗传时钟](/zh-cn/studies/horvath-2013-epigenetic-clock/)

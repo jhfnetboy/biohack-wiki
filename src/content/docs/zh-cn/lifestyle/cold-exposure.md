@@ -125,3 +125,4 @@ sidebar:
 - [桑拿与热暴露](/zh-cn/lifestyle/sauna/)
 - [呼吸训练](/zh-cn/lifestyle/breathwork/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [冷暴露试验：冷水淋浴、冷水浸泡与冬泳](/zh-cn/studies/cold-exposure-trials/)

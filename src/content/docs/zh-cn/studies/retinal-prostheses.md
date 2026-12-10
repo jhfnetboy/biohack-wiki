@@ -118,3 +118,4 @@ sidebar:
 - [人工耳蜗](/zh-cn/studies/cochlear-implants/)
 - [赛博格与植入](/zh-cn/cyborg/)
 - [研究库](/zh-cn/studies/)
+- [视网膜与视觉假体](/zh-cn/bionic/retinal-prostheses/)

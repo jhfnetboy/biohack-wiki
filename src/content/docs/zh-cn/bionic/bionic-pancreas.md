@@ -159,3 +159,4 @@ CGM 每隔几分钟报告一次血糖。算法利用这些读数通过胰岛素�
 - [连续血糖监测](/zh-cn/quantified-self/cgm/)
 - [人工耳蜗](/zh-cn/bionic/cochlear-implants/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [闭环胰岛素输注（人工胰腺）与连续血糖监测：随机试验证据](/zh-cn/studies/closed-loop-insulin-delivery/)

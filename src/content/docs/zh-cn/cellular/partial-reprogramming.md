@@ -179,3 +179,4 @@ Takahashi 与 Yamanaka（2006）显示四个转录因子 Oct4、Sox2、Klf4 和 
 - [衰老的标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
 - [长寿化合物](/zh-cn/biochemical/longevity-compounds/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [部分重编程：老年小鼠中的 OSK/OSKM 与首个人体试验](/zh-cn/studies/partial-reprogramming/)

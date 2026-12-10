@@ -136,3 +136,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [WHO assistive technology](/regulation/who-assistive-technology/)
 - [Editorial policy](/policies/editorial/)
 - [Medical disclaimer](/disclaimer/)
+- [Exoskeletons and powered prostheses: what the studies measure](/studies/exoskeletons-and-powered-prostheses/)

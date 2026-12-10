@@ -118,3 +118,4 @@ This page gives no product, strain, dose or regimen recommendation.
 - [Consumer microbiome tests](/microbiome/microbiome-testing/)
 - [Fecal microbiota transplantation](/microbiome/fmt/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Diet, fermented foods and probiotics: what changes the gut microbiome](/studies/diet-fermented-foods-probiotics/)

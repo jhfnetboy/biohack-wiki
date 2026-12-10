@@ -132,3 +132,4 @@ This page gives no diet, app or device recommendation.
 - [Artificial sweeteners and the microbiome](/microbiome/artificial-sweeteners/)
 - [Prebiotics, fiber and short-chain fatty acids](/microbiome/prebiotics-fiber/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Personalised glucose responses and CGM in people without diabetes](/studies/personalized-glycemic-responses/)

@@ -179,3 +179,4 @@ This page gives no doses, factor combinations for self-use, vector or delivery r
 - [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
 - [Longevity compounds](/biochemical/longevity-compounds/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Partial reprogramming: OSK/OSKM in aged mice and the first human trial](/studies/partial-reprogramming/)

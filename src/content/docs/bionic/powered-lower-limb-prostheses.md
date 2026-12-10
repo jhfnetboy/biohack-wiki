@@ -134,3 +134,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Agonist-antagonist myoneural interface](/bionic/agonist-antagonist-myoneural-interface/)
 - [Exoskeletons](/bionic/exoskeletons/)
 - [Medical disclaimer](/disclaimer/)
+- [Exoskeletons and powered prostheses: what the studies measure](/studies/exoskeletons-and-powered-prostheses/)

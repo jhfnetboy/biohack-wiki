@@ -121,3 +121,4 @@ sidebar:
 - [个体化血糖反应](/zh-cn/studies/personalized-glycemic-responses/)
 - [赛博格](/zh-cn/cyborg/)
 - [量化自我](/zh-cn/quantified-self/)
+- [仿生胰腺与自动胰岛素输注](/zh-cn/bionic/bionic-pancreas/)

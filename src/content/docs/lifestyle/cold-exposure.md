@@ -125,3 +125,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Sauna and heat exposure](/lifestyle/sauna/)
 - [Breathwork](/lifestyle/breathwork/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Cold exposure trials: cold showers, immersion and winter swimming](/studies/cold-exposure-trials/)

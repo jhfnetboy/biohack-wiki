@@ -104,3 +104,4 @@ No calorie targets, fasting schedules or clinical CR programs.
 - [NIA ITP](/goals/longevity/nia-itp/)
 - [Extend goal](/goals/longevity/)
 - [Blueprint case study (critique)](/goals/longevity/blueprint-bryan-johnson/)
+- [CALERIE: two years of calorie restriction in healthy adults](/trials/calerie/)

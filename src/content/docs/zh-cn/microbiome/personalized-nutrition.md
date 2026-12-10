@@ -132,3 +132,4 @@ Wastyk 等（2021）开展了一项随机饮食试验（高纤维 vs 高发酵�
 - [人工甜味剂与微生物组](/zh-cn/microbiome/artificial-sweeteners/)
 - [益生元、膳食纤维与短链脂肪酸](/zh-cn/microbiome/prebiotics-fiber/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [个体化血糖反应与非糖尿病人群的 CGM](/zh-cn/studies/personalized-glycemic-responses/)

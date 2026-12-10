@@ -120,3 +120,4 @@ No protocols are given; these are research findings.
 - [Takahashi and Yamanaka 2006](/studies/yamanaka-2006/)
 - [Epigenetic clocks](/studies/horvath-2013-epigenetic-clock/)
 - [Cellular](/cellular/)
+- [Partial epigenetic reprogramming](/cellular/partial-reprogramming/)

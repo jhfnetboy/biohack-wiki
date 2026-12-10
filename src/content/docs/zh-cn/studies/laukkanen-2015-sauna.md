@@ -131,3 +131,4 @@ sidebar:
 - [生活方式概览](/zh-cn/lifestyle/)
 - [心率变异性](/zh-cn/quantified-self/hrv/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [桑拿与热暴露](/zh-cn/lifestyle/sauna/)

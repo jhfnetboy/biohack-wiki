@@ -151,3 +151,4 @@ This page gives no test recommendation, no interpretation of a personal result, 
 - [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
 - [Telomeres and telomere testing](/cellular/telomeres/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Horvath 2013 and the epigenetic clocks](/studies/horvath-2013-epigenetic-clock/)

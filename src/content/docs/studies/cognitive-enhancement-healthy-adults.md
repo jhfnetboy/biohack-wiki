@@ -125,3 +125,4 @@ No dosing, sourcing or stacking guidance is given. Prescription drugs need a pre
 - [Neurohacking](/neurohacking/)
 - [Biochemical](/biochemical/)
 - [Sleep duration and health](/studies/sleep-duration-and-health/)
+- [Nootropics](/biochemical/nootropics/)

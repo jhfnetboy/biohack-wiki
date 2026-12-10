@@ -129,3 +129,4 @@ This page gives no calorie targets, meal plans or protocols for individuals.
 - [Lifestyle overview](/lifestyle/)
 - [Longevity goal](/goals/longevity/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Calorie restriction (CALERIE)](/goals/longevity/calorie-restriction/)

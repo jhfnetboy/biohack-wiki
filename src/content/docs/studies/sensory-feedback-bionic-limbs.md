@@ -113,3 +113,4 @@ No device selection or implant advice is given.
 - [Targeted muscle reinnervation](/studies/targeted-muscle-reinnervation/)
 - [Bionics](/bionic/)
 - [Studies library](/studies/)
+- [Sensory feedback for prostheses](/bionic/sensory-feedback/)

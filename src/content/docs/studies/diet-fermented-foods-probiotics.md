@@ -110,3 +110,4 @@ No supplement recommendations are given.
 - [Gut microbiome and obesity](/studies/gut-microbiome-and-obesity/)
 - [Personalised glucose responses](/studies/personalized-glycemic-responses/)
 - [Microbiome](/microbiome/)
+- [Probiotics: the evidence](/microbiome/probiotics/)
