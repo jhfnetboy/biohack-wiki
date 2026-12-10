@@ -107,6 +107,8 @@ Duthie et al. (2023) followed 37 597 people (3605 dementia cases). Mean lithiu
 Forlenza et al. (2019) randomised older adults with amnestic MCI: over 2 years, placebo recipients declined cognitively/functionally while lithium-treated participants remained more stable; better memory/attention at 24 months and CSF Aβ1-42 increase at 36 months were reported. Authors frame disease-modifying properties in the MCI–AD continuum — still one trial needing replication; **not** a self-supplementation guide. Psychiatric lithium monitoring standards still apply to any clinical use.
 
 ## Clinical and preclinical "microdose" lane
+- **Damiano et al. (2023).** Cross-sectional recall 11–15 years after a prior lithium-for-amnestic-MCI RCT: reached 36/61 original participants (59%); among those with psychometric data, prior lithium arm had higher mean MMSE and better phonemic fluency than prior placebo (large effect sizes reported). **Recall bias, incomplete retention (~30% deceased) and single-blind cross-sectional design** limit causal inference — hypothesis-generating long-term signal beside Nunes microdose pilots, **not** a treatment protocol. **No regimen amounts reproduced.**
+
 
 Nunes et al. (2013) reported that a microdose lithium regimen stabilized cognitive impairment in Alzheimer's patients in a small study, motivated by GSK-3 biology and bipolar–dementia epidemiology. A 2015 transgenic mouse paper from the same group reported protection against memory loss and neuropathology. These findings are hypothesis-generating: sample size, replication and safety monitoring standards for any human follow-up remain open. **This wiki does not reproduce regimen details.**
 
