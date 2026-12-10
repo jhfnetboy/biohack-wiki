@@ -56,6 +56,14 @@ sources:
     title: "Kido A et al. (2024). Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children. Cochrane Database Syst Rev 6:CD013549"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31430758/"
+    title: "Cao K et al. (2020). Significance of Outdoor Time for Myopia Prevention: A Systematic Review and Meta-Analysis Based on Randomized Controlled Trials. Ophthalmic Res 63:97-105"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42494903/"
+    title: "Weng X et al. (2026). Comparative effectiveness of outdoor and exercise interventions for myopia control in children and adolescents: a systematic review and network meta-analysis of randomized clinical trials. Front Public Health 14:1833405"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 在公园、森林和其他绿地中度过时间——包括"森林浴"（shinrin-yoku），即日本的在森林中从容度过时间的做法——被广泛宣传有助于缓解压力和促进健康。本页概述关于绿地暴露、居住地绿化程度和森林浴的系统综述。本页不设定户外时间目标，也不是医疗建议。
@@ -82,6 +90,8 @@ sources:
 | He 2015（*JAMA*） | 整群随机试验，中国广州 12 所小学的一年级儿童（干预组 952 人，对照组 951 人） | 每个上学日增加一节户外活动课：近视累积发生率 30.4% 对 39.5%（差异 −9.1%，95% CI −14.1% 至 −4.1%）；3 年屈光度变化 −1.42 D 对 −1.59 D；眼轴延长无显著差异。[^he15] | 单一地区；仅儿童。 |
 | He 2022（*Ophthalmology*） | 基于学校的整群随机试验，客观监测户外时间和光照强度 | 两个试验组的校正后近视发生率分别比对照组降低 16% 和 11%；保护作用与暴露时长和光照强度有关。[^he22] | 实际达到的户外时间低于计划。 |
 | Kido 2024（Cochrane） | 5 项随机试验（4 项整群随机）的系统综述，10,733 名小学生 | 干预组屈光度向近视方向的变化较小；第 1 年和第 3 年的置信区间包含无获益；干预组近视发生率较低，但置信区间包含无变化。[^kid] | 低至中等确定性。 |
+| Cao 2020（*Ophthalmic Res*） | 5 项随机试验的系统综述和荟萃分析，3,014 名 6–12 岁儿童，随访 9–36 个月 | 户外组新发近视病例更少（合并风险比 0.76，95% CI 0.67 至 0.87）；屈光度和眼轴长度的变化更小；各研究之间无异质性。[^cao] | 五项试验；仅儿童。 |
+| Weng 2026（*Front Public Health*） | 系统综述和网络荟萃分析，16 项随机试验，9,084 名参与者，比较户外和运动干预对近视控制的效果 | 增加户外时间减缓了眼轴增长（MD −0.08 mm），但排名低于球拍类运动；户外时间在 8.5 岁及以下儿童和持续超过 24 周的干预中仍然有效。[^wen2] | 网络比较；干预类型混杂。 |
 
 [^two]: Twohig-Bennett C、Jones A，Environ Res 2018;166:628–637。
 [^gas]: Gascon M 等，Environ Int 2016;86:60–67。
@@ -92,6 +102,8 @@ sources:
 [^he15]: He M 等，JAMA 2015;314:1142–1148。
 [^he22]: He X 等，Ophthalmology 2022;129:1245–1254。
 [^kid]: Kido A、Miyake M、Watanabe N，Cochrane Database Syst Rev 2024;6:CD013549。
+[^cao]: Cao K 等，Ophthalmic Res 2020;63:97–105。
+[^wen2]: Weng X 等，Front Public Health 2026;14。
 
 ## 争议与悬而未决的问题
 

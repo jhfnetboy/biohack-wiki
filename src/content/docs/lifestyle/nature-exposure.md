@@ -56,6 +56,14 @@ sources:
     title: "Kido A et al. (2024). Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children. Cochrane Database Syst Rev 6:CD013549"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31430758/"
+    title: "Cao K et al. (2020). Significance of Outdoor Time for Myopia Prevention: A Systematic Review and Meta-Analysis Based on Randomized Controlled Trials. Ophthalmic Res 63:97-105"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42494903/"
+    title: "Weng X et al. (2026). Comparative effectiveness of outdoor and exercise interventions for myopia control in children and adolescents: a systematic review and network meta-analysis of randomized clinical trials. Front Public Health 14:1833405"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Spending time in parks, forests and other green spaces — including "forest bathing" (shinrin-yoku), the Japanese practice of spending unhurried time in a forest — is widely promoted for stress and well-being. This page summarises systematic reviews of greenspace exposure, residential greenness and forest bathing. It does not set targets for how much time to spend outdoors and is not medical advice.
@@ -82,6 +90,8 @@ Spending time in parks, forests and other green spaces — including "forest bat
 | He 2015 (*JAMA*) | Cluster-randomised trial, grade 1 children in 12 primary schools in Guangzhou, China (952 intervention, 951 control) | An additional outdoor-activity class each school day: cumulative incidence of myopia 30.4% vs 39.5% (difference −9.1%, 95% CI −14.1% to −4.1%); 3-year change in refraction −1.42 D vs −1.59 D; axial length elongation not significantly different.[^he15] | One region; children only. |
 | He 2022 (*Ophthalmology*) | School-based cluster-randomised trial with objective monitoring of outdoor time and light intensity | Adjusted incidence of myopia decreased by 16% and 11% in the two test groups versus control; protective effect related to duration of exposure and light intensity.[^he22] | Outdoor time achieved was lower than planned. |
 | Kido 2024 (Cochrane) | Systematic review of 5 RCTs (4 cluster-RCTs), 10,733 primary school children | Intervention groups had less myopic change in refraction; confidence intervals included no benefit at years 1 and 3; incidence of myopia lower in intervention groups but confidence intervals included no change.[^kid] | Low to moderate certainty. |
+| Cao 2020 (*Ophthalmic Res*) | Systematic review and meta-analysis of 5 RCTs, 3,014 children aged 6–12, follow-up 9–36 months | New myopia cases were fewer in the outdoor group (pooled risk ratio 0.76, 95% CI 0.67 to 0.87); the change in refractive error and in axial length was smaller; no heterogeneity across studies.[^cao] | Five trials; children only. |
+| Weng 2026 (*Front Public Health*) | Systematic review and network meta-analysis, 16 RCTs, 9,084 participants, comparing outdoor and exercise interventions for myopia control | Increased outdoor time slowed axial elongation (MD −0.08 mm) but ranked below racket sports; outdoor time remained effective in children aged 8.5 years or younger and in interventions longer than 24 weeks.[^wen2] | Network comparisons; mixed interventions. |
 
 [^two]: Twohig-Bennett C, Jones A, Environ Res 2018;166:628–637.
 [^gas]: Gascon M et al., Environ Int 2016;86:60–67.
@@ -92,6 +102,8 @@ Spending time in parks, forests and other green spaces — including "forest bat
 [^he15]: He M et al., JAMA 2015;314:1142–1148.
 [^he22]: He X et al., Ophthalmology 2022;129:1245–1254.
 [^kid]: Kido A, Miyake M, Watanabe N, Cochrane Database Syst Rev 2024;6:CD013549.
+[^cao]: Cao K et al., Ophthalmic Res 2020;63:97–105.
+[^wen2]: Weng X et al., Front Public Health 2026;14.
 
 ## Controversies and open questions
 
