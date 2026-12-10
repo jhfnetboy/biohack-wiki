@@ -55,6 +55,10 @@ sources:
     title: "ClinicalTrials.gov search: growth hormone aging (105 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36524723/"
+    title: "Ho KK et al. (2023). Physiology of GH in adults: translational journey to GH replacement. J Endocrinol 257(2)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -91,6 +95,12 @@ Guevara-Aguirre et al. (2011) followed, for 22 years, Ecuadorian people with gro
 ## Related peptides on this wiki
 
 GH-releasing hormone analogues and secretagogues are filed under peptides: [tesamorelin](/peptides/tesamorelin/), [CJC-1295](/peptides/cjc-1295/), [ipamorelin](/peptides/ipamorelin/). The [MOTS-c](/peptides/mots-c/) page covers a different mitochondrial peptide.
+
+## Open questions
+
+- Biomarkers that separate physiologic replacement in adult GHD from wellness "optimization"
+- Long-term malignancy surveillance standards outside labeled deficiency
+- Secretagogue/peptide marketing vs labeled somatropin evidence ([tesamorelin](/peptides/tesamorelin/) is a different indication lane)
 
 ## Controversies and risks
 

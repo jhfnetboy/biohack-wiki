@@ -93,6 +93,12 @@ Clomiphene and enclomiphene are selective estrogen receptor modulators. By reduc
 - **European Union.** EMA's EnCyzix (enclomifene) page is marked Refused; the CHMP adopted a negative opinion on 25 January 2018 recommending refusal of marketing authorisation.
 - Compounding and bulk-substance list status for enclomiphene was not verified from a primary FDA list download on this pass (list file fetch returned unauthorized). Secondary commercial pages were not used as sources.
 
+## Open questions
+
+- Enclomiphene development status vs compounded products — regulatory mismatch
+- Fertility preservation claims vs documented RCT endpoints in men
+- Visual symptom monitoring standards borrowed from female ovulation induction experience
+
 ## Controversies and open questions
 
 - **Off-label male use of clomiphene** is common in clinics; the label indication remains female ovulation.

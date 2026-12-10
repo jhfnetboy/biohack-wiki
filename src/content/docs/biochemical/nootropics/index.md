@@ -61,6 +61,9 @@ sidebar:
 | 2004 | FDA tells a notifier that piracetam is "not a dietary ingredient" (cited in a 2010 warning letter). | [Racetams](/biochemical/nootropics/racetams/) |
 | 2010 | EMA restricts modafinil to narcolepsy, citing off-label use and abuse potential. | EMA 2010 |
 | 2015 | Ilieva meta-analysis: stimulant effects on healthy cognition "probably modest". | Ilieva 2015 |
+| 2012 | ICTUS: citicoline futile in acute ischaemic stroke (n=2298). | Dávalos 2012 |
+| 2012 | Ishaque: Rhodiola fatigue evidence contradictory / high bias. | Ishaque 2012 |
+| 2009 | Mori: small Hericium RCT in Japanese MCI. | Mori 2009 |
 | 2020 | Roberts meta-analyses: small modafinil and methylphenidate effects, none for d-amphetamine. | Roberts 2020 |
 | 2021 | Self-blinding microdosing trial (n = 191) finds no difference from placebo. Lab tests find five unapproved drugs in "nootropic" supplements. | Szigeti 2021; Cohen 2021 |
 | 2023 | FDA requires a class-wide boxed-warning update for prescription stimulants. | FDA 2023 |

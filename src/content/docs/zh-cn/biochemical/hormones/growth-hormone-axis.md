@@ -54,6 +54,10 @@ sources:
     title: "ClinicalTrials.gov search: growth hormone aging (105 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36524723/"
+    title: "Ho KK et al. (2023). Physiology of GH in adults: translational journey to GH replacement. J Endocrinol 257(2)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -90,6 +94,10 @@ Guevara-Aguirre 等（2011）随访 22 年厄瓜多尔携带生长激素受体�
 ## 本站相关肽类
 
 促生长激素释放激素类似物与促分泌剂归入肽类：[tesamorelin](/zh-cn/peptides/tesamorelin/)、[CJC-1295](/zh-cn/peptides/cjc-1295/)、[ipamorelin](/zh-cn/peptides/ipamorelin/)。[MOTS-c](/zh-cn/peptides/mots-c/) 页介绍另一种线粒体肽。
+
+## 未决问题
+
+如何把成人 GHD 的生理替代与“优化”营销分开；标签外用途的长期肿瘤监测；促泌剂/肽营销 vs 标签生长激素证据。
 
 ## 争议与风险
 
