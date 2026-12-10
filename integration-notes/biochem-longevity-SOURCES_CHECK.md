@@ -178,3 +178,8 @@ esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 362164
 ## Deepen ~19:29 +07
 
 - urolithin-a: Whitfield 2025 body text + Zhao 2024 (39487653); no 1000 mg/1 g strings
+
+## Deepen ~19:32 +07
+
+- psychedelic-microdosing: Meshkat 2026 (PMID 42593636) healthy-adult meta — RCT nulls for depression/anxiety/stress
+- AKG Pabis 42166733; NAD Orr/NICE; Urolithin Zhao; Mannick 2021 detail earlier in evening

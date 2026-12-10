@@ -91,6 +91,7 @@ Interest in correcting age-associated glutathione deficiency with glycine plus N
 ## Controversies and open questions
 
 - **Single-group expertise and outcome multiplicity.** Many endpoints increase the chance of false positives; independent replication matters.
+- **Independent replication remains the key gap** before GlyNAC can be ranked with outcome-proven metabolic drugs (EMPA-REG-class evidence).
 - **Supplement vs drug standards** differ from EMPA-REG-style outcome trials.
 - **Open:** independent multicentre replication; hard clinical endpoints (falls, hospitalization, mortality); comparison to exercise/CALERIE-grade lifestyle controls; long-term safety of chronic NAC+glycine in unselected older adults.
 

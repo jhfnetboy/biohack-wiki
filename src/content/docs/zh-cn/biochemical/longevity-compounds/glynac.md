@@ -86,6 +86,9 @@ GlyNAC combines glycine and N-acetylcysteine to support glutathione synthesis. T
 
 ## 争议
 
+- **独立重复仍是关键缺口**，然后才能与结局已证明的代谢药物（EMPA-REG 级）并列。
+
+
 - **Single-group expertise and outcome multiplicity.** Many endpoints increase the chance of false positives; independent replication matters.
 - **Supplement vs drug standards** differ from EMPA-REG-style outcome trials.
 
