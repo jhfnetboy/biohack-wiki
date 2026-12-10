@@ -53,6 +53,34 @@ sources:
     title: "Mukkamala R et al. (2021). Evaluation of the accuracy of cuffless blood pressure measurement devices: challenges and proposals. Hypertension 78:1161-7"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35100193/"
+    title: "Henry NR et al. (2022). Disparities in Hypoxemia Detection by Pulse Oximetry Across Self-Identified Racial Groups and Associations With Clinical Outcomes. Crit Care Med 50:204-211"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39020232/"
+    title: "Parr NJ et al. (2024). Racial and Ethnic Disparities in Occult Hypoxemia Prevalence and Clinical Outcomes Among Hospitalized Patients: A Systematic Review and Meta-analysis. J Gen Intern Med 39:2543-2553"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41534914/"
+    title: "Martin DS et al. (2026). The impact of skin tone on performance of pulse oximeters used by NHS England COVID Oximetry @home scheme: measurement and diagnostic accuracy study. BMJ 392:e085535"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40096012/"
+    title: "Browne SH et al. (2025). Evaluation of Pulse Oximetry Accuracy in a Commercial Smartphone and Smartwatch Device During Human Hypoxia Laboratory Testing. Sensors (Basel) 25:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.cnn.com/2025/01/06/health/fda-pulse-oximeters-draft-guidance"
+    title: "Howard J. FDA issues draft guidance to improve accuracy of pulse oximeters for people with darker skin tones. CNN 6 Jan 2025"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://arstechnica.com/gadgets/2025/08/redesigned-blood-oxygen-monitoring-returns-to-apple-watch-following-patent-dispute/"
+    title: "Cunningham A. Redesigned blood oxygen monitoring returns to Apple Watch following patent dispute. Ars Technica 14 Aug 2025"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.theverge.com/news/759158/apple-watch-blood-oxygen-redesign-import-ban-wearables-smartwatch"
+    title: "The Verge (14 Aug 2025). Apple returns blood oxygen monitoring to the latest Apple Watches"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 9
 ---
@@ -91,6 +119,23 @@ During the pandemic, home oximeters were promoted to catch "silent hypoxemia". L
 - **Wellness features.** The SpO2 feature on many smartwatches is marketed as general wellness and is not a cleared diagnostic device.
 - **Skin-tone action.** After advisory-panel meetings in 2022 and 2024, FDA published draft guidance on 6 January 2025 recommending larger, more diverse clinical test groups (150 or more participants, graded with the Monk Skin Tone scale) and clearer labelling about pigmentation effects. The guidance is draft, not final.
 
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Sjoding 2020 (NEJM) | Retrospective paired pulse-oximeter and arterial-blood-gas readings | Hidden low oxygen in 11.7% of Black versus 3.6% of White patients; see above. | Hospital patients; race self-identified, not measured pigment. |
+| Henry 2022 (Crit Care Med) | 128,285 paired readings from 26,603 adults at three US centres | Occult hypoxemia (arterial saturation <88% with oximeter ≥92%) was more likely in Black (6.2%), Asian (6.6%) and American Indian (6.6%) than White (3.6%) patients; adjusted odds ratio for Black patients 1.65; occult hypoxemia was linked to higher mortality in surgical (odds ratio 2.96) and ICU patients (1.36).[^hen] | Observational; the Asian and American Indian differences were not significant after adjustment. |
+| Valbuena 2022 (BMJ) | Veterans Health Administration paired readings | Occult hypoxemia 19.6% versus 15.6%; see above. | Single health system. |
+| Fawzy 2022 (JAMA Intern Med) | COVID-19 hospital cohorts | Overestimation of 1.1–1.7 points by group and delayed recognition of treatment eligibility; see above. | Retrospective. |
+| Parr 2024 (J Gen Intern Med) | Systematic review and meta-analysis, 15 studies, 732,505 paired measurements from 207,464 inpatients | Occult hypoxemia pooled prevalence ratio 1.67 (95% CI 1.47–1.90) in Black versus White patients and 1.39 (1.19–1.64) in patients identifying as Asian, Latinx, Indigenous, multiracial or other; no outpatient evidence was found.[^parr] | Race self-reported, which may hide variability; accuracy can vary within individuals. |
+| Martin 2026 (BMJ, EXAKT) | 903 critically ill adults in 24 English ICUs; 11,018 paired readings from five fingertip oximeters of the type used in the NHS COVID Oximetry @home scheme, skin tone measured with a spectrophotometer | Readings were 0.6–1.5 percentage points higher in darker than lighter skin; the share of readings above 94% despite arterial saturation of 92% or less was 7.6–62.2% in darker versus 1.2–26.9% in lighter skin (rate ratio 2.3–7.1), while false positives fell with darker skin.[^mar] | Intensive-care patients, not home users; registered as NCT05481515. |
+| Browne 2025 (Sensors) | 24 healthy volunteers, controlled desaturation with arterial blood sampling on a Samsung smartphone and smartwatch | Root-mean-square error of 2.6% (smartphone) and 1.8% (smartwatch), below the 3.0% criterion in force at the time; the authors say testing in darker skin tones is still needed. Participants were 16.7% African American.[^bro] | Healthy volunteers; the devices were not cleared as medical oximeters in this study. |
+
+## Regulatory and legal update
+
+- **FDA draft guidance (6 January 2025).** The agency proposed that medical-purpose oximeters be tested with a diversely pigmented group of 150 or more healthy participants, using both the Monk Skin Tone scale and the individual typology angle, and that labels state when performance is comparable across skin pigmentations. It applies to devices for medical purposes, not general-wellness products. The comment period was 60 days; no final version was found as of 10 December 2026.[^fda][^cnn]
+- **Apple Watch blood oxygen.** After a US International Trade Commission import ban arising from Masimo's patent case, Apple removed the feature from watches sold in the US from January 2024; on 14 August 2025 it restored a redesigned version on the Series 9, Series 10 and Ultra 2 in which the oxygen figure is calculated on the paired iPhone and shown in the Health app. The patent appeal was reported as ongoing.[^ars][^verge]
+
 ## Controversies and open questions
 
 - **Correction factors.** Simply subtracting a fixed amount for darker skin may not fix safety, because not all oximeters show the same bias.
@@ -124,3 +169,12 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Consumer wearables](/quantified-self/consumer-wearables/)
 - [Cuffless blood pressure](/quantified-self/cuffless-blood-pressure/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+
+[^hen]: Henry NR et al., Crit Care Med 2022;50:204–211.
+[^parr]: Parr NJ et al., J Gen Intern Med 2024;39:2543–2553.
+[^mar]: Martin DS et al., BMJ 2026;392:e085535.
+[^bro]: Browne SH et al., Sensors (Basel) 2025;25:1286.
+[^fda]: FDA press announcement, 6 January 2025, on the draft guidance "Pulse Oximeters for Medical Purposes".
+[^cnn]: Howard J, CNN, 6 January 2025, on the 150-participant and Monk Skin Tone recommendations.
+[^ars]: Cunningham A, Ars Technica, 14 August 2025.
+[^verge]: The Verge, 14 August 2025, on the redesigned Apple Watch blood-oxygen feature and the ITC ban.

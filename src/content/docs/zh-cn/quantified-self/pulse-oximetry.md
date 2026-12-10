@@ -53,6 +53,34 @@ sources:
     title: "Mukkamala R et al. (2021). Evaluation of the accuracy of cuffless blood pressure measurement devices: challenges and proposals. Hypertension 78:1161-7"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35100193/"
+    title: "Henry NR et al. (2022). Disparities in Hypoxemia Detection by Pulse Oximetry Across Self-Identified Racial Groups and Associations With Clinical Outcomes. Crit Care Med 50:204-211"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39020232/"
+    title: "Parr NJ et al. (2024). Racial and Ethnic Disparities in Occult Hypoxemia Prevalence and Clinical Outcomes Among Hospitalized Patients: A Systematic Review and Meta-analysis. J Gen Intern Med 39:2543-2553"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41534914/"
+    title: "Martin DS et al. (2026). The impact of skin tone on performance of pulse oximeters used by NHS England COVID Oximetry @home scheme: measurement and diagnostic accuracy study. BMJ 392:e085535"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40096012/"
+    title: "Browne SH et al. (2025). Evaluation of Pulse Oximetry Accuracy in a Commercial Smartphone and Smartwatch Device During Human Hypoxia Laboratory Testing. Sensors (Basel) 25:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.cnn.com/2025/01/06/health/fda-pulse-oximeters-draft-guidance"
+    title: "Howard J. FDA issues draft guidance to improve accuracy of pulse oximeters for people with darker skin tones. CNN 6 Jan 2025"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://arstechnica.com/gadgets/2025/08/redesigned-blood-oxygen-monitoring-returns-to-apple-watch-following-patent-dispute/"
+    title: "Cunningham A. Redesigned blood oxygen monitoring returns to Apple Watch following patent dispute. Ars Technica 14 Aug 2025"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.theverge.com/news/759158/apple-watch-blood-oxygen-redesign-import-ban-wearables-smartwatch"
+    title: "The Verge (14 Aug 2025). Apple returns blood oxygen monitoring to the latest Apple Watches"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 9
 ---
@@ -91,6 +119,23 @@ sidebar:
 - **健康功能。** 许多智能手表上的 SpO2 功能按一般健康销售，不是获批的诊断设备。
 - **肤色相关行动。** 在 2022 年和 2024 年的咨询委员会会议之后，FDA 于 2025 年 1 月 6 日发布草案指南，建议采用更大、更多样的临床测试组（150 名或以上参与者，用 Monk 肤色量表分级），并就色素影响提供更清晰的标注。该指南为草案，尚未定稿。
 
+## 主要研究
+
+| 研究 | 设计 | 报告的结果 | 主要局限 |
+| --- | --- | --- | --- |
+| Sjoding 2020（NEJM） | 回顾性配对脉搏血氧仪与动脉血气读数 | 隐匿性低氧：黑人患者 11.7%，白人患者 3.6%；见上文。 | 住院患者；种族为自报而非测量色素。 |
+| Henry 2022（Crit Care Med） | 美国三个中心 26,603 名成人的 128,285 对读数 | 隐匿性低氧（动脉血氧饱和度 <88% 而血氧仪 ≥92%）在黑人（6.2%）、亚裔（6.6%）和美洲原住民（6.6%）中比白人（3.6%）更常见；黑人患者校正比值比 1.65；隐匿性低氧与手术患者（比值比 2.96）和 ICU 患者（1.36）的死亡率升高相关。[^hen] | 观察性；亚裔和美洲原住民的差异在校正后不显著。 |
+| Valbuena 2022（BMJ） | 退伍军人健康管理局配对读数 | 隐匿性低氧 19.6% 对 15.6%；见上文。 | 单一医疗系统。 |
+| Fawzy 2022（JAMA Intern Med） | COVID-19 住院队列 | 各组高估 1.1–1.7 个百分点，并延误识别治疗资格；见上文。 | 回顾性。 |
+| Parr 2024（J Gen Intern Med） | 系统综述与荟萃分析，15 项研究、207,464 名住院患者的 732,505 对测量 | 隐匿性低氧合并患病率比：黑人对白人 1.67（95% CI 1.47–1.90），亚裔、拉丁裔、原住民、多种族或其他 1.39（1.19–1.64）；未发现门诊证据。[^parr] | 种族为自报，可能掩盖差异；同一人的准确性也可能变化。 |
+| Martin 2026（BMJ，EXAKT） | 英格兰 24 个 ICU 的 903 名危重成人；NHS COVID Oximetry @home 项目所用类型的五种指夹血氧仪共 11,018 对读数，肤色用分光光度计测量 | 深肤色者读数比浅肤色者高 0.6–1.5 个百分点；动脉血氧饱和度 ≤92% 而读数 >94% 的比例，深肤色 7.6–62.2%，浅肤色 1.2–26.9%（率比 2.3–7.1），而假阳性随肤色变深而下降。[^mar] | 重症监护患者而非家庭用户；注册号 NCT05481515。 |
+| Browne 2025（Sensors） | 24 名健康志愿者，受控降氧并采动脉血，测试三星手机和智能手表 | 均方根误差手机 2.6%、手表 1.8%，低于当时 3.0% 的标准；作者称仍需在更深肤色者中测试。参与者中非裔美国人占 16.7%。[^bro] | 健康志愿者；本研究中这些设备并非医用血氧仪。 |
+
+## 监管与法律更新
+
+- **FDA 指南草案（2025 年 1 月 6 日）。** 该机构建议医用血氧仪用 150 名或以上肤色多样的健康参与者测试，同时使用 Monk 肤色量表和个体类型角，并要求在各肤色表现相当时在标签中说明。它适用于医疗用途设备，而非一般健康产品。意见征询期 60 天；截至 2026 年 12 月 10 日未发现最终版本。[^fda][^cnn]
+- **Apple Watch 血氧。** 因 Masimo 专利案引发美国国际贸易委员会进口禁令，苹果自 2024 年 1 月起在美国销售的手表上移除了该功能；2025 年 8 月 14 日，它在 Series 9、Series 10 和 Ultra 2 上恢复了重新设计的版本，血氧数值在配对 iPhone 上计算并显示于“健康”应用。专利上诉据报道仍在进行。[^ars][^verge]
+
 ## 争议与悬而未决的问题
 
 - **校正系数。** 对深肤色简单减去一个固定值可能无法解决安全问题，因为并非所有血氧仪都呈现相同偏差。
@@ -124,3 +169,12 @@ sidebar:
 - **肤色偏差修正到什么程度了？** FDA 于 2025 年 1 月发布了指南草案，设备正在重新评估，但真实世界准确性能提升多少、多快，尚不清楚。
 - **家用 SpO2 读数意味着什么？** 消费级血氧仪多属一般健康用途而非诊断；家用数值在何阈值应就医并无统一标准。
 - **腕式连续 SpO2 有附加价值吗？** 单次测量准确性尚可，但对健康用户而言，整夜腕式趋势的临床用处尚不明确。
+
+[^hen]: Henry NR 等，Crit Care Med 2022;50:204–211。
+[^parr]: Parr NJ 等，J Gen Intern Med 2024;39:2543–2553。
+[^mar]: Martin DS 等，BMJ 2026;392:e085535。
+[^bro]: Browne SH 等，Sensors (Basel) 2025;25:1286。
+[^fda]: FDA 新闻公告，2025 年 1 月 6 日，关于《Pulse Oximeters for Medical Purposes》指南草案。
+[^cnn]: Howard J，CNN，2025 年 1 月 6 日，关于 150 名参与者和 Monk 肤色量表的建议。
+[^ars]: Cunningham A，Ars Technica，2025 年 8 月 14 日。
+[^verge]: The Verge，2025 年 8 月 14 日，关于重新设计的 Apple Watch 血氧功能和 ITC 禁令。
