@@ -151,6 +151,7 @@ Kox 等（2014）的内毒素研究（见[冷暴露](/zh-cn/lifestyle/cold-expos
 - [睡眠](/zh-cn/lifestyle/sleep/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [冥想与正念](/zh-cn/lifestyle/meditation-mindfulness/)
+- [瑜伽](/zh-cn/lifestyle/yoga/)
 
 [^bal]: Balban MY 等，Cell Rep Med 2023;4:100895。
 [^fin]: Fincham GW 等，Sci Rep 2023;13:432。

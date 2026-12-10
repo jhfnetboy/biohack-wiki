@@ -120,3 +120,4 @@ sources:
 - [社会联系、孤独与健康](/zh-cn/lifestyle/social-connection/)
 - [接触自然、绿地与森林浴](/zh-cn/lifestyle/nature-exposure/)
 - [感恩练习与感恩日记](/zh-cn/lifestyle/gratitude-practices/)
+- [瑜伽](/zh-cn/lifestyle/yoga/)
