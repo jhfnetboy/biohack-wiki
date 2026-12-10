@@ -129,6 +129,7 @@ sources:
 - [酒精](/zh-cn/lifestyle/alcohol/)
 - [个体化血糖反应](/zh-cn/studies/personalized-glycemic-responses/)
 - [饮食、发酵食品与益生菌](/zh-cn/studies/diet-fermented-foods-probiotics/)
+- [水分与饮水](/zh-cn/lifestyle/hydration/)
 
 [^pr]: Estruch R 等，N Engl J Med 2018;378:e34（2013 年报告的重新发表，原报告已撤回）；2013 年原文为 PMID 23432189。
 [^co]: Delgado-Lista J 等，Lancet 2022;399:1876–1885。

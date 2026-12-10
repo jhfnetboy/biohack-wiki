@@ -145,6 +145,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Zone 2 and VO2max training](/lifestyle/zone-2-training/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Laukkanen 2015: sauna bathing and mortality in Finnish men](/studies/laukkanen-2015-sauna/)
+- [Hydration and water intake](/lifestyle/hydration/)
 
 [^l15]: Laukkanen T et al., JAMA Intern Med 2015;175:542–548.
 [^l17]: Laukkanen T et al., Age Ageing 2017;46:245–249.

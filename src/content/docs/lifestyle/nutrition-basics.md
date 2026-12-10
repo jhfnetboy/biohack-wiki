@@ -129,6 +129,7 @@ This page is not dietary advice, does not set targets for any person, and does n
 - [Alcohol](/lifestyle/alcohol/)
 - [Personalised glucose responses](/studies/personalized-glycemic-responses/)
 - [Diet, fermented foods and probiotics](/studies/diet-fermented-foods-probiotics/)
+- [Hydration and water intake](/lifestyle/hydration/)
 
 [^pr]: Estruch R et al., N Engl J Med 2018;378:e34 (republication of the 2013 report, which was withdrawn); the 2013 original is PMID 23432189.
 [^co]: Delgado-Lista J et al., Lancet 2022;399:1876–1885.
