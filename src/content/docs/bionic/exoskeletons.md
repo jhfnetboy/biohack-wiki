@@ -61,6 +61,10 @@ sources:
     title: "openFDA 510(k) record K171909: HAL for Medical Use, Lower Limb Type (Cyberdyne), 17 Dec 2017"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41424275/"
+    title: "Chang WH et al. (2026). Efficacy of Wearable Exoskeleton for Gait Recovery in Patients With Stroke: A Multicenter Randomized Controlled Trial. Stroke 57(3):577-586 doi:10.1161/STROKEAHA.125.052763"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -97,6 +101,7 @@ A powered exoskeleton is a wearable frame with motors at the hips and knees that
 | Tamburella 2022, *J Neuroeng Rehabil* | Systematic review, SCI | Positive effects mainly on walking; whether exoskeleton training beats conventional therapy is still mostly unknown; high-quality RCTs needed. |
 | Louie 2021, *J Neuroeng Rehabil* | Assessor-blinded RCT, 36 non-ambulatory subacute stroke patients | No significant between-group differences in walking ability or secondary outcomes at discharge or 6 months on intention-to-treat analysis. |
 | Mehrholz 2025, Cochrane | Systematic review, electromechanical gait training after stroke | Probably increases the odds of independent walking (OR 1.65, 51 studies, 2,148 participants, moderate certainty); little or no effect on walking speed or capacity. |
+| Chang 2026, *Stroke* | International multicentre RCT, 151 subacute stroke patients with severe gait impairment; exoskeleton plus conventional training vs conventional training, 4 weeks | No significant difference between groups in walking ability (Functional Ambulation Category); the exoskeleton group improved more in lower-limb strength; no serious adverse events related to the interventions. |
 
 ## Regulation
 
@@ -123,6 +128,12 @@ A powered exoskeleton is a wearable frame with motors at the hips and knees that
 | Electromechanical gait training improves odds of independent walking after stroke | A | Cochrane review (moderate certainty) |
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
+
+## Open questions
+
+- Does exoskeleton training beat an equal amount of conventional therapy in stroke, given the mixed RCT results (Louie 2021; Chang 2026)?
+- Which patients benefit most: spinal cord injury, stroke, or others?
+- How do home-use and long-term use change outcomes and risks?
 
 ## Limits
 

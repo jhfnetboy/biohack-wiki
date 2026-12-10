@@ -58,6 +58,10 @@ sources:
     title: "Herr HM et al. (2012). Bionic ankle-foot prosthesis normalizes walking gait for persons with leg amputation. Proc Biol Sci 279(1728):457-64 doi:10.1098/rspb.2011.1194"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38862558/"
+    title: "Chicos LA et al. (2024). Resting state neurophysiology of agonist-antagonist myoneural interface in persons with transtibial amputation. Sci Rep 14(1):13456 doi:10.1038/s41598-024-63134-4"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -92,6 +96,7 @@ sidebar:
 | Song 2024，*Nat Med* | 7 名 AMI 对比匹配截肢者 | 残余肌肉传入信号增强到完整值的 18%；最高步速提高 41%，与未截肢者相当；能适应斜坡、楼梯和障碍。 |
 | Berger 2026，*Arch Phys Med Rehabil* | 22 名患者，26 例 Ewing 截肢 | 全部完成假肢适配；功能测试相对其截肢前显著改善。 |
 | Carty 2026，*Plast Reconstr Surg* | 7 例上肢截肢（5 例经桡骨、2 例经肱骨） | 残肢体积得以保留；83% 报告术前残肢疼痛消失，并有功能性幻肢感。 |
+| Chicos 2024，*Sci Rep* | 静息态功能磁共振，12 名膝下 AMI 对比 7 名传统截肢 | AMI 受试者的脑网络连接与传统截肢不同，包括与选择注意焦点相关区域的耦合更少。 |
 
 ## 监管
 
@@ -117,6 +122,12 @@ AMI 是一种手术方式，不作为器械获得许可或批准。这些研究�
 | AMI 减轻幻肢痛或残肢痛 | B，初步 | 病例系列和小型队列 |
 
 等级依据本站的[证据分级](/zh-cn/overview/evidence-and-safety/)。
+
+## 开放问题
+
+- 独立的团队能否复现功能和疼痛方面的结果？
+- AMI 能否在创伤或血管性截肢后提供，而不仅是择期截肢？
+- 静息状态下看到的脑网络差异（Chicos 2024）能否转化为更好的假肢控制？
 
 ## 边界
 

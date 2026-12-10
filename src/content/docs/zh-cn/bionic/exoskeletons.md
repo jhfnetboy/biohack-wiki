@@ -61,6 +61,10 @@ sources:
     title: "openFDA 510(k) record K171909: HAL for Medical Use, Lower Limb Type (Cyberdyne), 17 Dec 2017"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41424275/"
+    title: "Chang WH et al. (2026). Efficacy of Wearable Exoskeleton for Gait Recovery in Patients With Stroke: A Multicenter Randomized Controlled Trial. Stroke 57(3):577-586 doi:10.1161/STROKEAHA.125.052763"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -97,6 +101,7 @@ sidebar:
 | Tamburella 2022，*J Neuroeng Rehabil* | 系统综述，脊髓损伤 | 正面效果主要在行走方面；外骨骼训练是否优于常规治疗基本未知；需要高质量 RCT。 |
 | Louie 2021，*J Neuroeng Rehabil* | 评估者设盲 RCT，36 名不能行走的亚急性卒中患者 | 意向性治疗分析中，出院时和 6 个月时行走能力及次要结局均无显著组间差异。 |
 | Mehrholz 2025，Cochrane | 卒中后机电辅助步态训练的系统综述 | 可能提高独立行走的几率（OR 1.65，51 项研究，2,148 名参与者，中等确定性）；对步速和步行能力影响很小或没有。 |
+| Chang 2026，*Stroke* | 国际多中心 RCT，151 名有严重步态障碍的亚急性卒中患者；外骨骼加常规训练对比常规训练，4 周 | 两组在行走能力（功能性步行分级）上无显著差异；外骨骼组下肢肌力改善更多；无与干预相关的严重不良事件。 |
 
 ## 监管
 
@@ -123,6 +128,12 @@ sidebar:
 | 机电辅助步态训练提高卒中后独立行走几率 | A | Cochrane 综述（中等确定性） |
 
 等级依据本站的[证据分级](/zh-cn/overview/evidence-and-safety/)。
+
+## 开放问题
+
+- 鉴于 RCT 结果好坏参半（Louie 2021；Chang 2026），外骨骼训练是否优于等量的常规卒中治疗？
+- 哪些患者获益最多：脊髓损伤、卒中还是其他？
+- 居家使用和长期使用如何改变结局和风险？
 
 ## 边界
 

@@ -33,7 +33,23 @@ sidebar:
 
 ## 这里没有写的内容
 
-21 CFR 第 882 部分下的器械许可、刺激参数，以及自行使用的电装置，这里都不写具体内容。tDCS、TMS 和迷走神经页面是存根。
+刺激参数以及自行使用的电装置，这里都不写具体内容。
+
+## 本栏目的页面
+
+| 页面 | 内容 | 美国监管依据 |
+| --- | --- | --- |
+| [脑深部电刺激](/zh-cn/neurohacking/neuromodulation/deep-brain-stimulation/) | 用于运动障碍及其他疾病的植入式刺激 | 见该页 |
+| [响应式神经刺激](/zh-cn/neurohacking/neuromodulation/responsive-neurostimulation/) | 用于癫痫的闭环刺激 | 见该页 |
+| [TMS 与 rTMS](/zh-cn/neurohacking/neuromodulation/tms/) | 经头皮的磁脉冲 | 抑郁症首个 De Novo，2008 年 10 月 7 日 |
+| [tDCS](/zh-cn/neurohacking/neuromodulation/tdcs/) | 经头皮的微弱直流电 | 未发现治疗许可 |
+| [颅电刺激](/zh-cn/neurohacking/neuromodulation/cranial-electrotherapy/) | 施加于头部的电流 | 2019 年对焦虑和失眠重新分类 |
+| [迷走神经刺激](/zh-cn/neurohacking/neuromodulation/vagus-nerve/) | 植入式和耳部迷走神经刺激 | 癫痫 1997 年，抑郁症 2005 年 |
+| [用于抑郁症的闭环脑深部刺激](/zh-cn/neurohacking/neuromodulation/closed-loop-dbs-depression/) | 治疗抵抗性抑郁症的生物标志物驱动刺激 | 研究性质 |
+| [睡眠闭环刺激](/zh-cn/neurohacking/neuromodulation/sleep-closed-loop-stimulation/) | 睡眠中与慢波同步的声音 | 研究用途 |
+| [聚焦超声](/zh-cn/neurohacking/neuromodulation/focused-ultrasound/) | 用于调控或损毁脑组织的超声 | 见该页 |
+| [tACS、tRNS 与 TI](/zh-cn/neurohacking/neuromodulation/tacs-trns/) | 交流、随机噪声和时间干涉电流 | 见该页 |
+
 
 本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
 
