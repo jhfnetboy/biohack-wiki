@@ -248,3 +248,7 @@ EN biochemical + goals/longevity unique PubMed IDs now **~383** (up from ~360 ea
 ## Partial recount — 2026-12-10 20:37 +07
 
 EN biochemical+longevity unique PubMed IDs now **~394**. Continued deepen (Eisenberg spermidine, Prinz/Icel citicoline, Habous clomiphene, Sultana/Hemachandra T-women, Dutta GH, Warrier AAS, Zhao IR, etc.). Forbidden paths untouched.
+
+## Partial recount — 2026-12-10 20:41 +07
+
+EN biochemical+longevity unique PubMed IDs **~405** at `5cce59b`. Continuous deepen continuing; forbidden paths untouched; no prices/unapproved regimen amounts.
