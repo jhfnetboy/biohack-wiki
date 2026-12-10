@@ -80,6 +80,8 @@ Senolytics are agents proposed to selectively clear senescent cells — a hallma
 | Proven to extend human lifespan? | No. | — |
 
 ## Human evidence
+- **Sandoval-Caballero et al. (2026).** Structured review of fisetin translational/clinical work for age-related inflammatory diseases: mapped 34 registered trials; synthesised **4 completed trials with results**. Clinical evidence remains **limited and heterogeneous** — some favourable metabolic/inflammatory signals, others no clear benefit; small samples, multimodal interventions and uncontrolled/exploratory designs limit efficacy claims. Positions fisetin as earlier/weaker clinical translation than D+Q biomarker pilots — not a consumer senolytic protocol. **No regimen amounts reproduced.**
+
 - **Bian et al. (2026).** Murine diabetic kidney disease: dasatinib+quercetin reduced kidney inflammation, senescent-cell abundance and injury while restoring selected geroprotective factors — animal mechanistic follow-on to the Hickson human DKD pilot. Reinforces the D+Q research lane; does **not** establish human aging or CKD outcome benefit. **No regimen amounts reproduced.**
 
 
