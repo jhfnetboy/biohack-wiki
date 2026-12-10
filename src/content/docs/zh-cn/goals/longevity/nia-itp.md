@@ -74,6 +74,10 @@ sources:
     title: "Miller RA et al. (2020). Canagliflozin extends life span in genetically heterogeneous male but not female mice. JCI Insight 5(21)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37166526/"
+    title: "Yildirim G et al. (2023). Long-term canagliflozin effects on skeleton of aged UM-HET3 mice. Geroscience 45(3):1933-1951"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
 ---
@@ -101,6 +105,7 @@ NIA 将 ITP 描述为旨在识别延长小鼠寿命与健康寿命的干预，�
 - **阿卡波糖剂量随访（Harrison 2019）。** 三种饲料浓度；更大的雄性效应被重复（较高剂量约 16–17% vs 雌性约 4–5% 中位）。
 - **阿卡波糖与其他药物（Strong 2016）。** 更高 17α-雌二醇剂量稳健延长雄性中位与最大寿命；仍仅雄性。该队列中若干其他药物亦延长雄性寿命。
 - **卡格列净（Miller 2020）。** SGLT2 抑制剂在三站点遗传异质小鼠中延长雄性中位生存 14%（第 90 百分位年龄 +9%）；雌性无寿命获益——再次性别二态。
+- **Yildirim 等（2023）。** 老龄 UM-HET3 小鼠长期卡格列净：皮质骨形态与矿物组成受损（雄性矿物/基质比下降、碳酸盐/磷酸盐与白磷钙石比例升高；雌性股骨远端小梁变薄）——与 ITP 寿命获益并列、或有助于解释该 SGLT2i 临床骨折风险关切的机制伴侣。**动物骨权衡**，非人类长寿方案。
 - **晚启动卡格列净及其他（Miller 2024）。** 16 月龄启动卡格列净仍延长雄性中位寿命（约 14%）；羟雌三醇延长雄性寿命、无雌性获益且可能晚寿伤害雌性；若干其他受试物两性均无获益。扩展 SGLT2i 性别二态与晚启动主题。
 - **雷帕霉素 + 阿卡波糖；卡托普利（Strong 2022）。** 9 月龄起组合使雄性寿命长于既往仅雷帕霉素队列；雌性组合与既往仅雷帕霉素相似。卡托普利给雌性小幅（约 4–5%）寿命增加。
 
