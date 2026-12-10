@@ -24,6 +24,10 @@ sources:
     title: "Szigeti B et al. (2021). Self-blinding citizen science to explore psychedelic microdosing. eLife 10:e62878"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42593636/"
+    title: "Meshkat S et al. (2026). Psychedelic microdosing psychological outcomes in healthy adults: systematic review and meta-analysis. CNS Drugs 40(10):1369-1393"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/33648630/"
     title: "Cameron LP (2021). Asking questions of psychedelic microdosing. eLife 10:e66920 (commentary)"
     accessed: "2026-12-10"
@@ -77,6 +81,7 @@ sidebar:
 
 ## 人体证据
 
+- **Meshkat 等（2026）。** 健康/非临床成人迷幻微剂量心理结局系统评价/荟萃（24 项研究，3 681 人；6 项进入荟萃）。Psilocybin 与 LSD 微剂量 RCT 显示主观/神经生理效应，但对认知、创造力或持续情绪影响**很小**。抑郁/焦虑/压力汇总 RCT 估计未明确优于对照（如抑郁 SMD −0.19）。观察性研究更乐观——作者多归因于期望/生活方式。不良事件风险组间相似。结论：健康成人无一致的即刻抑郁/焦虑/压力获益；需更大型 RCT。
 - **Szigeti 等（2021）**是一项“自我设盲”的公民科学试验，通过在线说明让参与者在自己的微剂量实践中加入安慰剂对照。共 191 人完成，被描述为迄今最大的迷幻药安慰剂对照试验。微剂量组的所有心理结局在 4 周内都有改善，但安慰剂组也改善了，组间无显著差异。少量急性差异（情绪、精力、创造力）可以用参与者破盲来解释。作者结论是，坊间报告的益处“可以用安慰剂效应解释”。
 - **Szigeti 等（2023）**对“激活的预期偏倚”建模：设盲薄弱加上正面预期，会夸大治疗效应、制造假阳性。他们重新分析 2021 年数据后认为，微剂量“可以理解为主动安慰剂”。
 - **de Wit 等（2022）**将 56 名健康成人随机分到安慰剂或两种低剂量 LSD 组，每 3–4 天服用一次，共四次。较高剂量产生了轻微的主观药物效应，但没有改善情绪、精神运动或多数情绪任务表现，也没有残留效应。
