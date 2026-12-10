@@ -61,6 +61,10 @@ sources:
     title: "Newhouse P et al. (2012). Nicotine treatment of mild cognitive impairment: 6-month double-blind pilot RCT. Neurology 78(2):91-101"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38189560/"
+    title: "Lindson N et al. (2024). Electronic cigarettes for smoking cessation. Cochrane Database Syst Rev 1(1):CD010216"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -88,6 +92,8 @@ On 10 December 2026, ClinicalTrials.gov listed **254** records for "nicotine cog
 Nicotine is an agonist at nicotinic acetylcholine receptors (nAChRs). Cholinergic attention circuitry motivates cognitive research; the same receptor biology underpins reinforcing properties that drive dependence across delivery forms.
 
 ## History and framing
+
+- **Lindson et al. (2024) — Cochrane.** Living systematic review of electronic cigarettes for **smoking cessation** (88 studies; high-certainty that nicotine ECs increase quit rates vs NRT). Cited here only as labelled **cessation** evidence context — a different question from never-smoker cognition patches (Newhouse/Majdi). Does **not** endorse recreational vaping or pouch “focus” products; youth/product-harm concerns on FDA/CDC tobacco pages remain.
 
 NRT products were developed for smoking cessation. Separate "cognitive enhancement" interest grew around patches in never-smokers and in MCI (Newhouse 2012). Public-health agencies still centre tobacco and youth nicotine-product harms (FDA tobacco / CDC tobacco pages) — a different evidence lane from short cognition metas.
 

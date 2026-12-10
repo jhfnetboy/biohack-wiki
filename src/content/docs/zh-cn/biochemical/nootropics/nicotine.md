@@ -62,6 +62,10 @@ sources:
     title: "Newhouse P et al. (2012). Nicotine treatment of mild cognitive impairment: 6-month double-blind pilot RCT. Neurology 78(2):91-101"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38189560/"
+    title: "Lindson N et al. (2024). Electronic cigarettes for smoking cessation. Cochrane Database Syst Rev 1(1):CD010216"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -80,6 +84,7 @@ sidebar:
 - **Newhouse 等（2012）。** MCI 六个月双盲预试验 RCT（入组 74；完成 67）。主要 CPT 改善；临床医生总体改善不显著；次要注意、记忆与精神运动速度改善；患者/知情者评分改善；未吸烟者耐受性描述为良好。仅为预试验——不是消费端“专注”方案。
 - **Majdi 等（2021）。** 31 篇文献（978 人）：贴剂提升健康成人认知（SMD 0.233，0.111–0.355）与注意力（SMD 0.231）；记忆不显著（SMD 0.270，−0.293–0.833）。
 - **Heishman 等（2010）。** 41 项双盲安慰剂对照实验室研究荟萃（1994–2008；非吸烟者或未戒断/最短戒断吸烟者）：精细运动、警觉注意（准确度与 RT）、定向注意 RT、短时情景记忆准确度与工作记忆 RT 见显著正向效应（效应量约 0.16–0.44）。作者认为并非仅为戒断缓解——鉴于依赖风险，仍**不是**从未吸烟者“专注”产品的绿灯。
+- **Lindson 等（2024）— Cochrane。** 电子烟用于**戒烟**的持续性系统综述（88 项；高确定性：尼古丁电子烟戒烟率高于 NRT）。此处仅作为标签**戒烟**证据背景——与从不吸烟者认知贴片（Newhouse/Majdi）是不同问题。**不**背书娱乐性电子烟或袋装“专注”产品；FDA/CDC 烟草页上的青少年/产品危害关切仍在。
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “nicotine cognition” 列出 **254** 条（宽检索；多为戒烟或疾病语境，而非消费益智方案）。
 
