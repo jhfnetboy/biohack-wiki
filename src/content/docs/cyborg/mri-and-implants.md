@@ -98,6 +98,19 @@ Consumer NFC/RFID and neodymium magnet implants rarely carry ASTM/ISO MR Conditi
 | All NFC implants are formally MR Conditional at 3 T | No evidence found | — |
 
 
+
+## Labelling vocabulary (ASTM / device practice)
+
+Medical implant MRI discussions commonly use:
+
+| Label | Meaning (plain language) |
+| --- | --- |
+| **MR Safe** | No known hazards in MRI environments (rare for conductive implants) |
+| **MR Conditional** | Safe only under specified conditions (field strength, sequences, etc.) |
+| **MR Unsafe** | Poses unacceptable hazards |
+
+Lifestyle NFC chips and fingertip magnets usually **lack** these labelled pathways. Baker (2011) veterinary RFID data at ~1 T is **not** a human 3 T clearance. See FDA cochlear MRI materials for what a labelled medical pathway looks like—and do not copy those assumptions onto grinder hardware.
+
 ## Screening themes (non-protocol)
 
 Radiology intake that only asks about “pacemakers and aneurysm clips” can miss hand NFC chips and fingertip magnets. Themes that appear in clinician commentary and device labelling practice include: declare all implants; distinguish labelled MR Conditional medical devices from unlabelled lifestyle hardware; expect possible exam cancellation when composition is unknown. This page does not provide scanner parameters or clearance algorithms.

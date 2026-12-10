@@ -155,6 +155,14 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | Prademagene / EB-101 | prademagene / EB-101 | Autologous COL7A1-corrected epidermal graft for RDEB | Lesiak 2026; NCT04227106 |
 
+| Myeloablative conditioning | 清髓预处理 | High-intensity chemo preparing marrow for HSPC graft | Casgevy / transplant practice |
+
+| Transfusion independence (TI) | 输血独立 | Sustained freedom from RBC transfusion (trial-defined) | Locatelli 2024 |
+
+| VOC-free | 无血管闭塞危象 | Freedom from vaso-occlusive crises (SCD endpoint) | Frangoul 2024 |
+
+| Nex-z / NTLA-2001 | nex-z / NTLA-2001 | In-vivo CRISPR targeting TTR | Fontana 2024; Gillmore 2021 |
+
 ## Proposed new groups (owner approval needed)
 
 None required for these pages. Optional future subsection under Cyborg: “Medical ID & payments” vs “Grinder culture” — propose only.

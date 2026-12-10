@@ -1196,3 +1196,10 @@ Summary: `notes-cyborg-genetic/urlcheck_domain_sweep_summary.md`
 | companies/ocugen (+zh) | NCT06388200/05203939/07770828 registry-only |
 | cyborg/cochlear-implants (+zh) | CI vs lifestyle implants boundary table |
 | cyborg/cyborg-ethics (+zh) | Consent checklist (informed/revocable/non-punitive) |
+
+### Number spot-checks — Locatelli 2024 / Fontana 2024
+
+| Citation | Cited on page | Abstract check | Result |
+| --- | --- | --- | --- |
+| Locatelli PMID 38657265 | casgevy | 52 received; median FU 20.4 mo; 32/35 (91%; 95% CI 77–98) TI; mean Hb 13.1 / HbF 11.9; NCT03655678 | **Match** |
+| Fontana PMID 39555828 | in-vivo-editing / Intellia | n=36; TTR −89% day 28; −90% at 12 mo; 5 infusion reactions; 2 transient liver-enzyme elevations; NCT04601051 | **Match** |
