@@ -60,6 +60,10 @@ sources:
     title: "Kritchevsky SB et al. (2025). Geroscience: a translational review. JAMA 334(12):1094-1102"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33977284/"
+    title: "Mannick JB et al. (2021). Targeting ageing biology with mTOR inhibitors to improve immune function in older adults: phase 2b and 3 RCTs. Lancet Healthy Longev 2(5):e250-e262"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -84,6 +88,7 @@ Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppress
 
 - **Mannick et al. (2014).** RAD001 (everolimus) enhanced influenza vaccine response by about 20% in elderly volunteers and reduced PD-1–expressing T cells.
 - **Mannick et al. (2018).** Phase 2a RCT in 264 elderly subjects: low-dose TORC1 inhibition (BEZ235 + RAD001) for 6 weeks was associated with fewer reported infections over a year and improved vaccine responses in that treatment group.
+- **Mannick et al. (2021).** Phase 2b and phase 3 randomised trials of mTOR inhibition for immune function in older adults (Lancet Healthy Longevity) — extends the immune-endpoint programme beyond 2014/2018; still not a human lifespan trial.
 
 On 10 December 2026, ClinicalTrials.gov listed 39 records for "rapamycin aging".
 
@@ -102,7 +107,7 @@ Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Rapamycin extends lifespan in heterogeneous mice | C (animal) but multi-site ITP | Harrison 2009; Strong 2022 |
-| mTOR inhibition improves elderly vaccine/infection endpoints | A | Mannick 2014, 2018 |
+| mTOR inhibition improves elderly vaccine/infection endpoints | A | Mannick 2014, 2018, 2021 |
 | Proven to extend human lifespan | Not supported | — |
 
 ## Limits

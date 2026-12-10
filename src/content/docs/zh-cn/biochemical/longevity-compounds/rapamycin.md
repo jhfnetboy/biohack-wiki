@@ -60,6 +60,10 @@ sources:
     title: "Kritchevsky SB et al. (2025). Geroscience: a translational review. JAMA 334(12):1094-1102"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33977284/"
+    title: "Mannick JB et al. (2021). Targeting ageing biology with mTOR inhibitors to improve immune function in older adults: phase 2b and 3 RCTs. Lancet Healthy Longev 2(5):e250-e262"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -84,6 +88,10 @@ Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppress
 - **Strong et al. (2022).** Rapamycin plus acarbose from 9 months produced longer male lifespan than prior rapamycin-only cohorts; female combination was neither higher nor lower than prior rapamycin-only. Captopril gave a small female lifespan increase.
 
 ## 人体证据
+
+- **Mannick 等（2021）。** 老年免疫功能的 mTOR 抑制 2b/3 期随机试验（Lancet Healthy Longevity）——扩展 2014/2018 免疫终点计划；仍非人体寿命试验。
+
+
 
 - **Mannick et al. (2014).** RAD001 (everolimus) enhanced influenza vaccine response by about 20% in elderly volunteers and reduced PD-1–expressing T cells.
 - **Mannick et al. (2018).** Phase 2a RCT in 264 elderly subjects: low-dose TORC1 inhibition (BEZ235 + RAD001) for 6 weeks was associated with fewer reported infections over a year and improved vaccine responses in that treatment group.
