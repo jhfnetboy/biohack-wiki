@@ -68,6 +68,10 @@ sources:
     title: "Eglovitch JS. FDA advisory committee backs two more peptides, rejects one for compounding list. RAPS 24 July 2026"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42884164/"
+    title: "Jain A et al. (2026). Epitalon and Epithalamin: A Narrative Review of Mechanistic, Preclinical, and Clinical Evidence. Int J Mol Sci 27:"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 32
 compoundClass:
@@ -109,6 +113,7 @@ The leap from flies and cultured cells to human "anti-ageing" is the central wea
 | Khavinson 2003 and 2004 | Human fetal fibroblasts in culture | Induced telomerase activity, telomere elongation and passage beyond the usual division limit.[^kh03][^kh04] | Cell culture; same group. |
 | Al-Dulaimi 2025 | Human breast-cancer cell lines (21NT, BT474) and normal epithelial and fibroblast cells; independent UK university group | Reported dose-dependent telomere lengthening: through hTERT and telomerase upregulation in normal cells and through the alternative-lengthening (ALT) route in cancer cells.[^ald] | Cell lines only; the paper carries a later erratum; the authors state no competing interests. Lengthening telomeres in cancer cell lines raises, rather than settles, the safety question. |
 | Araj 2025 review | Narrative review of epitalon | Summarizes in vitro, in vivo and in silico work, says it remains uncertain whether the reported actions are the only mechanisms, and notes physico-chemical and structural studies of the peptide are limited.[^ara] | Review of mostly preclinical work. |
+| Jain 2026 review (*Int J Mol Sci*) | Narrative review of mechanistic, preclinical and human evidence for synthetic epitalon, treating epithalamin studies separately | Human evidence is limited to small physiological or biomarker studies and an older controlled study in retinitis pigmentosa; no adequately powered randomised trial has established efficacy; pharmacokinetic, dose-ranging and long-term safety data are inadequate; oncologic, immunogenicity, product-quality and regulatory uncertainties after a 2026 FDA advisory review remain unresolved. The authors call epitalon "biologically active but clinically unproven".[^jai] | Narrative review. |
 
 A PubMed search run for this page on 10 December 2026 (epitalon or epithalon in the title or abstract) returned 116 records; 71 of them (61%) list V. Khavinson as an author, and none is tagged as a randomized controlled trial.[^pmq]
 
@@ -167,6 +172,7 @@ This page does not give doses, titration schedules, injection or implantation te
 [^kh04]: Khavinson VKh et al., Bull Exp Biol Med 2004;137:503–506.
 [^ald]: Al-Dulaimi S et al., Biogerontology 2025;26:178 (erratum 2025;27:1).
 [^ara]: Araj SK et al., Int J Mol Sci 2025;26:2691.
+[^jai]: Jain A et al., Int J Mol Sci 2026;27:e98922.
 [^pmq]: PubMed search run 10 December 2026 by the page author; counts change as records are added.
 [^ebr]: FDA, Briefing Document for Epitalon-Related Bulk Drug Substances, PCAC meeting of 23–24 July 2026.
 [^mpt2]: Lou N, MedPage Today, 24 July 2026, "FDA Panel Finds a Peptide It Doesn't Like".

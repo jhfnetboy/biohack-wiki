@@ -68,6 +68,10 @@ sources:
     title: "Eglovitch JS. FDA advisory committee backs two more peptides, rejects one for compounding list. RAPS 24 July 2026"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42884164/"
+    title: "Jain A et al. (2026). Epitalon and Epithalamin: A Narrative Review of Mechanistic, Preclinical, and Clinical Evidence. Int J Mol Sci 27:"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 32
 compoundClass:
@@ -109,6 +113,7 @@ Epitalon（又拼作 epithalon）是一种四氨基酸肽，在网上作为"抗�
 | Khavinson 2003 与 2004 | 培养的人胎儿成纤维细胞 | 诱导端粒酶活性、端粒延长，并使细胞越过通常的分裂极限。[^kh03][^kh04] | 细胞培养；同一团队。 |
 | Al-Dulaimi 2025 | 人乳腺癌细胞系（21NT、BT474）及正常上皮和成纤维细胞；英国一所大学的独立团队 | 报告端粒呈剂量依赖性延长：正常细胞通过 hTERT 和端粒酶上调，癌细胞通过替代性延长（ALT）途径。[^ald] | 仅细胞系；该论文后来有更正声明；作者声明无利益冲突。在癌细胞系中延长端粒使安全性问题更突出，而不是解决了它。 |
 | Araj 2025 综述 | epitalon 的叙述性综述 | 总结体外、体内和计算机模拟研究，称这些作用是否是唯一机制仍不确定，并指出对该肽的理化和结构研究有限。[^ara] | 以临床前研究为主的综述。 |
+| Jain 2026 综述（*Int J Mol Sci*） | 关于合成 epitalon 的机制、临床前和人体证据的叙述性综述，将 epithalamin 研究单独作为历史背景 | 人体证据仅限于小型生理学或生物标志物研究，以及一项较早的视网膜色素变性对照研究；没有足够统计效能的随机试验确立疗效；药代动力学、剂量探索和长期安全性数据不足；2026 年 FDA 咨询审查后，肿瘤学、免疫原性、产品质量和监管方面的不确定性仍未解决。作者称 epitalon“具有生物活性但临床未经证实”。[^jai] | 叙述性综述。 |
 
 2026 年 12 月 10 日为本页运行的 PubMed 检索（标题或摘要含 epitalon 或 epithalon）返回 116 条记录；其中 71 条（61%）的作者包括 V. Khavinson，没有一条被标为随机对照试验。[^pmq]
 
@@ -167,6 +172,7 @@ Epitalon（又拼作 epithalon）是一种四氨基酸肽，在网上作为"抗�
 [^kh04]: Khavinson VKh 等，Bull Exp Biol Med 2004;137:503–506。
 [^ald]: Al-Dulaimi S 等，Biogerontology 2025;26:178（2025;27:1 有更正）。
 [^ara]: Araj SK 等，Int J Mol Sci 2025;26:2691。
+[^jai]: Jain A 等，Int J Mol Sci 2026;27:e98922。
 [^pmq]: 本页作者 2026 年 12 月 10 日运行的 PubMed 检索；随新记录收录，计数会变化。
 [^ebr]: FDA，Epitalon 相关原料药简报文件，PCAC 2026 年 7 月 23–24 日会议。
 [^mpt2]: Lou N，MedPage Today，2026 年 7 月 24 日，“FDA Panel Finds a Peptide It Doesn't Like”。
