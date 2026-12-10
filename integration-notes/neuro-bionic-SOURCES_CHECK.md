@@ -62,3 +62,16 @@ Checked on 10 Dec 2026 (UTC+7) for `companies/{synchron,paradromics,medtronic-ne
 - All PMIDs were fetched from PubMed and every figure in the tables was checked against the abstract text. ClinicalTrials.gov records (NCT06423430, NCT04004169, NCT03437928, NCT07783906) were read through the v2 API.
 - Dropped: a 2022 *J Sleep Res* meta-analysis (Stanyer, PMID 34850995) because its PubMed record shows a retraction notice (J Sleep Res 2026;35(1):e70111). The page mentions the retraction and uses none of its numbers.
 - Re-running the URL checker on the full branch again returned only the known false-positive classes: publisher 403s, accessdata.fda.gov 400s, a truncated parenthesised DOI, NEJM DOIs that time out for curl (verified via PubMed instead) and Wayback timeouts.
+## Addendum 4 (10 Dec 2026): deepening pass on older stubs and overviews
+
+Pages upgraded from stub to reviewed (noindex kept, stub badge removed), en+zh: speech-decoding (10 sources), Neuralink N1 (10), Synchron Stentrode (10), tDCS (10), TMS (10), vagus nerve (9), consumer EEG (8), EEG paradigms (10), fNIRS and Kernel (6).
+Other edits: BCI overview gained a "Regulatory status by region" section (China NMPA 13 Mar 2026 Neuracle approval, China 2026 Class III trial-approval catalogue, US LINK pivotal approval 25 Nov 2026, EU MDR Class III per a Graz 2026 conference paper), 5 sources. Neuromodulation and noninvasive overviews gained tables of the pages in the section. Bionic AMI, exoskeletons and microprocessor knees gained one or two sources each plus open questions.
+
+Verification: 49 PMIDs cited in the new or changed pages were checked against PubMed esummary; all resolved and none is marked as a retracted publication. openFDA records were queried directly for DEN070003, DEN130022, DEN170078, K200957, K260402, P970003/S050 and P240039. ClinicalTrials.gov records were read through the v2 API. Web pages (NMPA announcement via the Shaanxi MPA reprint, Neuralink updates, Kernel Flow 2 specs, FDA general-wellness guidance) were read with WebFetch.
+
+Caveats:
+- Participant counts for Neuralink (21 in Jan 2026, more than 30 in Nov 2026) are company-reported and differ between updates; the page says so.
+- tDCS: no 510(k)/De Novo/PMA record was found by device-name search in openFDA; the page says "not found in the records checked", not "no clearance exists".
+- The China Class III catalogue item rests on a trade report (secondary) and is labelled so.
+- EU status rests on a conference paper (secondary) and is labelled so.
+- Haptic suits: skipped; searches found no peer-reviewed clinical evidence suitable for a page.

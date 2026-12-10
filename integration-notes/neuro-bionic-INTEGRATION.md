@@ -123,3 +123,13 @@ Please add these to the list on `companies/index.md` (not edited on this branch)
 ## Overlap with `cyborg/cochlear-implants`
 
 The cyborg writer added `cyborg/cochlear-implants` as a boundary page. `bionic/cochlear-implants` (this branch) is the main clinical page: regulation (PMA, Class III), trials, NIDCD counts, controversies. The integrator should keep both, make the cyborg page a short boundary page that links to `/bionic/cochlear-implants/`, and avoid duplicating the trial and regulatory tables. No file in `cyborg/` was edited on this branch.
+
+## Upgraded stubs (10 Dec 2026 deepening pass)
+
+These pages were stubs (noindex) and now have reviewed content. **noindex is kept on all of them**, as are their existing sidebar entries, so no new `link()` lines are needed. The integrator may decide whether to lift noindex.
+
+- `neurohacking/bci/speech-decoding`, `neurohacking/bci/neuralink-n1`, `neurohacking/bci/synchron-stentrode`
+- `neurohacking/neuromodulation/tdcs`, `neurohacking/neuromodulation/tms`, `neurohacking/neuromodulation/vagus-nerve`
+- `neurohacking/noninvasive/consumer-eeg`, `neurohacking/noninvasive/eeg-paradigms`, `neurohacking/noninvasive/fnirs-kernel`
+
+The BCI overview (`neurohacking/bci/index`) now has a "Regulatory status by region" section (China NMPA, US, EU MDR). The neuromodulation and noninvasive overviews have tables listing the pages in each section.
