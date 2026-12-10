@@ -76,6 +76,10 @@ sources:
     title: "Mannick JB, Lamming DW. (2023). Targeting the biology of aging with mTOR inhibitors. Nat Aging 3(6):642-660"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39808121/"
+    title: "Mikhail Blagosklonny's enduring legacy in geroscience: hyperfunction theory and therapeutic implications (2025 review). PMID 39808121"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -111,6 +115,8 @@ sidebar:
 
 - **Mannick 与 Lamming（2023）。** *Nature Aging* 关于用 mTOR 抑制剂靶向衰老生物学的综述：总结雷帕霉素在野生型小鼠与疾病模型中的寿命/存活效应，梳理现有 mTOR 抑制剂能否安全预防/延缓/治疗衰老相关疾病的临床试验，并讨论更安全、更选择性抑制 mTORC1 的路径。结论是在成为衰老疾病标准治疗前仍有大量工作——为本页 Mannick 免疫 RCT 与 PEARL 提供高层框架（PMID: 37142830）。**无方案。**
 
+- **Blagosklonny 遗产 / 过度功能框架（2025 综述）。** 纪念 Mikhail Blagosklonny 过度功能理论的综述——衰老是准程序化的持续生长通路（尤其 mTOR）活动而非单纯损伤累积——及其倡导雷帕霉素调节寿命。总结免疫/心血管/认知/肿瘤等系统实证信号，但仍属**理论与倡导**文章，非新的人类长寿 RCT；应对照 Mannick 2023 与 PEARL（PMID: 39808121）。
+
 ## 监管
 
 西罗莫司适应证为 ≥13 岁接受肾移植患者的器官排斥预防（DailyMed）。黑框警告覆盖免疫抑制、感染与恶性肿瘤风险，并建议按标签不用于肝或肺移植患者。长寿不是获批适应证。
@@ -125,6 +131,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 过度功能/mTOR 框架推动雷帕霉素衰老研究 | C（理论） | PMID 39808121 |
 | mTOR 抑制剂尚未成为衰老疾病标准治疗 | B（综述） | Mannick 2023 |
 | 雷帕霉素延长异质性小鼠寿命 | C（动物）但是多站点 ITP | Harrison 2009；Strong 2022 |
 | mTOR 抑制改善老年疫苗/感染终点 | A | Mannick 2014、2018、2021 |

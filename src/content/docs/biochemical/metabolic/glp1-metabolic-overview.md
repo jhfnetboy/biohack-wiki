@@ -81,6 +81,10 @@ sources:
     title: "Badve SV et al. (2025). Effects of GLP-1 receptor agonists on kidney and cardiovascular disease outcomes: meta-analysis of RCTs. Lancet Diabetes Endocrinol 13(1):15-28"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42567173/"
+    title: "Mann JFE et al. (2026). Effect of semaglutide on kidney outcomes in SELECT, FLOW, and SOUL: prespecified pooled analysis"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---
@@ -113,6 +117,8 @@ GLP-1 receptor agonists and related incretin drugs are among the most effective 
 
 - **Badve et al. (2025).** Meta-analysis of large GLP-1RA vs placebo RCTs (≥500 participants, ≥12 months; 11 trials; n=85,373 including SELECT post hoc). In type 2 diabetes (n=67,769), GLP-1RAs reduced a composite kidney outcome (kidney failure, ≥50% eGFR decline or nearest equivalent, or kidney death) by 18% (HR 0.82, 0.73–0.93), kidney failure by 16% (HR 0.84, 0.72–0.99), MACE by 13% (HR 0.87, 0.81–0.93), and all-cause death by 12% (HR 0.88, 0.83–0.93). Including SELECT (obesity without diabetes) gave similar estimates with no clear heterogeneity. Serious adverse events including acute pancreatitis and severe hypoglycaemia did not differ materially in the synthesised safety picture. **Kidney + CV outcome synthesis** for labelled metabolic use — not a wellness or longevity protocol (PMID: 39608381).
 
+- **SELECT/FLOW/SOUL pooled kidney analysis (2026).** Participant-level pooled analysis across three large phase 3 semaglutide vs placebo trials (N=30,787; mean follow-up ~40–48 months) in CKD and/or atherosclerotic CVD populations. Semaglutide reduced a primary kidney composite (≥50% eGFR decline, kidney failure, kidney death, or CV death) vs placebo (HR 0.84, 0.77–0.91) and a narrower kidney composite excluding CV death (HR 0.80, 0.69–0.92); serious AEs were numerically lower with semaglutide. Authors frame major kidney-outcome benefit across a broad cardio-kidney-metabolic spectrum — labelled use context beside Badve 2025 class meta; **not** a longevity protocol. **No regimen amounts** (PMID: 42567173).
+
 ## Mechanism notes (bridge-level)
 
 GLP-1 receptor agonists enhance glucose-dependent insulin secretion, slow gastric emptying and reduce appetite; dual GIP/GLP-1 agonism (tirzepatide) adds a second incretin axis. Outcome trials now extend beyond HbA1c to atherosclerotic events (SELECT) and heart-failure event pools (Kosiborod 2024). Drug-level safety tables live on peptide pages.
@@ -127,6 +133,7 @@ GLP-1 receptor agonists enhance glucose-dependent insulin secretion, slow gastri
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Semaglutide reduces major kidney composites (SELECT/FLOW/SOUL pooled) | A | PMID 42567173 |
 | GLP-1RA reduce kidney composite + MACE (large RCT meta) | A | Badve 2025 |
 | Semaglutide reduces MACE in obesity without T2D (SELECT) | A | Lincoff 2023 |
 

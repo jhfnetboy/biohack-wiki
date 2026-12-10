@@ -76,6 +76,10 @@ sources:
     title: "Mannick JB, Lamming DW. (2023). Targeting the biology of aging with mTOR inhibitors. Nat Aging 3(6):642-660"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39808121/"
+    title: "Mikhail Blagosklonny's enduring legacy in geroscience: hyperfunction theory and therapeutic implications (2025 review). PMID 39808121"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -112,6 +116,8 @@ On 10 December 2026, ClinicalTrials.gov listed 39 records for "rapamycin aging".
 
 - **Mannick & Lamming (2023).** *Nature Aging* review of targeting aging biology with mTOR inhibitors: summarises rapamycin lifespan/survival effects in wild-type mice and disease models, surveys clinical trials asking whether existing mTOR inhibitors can safely prevent/delay/treat aging-related conditions, and discusses routes to safer, more selective mTORC1 inhibition. Concludes substantial work remains before mTOR inhibitors could become standard of care for diseases of aging — a high-level frame for Mannick immune RCTs and PEARL on this page (PMID: 37142830). **No regimens.**
 
+- **Blagosklonny legacy / hyperfunction framing (2025 review).** Memorial review of Mikhail Blagosklonny’s hyperfunction theory — aging as quasi-programmed persistent growth-pathway activity (esp. mTOR) rather than damage accumulation alone — and his advocacy of rapamycin for lifespan modulation. Summarises empirical signals across immune/CV/cognitive/oncologic systems while remaining a **theory-and-advocacy** essay, not new human longevity RCTs; read beside Mannick 2023 and PEARL (PMID: 39808121).
+
 ## Regulation
 
 Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13 years receiving renal transplants (DailyMed). The boxed warning covers immunosuppression, infection and malignancy risk, and advises against use in liver or lung transplant patients as labelled. Longevity is not an approved indication.
@@ -127,6 +133,7 @@ Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Hyperfunction/mTOR framing motivates rapamycin aging research | C (theory) | PMID 39808121 |
 | mTOR inhibitors not yet SoC for diseases of aging | B (review) | Mannick 2023 |
 | Rapamycin extends lifespan in heterogeneous mice | C (animal) but multi-site ITP | Harrison 2009; Strong 2022 |
 | mTOR inhibition improves elderly vaccine/infection endpoints | A | Mannick 2014, 2018, 2021 |

@@ -81,6 +81,10 @@ sources:
     title: "Badve SV et al. (2025). Effects of GLP-1 receptor agonists on kidney and cardiovascular disease outcomes: meta-analysis of RCTs. Lancet Diabetes Endocrinol 13(1):15-28"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42567173/"
+    title: "Mann JFE et al. (2026). Effect of semaglutide on kidney outcomes in SELECT, FLOW, and SOUL: prespecified pooled analysis"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---
@@ -113,6 +117,8 @@ GLP-1 受体激动剂及相关肠促胰素药物是 2 型糖尿病与慢性体�
 
 - **Badve 等（2025）。** 大型 GLP-1RA vs 安慰剂 RCT 荟萃（≥500 人、≥12 个月；11 项；n=85,373，含 SELECT 事后纳入）。在 2 型糖尿病（n=67,769）中，GLP-1RA 使复合肾脏结局（肾衰竭、eGFR 持续下降≥50%或近似等价，或肾性死亡）降低 18%（HR 0.82，0.73–0.93），肾衰竭降低 16%（HR 0.84，0.72–0.99），MACE 降低 13%（HR 0.87，0.81–0.93），全因死亡降低 12%（HR 0.88，0.83–0.93）。纳入 SELECT（无糖尿病肥胖）后估计相似，未见明确异质性。合成安全性图景中严重不良事件（含急性胰腺炎与严重低血糖）未见实质差异。**肾脏 + 心血管结局综合**，属获批代谢适应证语境——非养生或长寿方案（PMID: 39608381）。
 
+- **SELECT/FLOW/SOUL 肾脏汇总分析（2026）。** 三项大型 3 期司美格鲁肽 vs 安慰剂试验的参与者水平汇总（N=30,787；平均随访约 40–48 个月），对象为 CKD 和/或动脉粥样硬化性 CVD 人群。司美格鲁肽相对安慰剂降低主要肾脏复合结局（eGFR 下降≥50%、肾衰竭、肾性死亡或 CV 死亡）（HR 0.84，0.77–0.91）及排除 CV 死亡的较窄肾脏复合结局（HR 0.80，0.69–0.92）；严重不良事件在司美格鲁肽组数值更低。作者框定为广泛心肾代谢谱上的主要肾脏获益——获批使用语境，旁及 Badve 2025 类别荟萃；**非**长寿方案。**无方案用量**（PMID: 42567173）。
+
 ## 机制笔记（桥接层）
 
 GLP-1 受体激动剂增强葡萄糖依赖性胰岛素分泌、减慢胃排空并降低食欲；双 GIP/GLP-1 激动（替尔泊肽）增加第二条肠促胰素轴。结局试验现已从 HbA1c 延伸到动脉粥样硬化事件（SELECT）与心衰事件汇总（Kosiborod 2024）。药物级安全性表格在肽类页。
@@ -127,6 +133,7 @@ GLP-1 受体激动剂增强葡萄糖依赖性胰岛素分泌、减慢胃排空�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 司美格鲁肽降低主要肾脏复合结局（SELECT/FLOW/SOUL 汇总） | A | PMID 42567173 |
 | GLP-1RA 降低肾脏复合结局与 MACE（大型 RCT 荟萃） | A | Badve 2025 |
 | 司美格鲁肽降低无 T2D 肥胖的 MACE（SELECT） | A | Lincoff 2023 |
 
