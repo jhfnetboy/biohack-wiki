@@ -48,6 +48,10 @@ sources:
     title: "Bizzoca ME et al. (2026). The Spread of Non-Evidence-Based Health Claims on Social Media: The Case of #Mouthtape on Instagram, a Cross-Sectional Study. Dent J (Basel) 14:"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40963295/"
+    title: "Meksukree A et al. (2025). The role of mouth tape for CPAP use in patients with mouth breathing and OSA. J Clin Sleep Med 21:2063-2071"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Mouth taping means taping the lips closed during sleep to encourage breathing through the nose. It spread through social media as a remedy for mouth breathing, snoring and sleep apnea. The published evidence is small and mixed, and reviews raise safety concerns. This page summarises that evidence. It is not medical advice; people with suspected sleep apnea should be assessed by a clinician (see [sleep apnea and home sleep testing](/quantified-self/sleep-apnea-home-testing/)).
@@ -72,6 +76,7 @@ Mouth taping means taping the lips closed during sleep to encourage breathing th
 | Fangmeyer 2025 (*Am J Otolaryngol*) | Scoping review of literature and TikTok claims; 9 studies included | Two studies found significant improvements in obstructive sleep apnea metrics; a study in asthma found no benefit; the literature is markedly heterogeneous with little consensus; few TikTok claims have been evaluated.[^fan] | Scoping review. |
 | Alshehri 2026 (*OTO Open*) | Systematic review and meta-analysis of nasal obstruction; two mouth-taping studies reviewed narratively | Nasal obstruction was associated with an increase in apnea-hypopnea index (+13.78 events/h); the two mouth-taping studies found reduced apnea-hypopnea index in mild obstructive sleep apnea; heterogeneity limits generalisability.[^als] | Mouth-taping part not meta-analysed. |
 | Chadwick 2024 (*JAMA Otolaryngol Head Neck Surg*) | Viewpoint: "Should Mouth Taping and Obstructive Sleep Apnea Therapies Be Regulated?" | Raises the regulatory question; no abstract in PubMed.[^cha] | Opinion piece; full text not reviewed here. |
+| Meksukree 2025 (*J Clin Sleep Med*) | Randomised crossover study; 62 patients with obstructive sleep apnea who breathe through the mouth during CPAP therapy; 30 days of CPAP with silicone hypoallergenic mouth tape versus 30 days without, 1-week washout | With mouth tape, average CPAP use increased by 51.8 minutes per day; the share of days with at least 4 hours of use rose by 17.6 percentage points; Epworth sleepiness, snoring, mouth/throat dryness and night awakenings improved; adverse effects were reported.[^mek] | Patients already on CPAP; specific population (mouth breathers); adverse effects not detailed in the abstract. |
 
 [^lee]: Lee YC et al., Healthcare 2022;10:1755.
 [^coo]: Cooper S et al., Respir Med 2009;103:813–819.
@@ -80,6 +85,7 @@ Mouth taping means taping the lips closed during sleep to encourage breathing th
 [^fan]: Fangmeyer SK et al., Am J Otolaryngol 2025;46:104545.
 [^als]: Alshehri NA et al., OTO Open 2026;10:e70294.
 [^cha]: Chadwick JW et al., JAMA Otolaryngol Head Neck Surg 2024;150:1020.
+[^mek]: Meksukree A et al., J Clin Sleep Med 2025;21:2063–2071.
 
 ## Regulation
 

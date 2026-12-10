@@ -48,6 +48,10 @@ sources:
     title: "Bizzoca ME et al. (2026). The Spread of Non-Evidence-Based Health Claims on Social Media: The Case of #Mouthtape on Instagram, a Cross-Sectional Study. Dent J (Basel) 14:"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40963295/"
+    title: "Meksukree A et al. (2025). The role of mouth tape for CPAP use in patients with mouth breathing and OSA. J Clin Sleep Med 21:2063-2071"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 贴口是指睡眠时用胶带把嘴唇粘住，以鼓励用鼻子呼吸。它通过社交媒体传播，被当作口呼吸、打鼾和睡眠呼吸暂停的家庭疗法。已发表的证据规模小且结果不一，综述提出了安全隐患。本页概述这些证据，不是医疗建议；怀疑有睡眠呼吸暂停的人应接受临床评估（见[睡眠呼吸暂停与家庭睡眠检测](/zh-cn/quantified-self/sleep-apnea-home-testing/)）。
@@ -72,6 +76,7 @@ sources:
 | Fangmeyer 2025（*Am J Otolaryngol*） | 对文献和 TikTok 说法的范围综述；纳入 9 项研究 | 两项研究发现阻塞性睡眠呼吸暂停指标显著改善；一项哮喘研究发现无获益；文献异质性明显、共识很少；TikTok 上的说法很少得到评估。[^fan] | 范围综述。 |
 | Alshehri 2026（*OTO Open*） | 关于鼻腔阻塞的系统综述和荟萃分析；叙述性回顾两项贴口研究 | 鼻腔阻塞与呼吸暂停低通气指数升高（+13.78 次/小时）相关；两项贴口研究发现轻度阻塞性睡眠呼吸暂停患者的呼吸暂停低通气指数下降；异质性限制了可推广性。[^als] | 贴口部分未做荟萃分析。 |
 | Chadwick 2024（*JAMA Otolaryngol Head Neck Surg*） | 观点文章：“贴口和阻塞性睡眠呼吸暂停治疗是否应受监管？” | 提出监管问题；PubMed 无摘要。[^cha] | 观点文章；此处未审阅全文。 |
+| Meksukree 2025（*J Clin Sleep Med*） | 随机交叉研究；62 名在 CPAP 治疗期间用口呼吸的阻塞性睡眠呼吸暂停患者；使用硅胶低敏口贴的 CPAP 30 天与不使用口贴的 30 天相比，中间有 1 周洗脱期 | 使用口贴时，CPAP 平均每天使用时间增加 51.8 分钟；每晚使用至少 4 小时的天数比例增加 17.6 个百分点；Epworth 嗜睡评分、打鼾、口咽干燥和夜间醒来有所改善；有不良作用的报告。[^mek] | 研究对象已在使用 CPAP；特定人群（口呼吸者）；摘要未详述不良作用。 |
 
 [^lee]: Lee YC 等，Healthcare 2022;10:1755。
 [^coo]: Cooper S 等，Respir Med 2009;103:813–819。
@@ -80,6 +85,7 @@ sources:
 [^fan]: Fangmeyer SK 等，Am J Otolaryngol 2025;46:104545。
 [^als]: Alshehri NA 等，OTO Open 2026;10:e70294。
 [^cha]: Chadwick JW 等，JAMA Otolaryngol Head Neck Surg 2024;150:1020。
+[^mek]: Meksukree A 等，J Clin Sleep Med 2025;21:2063–2071。
 
 ## 监管
 
