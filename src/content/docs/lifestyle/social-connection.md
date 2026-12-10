@@ -96,3 +96,4 @@ Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
 - [Oxytocin (intranasal)](/peptides/oxytocin/)
 - [Nature exposure, greenspace and forest bathing](/lifestyle/nature-exposure/)
 - [Screen time and digital detox](/lifestyle/screen-time-digital-detox/)
+- [Gratitude practices and journaling](/lifestyle/gratitude-practices/)

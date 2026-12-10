@@ -101,3 +101,4 @@ This page does not give practice schedules, session lengths or app recommendatio
 - [Sleep](/lifestyle/sleep/)
 - [Social connection, loneliness and health](/lifestyle/social-connection/)
 - [Nature exposure, greenspace and forest bathing](/lifestyle/nature-exposure/)
+- [Gratitude practices and journaling](/lifestyle/gratitude-practices/)
