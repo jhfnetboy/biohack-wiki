@@ -70,6 +70,14 @@ sources:
     title: "Miao A et al. (2024). Brain clearance is reduced during sleep and anesthesia. Nat Neurosci 27:1046-50"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35129580/"
+    title: "Tasali E et al. (2022). Effect of Sleep Extension on Objectively Assessed Energy Intake Among Adults With Overweight in Real-life Settings: A Randomized Clinical Trial. JAMA Intern Med 182:365-374"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29632177/"
+    title: "Shokri-Kojori E et al. (2018). β-Amyloid accumulation in the human brain after one night of sleep deprivation. Proc Natl Acad Sci U S A 115:4483-4488"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 1
 ---
@@ -111,6 +119,18 @@ The 2015 AASM–SRS joint consensus used a modified RAND appropriateness process
 
 These findings conflict, and the mouse studies used different methods. Claims that a product or routine "boosts brain detox during sleep" are not supported by settled evidence.
 
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Spiegel 1999 (*Lancet*) | 11 young men with sleep restricted for six nights, compared with recovery | Glucose tolerance and thyrotropin were lower, evening cortisol higher and sympathetic activity increased.[^spi] | Small; one week; young men. |
+| Van Dongen 2003 (*Sleep*) | 48 healthy adults randomised to different time in bed for 14 days | Restricted sleep produced cumulative, dose-dependent cognitive deficits while self-rated sleepiness rose only a little after the first days.[^van] | Laboratory setting; two weeks. |
+| Cappuccio 2010 (*Sleep*) | Meta-analysis of 16 prospective studies (27 cohorts, 1,382,999 participants, 112,566 deaths) | Higher mortality with short sleep (RR 1.12, 1.06–1.18) and long sleep (RR 1.30, 1.22–1.38).[^cap] | Self-reported sleep; long sleep may mark illness; see [the study page](/studies/sleep-duration-and-health/). |
+| Tasali 2022 (*JAMA Intern Med*) | Randomised trial, 80 adults with overweight who habitually slept short, sleep-extension counselling versus continuing habitual sleep, at home | Sleep rose by about 1.2 hours per night; energy intake fell by 270 kcal per day (95% CI −393 to −147) with no significant change in energy expenditure, so weight fell; no conflicts reported.[^tas] | Young adults (mean age about 30), short follow-up; sleep extension was achieved by counselling. |
+| Trauer 2015 (*Ann Intern Med*) | Meta-analysis of 20 randomised trials of CBT-I, 1,162 adults with chronic insomnia | Time to fall asleep fell by 19 minutes, wake after sleep onset by 26 minutes and sleep efficiency rose 9.9 percentage points; total sleep time rose only 7.6 minutes (not significant).[^tra] | Heterogeneous trials; many unblinded. |
+| Shokri-Kojori 2018 (*PNAS*) | PET imaging in 20 healthy adults after a rested night and after one night of sleep deprivation | β-amyloid burden rose in the right hippocampus and thalamus after one night without sleep; the authors link it to mood worsening.[^sho] | Small; amyloid burden is not dementia; one author's employer supplied part of the radiotracer. |
+| Xie 2013 and Miao 2024 | Mouse studies of brain clearance during sleep | Xie reported 60% larger interstitial space and more β-amyloid clearance in sleep; Miao reported clearance "markedly reduced, not increased" during sleep and anaesthesia.[^xie] | Mouse work with different methods; conflicting. |
+
 ## Regulation
 
 Sleep itself is not regulated. Insomnia drugs, sleep-apnea devices and some sleep-tracking features are, by drug and device regulators; see [sleep tracking](/quantified-self/sleep-tracking/) for FDA-authorized sleep-apnea features.
@@ -151,3 +171,15 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)
 - [Sleep duration, mortality and metabolism: meta-analyses and experiments](/studies/sleep-duration-and-health/)
+- [Alcohol](/lifestyle/alcohol/)
+- [Chronotype](/lifestyle/chronotype-circadian-misalignment/)
+- [Blue light and sleep](/lifestyle/blue-light/)
+- [Sleep apnea and home sleep testing](/quantified-self/sleep-apnea-home-testing/)
+
+[^spi]: Spiegel K et al., Lancet 1999;354:1435–1439.
+[^van]: Van Dongen HP et al., Sleep 2003;26:117–126.
+[^cap]: Cappuccio FP et al., Sleep 2010;33:585–592.
+[^tas]: Tasali E et al., JAMA Intern Med 2022;182:365–374.
+[^tra]: Trauer JM et al., Ann Intern Med 2015;163:191–204.
+[^sho]: Shokri-Kojori E et al., PNAS 2018;115:4483–4488.
+[^xie]: Xie L et al., Science 2013;342:373–377; Miao A et al., Nat Neurosci 2024;27:1046–1050.

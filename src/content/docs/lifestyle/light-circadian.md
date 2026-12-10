@@ -66,6 +66,14 @@ sources:
     title: "IARC (2020). IARC Monographs Volume 124: Night Shift Work"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/10922269/"
+    title: "Zeitzer JM et al. (2000). Sensitivity of the human circadian pacemaker to nocturnal light: melatonin phase resetting and suppression. J Physiol 526 Pt 3:695-702"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21193540/"
+    title: "Gooley JJ et al. (2011). Exposure to room light before bedtime suppresses melatonin onset and shortens melatonin duration in humans. J Clin Endocrinol Metab 96:E463-72"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -108,6 +116,22 @@ Golden et al. (2005) found that only 13% of studies met their inclusion criteria
 
 Windred et al. (2024) gave light sensors for one week to 88,905 UK Biobank participants and followed them for about eight years. Compared with the darkest half, people in the brightest 10% for daytime light had lower all-cause mortality (adjusted HR 0.66–0.83), and those in the brightest 10% for night-time light had higher mortality (HR 1.21–1.34). The associations were strongest for cardiometabolic deaths. This is observational and based on one week of measurement.
 
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Lewy 1980 (*Science*) | Six people exposed to bright or ordinary room light at night | Bright artificial light suppressed night-time melatonin; ordinary room light did not (at the intensity tested).[^lew] | Tiny sample; one intensity comparison. |
+| Czeisler 1999 (*Science*) | Controlled-light forced-desynchrony protocol in young and older adults | Intrinsic period of the human circadian pacemaker averaged 24.18 hours in both age groups; earlier estimates near 25 hours were confounded by room light.[^cze] | Laboratory protocol far from daily life. |
+| Zeitzer 2000 (*J Physiol*) | 23 healthy volunteers, single light exposure in the early biological night | Phase delay and melatonin suppression followed a logistic dose-response curve; about half the maximal phase-delaying response to bright light came from roughly 1% of that light (dim room light).[^zei] | Single exposure; healthy young adults. |
+| Gooley 2011 (*J Clin Endocrinol Metab*) | Retrospective analysis of 116 healthy volunteers aged 18–30 living in a research centre under room light or dim light in the 8 hours before bed | Room light delayed melatonin onset in 99.0% of individuals and shortened melatonin duration by about 90 minutes; room light during usual sleep hours suppressed melatonin by more than 50% in most trials.[^goo] | Retrospective comparison from two studies; melatonin, not sleep, was the outcome. |
+| Wright 2013 (*Curr Biol*) | People living under natural summer light while camping, compared with their usual electric-light lives | More daytime light, less light after sunset, earlier internal clock; later chronotypes shifted most.[^wri] | Small; one season; outdoor setting. |
+| Chang 2015 (*PNAS*) | Laboratory crossover: light-emitting e-reader versus printed book before bed | Longer time to fall asleep, less evening sleepiness, lower melatonin, later clock and lower next-morning alertness with the e-reader.[^cha] | Small tightly controlled study, not everyday screen use. |
+| Golden 2005 (*Am J Psychiatry*) | Meta-analysis of light therapy for mood disorders; only 13% of studies met inclusion criteria | Bright light reduced seasonal depression (effect size 0.84, eight studies); dawn simulation 0.73; non-seasonal depression 0.53 (three studies); no effect as an add-on to antidepressants (−0.01).[^gol] | Few trials; blinding is difficult with light devices. |
+| Windred 2024 (*PNAS*) | Wrist light sensors worn for one week by 88,905 UK Biobank participants, followed about eight years | Brightest 10% for daytime light had lower all-cause mortality and brightest 10% for night-time light had higher mortality (adjusted hazard ratios 0.66–0.83 and 1.21–1.34).[^win] | Observational; light exposure may mark health or activity. |
+
+
+For the evening-light and screen evidence in more depth, see [blue light and sleep](/lifestyle/blue-light/).
+
 ## Regulation
 
 Daylight and ordinary lighting are not regulated as health products. Light-therapy devices and blue-light glasses were not reviewed here. In 2019 an IARC working group classified night shift work as "probably carcinogenic to humans" (Group 2A), based on limited evidence in humans for breast, prostate and colorectal cancers and sufficient evidence in animals.
@@ -145,3 +169,14 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Sleep](/lifestyle/sleep/)
 - [Sleep tracking](/quantified-self/sleep-tracking/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Chronotype](/lifestyle/chronotype-circadian-misalignment/)
+- [Blue light and sleep](/lifestyle/blue-light/)
+
+[^lew]: Lewy AJ et al., Science 1980;210:1267–1269.
+[^cze]: Czeisler CA et al., Science 1999;284:2177–2181.
+[^zei]: Zeitzer JM et al., J Physiol 2000;526:695–702.
+[^goo]: Gooley JJ et al., J Clin Endocrinol Metab 2011;96:E463–E472.
+[^wri]: Wright KP Jr et al., Curr Biol 2013;23:1554–1558.
+[^cha]: Chang AM et al., PNAS 2015;112:1232–1237.
+[^gol]: Golden RN et al., Am J Psychiatry 2005;162:656–662.
+[^win]: Windred DP et al., PNAS 2024;121:e2405924121.

@@ -120,6 +120,7 @@ GHK-Cu 是 GHK（甘氨酸-组氨酸-赖氨酸三肽）与铜结合的形式，�
 - [Ipamorelin](/zh-cn/peptides/ipamorelin/)
 - [MOTS-c](/zh-cn/peptides/mots-c/)
 - [Melanotan II](/zh-cn/peptides/melanotan-ii/)
+- [LL-37](/zh-cn/peptides/ll-37/)
 
 [^p15]: Pickart L et al. Biomed Res Int 2015;2015:648108. PMID 26236730.
 [^p18]: Pickart L, Margolina A. Int J Mol Sci 2018;19:1987. PMID 29986520.

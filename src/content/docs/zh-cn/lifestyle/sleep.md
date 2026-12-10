@@ -70,6 +70,14 @@ sources:
     title: "Miao A et al. (2024). Brain clearance is reduced during sleep and anesthesia. Nat Neurosci 27:1046-50"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35129580/"
+    title: "Tasali E et al. (2022). Effect of Sleep Extension on Objectively Assessed Energy Intake Among Adults With Overweight in Real-life Settings: A Randomized Clinical Trial. JAMA Intern Med 182:365-374"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29632177/"
+    title: "Shokri-Kojori E et al. (2018). β-Amyloid accumulation in the human brain after one night of sleep deprivation. Proc Natl Acad Sci U S A 115:4483-4488"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 1
 ---
@@ -111,6 +119,18 @@ Cappuccio 等（2010）合并了 16 项前瞻性研究的 27 个队列，共 1,3
 
 这些发现互相冲突，小鼠研究的方法也不同。宣称某产品或习惯能"在睡眠中增强大脑排毒"，没有得到定论证据支持。
 
+## 主要研究
+
+| 研究 | 设计 | 报告的结果 | 主要局限 |
+| --- | --- | --- | --- |
+| Spiegel 1999（*Lancet*） | 11 名年轻男性连续六夜限制睡眠，与恢复期比较 | 糖耐量和促甲状腺激素较低，晚间皮质醇较高，交感神经活动增强。[^spi] | 样本小；仅一周；年轻男性。 |
+| Van Dongen 2003（*Sleep*） | 48 名健康成人随机分配不同卧床时间，持续 14 天 | 限制睡眠产生累积的、剂量依赖的认知缺陷，而自评困倦感在最初几天后只略有上升。[^van] | 实验室环境；两周。 |
+| Cappuccio 2010（*Sleep*） | 16 项前瞻性研究的荟萃分析（27 个队列，1,382,999 名参与者，112,566 例死亡） | 短睡眠（RR 1.12，1.06–1.18）和长睡眠（RR 1.30，1.22–1.38）的死亡率均较高。[^cap] | 睡眠为自报；长睡眠可能是疾病的标志；见[研究页面](/zh-cn/studies/sleep-duration-and-health/)。 |
+| Tasali 2022（*JAMA Intern Med*） | 随机试验，80 名习惯性睡眠不足的超重成人，在家中接受延长睡眠咨询或继续习惯性睡眠 | 睡眠每晚增加约 1.2 小时；能量摄入每天减少 270 kcal（95% CI −393 至 −147），能量消耗无显著变化，因此体重下降；未报告利益冲突。[^tas] | 年轻成人（平均年龄约 30 岁），随访短；延长睡眠是通过咨询实现的。 |
+| Trauer 2015（*Ann Intern Med*） | 20 项 CBT-I 随机试验的荟萃分析，1,162 名慢性失眠成人 | 入睡时间缩短 19 分钟，入睡后觉醒缩短 26 分钟，睡眠效率提高 9.9 个百分点；总睡眠时间仅增加 7.6 分钟（不显著）。[^tra] | 试验异质；许多未设盲。 |
+| Shokri-Kojori 2018（*PNAS*） | 20 名健康成人在休息良好的一夜和一夜睡眠剥夺后的 PET 成像 | 一夜不睡后右侧海马和丘脑的 β-淀粉样蛋白负荷升高；作者将其与情绪恶化联系起来。[^sho] | 样本小；淀粉样蛋白负荷不等于痴呆；一位作者的雇主提供了部分放射性示踪剂。 |
+| Xie 2013 与 Miao 2024 | 睡眠期间脑清除的小鼠研究 | Xie 报告睡眠时间质间隙增大 60%，β-淀粉样蛋白清除增加；Miao 报告睡眠和麻醉期间清除“显著降低而非增加”。[^xie] | 小鼠研究，方法不同；结论冲突。 |
+
 ## 监管
 
 睡眠本身不受监管。失眠药物、睡眠呼吸暂停器械和部分睡眠追踪功能由药品和器械监管机构管理；获 FDA 授权的睡眠呼吸暂停功能见[睡眠追踪](/zh-cn/quantified-self/sleep-tracking/)。
@@ -151,3 +171,15 @@ Cappuccio 等（2010）合并了 16 项前瞻性研究的 27 个队列，共 1,3
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)
 - [睡眠时长、死亡率与代谢：荟萃分析与实验](/zh-cn/studies/sleep-duration-and-health/)
+- [酒精](/zh-cn/lifestyle/alcohol/)
+- [昼夜节律类型](/zh-cn/lifestyle/chronotype-circadian-misalignment/)
+- [蓝光与睡眠](/zh-cn/lifestyle/blue-light/)
+- [睡眠呼吸暂停与家庭睡眠检测](/zh-cn/quantified-self/sleep-apnea-home-testing/)
+
+[^spi]: Spiegel K 等，Lancet 1999;354:1435–1439。
+[^van]: Van Dongen HP 等，Sleep 2003;26:117–126。
+[^cap]: Cappuccio FP 等，Sleep 2010;33:585–592。
+[^tas]: Tasali E 等，JAMA Intern Med 2022;182:365–374。
+[^tra]: Trauer JM 等，Ann Intern Med 2015;163:191–204。
+[^sho]: Shokri-Kojori E 等，PNAS 2018;115:4483–4488。
+[^xie]: Xie L 等，Science 2013;342:373–377；Miao A 等，Nat Neurosci 2024;27:1046–1050。

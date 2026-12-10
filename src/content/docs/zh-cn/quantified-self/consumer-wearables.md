@@ -155,3 +155,5 @@ sidebar:
 - [可穿戴心电图与房颤检测](/zh-cn/quantified-self/wearable-ecg-afib/)
 - [可穿戴设备估算最大摄氧量](/zh-cn/quantified-self/vo2max-estimation/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [智能戒指与智能手表](/zh-cn/quantified-self/smart-rings-vs-smartwatches/)
+- [压力与皮质醇追踪](/zh-cn/quantified-self/stress-cortisol-tracking/)

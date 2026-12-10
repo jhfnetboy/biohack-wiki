@@ -243,3 +243,5 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Editorial policy](/policies/editorial/)
 - [Medical disclaimer](/disclaimer/)
+- [Stress and cortisol tracking](/quantified-self/stress-cortisol-tracking/)
+- [Smart rings versus smartwatches](/quantified-self/smart-rings-vs-smartwatches/)

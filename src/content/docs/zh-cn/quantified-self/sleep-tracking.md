@@ -168,3 +168,6 @@ sidebar:
 - [光照与昼夜节律](/zh-cn/lifestyle/light-circadian/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [睡眠呼吸暂停与家庭睡眠检测](/zh-cn/quantified-self/sleep-apnea-home-testing/)
+- [智能戒指与智能手表](/zh-cn/quantified-self/smart-rings-vs-smartwatches/)
+- [酒精](/zh-cn/lifestyle/alcohol/)

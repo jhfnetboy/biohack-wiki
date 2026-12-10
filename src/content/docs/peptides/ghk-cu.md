@@ -120,6 +120,7 @@ This page does not give doses, titration schedules, injection technique, prepara
 - [Ipamorelin](/peptides/ipamorelin/)
 - [MOTS-c](/peptides/mots-c/)
 - [Melanotan II](/peptides/melanotan-ii/)
+- [LL-37](/peptides/ll-37/)
 
 [^p15]: Pickart L et al. Biomed Res Int 2015;2015:648108. PMID 26236730.
 [^p18]: Pickart L, Margolina A. Int J Mol Sci 2018;19:1987. PMID 29986520.

@@ -66,6 +66,14 @@ sources:
     title: "IARC (2020). IARC Monographs Volume 124: Night Shift Work"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/10922269/"
+    title: "Zeitzer JM et al. (2000). Sensitivity of the human circadian pacemaker to nocturnal light: melatonin phase resetting and suppression. J Physiol 526 Pt 3:695-702"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21193540/"
+    title: "Gooley JJ et al. (2011). Exposure to room light before bedtime suppresses melatonin onset and shortens melatonin duration in humans. J Clin Endocrinol Metab 96:E463-72"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -108,6 +116,22 @@ Golden 等（2005）发现只有 13% 的研究符合纳入标准。在这些试�
 
 Windred 等（2024）让 88,905 名 UK Biobank 参与者佩戴光传感器一周，并随访约八年。与最暗的一半人群相比，白天光照最亮 10% 的人全因死亡率较低（校正 HR 0.66–0.83），夜间光照最亮 10% 的人死亡率较高（HR 1.21–1.34）。与心脏代谢疾病死亡的关联最强。这是观察性研究，且只基于一周的测量。
 
+## 主要研究
+
+| 研究 | 设计 | 报告的结果 | 主要局限 |
+| --- | --- | --- | --- |
+| Lewy 1980（*Science*） | 6 人在夜间暴露于强光或普通室内光 | 强人工光抑制夜间褪黑素；普通室内光（在所测强度下）没有。[^lew] | 样本极小；仅一种强度对比。 |
+| Czeisler 1999（*Science*） | 对年轻和年长成人的控制光照强迫去同步方案 | 两个年龄组人体昼夜节律起搏器的内在周期平均均为 24.18 小时；此前接近 25 小时的估计受室内光干扰。[^cze] | 实验室方案，与日常生活相距甚远。 |
+| Zeitzer 2000（*J Physiol*） | 23 名健康志愿者，在生物夜早期接受单次光照 | 相位延迟和褪黑素抑制遵循逻辑斯蒂剂量-反应曲线；强光最大相位延迟反应的约一半，来自约 1% 的光量（昏暗的室内光）。[^zei] | 单次暴露；健康年轻人。 |
+| Gooley 2011（*J Clin Endocrinol Metab*） | 对 116 名 18–30 岁健康志愿者的回顾性分析，他们住在研究中心，睡前 8 小时处于室内光或暗光下 | 室内光使 99.0% 的个体褪黑素起始延迟，并使褪黑素持续时间缩短约 90 分钟；在通常睡眠时间的室内光在多数试验中使褪黑素抑制超过 50%。[^goo] | 来自两项研究的回顾性比较；结局是褪黑素而非睡眠。 |
+| Wright 2013（*Curr Biol*） | 露营时生活在自然夏季光照下的人，与其平时的电灯生活比较 | 白天光更多、日落后光更少、内部时钟更早；晚型者变化最大。[^wri] | 样本小；单一季节；户外环境。 |
+| Chang 2015（*PNAS*） | 实验室交叉试验：睡前使用发光电子阅读器对比纸质书 | 使用电子阅读器入睡时间更长，晚间困倦感更少，褪黑素更低，生物钟更晚，次日早晨警觉性更低。[^cha] | 小型严格控制的研究，不是日常屏幕使用。 |
+| Golden 2005（*Am J Psychiatry*） | 光疗治疗情绪障碍的荟萃分析；仅 13% 的研究符合纳入标准 | 强光减轻季节性抑郁（效应量 0.84，8 项研究）；黎明模拟 0.73；非季节性抑郁 0.53（3 项研究）；作为抗抑郁药的附加治疗无效应（−0.01）。[^gol] | 试验少；光疗设备难以设盲。 |
+| Windred 2024（*PNAS*） | 88,905 名英国生物银行参与者佩戴腕部光传感器一周，随访约八年 | 白天光最亮的 10% 全因死亡率较低，夜间光最亮的 10% 死亡率较高（校正后风险比 0.66–0.83 和 1.21–1.34）。[^win] | 观察性；光暴露可能是健康或活动水平的标志。 |
+
+
+关于傍晚光照和屏幕证据的更多内容，见[蓝光与睡眠](/zh-cn/lifestyle/blue-light/)。
+
 ## 监管
 
 日光和普通照明不作为健康产品监管。本页未审查光疗设备和防蓝光眼镜。2019 年，IARC 工作组将夜班工作列为"可能对人类致癌"（2A 类），依据是乳腺癌、前列腺癌和结直肠癌的有限人类证据以及充分的动物证据。
@@ -145,3 +169,14 @@ Windred 等（2024）让 88,905 名 UK Biobank 参与者佩戴光传感器一周
 - [睡眠](/zh-cn/lifestyle/sleep/)
 - [睡眠追踪](/zh-cn/quantified-self/sleep-tracking/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [昼夜节律类型](/zh-cn/lifestyle/chronotype-circadian-misalignment/)
+- [蓝光与睡眠](/zh-cn/lifestyle/blue-light/)
+
+[^lew]: Lewy AJ 等，Science 1980;210:1267–1269。
+[^cze]: Czeisler CA 等，Science 1999;284:2177–2181。
+[^zei]: Zeitzer JM 等，J Physiol 2000;526:695–702。
+[^goo]: Gooley JJ 等，J Clin Endocrinol Metab 2011;96:E463–E472。
+[^wri]: Wright KP Jr 等，Curr Biol 2013;23:1554–1558。
+[^cha]: Chang AM 等，PNAS 2015;112:1232–1237。
+[^gol]: Golden RN 等，Am J Psychiatry 2005;162:656–662。
+[^win]: Windred DP 等，PNAS 2024;121:e2405924121。

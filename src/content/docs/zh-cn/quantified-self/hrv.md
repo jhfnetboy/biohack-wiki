@@ -243,3 +243,5 @@ HRV 生物反馈借助实时心率反馈来练习缓慢、有节奏的呼吸。
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [编辑政策](/zh-cn/policies/editorial/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [压力与皮质醇追踪](/zh-cn/quantified-self/stress-cortisol-tracking/)
+- [智能戒指与智能手表](/zh-cn/quantified-self/smart-rings-vs-smartwatches/)

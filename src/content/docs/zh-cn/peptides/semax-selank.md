@@ -177,6 +177,7 @@ Semax 和 Selank 是在俄罗斯开发的短肽，在网上作为"益智剂"（�
 - [Epitalon（埃皮塔隆）](/zh-cn/peptides/epitalon/)
 - [肽类概览](/zh-cn/peptides/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [Dihexa](/zh-cn/peptides/dihexa/)
 
 ## 开放问题
 

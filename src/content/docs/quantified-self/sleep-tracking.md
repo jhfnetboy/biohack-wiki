@@ -168,3 +168,6 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Light and circadian rhythm](/lifestyle/light-circadian/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)
+- [Sleep apnea and home sleep testing](/quantified-self/sleep-apnea-home-testing/)
+- [Smart rings versus smartwatches](/quantified-self/smart-rings-vs-smartwatches/)
+- [Alcohol](/lifestyle/alcohol/)

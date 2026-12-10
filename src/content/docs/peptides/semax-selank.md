@@ -183,6 +183,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Epitalon](/peptides/epitalon/)
 - [Peptides overview](/peptides/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Dihexa](/peptides/dihexa/)
 
 [^gus05]: Gusev EI et al., Zh Nevrol Psikhiatr Im S S Korsakova 2005;105:35–40.
 [^gus18]: Gusev EI et al., Zh Nevrol Psikhiatr Im S S Korsakova 2018;118:61–68.

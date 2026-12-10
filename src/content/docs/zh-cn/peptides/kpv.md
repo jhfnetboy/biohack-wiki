@@ -119,6 +119,7 @@ KPV 是由三个氨基酸（赖氨酸-脯氨酸-缬氨酸）组成的肽，与 �
 - [TB-500](/zh-cn/peptides/tb-500/)
 - [MOTS-c](/zh-cn/peptides/mots-c/)
 - [Melanotan II](/zh-cn/peptides/melanotan-ii/)
+- [LL-37](/zh-cn/peptides/ll-37/)
 
 [^brief]: FDA，KPV 相关原料药简报文件，PCAC 2026 年 7 月 23–24 日会议。
 [^mpt]: Frieden J，MedPage Today，2026 年 7 月 23 日，“FDA Panel Endorses Lifting Restrictions on Peptides Backed by RFK Jr.”。

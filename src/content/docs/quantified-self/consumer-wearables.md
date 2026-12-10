@@ -155,3 +155,5 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Wearable ECG and AFib detection](/quantified-self/wearable-ecg-afib/)
 - [VO2max estimation](/quantified-self/vo2max-estimation/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Smart rings versus smartwatches](/quantified-self/smart-rings-vs-smartwatches/)
+- [Stress and cortisol tracking](/quantified-self/stress-cortisol-tracking/)

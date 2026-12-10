@@ -119,6 +119,7 @@ This page does not give doses, titration schedules, injection technique, prepara
 - [TB-500](/peptides/tb-500/)
 - [MOTS-c](/peptides/mots-c/)
 - [Melanotan II](/peptides/melanotan-ii/)
+- [LL-37](/peptides/ll-37/)
 
 [^brief]: FDA, Briefing Document for KPV-Related Bulk Drug Substances, PCAC meeting of 23–24 July 2026.
 [^mpt]: Frieden J, MedPage Today, 23 July 2026, "FDA Panel Endorses Lifting Restrictions on Peptides Backed by RFK Jr."
