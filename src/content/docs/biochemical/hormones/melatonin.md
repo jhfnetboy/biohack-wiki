@@ -58,6 +58,10 @@ sources:
     title: "ClinicalTrials.gov search: melatonin insomnia (437 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/11279722/"
+    title: "Herxheimer A, Petrie KJ (2002). Melatonin for preventing and treating jet lag. Cochrane Database Syst Rev (1):CD001520"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -70,6 +74,7 @@ Melatonin is a hormone made by the pineal gland at night that helps time the sle
 | --- | --- | --- |
 | Does it help people fall asleep? | Yes, modestly: about 7 minutes faster and 8 minutes more total sleep on average. | Meta-analysis of 19 RCTs |
 | Do sleep physicians recommend it for chronic insomnia? | AASM (2017) suggests not using it for sleep onset or maintenance insomnia (weak recommendation). | Guideline |
+| Jet lag (5+ time zones)? | Cochrane: benefit in 9/10 trials; NNT ≈ 2. | Systematic review |
 | Are labels accurate? | Often not: content varied from −83% to +478% of label in one study; most US gummies tested were mislabelled. | Product testing |
 | Any safety signal? | US paediatric ingestions reported to poison centres rose 530% from 2012 to 2021. | CDC MMWR |
 
@@ -97,7 +102,7 @@ Lelak et al. (2022, CDC MMWR) reported 260,435 paediatric melatonin ingestions t
 
 ## Open questions
 
-- Jet-lag vs chronic insomnia vs circadian disorder — different evidence
+- Jet-lag (positive Cochrane) vs chronic insomnia (AASM suggests against) — do not conflate
 - Supplement dose heterogeneity and next-day sedation in older adults (no regimens here)
 
 ## Controversies and risks
@@ -105,13 +110,14 @@ Lelak et al. (2022, CDC MMWR) reported 260,435 paediatric melatonin ingestions t
 - **Small effect, big market.** Average gains are minutes, not hours.
 - **Dose uncertainty.** Label inaccuracy means users may take much more or less than stated.
 - **Children.** Gummy formats and household storage drive accidental ingestion (MMWR).
-- **Jet lag and circadian disorders** are different uses from insomnia and were not reviewed here.
+- **Jet lag (Herxheimer & Petrie Cochrane 2002).** Nine of ten trials found melatonin taken near target bedtime at destination decreased jet lag after flights crossing five or more time zones; reported NNT ≈ 2. This is a distinct indication from chronic insomnia (where AASM suggests against use).
 
 ## Evidence summary
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Shortens sleep onset and slightly lengthens sleep in primary sleep disorders | A, modest | Ferracioli-Oda 2013 |
+| Reduces jet lag after long-haul east/west travel (5+ zones) | A | Herxheimer Cochrane 2002 |
 | Recommended for chronic insomnia in adults | Guideline suggests against (weak) | AASM 2017 |
 | Supplement labels match content | Not supported | Erland 2017; Cohen 2023 |
 | Rising paediatric ingestions | B (surveillance) | MMWR 2022 |

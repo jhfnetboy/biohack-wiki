@@ -58,6 +58,10 @@ sources:
     title: "ClinicalTrials.gov search: melatonin insomnia (437 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/11279722/"
+    title: "Herxheimer A, Petrie KJ (2002). Melatonin for preventing and treating jet lag. Cochrane Database Syst Rev (1):CD001520"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
