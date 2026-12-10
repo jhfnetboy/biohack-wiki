@@ -18,7 +18,7 @@ goals:
   - extend
 maturity: "research"
 regulatoryStatus: "ไม่ใช่ผลิตภัณฑ์ที่ถูกกำกับดูแล ความร้อนมีความเสี่ยงสำหรับโรคหัวใจบางอย่าง ในการตั้งครรภ์ และเมื่อดื่มแอลกอฮอล์"
-riskNotes: "Dehydration, fainting and arrhythmia are possible. Alcohol with sauna raises the risk of sudden death; very hot exposure may be unsafe in early pregnancy."
+riskNotes: "อาจเกิดภาวะขาดน้ำ เป็นลม และหัวใจเต้นผิดจังหวะ แอลกอฮอล์ร่วมกับซาวน่าเพิ่มความเสี่ยงเสียชีวิตกะทันหัน การสัมผัสความร้อนจัดอาจไม่ปลอดภัยในช่วงต้นของการตั้งครรภ์"
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:

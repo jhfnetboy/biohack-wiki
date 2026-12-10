@@ -18,7 +18,7 @@ goals:
   - restore
 maturity: "research"
 regulatoryStatus: "เป็นยาที่ขึ้นทะเบียนในรัสเซีย ไม่ได้รับอนุมัติจาก FDA หรือ EMA ทั้งสองอยู่ในรายการเสนอชื่อสำหรับการปรุงยาที่ถอนแล้วของ FDA"
-riskNotes: "Almost all clinical evidence is Russian, often small and not available in English in full. FDA cites immunogenicity and characterization concerns for both."
+riskNotes: "หลักฐานทางคลินิกเกือบทั้งหมดเป็นของรัสเซีย มักมีขนาดเล็กและไม่มีฉบับภาษาอังกฤษฉบับเต็ม FDA อ้างข้อกังวลด้านภูมิคุ้มกันก่อปฏิกิริยาและการระบุลักษณะสำหรับทั้งสอง"
 mechanism: "Semax is a synthetic ACTH(4-10) analogue reported to raise BDNF and NGF; Selank is a synthetic analogue of the immunopeptide tuftsin with anxiolytic effects."
 targets:
   - "BDNF/NGF pathways"

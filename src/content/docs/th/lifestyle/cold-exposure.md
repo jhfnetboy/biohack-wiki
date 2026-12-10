@@ -19,7 +19,7 @@ goals:
   - restore
 maturity: "research"
 regulatoryStatus: "ไม่ใช่ผลิตภัณฑ์ที่ถูกควบคุม น้ำเย็นมีความเสี่ยงต่อการจมน้ำและหัวใจ"
-riskNotes: "Sudden cold-water immersion can cause cold shock, arrhythmia and drowning. Breath-holding in or near water is dangerous."
+riskNotes: "การจุ่มน้ำเย็นกะทันหันอาจทำให้เกิดอาการช็อกจากความเย็น หัวใจเต้นผิดจังหวะ และจมน้ำ การกลั้นหายใจในน้ำหรือใกล้น้ำเป็นอันตราย"
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:

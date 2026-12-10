@@ -17,7 +17,7 @@ goals:
   - restore
 maturity: "clinical-partial"
 regulatoryStatus: "ไม่ได้รับการอนุมัติจาก FDA ใช้ในต่างประเทศในชื่อ thymalfasin (Zadaxin) FDA ระบุ thymosin-alpha-1 ไว้ในสารจำนวนมากที่ถูกเสนอชื่อสำหรับการปรุงยาแต่ถอนแล้ว โดยอ้างความเสี่ยงด้านความปลอดภัย"
-riskNotes: "FDA says the safety information is inadequate to understand the extent of any safety issues for compounded thymosin-alpha-1. Most trial evidence is from China and is low-certainty."
+riskNotes: "FDA ระบุว่าข้อมูลความปลอดภัยไม่เพียงพอที่จะเข้าใจขอบเขตของปัญหาความปลอดภัยใด ๆ ของไทโมซิน แอลฟา-1 แบบผสม หลักฐานการทดลองส่วนใหญ่มาจากจีนและมีความเชื่อมั่นต่ำ"
 mechanism: "Immunomodulator: increases MHC class I and Toll-like receptor expression and cytokine production, and restores T-cell numbers and function."
 targets:
   - "T cells"

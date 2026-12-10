@@ -17,7 +17,7 @@ goals:
   - extend
 maturity: "highly-experimental"
 regulatoryStatus: "ไม่ใช่ยาที่ได้รับอนุมัติที่ใดในแหล่งที่เปิดอ่าน อยู่ในรายการเสนอชื่อสำหรับการปรุงยาที่ถอนแล้วของ FDA และวาระ PCAC วันที่ 24 กรกฎาคม 2026"
-riskNotes: "Human evidence is minimal. Key claims rest on cell-culture and fruit-fly studies from a single Russian group. FDA cites immunogenicity and characterization concerns."
+riskNotes: "หลักฐานในมนุษย์มีน้อยมาก ข้ออ้างสำคัญอาศัยการศึกษาการเพาะเลี้ยงเซลล์และแมลงวันผลไม้จากกลุ่มรัสเซียกลุ่มเดียว FDA อ้างข้อกังวลด้านภูมิคุ้มกันก่อปฏิกิริยาและการระบุลักษณะ"
 mechanism: "Synthetic tetrapeptide (Ala-Glu-Asp-Gly) derived from the pineal peptide epithalamin; reported in vitro to induce telomerase and lengthen telomeres."
 targets:
   - "telomerase (in vitro)"
