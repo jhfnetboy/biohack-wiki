@@ -70,6 +70,10 @@ sources:
     title: "Schwarz C et al. (2022). Spermidine supplementation on cognition and biomarkers in SCD: RCT (SmartAge). JAMA Netw Open 5(5):e2213875"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29371440/"
+    title: "Madeo F et al. (2018). Spermidine in health and disease. Science 359(6374):eaan2788"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -90,6 +94,7 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 ## 证据
 - **Alsaleh 等（2026）。** 双盲安慰剂对照试点（n=40，>65 岁）在第三剂 SARS-CoV-2 疫苗后：口服亚精胺约 13 周耐受良好。疫苗无应答者显示淋巴细胞衰老签名；亚精胺与**无应答者**中刺突特异性 IgG、记忆 B 召回与中和活性改善相关，并有 B 细胞自噬对齐的 scRNA-seq 信号。免疫学试点——**不是**认知或寿命声称；不覆盖 SmartAge 记忆主终点阴性。
 
+- **Madeo 等（2018）。** *Science* 综述将亚精胺框为热量限制模拟物：啮齿模型中依赖自噬的心脏与神经保护；人类流行病学中膳食多胺摄入与较低心血管及肿瘤相关死亡相关。因日常饮食已含亚精胺，作者认为提高摄入的临床试验可行——**本身并不**证明补充剂寿命结局（见 SmartAge 主要终点阴性）。
 - **Madeo 等（2019）。** 观点文章将亚精胺框为生理自噬诱导剂及人类可能的“抗衰老维生素”——假说生成，非试验结果。
 - **Hofer 等（2022）。** 亚精胺诱导自噬与老年保护机制综述。
 - **Hofer 等（2024）。** 报告亚精胺对实验系统中禁食介导自噬与寿命必需。

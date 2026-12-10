@@ -77,7 +77,8 @@ GlyNAC combines glycine and N-acetylcysteine to support glutathione synthesis. T
 | Question | Short answer | Evidence |
 | --- | --- | --- |
 | RCT in older adults? | 16-week RCT reports correction of GSH deficiency and related defects vs placebo. | RCT |
-| Earlier pilot? | 2021 pilot reported broad improvements. | Pilot |
+| Earlier pilot? | 2021 pilot reported broad improvements; benefits declined after stopping. | Pilot |
+| Larger short healthy-OA RCT? | Lizzo 2022: primary GSH redox endpoint not met overall. | RCT |
 | Human lifespan proven? | No. | — |
 
 ## Mechanism
@@ -94,6 +95,7 @@ Interest in correcting age-associated glutathione deficiency with glycine plus N
 | --- | --- | --- |
 | Kumar 2021 | Pilot in older adults (24 weeks on, then 12 weeks off) | Broad improvements while on; **benefits declined after stopping** for 12 weeks (author-reported) |
 | Kumar 2023 (NCT01870193) | RCT, 16 weeks; OA vs YA baseline contrast | OA: GSH deficiency and multiple defects vs YA; GlyNAC (not placebo) improved/corrected defects; safe/well tolerated as reported |
+| Lizzo 2022 | Larger short healthy-OA RCT (multi-arm) | **Primary GSH redox endpoint not met overall**; post-hoc signals only in high-OxS / low baseline GSH subset |
 
 ## Human evidence
 - **Broome et al. (2024).** Narrative review placing mitochondria as nutritional targets for age-related muscle and physical-function decline; discusses adjunct supplements with plausible mitochondrial mechanisms alongside exercise. Positions GlyNAC-class glutathione-precursor ideas in a broader sarcopenia/mito context without upgrading any single GlyNAC RCT to hard physical-function proof.
@@ -102,9 +104,13 @@ Interest in correcting age-associated glutathione deficiency with glycine plus N
 - **Kumar et al. (2021).** Pilot: 24 weeks of GlyNAC in older adults improved GSH deficiency, OxS, mitochondrial measures, inflammation, IR, endothelial function, genotoxicity, cognition, strength, gait and body composition as reported; benefits **declined after 12 weeks off** — durability not automatic.
 - **Kumar et al. (2023).** Randomised clinical trial (NCT01870193): compared with young adults, older adults had GSH deficiency and multiple defects; GlyNAC (not placebo) improved/corrected these defects over 16 weeks and was described as safe and well tolerated.
 
+- **Lizzo et al. (2022).** Larger RCT in healthy older adults (n=114; short GlyNAC vs placebo arms). **Primary glutathione redox endpoint was not met overall**; authors reported safety/tolerability, with post-hoc signals only in a high-oxidative-stress / low baseline total-GSH subset. Independent counterpoint to the Kumar series — replication and population selection matter.
+- **Sekhar (2021).** Narrative synthesis by the GlyNAC programme lead summarising rodent and human signals on GSH, oxidative stress, mitochondria, inflammation and function, and arguing healthy-aging potential. Useful programme overview — **not** independent replication; read alongside Lizzo 2022’s overall primary-endpoint miss.
+
 ## Controversies and open questions
 
 - **Single-group expertise and outcome multiplicity.** Many endpoints increase the chance of false positives; independent replication matters.
+- **Lizzo 2022 primary miss.** Larger short healthy-OA RCT did not meet its primary GSH redox endpoint overall — Kumar positives are not universal.
 - **Independent replication remains the key gap** before GlyNAC can be ranked with outcome-proven metabolic drugs (EMPA-REG-class evidence).
 - **Supplement vs drug standards** differ from EMPA-REG-style outcome trials.
 - **Open:** independent multicentre replication; hard clinical endpoints (falls, hospitalization, mortality); comparison to exercise/CALERIE-grade lifestyle controls; long-term safety of chronic NAC+glycine in unselected older adults.
@@ -114,6 +120,7 @@ Interest in correcting age-associated glutathione deficiency with glycine plus N
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | GlyNAC improves GSH and selected aging-related measures in OA | A | Kumar 2023 |
+| GlyNAC always raises GSH redox in healthy older adults | A, not supported overall | Lizzo 2022 |
 | GlyNAC extends lifespan | Not supported | — |
 
 ## Limits

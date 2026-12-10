@@ -70,6 +70,10 @@ sources:
     title: "Schwarz C et al. (2022). Spermidine supplementation on cognition and biomarkers in SCD: RCT (SmartAge). JAMA Netw Open 5(5):e2213875"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29371440/"
+    title: "Madeo F et al. (2018). Spermidine in health and disease. Science 359(6374):eaan2788"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -88,6 +92,8 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 ## Mechanism and history
 
 Polyamine pathways intersect autophagy and translation control. Madeo et al. (2019) popularised the "physiological autophagy inducer" framing for humans. Hofer et al. (2022, 2024) expand mechanistic geroprotection and argue spermidine is required for fasting-mediated autophagy/longevity in experimental systems — relevant to [intermittent fasting](/biochemical/metabolic/intermittent-fasting/) biology, not a license to stack products.
+
+- **Madeo et al. (2018).** *Science* review framing spermidine as a caloric-restriction mimetic: autophagy-dependent cardioprotective and neuroprotective effects in rodent models; dietary polyamine uptake correlates with lower cardiovascular and cancer-related mortality in human epidemiology. Positions clinical uptake trials as feasible because spermidine is already in daily nutrition — does **not** by itself prove supplement longevity outcomes (see SmartAge null primary endpoint).
 
 ## Human trials (cognition)
 
