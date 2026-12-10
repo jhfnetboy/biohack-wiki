@@ -146,8 +146,13 @@ On 10 Dec 2026 ClinicalTrials.gov listed **13** studies matching “exa-cel OR C
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, conditioning regimens as instructions, or places to purchase a product.
 
+## Peer modality note
+
+On **8 Dec 2023** FDA also approved bluebird’s **Lyfgenia** (lovotibeglogene) for SCD in the same announcement as Casgevy—a lentiviral peer modality. See [bluebird bio](/companies/bluebird-bio/).
+
 ## See also
 
+- [bluebird bio](/companies/bluebird-bio/)
 - [CRISPR-Cas9](/genetic/crispr-cas9/)
 - [AAV gene therapy](/genetic/aav-gene-therapy/)
 - [Genetic overview](/genetic/)

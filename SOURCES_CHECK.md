@@ -1044,3 +1044,13 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
 | --- | --- | --- |
 | companies/biomarin | Ozelo 35294811 (134 infused; FVIII +41.9 IU/dL; bleed −83.8%); Mahlangu 36812433 (week 104; bleed −84.5%; t½ 123 wk); FDA Roctavian intermittent 401 (approval letters 29–30 Jun 2023 from earlier 200 fetch) | OK with FDA flake |
 | payment/workplace/verichip | OQ deepen only | editorial |
+
+## 2026-12-10 ~17:58 UTC+7 — full URL sweep (genetic+cyborg+companies en/zh)
+
+- Pages scanned: **90**; unique source URLs: **193**
+- Resolving OK (HTTP &lt;400): **188**
+- Failures / flakes (**5**):
+  - Wayback FDA AP mirror: SSL unexpected EOF (intermittent)
+  - EMA EPAR Hemgenix / Onpattro / Roctavian / Spinraza: **429** rate-limit during parallel sweep (each previously returned 200 individually earlier tonight)
+- No content removals required from this sweep; EMA 429 treated as rate-limit not dead links.
+- Artifact: `/workspace/biohack-enrich/notes-cyborg-genetic/urlcheck_1758.json`
