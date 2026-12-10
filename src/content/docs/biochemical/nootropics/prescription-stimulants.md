@@ -101,6 +101,8 @@ Methylphenidate (Ritalin, Concerta) and amphetamines (Adderall, Dexedrine) are a
 - Whether any cognitive domain shows clinically meaningful gain in non-ADHD adults after expectation control
 - Cardiovascular absolute risk in young adults without ADHD using stimulants intermittently
 
+- **Farhat et al. (2025).** Network meta-analysis of 102 short-term RCTs (median ~7 weeks) of ADHD medications in children/adolescents (n=13 315) and adults (n=9387). Amphetamines, atomoxetine, lisdexamfetamine, methylphenidate and viloxazine raised SBP, DBP and/or pulse vs placebo in one or both age bands (mean increments typically ~1–6 units depending on drug/parameter; CINeMA confidence mixed). Authors conclude clinicians should monitor BP and pulse with **any** ADHD pharmacological intervention, not stimulants alone; longer-term causal CV evidence still lacking. Labelling/safety lane — not a consumer enhancement guide. **No regimen amounts reproduced.**
+
 ## Controversies and risks
 
 - **Perception gap.** Users feel more focused and motivated; measured gains are small.
