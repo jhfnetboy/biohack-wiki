@@ -105,6 +105,11 @@ On 4 Feb 2018 Traywick injected an untested herpes treatment on Facebook Live at
 | 2019 | Zettler et al. map genetic-biohacking regulatory gaps | *Science* |
 | Ongoing | FDA warns against self-administration of gene therapy | FDA |
 
+
+## What regulators emphasise
+
+FDA consumer-facing materials warn that gene therapies are not for self-administration and that kits marketed for human gene editing raise illegal distribution concerns. Zettler, Guerrini & Sherkow (2019) argue genetic biohacking sits awkwardly across drug, device, and practice-of-medicine regimes—existing tools only partly cover the phenomenon. Neither source authorises DIY protocols; both motivate this wiki’s hard no-how-to rule.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |
