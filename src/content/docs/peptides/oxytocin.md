@@ -59,6 +59,14 @@ sources:
     title: "Guastella AJ et al. (2023). The effect of oxytocin nasal spray on social interaction in young children with autism: a randomized clinical trial. Mol Psychiatry 28:834-842"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42694606/"
+    title: "Fang G et al. (2026). The Effect of Intranasal Oxytocin on Social Interaction in Adults and Children With Autism Spectrum Disorders: A Systematic Review and Meta-analysis of Randomized Controlled Trials. Alpha Psychiatry 27:45322"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39366103/"
+    title: "Pérez-Arqueros V et al. (2025). Could intranasal oxytocin enhance the effects of psychotherapy in individuals with mental disorders? A systematic review and meta-analysis. Psychoneuroendocrinology 171:107206"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 38
 ---
@@ -86,6 +94,8 @@ Oxytocin is a nine-amino-acid peptide hormone best known for its roles in labour
 | Van IJzendoorn 2012 (*Psychoneuroendocrinology*) | Meta-analysis of experiments | Enhanced recognition of facial expressions of emotion and higher in-group trust; the hypothesis of lower out-group trust was not supported.[^van] | Early, small studies. |
 | Cai 2018 (*Psychiatry Clin Neurosci*) | Systematic review and meta-analysis of adverse events, 5 trials, 223 participants | Most common adverse events: nasal discomfort 14.3%, irritability 9.0%, tiredness 7.2%; none statistically associated with treatment allocation.[^cai] | Few, small trials. |
 | Guastella 2023 (*Mol Psychiatry*) | Double-blind, randomised, placebo-controlled trial after a 3-week placebo lead-in; 87 children aged 3–12 with autism (45 oxytocin, 42 placebo); 12 weeks of intranasal oxytocin | No overall effect on caregiver-rated social responsiveness (p = 0.686); a significant age interaction suggested some effect in children aged 3–5; no benefit on clinician-rated improvement or secondary measures; placebo effects were evident in the lead-in; oxytocin was well tolerated, with more adverse effects reported in the placebo group.[^gua] | Small; dose and schedule not repeated here. |
+| Fang 2026 (*Alpha Psychiatry*) | Systematic review and meta-analysis of 12 randomised trials, 733 adults and children with autism spectrum disorder | No significant effect of intranasal oxytocin on social-functioning outcomes (SMD −0.05, 95% CI −0.20 to 0.10); low heterogeneity; no significant differences across subgroup moderators.[^fan] | Methodological limitations of the included trials noted by the authors. |
+| Pérez-Arqueros 2025 (*Psychoneuroendocrinology*) | Systematic review of 13 randomised trials (518 participants) of intranasal oxytocin combined with psychotherapy in psychiatric disorders; 4 trials in the meta-analysis | Trials suggested combined treatment reduced negative mental representations and stress and increased therapeutic alliance; meta-analysis: depressive symptoms reduced (d = −1.58, 95% CI −3.15 to −0.01), no significant effect on psychiatric symptoms or social functioning.[^par] | Few trials in the meta-analysis; heterogeneous disorders and psychotherapies. |
 
 [^sik]: Sikich L et al., N Engl J Med 2021;385:1462–1473.
 [^bon]: Bonnieux J et al., Neurosci Biobehav Rev 2026;187:106749.
@@ -94,6 +104,8 @@ Oxytocin is a nine-amino-acid peptide hormone best known for its roles in labour
 [^van]: Van IJzendoorn MH, Bakermans-Kranenburg MJ, Psychoneuroendocrinology 2012;37:438–443.
 [^cai]: Cai Q et al., Psychiatry Clin Neurosci 2018;72:140–151.
 [^gua]: Guastella AJ et al., Mol Psychiatry 2023;28:834–842.
+[^fan]: Fang G et al., Alpha Psychiatry 2026;27:45322.
+[^par]: Pérez-Arqueros V et al., Psychoneuroendocrinology 2025;171:107206.
 
 ## Regulation
 

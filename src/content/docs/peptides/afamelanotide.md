@@ -52,6 +52,18 @@ sources:
     title: "Wensink D et al. (2021). Afamelanotide for prevention of phototoxicity in erythropoietic protoporphyria. Expert Rev Clin Pharmacol 14:151-160"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25494545/"
+    title: "Biolcati G et al. (2015). Long-term observational study of afamelanotide in 115 patients with erythropoietic protoporphyria. Br J Dermatol 172:1601-1612"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32186677/"
+    title: "Wensink D et al. (2020). Association of Afamelanotide With Improved Outcomes in Patients With Erythropoietic Protoporphyria in Clinical Practice. JAMA Dermatol 156:570-575"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40082741/"
+    title: "Homey B et al. (2025). German Cohort Observational Study to Investigate the Short- and Long-Term Safety and Clinical Effectiveness of Afamelanotide 16 mg (SCENESSE) in Patients With Erythropoietic Protoporphyria (EPP). Photodermatol Photoimmunol Photomed 41:e13012"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 39
 ---
@@ -78,6 +90,9 @@ Afamelanotide, also called melanotan I, is a synthetic analogue of alpha-melanoc
 | Scenesse prescribing information | Approved label | Indication limited to adults with a history of phototoxic reactions from EPP; serious hypersensitivity reactions including anaphylaxis reported postmarket; may darken pre-existing nevi and ephelides; full-body skin examination twice yearly recommended.[^lab] | Regulatory document. |
 | Wensink 2021 (*Expert Rev Clin Pharmacol*) | Review of afamelanotide for preventing phototoxicity in EPP, by clinicians at a porphyria centre | Clinical studies showed significantly increased sunlight exposure and quality of life; the authors report that in their clinical experience the treatment is much more effective than trials showed; they note the 60-day interval between implants was not based on effectiveness studies; well tolerated, common adverse events headache, fatigue and nausea.[^wen] | Narrative review; authors' clinical impression. |
 | Leaf 2024 (*Life*) | Retrospective US cohort, 29 adults with protoporphyria treated at one porphyria centre, 2021–2022 | Among patients who received two or more implants, median time to symptom onset after sunlight exposure rose from 12.5 min before treatment to 120 min after (p < 0.001); quality of life improved; no improvement in protoporphyrin levels or liver biochemistries.[^lea] | Uncontrolled before–after; single centre. |
+| Biolcati 2015 (*Br J Dermatol*) | Longitudinal observational study; 115 ambulatory patients with erythropoietic protoporphyria (EPP), 1,023 implants over up to 8 years, Rome and Zurich | EPP-specific quality-of-life scores rose from 31 ± 24% of maximum before treatment to 74% after starting afamelanotide and stayed there; only minor adverse events attributable to afamelanotide, mainly nausea; 23% discontinued for other reasons such as pregnancy.[^bio] | Observational, no control group; self-reported outcomes. |
+| Wensink 2020 (*JAMA Dermatol*) | Single-centre prospective post-authorisation safety and efficacy cohort directed by the European Medicines Agency; 117 patients with EPP, median follow-up 2.0 years | Mean time spent outside increased by 6.1 hours per week (95% CI 3.62–8.67); quality-of-life score improved by 14.01%; phototoxic reactions were less painful, but their number and duration did not differ significantly; minor self-limiting adverse events (nausea, fatigue, headache).[^wen20] | Observational, no control group. |
+| Homey 2025 (*Photodermatol Photoimmunol Photomed*) | German post-authorisation safety study within the European EPP Disease Registry; 200 treated patients, none untreated | Safety profile under real-world conditions consistent with clinical trials, including in patients over 70; significant increase in quality of life versus baseline; 91.0% of patients who started treatment continued.[^hom] | Observational; no untreated comparison group. |
 
 [^lan]: Langendonk JG et al., N Engl J Med 2015;373:48–59.
 [^wu]: Wu J, Cotliar R, J Drugs Dermatol 2021;20:290–294.
@@ -85,6 +100,9 @@ Afamelanotide, also called melanotan I, is a synthetic analogue of alpha-melanoc
 [^lab]: SCENESSE (afamelanotide) implant prescribing information, DailyMed.
 [^wen]: Wensink D et al., Expert Rev Clin Pharmacol 2021;14:151–160.
 [^lea]: Leaf RK et al., Life 2024;14:689.
+[^bio]: Biolcati G et al., Br J Dermatol 2015;172:1601–1612.
+[^wen20]: Wensink D et al., JAMA Dermatol 2020;156:570–575.
+[^hom]: Homey B et al., Photodermatol Photoimmunol Photomed 2025;41:e13012.
 
 ## Regulation
 
