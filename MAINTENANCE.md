@@ -7,7 +7,7 @@
 - 线上：https://biohack-wiki.pages.dev
 - 仓库：jhfnetboy/biohack-wiki（本仓库）。Astro Starlight 静态站，构建输出 `dist/`。
 - Cloudflare Pages 项目名：`biohack-wiki`。项目没有连接 Git，合并 PR 不会自动部署，必须手动部署（见下）。
-- 当前状态：所有者已决定先暂停扩充（「这个wiki网站先告一段落」），只做维护。
+- 当前状态：扩充已恢复。2026-12-10 所有者要求 BioHack 网站开始深度调研和更新，每天深入一个关键词，全网搜索、分析、调研（学术、产业、商业等），建立词条的深入知识（raw #092 批准相关方案并上线）。原先「先暂停扩充（这个wiki网站先告一段落），只做维护」的状态已结束。
 
 ## 构建
 ```
@@ -51,8 +51,13 @@ curl -sI https://biohack-wiki.pages.dev/ | grep -i x-robots-tag
 - 本地完整预览：`npm run preview:edge`（构建后用 `wrangler pages dev` 跑 Function）。`astro preview` 不运行 Function，此时只走 Pagefind 备用路径。
 - API 响应带 `X-Robots-Tag: noindex, nofollow`，与收录开关无关。
 
-## 每日自动化
-本站目前没有每日自动更新（已暂停扩充）。每日多肽动态改为写进肽百科（https://peptides-wiki.pages.dev ），价格数据写进 VeriSeas。
+## 每日自动化：每日深度调研（每天一个关键词）
+- 流程文档（不在本仓库）：`/workspace/biohack-research/deep-dive/PLAN.md`（关键词队列和日志表）、`/workspace/biohack-research/deep-dive/METHOD.md`（每日检查清单）、`/workspace/biohack-research/deep-dive/notes/`（每日笔记和来源）。
+- 每天选队列里最靠前、还没做的关键词，做全网调研，按现有模板写成或扩充词条（英文加简体中文；泰文只在该条目已有泰文页时补）。
+- 侧边栏：新词条要加进所属分组在 `astro.config.mjs` 里手写的侧边栏列表（三语标签），这是已批准的常规步骤。新分组或新栏目仍要先提议。已有「长寿化合物」子栏目（`biochemical/longevity-compounds/`），放 NAD+ 前体、雷帕霉素、二甲双胍、senolytics 等。
+- 自测通过就直接部署到生产，不用先问所有者（所有者 2026-12-10 的规定）。部署用干净克隆，避免带上共享检出目录里别人未提交的改动；不要丢掉搜索功能（`functions/api/search.js`、`src/components/Search.astro`）。
+- 全站保持 noindex。不用真实来源就不写数字。不放厂商价格，不写剂量。
+- 每日多肽动态仍写进肽百科（https://peptides-wiki.pages.dev ），价格数据写进 VeriSeas。
 
 ## 回滚
 - 只回滚线上（最快）：Cloudflare 仪表盘 → Workers & Pages → biohack-wiki → Deployments → 选上一个正常的部署 → ⋯ → Rollback to this deployment。

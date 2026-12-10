@@ -185,6 +185,9 @@ export default defineConfig({
 					link('Hormones', '激素与内分泌', 'ฮอร์โมน', 'biochemical/hormones'),
 					link('Metabolic health', '代谢健康与营养', 'สุขภาพเมแทบอลิซึม', 'biochemical/metabolic'),
 					link('Nootropics', '认知增强', 'สารเสริมการรู้คิด', 'biochemical/nootropics'),
+					section('Longevity compounds', '长寿化合物', 'สารประกอบเพื่ออายุยืน', [
+						link('Overview', '概览', 'ภาพรวม', 'biochemical/longevity-compounds'),
+					]),
 				]),
 				group('Peptides', '肽', 'เปปไทด์', 'peptides'),
 				group('Genetic', '基因', 'พันธุกรรม', 'genetic'),
