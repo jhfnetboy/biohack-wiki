@@ -66,6 +66,10 @@ sources:
     title: "Kraus WE et al. (2019). CALERIE (non-pharmacologic aging intervention context). Lancet Diabetes Endocrinol 7(9):673-683"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33007928/"
+    title: "Kumar P et al. (2020). GlyNAC in aging HIV patients: open-label pilot of GSH/aging defects. Biomedicines 8(10):390"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---
@@ -101,6 +105,8 @@ Interest in correcting age-associated glutathione deficiency with glycine plus N
 - **Broome et al. (2024).** Narrative review placing mitochondria as nutritional targets for age-related muscle and physical-function decline; discusses adjunct supplements with plausible mitochondrial mechanisms alongside exercise. Positions GlyNAC-class glutathione-precursor ideas in a broader sarcopenia/mito context without upgrading any single GlyNAC RCT to hard physical-function proof.
 
 
+- **Kumar et al. (2020; HIV / premature-aging pilot).** Open-label trial: 8 people with HIV vs 8 matched uninfected controls at baseline; PWH reassessed after 12 weeks GlyNAC and again 8 weeks after stopping. PWH showed multiple GSH, mitochondrial, oxidative-stress, inflammation, endothelial, functional and cognitive defects vs controls that improved on GlyNAC and **receded after stopping**. Frames GlyNAC as a candidate for premature-aging phenotypes in PWH — small, uncontrolled on-treatment design; bridges to later OA RCT/pilot work on this page, **not** a general longevity protocol. **No regimen amounts** (PMID: 33007928).
+
 - **Kumar et al. (2021).** Pilot: 24 weeks of GlyNAC in older adults improved GSH deficiency, OxS, mitochondrial measures, inflammation, IR, endothelial function, genotoxicity, cognition, strength, gait and body composition as reported; benefits **declined after 12 weeks off** — durability not automatic.
 - **Kumar et al. (2023).** Randomised clinical trial (NCT01870193): compared with young adults, older adults had GSH deficiency and multiple defects; GlyNAC (not placebo) improved/corrected these defects over 16 weeks and was described as safe and well tolerated.
 
@@ -119,6 +125,7 @@ Interest in correcting age-associated glutathione deficiency with glycine plus N
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| GlyNAC improves premature-aging markers in PWH (open-label; washout loss) | B/C | Kumar 2020 |
 | GlyNAC improves GSH and selected aging-related measures in OA | A | Kumar 2023 |
 | GlyNAC always raises GSH redox in healthy older adults | A, not supported overall | Lizzo 2022 |
 | GlyNAC extends lifespan | Not supported | — |

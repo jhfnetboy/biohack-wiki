@@ -74,6 +74,14 @@ sources:
     title: "Chiasson JL et al. (2003). Acarbose and risk of CVD and hypertension in IGT (STOP-NIDDM). JAMA 290(4):486-94"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28917545/"
+    title: "Holman RR et al. (2017). Acarbose CV and diabetes outcomes in CHD+IGT (ACE). Lancet Diabetes Endocrinol 5(11):877-886"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22573126/"
+    title: "Hanefeld M et al. (2012). IGT-to-diabetes conversion and incident hypertension (STOP-NIDDM post-hoc). J Hypertens 30(7):1366-1371"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 31
 ---
@@ -112,6 +120,9 @@ Herrera et al. (2023) examined early vs late-life acarbose (and rapamycin) on ph
 
 ## Human evidence (STOP-NIDDM)
 
+- **ACE (Holman et al. 2017).** Randomised double-blind placebo-controlled phase 4 trial in 6,522 Chinese patients with CHD and IGT (median follow-up 5.0 years). Primary five-point MACE composite was **not** reduced (HR 0.98, 0.86–1.11). Diabetes incidence was lower with acarbose (rate ratio 0.82, 0.71–0.94). GI disorders drove more discontinuations/dose changes on acarbose. Large labelled-use CVOT that **nulls** hard CV benefit while confirming diabetes-delay signal — essential counterweight to STOP-NIDDM secondary CVD claims. **No regimen amounts** (PMID: 28917545).
+- **Hanefeld et al. (2012; STOP-NIDDM post-hoc).** Among baseline-normotensive STOP-NIDDM participants, incident hypertension associated with abdominal obesity and worsening glucose tolerance; acarbose associated with lower hypertension incidence (HR 0.59, 0.39–0.90) in this post-hoc analysis — mechanistic “common soil” framing beside Chiasson 2003, still secondary to the diabetes-prevention primary. **No regimen amounts** (PMID: 22573126).
+
 - **Chiasson et al. (2002).** Multicentre RCT in impaired glucose tolerance (714 acarbose / 715 placebo randomised; modified ITT after small exclusions). Over mean ~3 years, diabetes developed in 32% vs 42% (relative hazard 0.75, 95% CI 0.63–0.90; p=0.0015); acarbose also increased reversion to normal glucose tolerance. Early discontinuation was more common on acarbose (flatulence/diarrhoea). Landmark **diabetes-prevention** evidence in IGT — labelled antidiabetic pharmacology, not a longevity trial. **No regimen amounts reproduced.**
 - **Chiasson et al. (2003).** STOP-NIDDM secondary analysis on CVD and hypertension in IGT (n=1368 modified ITT; mean follow-up ~3.3 years). Acarbose associated with lower risk of cardiovascular events (HR 0.51, 95% CI 0.28–0.95) and incident hypertension (HR 0.66, 0.49–0.89) vs placebo as reported; myocardial infarction drove much of the CVD signal. Later commentary debated these secondary endpoints — treat as supportive/controversial CV signals beside the clearer diabetes-prevention primary result, **not** a human lifespan claim.
 - **Chiasson (2006).** Narrative overview of STOP-NIDDM diabetes, hypertension and CVD findings for clinicians.
@@ -133,6 +144,8 @@ Herrera et al. (2023) examined early vs late-life acarbose (and rapamycin) on ph
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| ACE: no MACE reduction in CHD+IGT; diabetes incidence lower | A | Holman 2017 |
+| STOP-NIDDM post-hoc: less incident HTN with acarbose | B (post-hoc) | Hanefeld 2012 |
 | Acarbose delays diabetes in IGT (STOP-NIDDM) | A | Chiasson 2002 |
 | STOP-NIDDM secondary CVD/HTN benefit | B (secondary; debated) | Chiasson 2003 |
 | Extends HET3 mouse lifespan (male &gt; female) | D→C (replicated ITP) | Harrison 2014, 2019 |

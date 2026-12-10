@@ -74,6 +74,14 @@ sources:
     title: "Chiasson JL et al. (2003). Acarbose and risk of CVD and hypertension in IGT (STOP-NIDDM). JAMA 290(4):486-94"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28917545/"
+    title: "Holman RR et al. (2017). Acarbose CV and diabetes outcomes in CHD+IGT (ACE). Lancet Diabetes Endocrinol 5(11):877-886"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22573126/"
+    title: "Hanefeld M et al. (2012). IGT-to-diabetes conversion and incident hypertension (STOP-NIDDM post-hoc). J Hypertens 30(7):1366-1371"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 31
 ---
@@ -117,6 +125,9 @@ Herrera 等（2023）考察早 vs 晚生命阿卡波糖（与雷帕霉素）对�
 
 ## 人体证据（STOP-NIDDM）
 
+- **ACE（Holman 等 2017）。** 中国 6,522 名 CHD 合并 IGT 的随机双盲安慰剂对照 4 期试验（中位随访 5.0 年）。主要五点 MACE 复合**未**降低（HR 0.98，0.86–1.11）。阿卡波糖组糖尿病发病率更低（率比 0.82，0.71–0.94）。GI 不适导致更多停药/剂量变更。大型获批用途 CVOT：**否定**硬终点心血管获益同时确认延缓糖尿病信号——对 STOP-NIDDM 次要 CVD 声称的必要对冲。**无方案用量**（PMID: 28917545）。
+- **Hanefeld 等（2012；STOP-NIDDM 事后）。** 基线血压正常者中，新发高血压与腹型肥胖及糖耐量恶化相关；该事后分析中阿卡波糖与较低高血压发病相关（HR 0.59，0.39–0.90）——与 Chiasson 2003 并列的“共同土壤”机制框定，仍次于糖尿病预防主终点。**无方案用量**（PMID: 22573126）。
+
 - **Chiasson 等（2002）。** 糖耐量受损多中心 RCT（随机 714 阿卡波糖 / 715 安慰剂；小幅排除后改良 ITT）。平均约 3 年，糖尿病发生 32% vs 42%（相对危险度 0.75，95% CI 0.63–0.90；p=0.0015）；阿卡波糖亦增加逆转为正常糖耐量。早期停药在阿卡波糖组更常见（胀气/腹泻）。IGT 中的标志性**糖尿病预防**证据——标签抗糖尿病药理，非寿命试验。**不复述方案用量。**
 - **Chiasson 等（2003）。** STOP-NIDDM 关于 IGT 中 CVD 与高血压的二次分析（改良 ITT n=1368；平均随访约 3.3 年）。报告阿卡波糖相对安慰剂心血管事件风险较低（HR 0.51，95% CI 0.28–0.95）及新发高血压较低（HR 0.66，0.49–0.89）；心肌梗死驱动大部分 CVD 信号。后续评论对这些次要终点有争议——视为糖尿病预防主终点旁的支持性/有争议 CV 信号，**不是**人类寿命声称。
 - **Chiasson（2006）。** 面向临床的 STOP-NIDDM 糖尿病、高血压与 CVD 发现概述。
@@ -132,6 +143,8 @@ Herrera 等（2023）考察早 vs 晚生命阿卡波糖（与雷帕霉素）对�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| ACE：CHD+IGT 中 MACE 未降；糖尿病发病更低 | A | Holman 2017 |
+| STOP-NIDDM 事后：阿卡波糖降低新发高血压 | B（事后） | Hanefeld 2012 |
 | 阿卡波糖延缓 IGT 糖尿病（STOP-NIDDM） | A | Chiasson 2002 |
 | STOP-NIDDM 次要 CVD/高血压获益 | B（次要；有争议） | Chiasson 2003 |
 | 延长 HET3 小鼠寿命（雄性 &gt; 雌性） | D→C（重复 ITP） | Harrison 2014、2019 |

@@ -71,6 +71,14 @@ sources:
     title: "Kasper S, Dienel A (2017). Rhodiola rosea extract in burnout symptoms: multicenter open-label exploratory trial. Neuropsychiatr Dis Treat 13:889-898"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21036578/"
+    title: "Hung SK et al. (2011). Effectiveness and efficacy of Rhodiola rosea: systematic review of RCTs. Phytomedicine 18(4):235-244"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/11081987/"
+    title: "Darbinyan V et al. (2000). Rhodiola SHR-5 and night-duty fatigue in physicians: double-blind crossover. Phytomedicine 7(5):365-371"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 22
 ---
@@ -94,6 +102,9 @@ sidebar:
 传统适应原框架；提出的 HPA 轴与单胺能效应在严格人体药理中映射不全（Ishaque 2012）。提取物标准化（部分试验为 SHR-5）参差。
 
 ## 人体证据
+
+- **Hung 等（2011）。** 11 项安慰剂对照口服红景天单方 RCT 系统评价（体能 6、脑力 4、精神健康诊断 2）。作者按 Jadad 判多数试验中等/良好，轻度 AE 少，并结论在这些域可能有获益——但强调个别阳性研究**缺乏独立重复**。相对 Ishaque 2012 高偏倚批判略偏乐观的早期综合——两篇综述宜对照阅读（PMID: 21036578）。
+- **Darbinyan 等（2000）。** 56 名年轻健康医师夜班疲劳的标准化 SHR-5 提取物 vs 安慰剂双盲交叉（两周活性期+洗脱）。首个两周活性期 RRE 显著改善 Fatigue Index / 感知–认知成套测验；未报告副作用。适应原营销常引的经典品牌提取物阳性——小样本、较旧设计，Ishaque 标为偏倚风险。**无方案用量**（PMID: 11081987）。
 
 ### Ishaque 2012 系统评价
 
@@ -124,6 +135,8 @@ Punja 等（2014）将 48 名轮班护生随机至红景天（n=24）或安慰�
 | --- | --- | --- |
 | WS 1375 生活应激开放研究 | C（开放） | Edwards 2012 |
 | WS 1375 倦怠开放探索 | C（开放） | Kasper 2017 |
+| Hung 2011：可能的体能/脑力获益；重复不足 | B | Hung 2011 |
+| SHR-5 或可减轻医师夜班疲劳（交叉） | B/C（较旧，偏倚风险） | Darbinyan 2000 |
 | 一般用途抗疲劳适应原 | C / 未确立 | Ishaque 2012 |
 | SHR-5 有助于压力相关疲劳（单次 RCT） | C | Olsson 2009 |
 | 有助于轮班护生疲劳 | 不支持（有害信号） | Punja 2014 |

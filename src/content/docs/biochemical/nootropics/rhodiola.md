@@ -71,6 +71,14 @@ sources:
     title: "Kasper S, Dienel A (2017). Rhodiola rosea extract in burnout symptoms: multicenter open-label exploratory trial. Neuropsychiatr Dis Treat 13:889-898"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21036578/"
+    title: "Hung SK et al. (2011). Effectiveness and efficacy of Rhodiola rosea: systematic review of RCTs. Phytomedicine 18(4):235-244"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/11081987/"
+    title: "Darbinyan V et al. (2000). Rhodiola SHR-5 and night-duty fatigue in physicians: double-blind crossover. Phytomedicine 7(5):365-371"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 22
 ---
@@ -101,6 +109,9 @@ Traditional adaptogen framing; proposed HPA-axis and monoaminergic effects remai
 - **Edwards et al. (2012).** Multicentre open-label single-arm study (n=101) of standardised *Rhodiola rosea* extract WS® 1375 for 4 weeks in subjects with life-stress symptoms. Multiple stress, fatigue and disability questionnaires improved from baseline; adverse events mostly mild; no serious AEs reported. **Open-label / no placebo arm** — supportive tolerability and symptom-trend data, not confirmatory efficacy. **No regimen amounts reproduced.**
 
 
+- **Hung et al. (2011).** Systematic review of 11 placebo-controlled RCTs of oral *R. rosea* mono-preparations (physical performance n=6; mental performance n=4; mental-health diagnoses n=2). Authors judged most trials moderate/good quality on Jadad, with few mild AEs, and concluded possible benefits across those domains — but stressed **lack of independent replications** of individual positive studies. Earlier, somewhat more optimistic synthesis than Ishaque 2012’s high-bias critique — read the two reviews together (PMID: 21036578).
+- **Darbinyan et al. (2000).** Double-blind crossover of standardised SHR-5 extract vs placebo in 56 young healthy physicians on night duty (two-week active periods with washout). Fatigue Index / perceptive–cognitive battery improved significantly on RRE in the first two-week active period; no side-effects reported. Classic branded-extract positive often cited in adaptogen marketing — small, older design that Ishaque flags for bias risk. **No regimen amounts** (PMID: 11081987).
+
 ### Ishaque 2012 systematic review
 
 Ishaque et al. (2012) screened 206 articles; 11 met inclusion (10 described as RCTs, one CCT). Two of six physical-fatigue trials in healthy people reported benefit; three of five mental-fatigue RCTs reported benefit. **All** included studies had high risk of bias or reporting flaws that blocked valid bias assessment. Conclusion: evidence contradictory; a rigorously designed, well-reported RCT is needed.
@@ -127,6 +138,8 @@ Punja et al. (2014) randomised 48 nursing students on shift work to *R. rosea* (
 | --- | --- | --- |
 | WS 1375 life-stress open-label | C (open) | Edwards 2012 |
 | WS 1375 burnout open exploratory | C (open) | Kasper 2017 |
+| Hung 2011: possible physical/mental benefits; replication gaps | B | Hung 2011 |
+| SHR-5 may cut night-duty fatigue in physicians (crossover) | B/C (older, bias risk) | Darbinyan 2000 |
 | Anti-fatigue adaptogen in general use | C / not established | Ishaque 2012 |
 | SHR-5 helps stress-related fatigue (single RCT) | C | Olsson 2009 |
 | Helps shift-work nursing fatigue | Not supported (signal harmful) | Punja 2014 |

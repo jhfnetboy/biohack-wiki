@@ -66,6 +66,10 @@ sources:
     title: "Kraus WE et al. (2019). CALERIE (non-pharmacologic aging intervention context). Lancet Diabetes Endocrinol 7(9):673-683"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33007928/"
+    title: "Kumar P et al. (2020). GlyNAC in aging HIV patients: open-label pilot of GSH/aging defects. Biomedicines 8(10):390"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---
@@ -100,6 +104,8 @@ GlyNAC 是甘氨酸与 N-乙酰半胱氨酸的组合，用于支持谷胱甘肽�
 
 ## 人体证据
 
+- **Kumar 等（2020；HIV / 早衰试点）。** 开放标签：8 名 HIV 感染者 vs 8 名匹配未感染对照基线；PWH 在 GlyNAC 12 周后再评估，停用 8 周再评估。PWH 相对对照存在多项 GSH、线粒体、氧化应激、炎症、内皮、功能与认知缺陷，GlyNAC 期间改善并在**停用后回退**。将 GlyNAC 框为 PWH 早衰表型候选——小样本、治疗期无对照设计；桥接本页后续老年 RCT/试点，**非**一般长寿方案。**无方案用量**（PMID: 33007928）。
+
 - **Kumar 等（2021）。** 试点：老年成人 GlyNAC 改善 GSH 缺乏、氧化应激、线粒体指标、炎症、胰岛素抵抗、内皮功能、基因毒性、认知、力量、步态与身体组成（作者报告）；**停用约 12 周后获益回退**——持久性并非自动。
 - **Kumar 等（2023）。** 随机临床试验（NCT01870193）：相对青年，老年有 GSH 缺乏与多项缺陷；GlyNAC（非安慰剂）在 16 周内改善/纠正这些缺陷，并报告安全耐受（小样本；许多次要终点）。
 - **Lizzo 等（2022）。** 健康老年成人更大 RCT（n=114；短程 GlyNAC vs 安慰剂臂）。**主要谷胱甘肽氧化还原终点总体未达标**；作者报告安全/耐受，仅在高氧化应激/低基线总 GSH 亚组见事后信号。与 Kumar 系列形成独立对照——重复与人群选择很重要。
@@ -118,6 +124,7 @@ GlyNAC 是甘氨酸与 N-乙酰半胱氨酸的组合，用于支持谷胱甘肽�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| GlyNAC 改善 PWH 早衰标志（开放标签；停用回退） | B/C | Kumar 2020 |
 | GlyNAC 改善老年 GSH 与部分衰老相关指标 | A | Kumar 2023 |
 | GlyNAC 在健康老年成人总是升高 GSH 氧化还原 | A，总体不支持 | Lizzo 2022 |
 | GlyNAC 延长寿命 | 不支持 | — |
