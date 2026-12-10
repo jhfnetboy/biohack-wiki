@@ -77,6 +77,14 @@ sources:
     title: "Sherratt SCR et al. (2024). Do patients benefit from omega-3 fatty acids? Cardiovasc Res 119(18):2884-2901"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38873793/"
+    title: "Miyauchi K et al. (2024). RESPECT-EPA: icosapent ethyl in statin-treated CAD with low EPA/AA. Circulation 150(6):425-434"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40974959/"
+    title: "Sheppard JP et al. (2025). EPA vs EPA/DHA on CV mortality: meta-analysis of RCTs. JACC Adv 4(10 Pt 2):102149"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -97,6 +105,8 @@ Omega-3 fatty acids from fish oil (EPA and DHA) are among the most studied suppl
 
 
 - **VITAL n-3 arm (Manson et al. 2019).** 25,871 adults, median 5.3 years. Major CVD: 386 vs 419 events (HR 0.92, 0.80–1.06). Invasive cancer HR 1.03 (0.93–1.13). Total myocardial infarction was lower as a secondary end point (HR 0.72, 0.59–0.90). All-cause mortality HR 1.02 (0.90–1.15). No excess bleeding or other serious adverse events were observed in the abstract summary.
+- **RESPECT-EPA (Miyauchi et al. 2024).** Open-label blinded-endpoint RCT in Japan: statin-treated chronic CAD with low EPA/AA ratio randomised to icosapent ethyl vs control (n≈2500 with low ratio). Primary CV composite was numerically lower with EPA but **not** statistically significant (HR 0.79, 95% CI 0.62–1.00; p=0.055); a secondary coronary-events composite was lower (HR 0.73, 0.55–0.97); new-onset AF was higher with EPA (3.1% vs 1.6%). Nuances Sherratt’s EPA-only narrative — supportive secondary signals without a clear primary win. **No regimen amounts reproduced.**
+- **Sheppard et al. (2025).** Meta-analysis of RCTs comparing purified EPA vs mixed EPA/DHA on CVD-attributable mortality (~127k participants across 16 trials including RESPECT-EPA). Authors report significant CVD-mortality reduction with purified EPA vs standard therapy, with the EPA/DHA mixed formulations not showing the same pooled mortality benefit in their synthesis — aligns with formulation-aware reading of REDUCE-IT vs STRENGTH.
 - **Sherratt et al. (2024).** Narrative review synthesising why mixed EPA+DHA low-dose and carboxylic-acid formulations often fail outcome trials (STRENGTH, OMEMI) while EPA-only programmes (JELIS, REDUCE-IT, RESPECT-EPA) reduced events in high-risk patients. Authors emphasise EPA-specific plaque/membrane/endothelial biology beyond triglyceride lowering and argue prescription-grade EPA-only formulations differ from fish-oil supplements. Supports formulation-aware reading of this page — **not** a license for OTC fish-oil stacks as REDUCE-IT equivalents.
 - **REDUCE-IT (Bhatt et al. 2019).** 8,179 statin-treated patients with elevated triglycerides, median 4.9 years. Primary end point 17.2% vs 22.0% (HR 0.75, 0.68–0.83). Cardiovascular death 4.3% vs 5.2% (HR 0.80, 0.66–0.98). More hospitalisation for atrial fibrillation or flutter (3.1% vs 2.1%). Serious bleeding 2.7% vs 2.1% (P=0.06).
 - **STRENGTH (Nicholls et al. 2020).** 13,078 high-risk statin-treated patients. Omega-3 carboxylic acids vs corn oil: primary events 12.0% vs 12.2% (HR 0.99, 0.90–1.09). Stopped early for low probability of benefit. More gastrointestinal adverse events with omega-3 CA (24.7% vs 14.7%).

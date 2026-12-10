@@ -77,6 +77,14 @@ sources:
     title: "Sherratt SCR et al. (2024). Do patients benefit from omega-3 fatty acids? Cardiovasc Res 119(18):2884-2901"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38873793/"
+    title: "Miyauchi K et al. (2024). RESPECT-EPA: icosapent ethyl in statin-treated CAD with low EPA/AA. Circulation 150(6):425-434"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40974959/"
+    title: "Sheppard JP et al. (2025). EPA vs EPA/DHA on CV mortality: meta-analysis of RCTs. JACC Adv 4(10 Pt 2):102149"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -95,6 +103,8 @@ sidebar:
 - **Bassuk 等（2023）。** 以 VITAL 为大型一般人群一级预防 n-3 RCT 的更新综述，并覆盖二级预防试验与更新荟萃。重申 VITAL **主要重大 CVD 复合终点阴性**与部分次要冠脉信号，并强调 REDUCE-IT（icosapent ethyl）与 STRENGTH（omega-3 羧酸）在剂型/人群上的区别。本站不复述该综述中的补充剂或药物方案。
 
 - **VITAL n-3 组（Manson 等 2019）。** 25,871 人，中位 5.3 年。主要 CVD：386 vs 419（HR 0.92，0.80–1.06）。浸润性癌症 HR 1.03（0.93–1.13）。总心梗作为次要终点较低（HR 0.72，0.59–0.90）。全因死亡率 HR 1.02（0.90–1.15）。摘要总结中未观察到出血或其他严重不良事件过多。
+- **RESPECT-EPA（Miyauchi 等 2024）。** 日本开放盲终点 RCT：他汀治疗的慢性 CAD 且 EPA/AA 低者随机至二十碳五烯酸乙酯 vs 对照（低比值约 2500 人）。主要 CV 复合终点数值更低但**未**达统计显著（HR 0.79，95% CI 0.62–1.00；p=0.055）；次要冠脉事件复合较低（HR 0.73，0.55–0.97）；新发房颤在 EPA 组更高（3.1% vs 1.6%）。为 Sherratt 仅 EPA 叙事增加 nuance——次要信号支持但主终点未清晰获胜。**不复述方案用量。**
+- **Sheppard 等（2025）。** 纯化 EPA vs 混合 EPA/DHA 对 CVD 归因死亡的 RCT 荟萃（16 项试验约 12.7 万人，含 RESPECT-EPA）。作者报告纯化 EPA 相对标准预防显著降低 CVD 死亡，混合 EPA/DHA 在其综合中未显示同等合并死亡获益——与 REDUCE-IT vs STRENGTH 的制剂敏感解读一致。
 - **Sherratt 等（2024）。** 叙事综述：为何混合 EPA+DHA 低剂量与羧酸制剂结局试验常失败（STRENGTH、OMEMI），而仅 EPA 方案（JELIS、REDUCE-IT、RESPECT-EPA）在高危人群降低事件。作者强调 EPA 特异斑块/膜/内皮生物学超出降甘油三酯，并主张处方级仅 EPA 制剂不同于鱼油补充剂。支持对本页作“制剂敏感”解读——**不是**把 OTC 鱼油堆叠等同 REDUCE-IT 的许可证。
 - **REDUCE-IT（Bhatt 等 2019）。** 8,179 名他汀治疗、甘油三酯升高患者，中位 4.9 年。主要终点 17.2% vs 22.0%（HR 0.75，0.68–0.83）。心血管死亡 4.3% vs 5.2%（HR 0.80，0.66–0.98）。房颤/扑动住院更多（3.1% vs 2.1%）。严重出血 2.7% vs 2.1%（P=0.06）。
 - **STRENGTH（Nicholls 等 2020）。** 13,078 名高危他汀治疗患者。Omega-3 羧酸 vs 玉米油：主要事件 12.0% vs 12.2%（HR 0.99，0.90–1.09）。因获益概率低提前终止。Omega-3 CA 胃肠不良事件更多（24.7% vs 14.7%）。
