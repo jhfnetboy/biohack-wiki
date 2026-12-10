@@ -150,6 +150,7 @@ sources:
 - [睡眠（生活方式）](/zh-cn/lifestyle/sleep/)
 - [替尔泊肽](/zh-cn/peptides/tirzepatide/)
 - [量化自我概览](/zh-cn/quantified-self/)
+- [睡眠时贴口](/zh-cn/lifestyle/mouth-taping/)
 
 [^save]: McEvoy RD 等，N Engl J Med 2016;375:919–931。
 [^ipd]: Sánchez-de-la-Torre M 等，JAMA 2023;330:1255–1265。

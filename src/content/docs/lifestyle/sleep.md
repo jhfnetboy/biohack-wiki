@@ -176,6 +176,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Blue light and sleep](/lifestyle/blue-light/)
 - [Sleep apnea and home sleep testing](/quantified-self/sleep-apnea-home-testing/)
 - [Emideltide (DSIP)](/peptides/emideltide-dsip/)
+- [Mouth taping during sleep](/lifestyle/mouth-taping/)
 
 [^spi]: Spiegel K et al., Lancet 1999;354:1435–1439.
 [^van]: Van Dongen HP et al., Sleep 2003;26:117–126.

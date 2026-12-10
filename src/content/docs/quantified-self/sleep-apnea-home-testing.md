@@ -150,6 +150,7 @@ This page does not diagnose, interpret test results or recommend a treatment, an
 - [Sleep (lifestyle)](/lifestyle/sleep/)
 - [Tirzepatide](/peptides/tirzepatide/)
 - [Quantified self overview](/quantified-self/)
+- [Mouth taping during sleep](/lifestyle/mouth-taping/)
 
 [^save]: McEvoy RD et al., N Engl J Med 2016;375:919–931.
 [^ipd]: Sánchez-de-la-Torre M et al., JAMA 2023;330:1255–1265.
