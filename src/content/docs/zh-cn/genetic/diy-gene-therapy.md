@@ -57,6 +57,10 @@ sources:
     title: "Knoepfler P (15 Oct 2015). Claim of Liz Parrish DIY gene therapy… The Niche"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/14567964/"
+    title: "Raper SE et al. (2003). Fatal SIRS after adenoviral gene transfer — DIY risk contrast"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -120,7 +124,7 @@ FDA 自我给药页（打开核实）写明：面向公众提供用于自我给�
 | 海外抗衰老输注 | 细节未核实；本页未发现 BioViva 式自我实验的同行评议疗效包（Regalado 2015；Knoepfler）。 |
 | 「和 Casgevy 一样」 | Casgevy 需要多中心试验、预处理与 BLA 审评——见上文对照表。 |
 
-**安全主题（非操作）：** 感染；对病毒或细菌蛋白的免疫反应；若功能性编辑器进入人体细胞则可能有插入或脱靶基因组损害；未知生物分布；绝望患者跳过受监管医疗时的次生伤害。Zettler、Guerrini 与 Sherkow（2019）指出遗传生物黑客尴尬地横跨药品、器械与行医制度——**现有规则已使销售用于自我给药的 DIY 基因治疗产品违法**，即使标签写「非人体用」而营销暗示相反。
+**安全主题（非操作）：** 感染；对病毒或细菌蛋白的免疫反应；若功能性编辑器进入人体细胞则可能有插入或脱靶基因组损害；未知生物分布；绝望患者跳过受监管医疗时的次生伤害。受监管基因治疗已有记载的灾难性失败模式——**Jesse Gelsinger** 的致命腺病毒炎症反应（1999）以及 γ-逆转录病毒矫正后的 **SCID-X1** 插入致白血病（见[基因治疗安全史](/zh-cn/genetic/gene-therapy-safety-history/)）。DIY 试剂盒继承这些载体/编辑器风险类别，却**没有**机构剂量核算、长期克隆监测或 IND 毒理。Zettler、Guerrini 与 Sherkow（2019）指出遗传生物黑客尴尬地横跨药品、器械与行医制度——**现有规则已使销售用于自我给药的 DIY 基因治疗产品违法**，即使标签写「非人体用」而营销暗示相反。
 
 本维基规则绝对：**无质粒图谱、无试剂盒购物清单、无注射手法。** 批判 ≠ 配方。
 

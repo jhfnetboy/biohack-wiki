@@ -58,6 +58,10 @@ sources:
     title: "CNN (6 Apr 2017). At-home genetic test for 10 diseases gets first FDA approval"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31761530/"
+    title: "Karavani E et al. (2019). Screening human embryos for polygenic traits has limited utility. Cell 179(6):1424-1435.e8"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/34635206/"
     title: "Lencz T et al. (2021). Utility of polygenic embryo screening for disease depends on the selection strategy. eLife 10:e64716"
     accessed: "2026-12-10"
@@ -81,6 +85,7 @@ sidebar:
 | --- | --- | --- |
 | PRS 能否识别高风险成人？ | Khera 等（2018）发现 8.0% 人群 CAD 风险 >3×——约为效应相近的罕见单基因 CAD 突变流行率的 20 倍。 | *Nat Genet* |
 | 胚胎 PRS（PGT-P）？ | ESHG 作者（Forzano 2022）称未经验证/不伦理；ACMG（2024）不建议临床提供。 | EJHG；ACMG |
+| 性状增益上限 | Karavani 2019：平均约 **2.5 cm** 身高 / **2.5 IQ** 分；最高分≠最高个 | *Cell* |
 | DTC 遗传监管 | FDA 警告 23andMe（2013-11-22）；2017-04-06 授权首批 DTC 遗传健康风险报告。 | FDA 信函/档案 |
 | 23andMe 2025 | TTAM 于 2025-07-14 在 Chapter 11 后完成对 PGS/研究资产的收购。 | Nasdaq PR |
 | 标记 PRS 的试验 | 2026-12-10 ClinicalTrials.gov **154** 项。 | API |
@@ -108,6 +113,8 @@ Khera 等（2018）显示 CAD PRS 可比罕见单基因 CAD 突变把更大比�
 
 
 ## 建模：PGT-P 可能买到的收益有多小
+
+Karavani 等（《Cell》2019；PMID 31761530）用理论、模拟与真实家系数据量化：选出评分最高的 IVF 胚胎相对平均胚胎的**性状**增益。按当时多基因评分，平均增益仅约身高 **≈2.5 cm**、认知能力 **≈2.5 IQ 分**——随胚胎数增加很慢、随评分解释方差增加较快——但**预测区间很宽**。在大核家系中，身高评分最高的孩子成年后**多数并不是最高者**。该文是对复杂性状“设计婴儿”营销最清晰的定量反驳。
 
 Lencz 等（《eLife》2021；PMID 34635206）在责任阈值框架下建模：针对**单一**疾病的多基因胚胎筛查预期能降低多少复杂疾病风险。核心结果是**选择策略**（胚胎数量、评分如何排序）强烈决定任何预期效用。若**只排除极高 PRS 胚胎**，预期风险降幅**很小**；相对地，在有足够可移植胚胎时选择**最低 PRS** 胚胎可带来更大的相对风险降幅——但仍取决于 PRS 解释的方差、胚胎数、患病率与父母状态，并需面对多效性风险。配套评论（Fletcher 等，“What’s the use?”，PMID 34635204）概括：按理论框架，针对多基因性状筛选胚胎**获益很少**。该文用精神分裂症与克罗恩病病例对照的「虚拟」夫妇/子代基因组仿真确认理论预测。
 

@@ -57,6 +57,10 @@ sources:
     title: "Knoepfler P (15 Oct 2015). Claim of Liz Parrish DIY gene therapy… The Niche"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/14567964/"
+    title: "Raper SE et al. (2003). Fatal SIRS after adenoviral gene transfer — DIY risk contrast"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -121,7 +125,7 @@ Public reporting and FDA consumer materials converge on a hard distinction:
 | Anti-aging overseas infusion | Unverified details; no peer-reviewed efficacy package found for BioViva-style self-experiment claims (Regalado 2015; Knoepfler). |
 | “Same as Casgevy” | Casgevy required multi-centre trials, conditioning, and BLA review — see contrast table above. |
 
-**Safety themes (non-instructional):** infection; immune reactions to viral or bacterial proteins; insertional or off-target genomic harm if functional editors reach human cells; unknown biodistribution; secondary harm when desperate patients skip regulated care. Zettler, Guerrini & Sherkow (2019) note that genetic biohacking sits awkwardly across drug, device, and practice-of-medicine regimes—**existing rules already make selling DIY gene-therapy products for self-administration unlawful**, even when labels say “not for human use” while marketing implies otherwise.
+**Safety themes (non-instructional):** infection; immune reactions to viral or bacterial proteins; insertional or off-target genomic harm if functional editors reach human cells; unknown biodistribution; secondary harm when desperate patients skip regulated care. Regulated gene therapy already carries documented catastrophic failure modes—**Jesse Gelsinger’s** fatal adenovirus inflammatory response (1999) and **SCID-X1** insertional leukemias after γ-retroviral correction (see [Gene therapy safety history](/genetic/gene-therapy-safety-history/)). DIY kits inherit those vector/editor risk classes **without** institutional dose accounting, long-term clone surveillance, or IND toxicology. Zettler, Guerrini & Sherkow (2019) note that genetic biohacking sits awkwardly across drug, device, and practice-of-medicine regimes—**existing rules already make selling DIY gene-therapy products for self-administration unlawful**, even when labels say “not for human use” while marketing implies otherwise.
 
 This wiki’s rule is absolute: **no plasmid maps, no kit shopping lists, no injection technique.** Critique ≠ recipe.
 

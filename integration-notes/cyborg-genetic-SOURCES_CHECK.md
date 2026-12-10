@@ -1464,3 +1464,10 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 - `cyborg/workplace-microchipping` (+zh): primary **2005 Wis. Act 482** PDF (WebFetch; curl egress 000) — §146.25 text, ≤$10,000/day forfeit.
 - `cyborg/verichip-and-medical-id` (+zh): same Act 482 primary + timeline/ethics cross-link.
 - `genetic/epigenome-editing` (+zh): Qi 2013 PMID 23452860 + Gilbert 2013 PMID 23849981 CRISPRi foundation (PubMed HTTP 203).
+
+
+## Wave13 append — PGT-P Karavani + payment adoption + DIY safety critique (2026-12-10 ~19:35 +07)
+
+- `genetic/polygenic-scores` (+zh): Karavani *Cell* 2019 PMID 31761530 — ≈2.5 cm / ≈2.5 IQ mean embryo-selection gains; top score ≠ tallest in most large families (PubMed 203).
+- `cyborg/payment-implants` (+zh): Gangadharbatla *Heliyon* 2020 PMID 32426543 — N=1,063 risk/privacy predictors for embedded-tech adoption.
+- `genetic/diy-gene-therapy` (+zh): explicit Gelsinger/SCID-X1 contrast via gene-therapy-safety-history + Raper PMID 14567964.
