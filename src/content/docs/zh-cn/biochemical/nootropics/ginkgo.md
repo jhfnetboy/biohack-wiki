@@ -70,6 +70,14 @@ sources:
     title: "Williamson JD et al. (2008). Design differences between GEM and GuidAge. J Nutr Health Aging 12(1):73S-9S"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22959218/"
+    title: "Schneider LS (2012). Ginkgo and AD: key negatives and lessons from GuidAge. Lancet Neurol 11(10):836-7"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27940086/"
+    title: "Yuan Q et al. (2017). Effects of Ginkgo biloba on dementia: an overview of systematic reviews. J Ethnopharmacol 195:1-9"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 17
 ---
@@ -89,6 +97,8 @@ sidebar:
 - **DeKosky 等（2008）。** GEM 痴呆预防 RCT：523 例新发痴呆。痴呆率 3.3 vs 2.9 /100 人年（银杏 vs 安慰剂）。全因痴呆 HR 1.12（0.94–1.33）；AD HR 1.16（0.97–1.39）。对 MCI 进展无效应。
 - **Snitz 等（2009）。** GEM 认知下降分析：记忆、注意、视空间、语言与执行功能年下降率组间无差异。
 - **GuidAge（Vellas 等 2012）。** 法国基层 RCT：2 854 名 ≥70 岁自诉记忆主诉者随机至标准化银杏提取物（EGb761）或安慰剂，随访 5 年。很可能阿尔茨海默：61 vs 73（1.2 vs 1.4 /100 人年；HR 0.84，0.60–1.18；p=0.306）——**不是**显著预防效应。死亡与卒中计数相近。Schneider 同期评论将 GuidAge 列为植物痴呆预防的关键阴性教训。
+
+- **Yuan 等（2017）。** 对 12 项银杏提取物用于痴呆或认知损害的系统综述/荟萃的总览。证据质量介于低到中等。作者汇总：在较长疗程的**治疗**设定下，相对安慰剂在认知、日常生活活动与临床总体印象上可能有益；较短疗程证据不足。该治疗车道总览**不能**推翻 GEM 与 GuidAge 的大型**预防**阴性——问题与人群不同。
 - **Tiemtad 等（2026）。** 健康成人相对 Bacopa 的 NMA（见 [Bacopa](/zh-cn/biochemical/nootropics/bacopa/)）：**不能**推翻 GEM/GuidAge 痴呆预防阴性——人群与终点不同。
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “ginkgo biloba dementia” 列出 20 条记录。
@@ -115,6 +125,7 @@ sidebar:
 | 银杏预防老年人痴呆 | A，不支持 | DeKosky 2008 |
 | 银杏减缓认知下降 | A，不支持 | Snitz 2009 |
 | GuidAge：预防阿尔茨海默病 | A，不支持 | Vellas 2012 |
+| 痴呆*治疗*荟萃（非预防） | B/C（综述质量不一） | Yuan 2017 总览 |
 
 ## 限度
 
