@@ -68,6 +68,10 @@ sources:
     title: "ClinicalTrials.gov search: microdosing (68 records on 10 Dec 2026, not all psychedelic)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35918311/"
+    title: "Cavanna F et al. (2022). Microdosing with psilocybin mushrooms: double-blind placebo-controlled study. Transl Psychiatry 12(1):307"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -100,6 +104,8 @@ sidebar:
 - **澳大利亚。** 自 2023 年 7 月 1 日起，裸盖菇素只能由 TGA 授权的精神科医生开具用于难治性抑郁（MDMA 用于 PTSD）；其他用途两者仍属附表 9 禁用物质，基本限于临床试验。这是全剂量辅助治疗，不是微剂量。
 - **其他地区**（欧盟各国、泰国、中国）本页未核查；大多数地方持有属违法。
 
+- **Cavanna 等（2022）。** 开始裸盖菇微剂量的人群双盲安慰剂对照研究（n=34），评估急性/短期主观效应、创造力、认知、知觉与 EEG。急性效应强于安慰剂主要见于正确识别实验条件者；EEG 显示 theta 功率下降且 Lempel-Ziv 复杂度保留。其余测量**无**增强幸福感、创造力或认知的证据（少数小幅偏向损害）。作者结论：至少部分微剂量轶事获益由期望驱动（PMID: 35918311）。**无用量或方案。**
+
 ## 争议与风险
 
 - **设盲。** 预期和破盲可以解释大部分报告的益处（Szigeti 2021、2023）。
@@ -110,6 +116,7 @@ sidebar:
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 裸盖菇微剂量增强创造力/认知 vs 安慰剂 | 不支持 | Cavanna 2022 |
 | 微剂量比安慰剂更能改善幸福感或认知 | A，不支持 | Szigeti 2021；de Wit 2022 |
 | 微剂量 LSD 改变时间知觉和睡眠时长 | A，小型单项试验 | Yanakieva 2019；Allen 2024 |
 | 反复微剂量的长期安全性 | 未找到证据 | — |

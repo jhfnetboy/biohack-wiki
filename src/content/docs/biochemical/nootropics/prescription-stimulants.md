@@ -62,6 +62,10 @@ sources:
     title: "US DEA. Drug Scheduling (examples by schedule)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30097390/"
+    title: "Cortese S et al. (2018). Comparative efficacy/tolerability of ADHD medications: SR and network meta-analysis. Lancet Psychiatry 5(9):727-738"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -103,6 +107,8 @@ Methylphenidate (Ritalin, Concerta) and amphetamines (Adderall, Dexedrine) are a
 
 - **Farhat et al. (2025).** Network meta-analysis of 102 short-term RCTs (median ~7 weeks) of ADHD medications in children/adolescents (n=13 315) and adults (n=9387). Amphetamines, atomoxetine, lisdexamfetamine, methylphenidate and viloxazine raised SBP, DBP and/or pulse vs placebo in one or both age bands (mean increments typically ~1–6 units depending on drug/parameter; CINeMA confidence mixed). Authors conclude clinicians should monitor BP and pulse with **any** ADHD pharmacological intervention, not stimulants alone; longer-term causal CV evidence still lacking. Labelling/safety lane — not a consumer enhancement guide. **No regimen amounts reproduced.**
 
+- **Cortese et al. (2018).** Network meta-analysis of ADHD medications across ages (133 double-blind RCTs; ~10k children/adolescents and ~8k adults in efficacy analyses near 12 weeks). All included drugs beat placebo on clinician-rated ADHD core symptoms in youth near 12 weeks; taking efficacy and tolerability together, authors favour **methylphenidate** as preferred short-term first choice in children/adolescents and **amphetamines** in adults, while urging long-term outcome research. **Labelled ADHD treatment evidence** — not a healthy-adult neuroenhancement endorsement (PMID: 30097390).
+
 ## Controversies and risks
 
 - **Perception gap.** Users feel more focused and motivated; measured gains are small.
@@ -114,6 +120,7 @@ Methylphenidate (Ritalin, Concerta) and amphetamines (Adderall, Dexedrine) are a
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| ADHD meds: MPH preferred short-term in youth; amphetamines in adults | A | Cortese 2018 NMA |
 | Methylphenidate gives small gains in recall, sustained attention and inhibitory control in rested healthy adults | A, small effects | Roberts 2020; Ilieva 2015 |
 | d-Amphetamine improves cognition in rested healthy adults | A, not supported in Roberts 2020 | Roberts 2020 |
 | Non-medical use improves grades | B, little evidence | Faraone 2020 |

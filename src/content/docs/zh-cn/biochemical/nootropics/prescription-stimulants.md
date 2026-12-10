@@ -64,6 +64,10 @@ sources:
     title: "US DEA. Drug Scheduling (examples by schedule)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30097390/"
+    title: "Cortese S et al. (2018). Comparative efficacy/tolerability of ADHD medications: SR and network meta-analysis. Lancet Psychiatry 5(9):727-738"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -98,6 +102,8 @@ sidebar:
 - **2023 年黑框警告。** 2023 年 5 月 11 日，FDA 要求对全类别的黑框警告及其他说明书章节进行更新，涵盖误用、滥用、成瘾、过量和死亡，并告诉患者绝不要与他人分享药物。FDA 的文献回顾发现，非医疗使用兴奋剂的人中有 56%–80% 从朋友或家人处获得，通常免费；10%–20% 使用的是自己的处方。FDA 指出过去一年非医疗使用率最高的是 18–25 岁青年、大学生以及患 ADHD 的青少年和青年。
 - **其他地区**本页未核查。
 
+- **Cortese 等（2018）。** 跨年龄 ADHD 药物网络荟萃（133 项双盲 RCT；约 12 周疗效分析中儿童/青少年约 1 万、成人约 8 千）。青少年中所有纳入药物在临床医生评定的 ADHD 核心症状上均优于安慰剂；综合疗效与耐受性，作者倾向儿童/青少年短期首选**哌甲酯**、成人首选**苯丙胺类**，并呼吁长期结局研究。属**获批 ADHD 治疗证据**——非健康成人神经增强背书（PMID: 30097390）。
+
 ## 争议与风险
 
 - **感知差距。** 用户觉得更专注、更有动力；测得的提升很小。
@@ -109,6 +115,7 @@ sidebar:
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| ADHD 药物：青少年短期首选哌甲酯；成人苯丙胺类 | A | Cortese 2018 NMA |
 | 哌甲酯小幅改善睡眠充足健康成人的回忆、持续注意和抑制控制 | A，效应小 | Roberts 2020；Ilieva 2015 |
 | 右旋苯丙胺改善睡眠充足健康成人的认知 | A，Roberts 2020 不支持 | Roberts 2020 |
 | 非医疗使用能提高成绩 | B，证据很少 | Faraone 2020 |

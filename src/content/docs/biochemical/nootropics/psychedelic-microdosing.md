@@ -67,6 +67,10 @@ sources:
     title: "ClinicalTrials.gov search: microdosing (68 records on 10 Dec 2026, not all psychedelic)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35918311/"
+    title: "Cavanna F et al. (2022). Microdosing with psilocybin mushrooms: double-blind placebo-controlled study. Transl Psychiatry 12(1):307"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -108,6 +112,8 @@ Microdosing means taking repeated doses of a psychedelic, usually LSD or psilocy
 - Long-term psychiatric risk of repeated sub-perceptual dosing outside clinical care
 - Regulatory divergence (e.g. TGA authorised psychiatrist pathways) vs DIY microdosing culture
 
+- **Cavanna et al. (2022).** Double-blind placebo-controlled study in people beginning psilocybin-mushroom microdosing (n=34) assessing acute/short-term subjective effects, creativity, cognition, perception and EEG. Acute effects were stronger than placebo mainly among participants who correctly identified their condition; EEG showed reduced theta power with preserved Lempel-Ziv complexity. Otherwise **no** evidence for enhanced well-being, creativity or cognition (few small shifts toward impairment). Authors conclude expectation underlies at least some anecdotal microdosing benefits (PMID: 35918311). **No amounts or protocols.**
+
 ## Controversies and risks
 
 - **Blinding.** Expectation and unblinding can explain most reported benefit (Szigeti 2021, 2023).
@@ -118,6 +124,7 @@ Microdosing means taking repeated doses of a psychedelic, usually LSD or psilocy
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Psilocybin microdose enhances creativity/cognition vs placebo | Not supported | Cavanna 2022 |
 | Microdosing improves well-being or cognition more than placebo | A, not supported | Szigeti 2021; de Wit 2022; Meshkat 2026 |
 | Microdose LSD changes time perception and sleep duration | A, small single trials | Yanakieva 2019; Allen 2024 |
 | Long-term safety of repeated microdosing | No evidence found | — |
