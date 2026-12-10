@@ -74,6 +74,8 @@ Calorie restriction (CR) without malnutrition is the classic non-drug interventi
 CALERIE's human value is controlled energy restriction without malnutrition, with cardiometabolic risk markers as primary public outcomes. Muscle transcriptomic follow-ons (Das 2023) ask whether CR shifts longevity-related gene programmes — mechanistic colour, not proof of lifespan extension.
 
 ## Human evidence
+- **Waziry et al. (2023; CALERIE post hoc).** DNA-methylation aging measures in the CALERIE phase-2 RCT: CR slowed the **pace** of aging on DunedinPACE vs ad libitum, but did **not** significantly change PhenoAge/GrimAge biological-age estimates; effect sizes were small. Supports a geroscience signal for CR on one pace algorithm without equating clock shifts to proven lifespan extension. Complements Kraus cardiometabolic and Huffman emerging-lipid findings.
+
 
 - **Kraus et al. (2019) — CALERIE phase 2 exploratory outcomes.** 218 adults started 25% CR (n=143) or ad libitum control (n=75). Achieved intake reduction 11.9% vs 0.8%; weight −7.5 kg vs +0.1 kg. Persistent improvements in LDL-C, total/HDL ratio, systolic and diastolic blood pressure, CRP and insulin sensitivity index over 2 years.
 - **Das et al. (2023).** Muscle transcriptomic analyses from CALERIE — CR modulates stress-response and longevity-related gene transcription.
