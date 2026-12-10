@@ -1228,3 +1228,10 @@ Summary: `notes-cyborg-genetic/urlcheck_domain_sweep_summary.md`
 | --- | --- | --- |
 | Gillmore PMID 34215024 | Day-28 TTR −52% (0.1 mg/kg) and −87% (0.3 mg/kg); n=6; NCT04601051 | **Match** in-vivo-editing |
 | companies/gensight-biologics | NCT03293524/02652780/02652767 COMPLETED | Registry-only; no invented vision numbers |
+
+### Gillmore 2025 + Sheth 2026
+
+| Citation | Cited numbers | Abstract | Result |
+| --- | --- | --- | --- |
+| Gillmore PMID 41002250 | n=36; mean FU 27 mo; TTR −90% day 28, −92% month 24; infusion reactions in 21; 1 death cardiac amyloidosis; 1 withdrawal progressive motor decline | Matches RESULTS | **Match** |
+| Sheth PMID 42252696 | Apr 2025 cut: 55/56 (98%) TI ≥12 mo; 38/56 (68%) off iron-removal/chelation | Matches ABS | **Match** |
