@@ -52,7 +52,7 @@ sources:
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32119507/"
-    title: "Bart RM et al. (2026). Shallow Water Blackout.  : doi:"
+    title: "Bart RM et al. (2026). Shallow Water Blackout. StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/28478782/"

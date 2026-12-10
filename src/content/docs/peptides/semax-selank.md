@@ -59,7 +59,7 @@ sources:
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/15792140/"
-    title: "Gusev EI et al. (2005). [Semax in prevention of disease progress and development of exacerbations in patients with cerebrovascular insufficiency]. Zh Nevrol Psikhiatr Im S S Korsakova 105:35-40 doi:"
+    title: "Gusev EI et al. (2005). [Semax in prevention of disease progress and development of exacerbations in patients with cerebrovascular insufficiency]. Zh Nevrol Psikhiatr Im S S Korsakova 105:35-40"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/26356395/"

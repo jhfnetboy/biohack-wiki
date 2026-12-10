@@ -28,7 +28,7 @@ sources:
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/9679884/"
-    title: "Wessells H et al. (1998). Synthetic melanotropic peptide initiates erections in men with psychogenic erectile dysfunction: double-blind, placebo controlled crossover study. J Urol 160:389-93 doi:"
+    title: "Wessells H et al. (1998). Synthetic melanotropic peptide initiates erections in men with psychogenic erectile dysfunction: double-blind, placebo controlled crossover study. J Urol 160:389-93"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/11018622/"

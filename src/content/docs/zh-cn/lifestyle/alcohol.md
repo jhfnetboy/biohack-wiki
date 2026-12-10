@@ -60,7 +60,7 @@ sources:
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/40367254/"
-    title: "Office of the Surgeon General (US) (2025).   : doi:"
+    title: "Office of the Surgeon General (US) (2025). Alcohol and Cancer Risk: The U.S. Surgeon General's Advisory. Washington (DC): US Department of Health and Human Services"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/40768234/"

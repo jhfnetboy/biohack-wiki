@@ -19,7 +19,7 @@ lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
   - url: "https://pubmed.ncbi.nlm.nih.gov/2550304/"
-    title: "Hiltz ME et al. (1989). Antiinflammatory activity of a COOH-terminal fragment of the neuropeptide alpha-MSH. FASEB J 3:2282-4 doi:"
+    title: "Hiltz ME et al. (1989). Antiinflammatory activity of a COOH-terminal fragment of the neuropeptide alpha-MSH. FASEB J 3:2282-4"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/12750433/"
