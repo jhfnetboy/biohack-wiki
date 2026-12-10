@@ -91,6 +91,16 @@ Topical products marketed as "probiotic", "prebiotic" or "microbiome-friendly" a
 - **Strain-level matters.** Disease links often depend on strains, which consumer products and simple tests cannot resolve.
 - **Causality.** Whether microbiome shifts cause or follow skin disease is often unclear.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Grice 2009 | 16S survey, 20 skin sites of healthy humans | Physiologically similar sites harbor similar bacterial communities; site type affects stability | Healthy adults; descriptive |
+| Kong 2012 | Serial skin sampling, children with atopic dermatitis | Community structures differ from controls; treatment-associated rises in diversity preceded improvement | Children; observational |
+| Fitz-Gibbon 2013 | Strain-level metagenomics, 49 acne patients and 52 healthy individuals | *P. acnes* abundance similar, but strain structures differed; some strains associated with acne, others with healthy skin | Association |
+| Nakatsuji 2017 | Isolates from skin, mouse and human reintroduction | Coagulase-negative staphylococci that make antimicrobial peptides against *S. aureus* are common on normal skin but rare in atopic dermatitis | Some animal work |
+| Byrd 2018 | Review | Composition of skin communities in health and disease, focus on *P. acnes*, *S. epidermidis*, *S. aureus* | Review |
+| Gilbert 2018 | Review | Challenges in moving microbiome research from correlation to causation | Review |
 ## Evidence summary
 
 | Claim | Grade | Basis |

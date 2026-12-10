@@ -98,6 +98,16 @@ Gratwohl et al. (2010) counted 50,417 first HSCTs in one survey year, 43% alloge
 - **Cord-blood banking claims.** Private cord-blood banks market "insurance" for future use; the chance an individual will use their own banked cord blood is low, and public banking is often recommended (FDA consumer guidance).
 - **Confusion with clinic "stem cells".** HSCT is the real, proven stem cell therapy; it is unrelated to the fat- or cord-derived injections sold by clinics (see [Stem cell clinics](/cellular/stem-cell-clinics/)).
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Thomas 1957 | Early clinical report | Intravenous bone-marrow infusion in patients receiving radiation and chemotherapy | Historical |
+| Copelan 2006 | Review | Process, sources and complications of HSCT | Review |
+| Gratwohl 2010 | Retrospective survey, 1,327 centers in 71 countries, 2006 | 50,417 first HSCTs; 43% allogeneic, 57% autologous; rates vary widely by region | Registry survey |
+| Gyurkocza 2014 | Review | Conditioning regimens from full-intensity to nonmyeloablative | Review |
+| Zeiser 2017 | Review | Biology, prevention and therapy of acute graft-versus-host disease | Review |
+| Passweg 2023 (EBMT) | European activity survey, 2021 | 47,412 HCTs in 43,109 patients; CAR-T use up 35% | Europe only |
 ## Evidence summary
 
 | Claim | Grade | Basis |

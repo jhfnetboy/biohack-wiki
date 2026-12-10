@@ -96,6 +96,16 @@ Zmora et al. (2018) gave people a common probiotic mix and then sampled along th
 - **Not risk-free.** In critically ill or immunocompromised people, live microbes can cause infection; probiotics should not be assumed safe for everyone.
 - **Colonization myth.** As above, probiotics may not establish in the gut at all.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Hill 2014 | Expert consensus (ISAPP) | Kept the FAO/WHO definition: live microorganisms that, given in adequate amounts, benefit the host | Definition, not evidence |
+| Schnadower 2018 | Randomized, double-blind, 971 US children, *L. rhamnosus* GG vs placebo | No benefit for acute gastroenteritis | One strain |
+| Freedman 2018 | Randomized, double-blind, 886 Canadian children, combination *Lactobacillus* vs placebo | No benefit: moderate-to-severe disease in 26.1% vs 24.7% | One product |
+| Zmora 2018 | Endoscopy-sampled, human (plus mice), 11-strain probiotic vs placebo | Colonization of gut mucosa was person-, region- and strain-specific | Small; healthy adults |
+| Suez 2018 | Human (plus mice), post-antibiotic | Probiotics delayed and left incomplete the recovery of the native microbiome; autologous FMT restored it | Small |
+| Suez 2019 | Perspective review | Conflicting results across strains and formulations | Review |
 ## Evidence summary
 
 | Claim | Grade | Basis |

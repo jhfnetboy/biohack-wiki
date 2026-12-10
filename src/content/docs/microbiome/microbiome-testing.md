@@ -96,6 +96,16 @@ The honest summary (Suez et al., 2019, review) is that the science is promising 
 - **Missed or false alarms.** Wellness tests are not designed to diagnose disease; abnormal gut symptoms need medical evaluation, not a mail-in kit.
 - **Privacy.** Genetic/microbiome data is sensitive; see this wiki's [privacy page](/policies/privacy/) for this site only.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Allaband 2019 | Clinician-oriented review | Lists pitfalls: assuming the microbiome is stable, that diet causes rapid large changes, that everyone shares a core microbiome, and that different lab methods give the same result | Review |
+| Tang 2020 | Review of sampling methods | Fecal samples are only a proxy for intestinal microbiota; biopsies are invasive | Review |
+| McDonald 2018 | American Gut citizen-science project, over 10,000 participants | Unexpected range of beta-diversity in human stool; shipping overgrowth can bias results | Self-selected participants; mainly US, UK, Australia |
+| Gacesa 2022 | Cohort, 8,208 Dutch individuals | Microbiome shaped mainly by environment and cohabitation; about 6.6% of taxa heritable; no universal healthy-microbiome signature | One population |
+| Zmora 2018 | Human (plus mice), endoscopy | Mucosal microbiome only partially correlates with stool | Small |
+| Suez 2019 | Perspective review | Conflicting results across probiotic strains and formulations | Review |
 ## Evidence summary
 
 | Claim | Grade | Basis |

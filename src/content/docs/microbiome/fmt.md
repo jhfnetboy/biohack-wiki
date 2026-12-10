@@ -104,6 +104,15 @@ DeFilipp et al. (2019) reported two immunocompromised patients who developed bac
 - **Donor variability.** "Super-donor" effects are debated; stool is not a standardized drug, which is part of why regulated products were developed.
 - **Long-term unknowns.** Transferring a whole community has uncertain long-term effects.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| van Nood 2013 | Open-label randomized trial, recurrent *C. difficile* | Stopped early: resolution in 13 of 16 (81%) after first donor-feces infusion vs 4 of 13 (31%) on vancomycin | Small; open-label |
+| Cammarota 2017 | European consensus, 28 experts, 10 countries | Recommendations on indications, donor selection, preparation, delivery and setting up FMT centres | Consensus; not a trial |
+| Kang 2017 | Open-label, 18 children with autism | Changes in gut microbiota and reported GI and autism symptoms | Small; no control group |
+| DeFilipp 2019 | Case report, two patients | ESBL-producing *E. coli* bacteremia transmitted by FMT from one donor; one patient died | Case report |
+| Peery 2024 | AGA guideline (GRADE) | Recommendations on fecal microbiota-based therapies, including for recurrent *C. difficile* in immunocompetent adults | Guideline |
 ## Evidence summary
 
 | Claim | Grade | Basis |

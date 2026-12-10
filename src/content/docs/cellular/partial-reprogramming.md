@@ -155,6 +155,20 @@ No market-size estimate from a named research firm was opened for this page.
 - **Model choice.** The best-known lifespan result (Ocampo 2016) was in progeria mice. The old-mouse lifespan study (Macip 2024) comes from a company developing the therapy.
 - **Delivery.** AAV gene therapy and inducible switches add their own risks: immune response to the vector (ER-100 uses a steroid taper) and controlling the "on" dose.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Abad 2013 | Mice, OSKM throughout the body | Teratomas from multiple organs; full reprogramming can occur in vivo | Animal |
+| Ohnishi 2014 | Mice, transient reprogramming | Tumours of undifferentiated cells with altered DNA methylation | Animal |
+| Ocampo 2016 | Premature-aging mice, short cyclic OSKM | Ameliorates hallmarks of aging and prolongs lifespan in the progeria model | Animal model |
+| Lu 2020 | Mouse retinal ganglion cells, OSK | Restores youthful DNA-methylation patterns and vision | Animal |
+| Gill 2022 | Human dermal fibroblasts, in vitro | "Maturation phase transient reprogramming" rejuvenates the transcriptome | In vitro |
+| Browder 2022 | Normally aging mice, long-term | Rejuvenating effects in kidney and skin; epigenetic-clock reversal | Animal |
+| Yang 2023 | ICE mice (induced DNA breaks) | DNA-break repair advanced aging; OSK reversed it | Animal; interpretation contested |
+| Macip 2024 | Aged wild-type mice, AAV-delivered OSK | Extended lifespan | Animal |
+| Lu JY 2025 | Human tissue gene-expression data | "Mesenchymal drift" with age, reduced by partial reprogramming | Correlative; in vitro |
+| Schoenfeldt 2025 | Chemical reprogramming | Improved aging hallmarks in aged human cells; extended *C. elegans* lifespan | In vitro; worm |
 ## Evidence summary
 
 | Claim | Grade | Basis |

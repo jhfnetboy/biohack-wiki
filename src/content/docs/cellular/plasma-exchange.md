@@ -108,6 +108,17 @@ Plasma itself is FDA-recognised for specific indications (such as clotting-facto
 - **Commercial exploitation.** The FDA explicitly warned about for-profit infusions sold on unproven claims.
 - **Procedure risks.** Plasma infusion and exchange carry risks of infection, allergic reactions, transfusion-related acute lung injury, and circulatory overload.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Conboy 2005 | Heterochronic parabiosis, mice | Young systemic environment restored aged muscle and liver progenitor-cell regeneration | Animal |
+| Villeda 2014 | Parabiosis and young-plasma injection, mice | Reversed age-related impairments in cognition and synaptic plasticity | Animal |
+| Castellano 2017 | Human umbilical cord plasma proteins, aged mice | Revitalized hippocampal function | Animal |
+| Sha 2019 (PLASMA) | Randomized trial, young plasma infusion, Alzheimer's | Safe, well tolerated and feasible | Small; not powered for efficacy |
+| Mehdipour 2020 | Plasma replaced with saline-albumin, old mice | Met or exceeded rejuvenation of muscle, liver and brain | Animal |
+| Boada 2020 (AMBAR) | Phase 2b/3 RCT, 347 patients, Alzheimer's | PE-treated patients declined less on ADCS-ADL (52% less decline, p = 0.03); trend on cognition | Mixed endpoints |
+| Fuentealba 2025 | Single-blinded randomized placebo-controlled trial, 42 healthy adults over 50 | TPE safe; epigenetic clocks showed rejuvenation vs placebo | Biomarkers only; small |
 ## Evidence summary
 
 | Claim | Grade | Basis |

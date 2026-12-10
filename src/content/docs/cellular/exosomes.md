@@ -90,6 +90,15 @@ On 6 December 2019 the FDA issued a Public Safety Notification on Exosome Produc
 - **Standardisation.** Even in legitimate research, isolating and characterising EVs is difficult, so products vary widely.
 - **Overlap with stem cell clinics.** Many exosome sellers are the same operators selling unproven cell therapies (see [Stem cell clinics](/cellular/stem-cell-clinics/)).
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Valadi 2007 | Laboratory | Exosomes transfer mRNA and microRNA between cells | In vitro |
+| Lener 2015 | ISEV position paper | How extracellular-vesicle therapeutics should be developed and tested in trials | Expert opinion |
+| Théry 2018 (MISEV2018) | ISEV position statement | Minimum information for studies of extracellular vesicles | Guideline |
+| Kalluri 2020 | Review | Biology, function and biomedical applications of exosomes | Review |
+| FDA 2019 | Public safety notification | Serious adverse events, including bacterial infections, in patients treated with unapproved exosome products | Regulatory notice |
 ## Evidence summary
 
 | Claim | Grade | Basis |

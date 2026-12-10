@@ -103,6 +103,15 @@ On 10 December 2026 ClinicalTrials.gov listed 696 studies for "mesenchymal strom
 - **Marketing beyond evidence.** The approved uses are narrow; clinics marketing MSCs for aging, arthritis or neurological disease are outside the evidence.
 - **Infusion reactions.** Ryoncil's label warns that infusion should be monitored and stopped for reactions such as low blood pressure, fever or breathing difficulty.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Dominici 2006 | ISCT position statement | Minimal criteria: plastic adherence, marker profile, trilineage differentiation | Consensus |
+| Le Blanc 2008 | Multicenter phase II, 55 patients, steroid-resistant severe acute GVHD | 30 complete responses, 9 improved | No control group |
+| Panés 2016 | Phase 3 RCT, 49 hospitals, complex perianal fistulas in Crohn's | Combined remission at week 24: 50% vs 34% placebo | Later not confirmed |
+| Kurtzberg 2020 | Phase 3 single-arm, 54 children, primary steroid-refractory acute GVHD | Day-28 overall response 70.4% vs prespecified control 45% | Single-arm |
+| EMA 2024 | Regulatory decision | Alofisel withdrawn from the EU market; benefit no longer demonstrated | Regulatory |
 ## Evidence summary
 
 | Claim | Grade | Basis |

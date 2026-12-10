@@ -129,6 +129,18 @@ Senescent cells accumulate with age and drive inflammation. Amor et al. (2020) e
 - **Access and cost.** CAR-T is complex, individualised manufacturing. (This page lists no prices.)
 - **Hype in aging.** Senolytic CAR-T results are in mice only; there is no human anti-aging CAR-T.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Gross 1989 | Laboratory, T-cell hybridoma | First chimeric receptor: antibody variable regions fused to T-cell receptor constant regions gave antibody-like, non-MHC-restricted specificity | In vitro |
+| Maude 2014 | 30 children and adults, relapsed/refractory ALL | Complete remission in 27 of 30 (90%) | Single-arm |
+| Neelapu 2017 (ZUMA-1) | Multicenter phase 2, 101 patients treated, refractory large B-cell lymphoma | Objective response rate 82%, 54% complete responses | Single-arm |
+| Maude 2018 (ELIANA) | Global phase 2, 75 patients, pediatric/young-adult B-ALL | Overall remission rate 81% within 3 months | Single-arm |
+| Mackensen 2022 | Compassionate use, 5 patients with refractory SLE | Deep B-cell depletion and clinical improvement | Very small; uncontrolled |
+| Müller 2024 | Case series, 15 patients (SLE, myositis, systemic sclerosis) | All could stop immunosuppressive therapy; CRS mostly grade 1 | Small; uncontrolled |
+| Amor 2020 | Mice | uPAR-specific CAR-T cells cleared senescent cells | Animal |
+| Amor 2024 | Aged mice and mice on a high-fat diet | Improved exercise capacity and metabolic measures | Animal |
 ## Evidence summary
 
 | Claim | Grade | Basis |
