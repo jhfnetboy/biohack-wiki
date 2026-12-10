@@ -48,6 +48,10 @@ sources:
     title: "Determination That GEREF (Sermorelin Acetate) Injection ... Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness. 78 FR 14095 (4 March 2013)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/9005976/"
+    title: "Vittone J et al. (1997). Effects of single nightly injections of growth hormone-releasing hormone (GHRH 1-29) in healthy elderly men. Metabolism 46:89-96"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 35
 ---
@@ -71,12 +75,14 @@ Sermorelin is a synthetic 29-amino-acid fragment of growth hormone-releasing hor
 | Smith 1988 (*Arch Dis Child*) | 16 prepubertal children with GH insufficiency; GHRH 1-40 and/or GHRH 1-29 for a mean of 9 months | 73% of children on pulsatile GHRH 1-40 and 63% on twice-daily GHRH 1-29 showed a growth response; a matched group on conventional GH did significantly better; GH "remains the treatment of choice".[^sm] | Small; open; not randomised against GH. |
 | Corpas 1992 (*JCEM*) | Healthy young (n = 9) and old (n = 10) men; old men took GHRH(1-29) twice daily for 14 days at two doses, crossover | At baseline old men had lower GH-peak duration and IGF-I; only the higher dose significantly raised 24-h GH and IGF-I, after which these did not differ from young men; no effect on fasting glucose, blood pressure or chemistry profiles.[^co] | 14-day hormone endpoints; no body-composition outcome. |
 | Khorram 1997 (*JCEM*) | Single-blind, randomised, placebo-controlled, 19 adults aged 55–71 (10 women, 9 men); 4 weeks placebo then 16 weeks nightly [Nle27]GHRH(1-29)-NH2 | Raised nocturnal GH and IGF-I; skin thickness increased in both sexes; lean body mass, insulin sensitivity, well-being and libido increased in men only; sleep quality unaffected; the only adverse effect was transient hyperlipidaemia.[^kh] | Small; the peptide was a modified analogue, not sermorelin itself. |
+| Vittone 1997 (*Metabolism*) | 11 healthy men aged 64–76 with low IGF-I; nightly GHRH(1-29) for 6 weeks; no placebo control | Increased nocturnal GH release and GH peak amplitude, with no change in IGF-I; two of six muscle-strength measures and one endurance test improved; no change in DEXA muscle or fat, body weight, glucose, insulin or lipids; no significant adverse effects.[^vit] | Small; uncontrolled before–after. |
 | Prakash 1999 (*BioDrugs*) | Review of sermorelin for diagnosis and treatment of idiopathic GH deficiency in children | Once-daily subcutaneous sermorelin was effective in some prepubertal children over 12 months, with data in a few children suggesting the effect is maintained to 36 months; transient facial flushing and injection-site pain were the most common adverse events.[^pr] | Review; limited long-term data; effect on final adult height not determined. |
 | Mendias 2026 (*Sports Med*) | Narrative review of approved and unapproved peptides in sports medicine, listing sermorelin | Says many unapproved peptides show favourable effects in animal models but rigorous human safety data are scarce, with potential for serious harm.[^me] | Narrative review; not sermorelin-specific. |
 
 [^sm]: Smith PJ, Brook CG, Arch Dis Child 1988;63:629–634.
 [^co]: Corpas E et al., J Clin Endocrinol Metab 1992;75:530–535.
 [^kh]: Khorram O et al., J Clin Endocrinol Metab 1997;82:1472–1479.
+[^vit]: Vittone J et al., Metabolism 1997;46:89–96.
 [^pr]: Prakash A, Goa KL, BioDrugs 1999;12:139–157.
 [^me]: Mendias CL, Awan TM, Sports Med 2026;56:1921–1935.
 
@@ -92,6 +98,7 @@ Sermorelin is a synthetic 29-amino-acid fragment of growth hormone-releasing hor
 ## Controversies and open questions
 
 - **Hormone levels versus outcomes.** The adult studies show that GHRH fragments raise GH and IGF-I. Whether that translates into better function, health or longevity in healthy older adults was not tested in these studies.
+- **Nocturnal GH without IGF-I.** In Vittone 1997, nightly GHRH(1-29) raised nocturnal GH but not IGF-I, and body composition did not change, which limits claims that raising GH translates into body-composition benefits.
 - **Sex differences.** In Khorram 1997, lean-mass, insulin-sensitivity and well-being changes were seen in men only.
 - **Comparison with GH.** In children, GH treatment gave a better growth response than GHRH in Smith 1988.
 - **Analogue confusion.** Some "GHRH 1-29" studies used modified analogues such as [Nle27]GHRH(1-29); results should not be assumed to apply to sermorelin unchanged.

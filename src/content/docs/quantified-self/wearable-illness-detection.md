@@ -39,6 +39,10 @@ sources:
     title: "Temple DS et al. (2023). Wearable Sensor-Based Detection of Influenza in Presymptomatic and Asymptomatic Individuals. J Infect Dis 227:864-872"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40471995/"
+    title: "Zwiers LC et al. (2025). Remote early detection of SARS-CoV-2 infections using a wearable-based algorithm: Results from the COVID-RED study, a prospective randomised single-blinded crossover trial. PLoS One 20:e0325116"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Some smartwatches and smart rings offer "illness" or "readiness" alerts based on changes in resting heart rate, heart rate variability, skin temperature and activity. The idea is that infections change these signals before symptoms appear. This page summarises studies of wearable-based early detection of respiratory infections. It is not medical advice, and a wearable alert is not a diagnosis.
@@ -61,18 +65,21 @@ Some smartwatches and smart rings offer "illness" or "readiness" alerts based on
 | Mitratza 2022 (*Lancet Digit Health*) | Systematic review of wearable sensors for detecting SARS-CoV-2 infection | Accuracy of algorithmic models AUC 0.52–0.92; pre-symptomatic detection 20% to 88% of cases, from 14 days to 1 day before symptom onset; evidence still at an early stage.[^mit] | Limited number of studies; several authors employed by a wearable company. |
 | Temple 2023 (*J Infect Dis*) | Controlled influenza A (H3N2) challenge, 20 healthy adults, wearable ECG and activity sensors | Algorithm correctly identified 16 of 17 (94%) positive pre-symptomatic and asymptomatic individuals, on average 23 hours before symptom onset.[^tem] | Small, controlled challenge; needs validation in real-world cohorts. |
 | Phipps 2024 (*npj Digit Med*) | Algorithm study on Oura smart-ring data, 8,000+ participants, 1.3+ million hours | Pre-symptomatic COVID-19 detection ROC AUC 0.725 to 0.777 depending on correction techniques; detection of self-reported fever AUC 0.919 to 0.994; shortness of breath 0.574 to 0.635; early detection improved from an average of 3.5 to 4.1 days before a reported positive test.[^phi] | Self-reported labels; algorithm development study. |
+| Zwiers 2025, COVID-RED (*PLoS One*) | Prospective, single-blinded, two-period randomised crossover trial; 17,825 participants wore an Ava bracelet and reported symptoms; the experimental period used an algorithm combining bracelet and symptom data, the control period daily symptom reports only | The experimental algorithm alerted earlier than symptom reporting (the abstract reports a median of 0 versus 7 days before a positive SARS-CoV-2 test). Over a specified period it had high sensitivity (93.8–99.2%) but very low specificity (0.8–4.2%); on a given day sensitivity was 45–52% with specificity 38–50%. The experimental algorithm overestimated infections.[^zwi] | Crossover design; several authors employed by companies involved in the study; COVID-19 only. |
 
 [^mis]: Mishra T et al., Nat Biomed Eng 2020;4:1208–1220.
 [^ala]: Alavi A et al., Nat Med 2022;28:175–184.
 [^mit]: Mitratza M et al., Lancet Digit Health 2022;4:e370–e383.
 [^tem]: Temple DS et al., J Infect Dis 2023;227:864–872.
 [^phi]: Phipps J et al., npj Digit Med 2024;7:136.
+[^zwi]: Zwiers LC et al., PLoS One 2025;20:e0325116.
 
 ## Controversies and open questions
 
 - **Non-specific alerts.** Alerts can be triggered by stress, alcohol and travel, so an alert does not mean infection.
 - **Wide range of accuracy.** Reported accuracy varies from near chance to high, depending on study, algorithm and population.
 - **Few controlled studies.** Mitratza 2022 noted that all 12 protocols described prospective studies not yet completed or published, including two randomised trials.
+- **Sensitivity versus specificity.** In the randomised COVID-RED trial (Zwiers 2025), the wearable-based algorithm caught most infections but also flagged many periods without infection, so alerting more often is not the same as detecting better.
 - **Industry involvement.** Some review authors are employed by wearable companies; device-maker claims should be read with that in mind.
 - **Not a diagnosis.** These studies evaluate detection of physiological change, not clinical diagnosis.
 

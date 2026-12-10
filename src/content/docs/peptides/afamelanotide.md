@@ -40,6 +40,10 @@ sources:
     title: "SCENESSE (afamelanotide) implant prescribing information, DailyMed (indication: increase pain-free light exposure in adults with EPP; hypersensitivity and skin monitoring warnings)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25230094/"
+    title: "Lim HW et al. (2015). Afamelanotide and narrowband UV-B phototherapy for the treatment of vitiligo: a randomized multicenter trial. JAMA Dermatol 151:42-50"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 39
 ---
@@ -62,10 +66,12 @@ Afamelanotide, also called melanotan I, is a synthetic analogue of alpha-melanoc
 | --- | --- | --- | --- |
 | Langendonk 2015 (*N Engl J Med*) | Two multicentre, randomised, double-blind, placebo-controlled trials of subcutaneous afamelanotide implants in EPP: 74 patients (EU) and 94 patients (US) | US study: median pain-free time in direct sunlight after 6 months 69.4 h vs 40.8 h (p = 0.04). EU study: after 9 months 6.0 h vs 0.8 h (p = 0.005), and fewer phototoxic reactions (77 vs 146, p = 0.04). Quality of life improved in both trials. Adverse events mostly mild; serious adverse events not thought related to the study drug.[^lan] | Rare disease; company funded; absolute pain-free hours differ greatly between the two trials. |
 | Wu 2021 (*J Drugs Dermatol*) | Narrative review of afamelanotide beyond EPP | Randomised evidence for polymorphic light eruption and vitiligo; smaller studies in acne, Hailey-Hailey disease and solar urticaria; diffuse hyperpigmentation in almost all patients; larger studies needed.[^wu] | Narrative review. |
+| Lim 2015 (*JAMA Dermatol*) | Randomised multicentre trial in nonsegmental vitiligo, skin phototypes III–VI; afamelanotide implant plus narrowband UV-B (n = 28) versus narrowband UV-B alone (n = 27) | Repigmentation was superior and faster with the combination (for example, face 41.0 vs 61.0 days, p = 0.001); at day 168 repigmentation was 48.64% vs 33.26%; the difference was more noticeable in phototypes IV–VI; notable adverse events included erythema in both groups and minor infections and nausea in the combination group.[^lim] | Small; combination with UV-B, not afamelanotide alone; vitiligo is not an approved indication. |
 | Scenesse prescribing information | Approved label | Indication limited to adults with a history of phototoxic reactions from EPP; serious hypersensitivity reactions including anaphylaxis reported postmarket; may darken pre-existing nevi and ephelides; full-body skin examination twice yearly recommended.[^lab] | Regulatory document. |
 
 [^lan]: Langendonk JG et al., N Engl J Med 2015;373:48–59.
 [^wu]: Wu J, Cotliar R, J Drugs Dermatol 2021;20:290–294.
+[^lim]: Lim HW et al., JAMA Dermatol 2015;151:42–50.
 [^lab]: SCENESSE (afamelanotide) implant prescribing information, DailyMed.
 
 ## Regulation

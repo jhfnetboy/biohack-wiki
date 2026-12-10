@@ -48,6 +48,10 @@ sources:
     title: "Determination That GEREF (Sermorelin Acetate) Injection ... Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness. 78 FR 14095 (4 March 2013)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/9005976/"
+    title: "Vittone J et al. (1997). Effects of single nightly injections of growth hormone-releasing hormone (GHRH 1-29) in healthy elderly men. Metabolism 46:89-96"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 35
 ---
@@ -71,12 +75,14 @@ Sermorelin 是生长激素释放激素（GHRH）的合成 29 氨基酸片段，�
 | Smith 1988（*Arch Dis Child*） | 16 名 GH 不足的青春期前儿童；GHRH 1-40 和/或 GHRH 1-29，平均 9 个月 | 脉冲式 GHRH 1-40 组 73%、每日两次 GHRH 1-29 组 63% 的儿童出现生长反应；匹配的常规 GH 组明显更好；作者认为 GH“仍然是首选治疗”。[^sm] | 样本小；开放；未与 GH 随机对照。 |
 | Corpas 1992（*JCEM*） | 健康年轻男性（n = 9）和老年男性（n = 10）；老年男性以两种剂量每日两次使用 GHRH(1-29) 各 14 天，交叉设计 | 基线时老年男性 GH 峰持续时间和 IGF-I 较低；只有较高剂量显著提高 24 小时 GH 和 IGF-I，之后与年轻男性无显著差异；对空腹血糖、血压或生化指标无影响。[^co] | 14 天激素终点；无身体成分结局。 |
 | Khorram 1997（*JCEM*） | 单盲、随机、安慰剂对照，19 名 55–71 岁成人（10 女、9 男）；4 周安慰剂后每晚使用 [Nle27]GHRH(1-29)-NH2 16 周 | 夜间 GH 和 IGF-I 升高；两性皮肤厚度增加；去脂体重、胰岛素敏感性、幸福感和性欲仅在男性中增加；睡眠质量不受影响；唯一不良反应是一过性高脂血症。[^kh] | 样本小；所用肽是修饰类似物，不是 sermorelin 本身。 |
+| Vittone 1997（*Metabolism*） | 11 名 IGF-I 偏低、64–76 岁的健康男性；每晚注射 GHRH(1-29)，共 6 周；无安慰剂对照 | 夜间 GH 分泌和 GH 峰值幅度增加，IGF-I 无变化；六项肌力指标中两项和一项耐力测试改善；DEXA 测得的肌肉或脂肪、体重、葡萄糖、胰岛素或血脂无变化；未观察到明显不良影响。[^vit] | 样本小；无对照的前后比较。 |
 | Prakash 1999（*BioDrugs*） | 关于 sermorelin 用于儿童特发性 GH 缺乏症诊断和治疗的综述 | 每日一次皮下 sermorelin 在 12 个月内对部分青春期前儿童有效，少数儿童的数据提示效果可维持至 36 个月；最常见的不良事件是一过性面部潮红和注射部位疼痛。[^pr] | 综述；长期数据有限；对最终成人身高的影响未确定。 |
 | Mendias 2026（*Sports Med*） | 关于运动医学中已批准和未批准肽的叙述性综述，列出 sermorelin | 称许多未批准肽在动物模型中显示良好效果，但严格的人体安全性数据稀少，并有严重伤害的可能。[^me] | 叙述性综述；不专门针对 sermorelin。 |
 
 [^sm]: Smith PJ、Brook CG，Arch Dis Child 1988;63:629–634。
 [^co]: Corpas E 等，J Clin Endocrinol Metab 1992;75:530–535。
 [^kh]: Khorram O 等，J Clin Endocrinol Metab 1997;82:1472–1479。
+[^vit]: Vittone J 等，Metabolism 1997;46:89–96。
 [^pr]: Prakash A、Goa KL，BioDrugs 1999;12:139–157。
 [^me]: Mendias CL、Awan TM，Sports Med 2026;56:1921–1935。
 
@@ -92,6 +98,7 @@ Sermorelin 是生长激素释放激素（GHRH）的合成 29 氨基酸片段，�
 ## 争议与悬而未决的问题
 
 - **激素水平与结局。** 成人研究显示 GHRH 片段能提高 GH 和 IGF-I。这是否转化为健康老年成人更好的功能、健康或寿命，这些研究没有检验。
+- **夜间 GH 升高但 IGF-I 不变。** 在 Vittone 1997 中，每晚注射 GHRH(1-29) 提高了夜间 GH，但 IGF-I 没有变化，身体成分也没有改变，这限制了“提高 GH 就能改善身体成分”的说法。
 - **性别差异。** 在 Khorram 1997 中，去脂体重、胰岛素敏感性和幸福感的变化仅见于男性。
 - **与 GH 的比较。** 在儿童中，Smith 1988 的 GH 治疗比 GHRH 获得更好的生长反应。
 - **类似物混淆。** 一些“GHRH 1-29”研究使用了 [Nle27]GHRH(1-29) 等修饰类似物；不应假定其结果适用于未经修饰的 sermorelin。

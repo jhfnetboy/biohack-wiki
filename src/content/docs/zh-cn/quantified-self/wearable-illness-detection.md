@@ -39,6 +39,10 @@ sources:
     title: "Temple DS et al. (2023). Wearable Sensor-Based Detection of Influenza in Presymptomatic and Asymptomatic Individuals. J Infect Dis 227:864-872"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40471995/"
+    title: "Zwiers LC et al. (2025). Remote early detection of SARS-CoV-2 infections using a wearable-based algorithm: Results from the COVID-RED study, a prospective randomised single-blinded crossover trial. PLoS One 20:e0325116"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 一些智能手表和智能戒指根据静息心率、心率变异性、皮肤温度和活动量的变化提供"疾病"或"就绪度"警报。其思路是感染会在症状出现之前改变这些信号。本页概述关于利用可穿戴设备早期检测呼吸道感染的研究。本页不是医疗建议，可穿戴设备的警报也不是诊断。
@@ -61,18 +65,21 @@ sources:
 | Mitratza 2022（*Lancet Digit Health*） | 关于可穿戴传感器检测 SARS-CoV-2 感染的系统综述 | 算法模型的准确度 AUC 0.52–0.92；症状前检出率为病例的 20% 到 88%，在症状出现前 14 天到 1 天之间；证据仍处于早期阶段。[^mit] | 研究数量有限；多名作者受雇于可穿戴设备公司。 |
 | Temple 2023（*J Infect Dis*） | 对照的甲型流感（H3N2）攻毒研究，20 名健康成人，可穿戴心电和活动传感器 | 算法正确识别了 17 名症状前和无症状阳性个体中的 16 名（94%），平均在症状出现前 23 小时。[^tem] | 小型对照攻毒研究；需要在真实生活队列中验证。 |
 | Phipps 2024（*npj Digit Med*） | 基于 Oura 智能戒指数据的算法研究，8,000 多名参与者，130 多万小时 | 症状前 COVID-19 检测的 ROC AUC 为 0.725 到 0.777，取决于校正方法；自我报告发热的检测 AUC 为 0.919 到 0.994；呼吸急促为 0.574 到 0.635；早期检测从报告阳性检测前平均 3.5 天提高到 4.1 天。[^phi] | 自我报告标签；算法开发研究。 |
+| Zwiers 2025，COVID-RED（*PLoS One*） | 前瞻性、单盲、两阶段随机交叉试验；17,825 名参与者佩戴 Ava 手环并报告症状；实验阶段使用结合手环数据和症状数据的算法，对照阶段仅使用每日症状报告 | 实验算法比症状报告更早发出警报（摘要报告为阳性 SARS-CoV-2 检测前中位数 0 天与 7 天）。在特定时间段内，其灵敏度高（93.8–99.2%），但特异度极低（0.8–4.2%）；按天计算灵敏度为 45–52%，特异度为 38–50%。实验算法高估了感染。[^zwi] | 交叉设计；多名作者受雇于参与研究的公司；仅针对 COVID-19。 |
 
 [^mis]: Mishra T 等，Nat Biomed Eng 2020;4:1208–1220。
 [^ala]: Alavi A 等，Nat Med 2022;28:175–184。
 [^mit]: Mitratza M 等，Lancet Digit Health 2022;4:e370–e383。
 [^tem]: Temple DS 等，J Infect Dis 2023;227:864–872。
 [^phi]: Phipps J 等，npj Digit Med 2024;7:136。
+[^zwi]: Zwiers LC 等，PLoS One 2025;20:e0325116。
 
 ## 争议与悬而未决的问题
 
 - **警报不特异。** 压力、饮酒和旅行也能触发警报，因此警报并不意味着感染。
 - **准确度范围很宽。** 报告的准确度从接近随机到很高不等，取决于研究、算法和人群。
 - **对照研究少。** Mitratza 2022 指出，12 项方案描述的前瞻性研究尚未完成或发表，其中包括两项随机试验。
+- **灵敏度与特异度。** 在随机的 COVID-RED 试验（Zwiers 2025）中，基于可穿戴设备的算法捕获了大多数感染，但也标记了许多没有感染的时段，因此更频繁地警报并不等于检测得更好。
 - **行业参与。** 一些综述作者受雇于可穿戴设备公司；阅读设备厂商的说法时应考虑到这一点。
 - **不是诊断。** 这些研究评估的是生理变化的检测，而不是临床诊断。
 

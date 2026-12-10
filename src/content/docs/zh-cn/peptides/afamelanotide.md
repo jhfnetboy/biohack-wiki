@@ -40,6 +40,10 @@ sources:
     title: "SCENESSE (afamelanotide) implant prescribing information, DailyMed (indication: increase pain-free light exposure in adults with EPP; hypersensitivity and skin monitoring warnings)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25230094/"
+    title: "Lim HW et al. (2015). Afamelanotide and narrowband UV-B phototherapy for the treatment of vitiligo: a randomized multicenter trial. JAMA Dermatol 151:42-50"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 39
 ---
@@ -62,10 +66,12 @@ sidebar:
 | --- | --- | --- | --- |
 | Langendonk 2015（*N Engl J Med*） | 两项多中心、随机、双盲、安慰剂对照的 EPP 皮下阿法诺肽植入剂试验：74 名患者（欧盟）和 94 名患者（美国） | 美国研究：6 个月后直接日照下无痛时间中位数 69.4 小时对 40.8 小时（p = 0.04）。欧盟研究：9 个月后 6.0 小时对 0.8 小时（p = 0.005），光毒性反应更少（77 对 146，p = 0.04）。两项试验中生活质量均有改善。不良事件大多较轻；严重不良事件被认为与试验药物无关。[^lan] | 罕见病；公司资助；两项试验的无痛小时数绝对值差异很大。 |
 | Wu 2021（*J Drugs Dermatol*） | 关于 EPP 以外阿法诺肽用途的叙述性综述 | 多形性日光疹和白癜风有随机证据；痤疮、Hailey-Hailey 病和日光性荨麻疹有较小的研究；几乎所有患者都出现弥漫性色素沉着；需要更大规模的研究。[^wu] | 叙述性综述。 |
+| Lim 2015（*JAMA Dermatol*） | 非节段型白癜风的随机多中心试验，皮肤光型 III–VI；阿法诺肽植入剂联合窄谱 UV-B（n = 28）对比单纯窄谱 UV-B（n = 27） | 联合组复色更优、更快（例如面部 41.0 天对 61.0 天，p = 0.001）；第 168 天复色率为 48.64% 对 33.26%；差异在光型 IV–VI 中更明显；值得注意的不良事件包括两组均有红斑，联合组有轻微感染和恶心。[^lim] | 样本小；与 UV-B 联合而非单用阿法诺肽；白癜风不是已批准的适应证。 |
 | Scenesse 处方信息 | 已批准的说明书 | 适应症限于有 EPP 光毒性反应史的成人；上市后报告了包括过敏性休克在内的严重超敏反应；可能使原有痣和雀斑变深；建议每年两次全身皮肤检查。[^lab] | 监管文件。 |
 
 [^lan]: Langendonk JG 等，N Engl J Med 2015;373:48–59。
 [^wu]: Wu J、Cotliar R，J Drugs Dermatol 2021;20:290–294。
+[^lim]: Lim HW 等，JAMA Dermatol 2015;151:42–50。
 [^lab]: SCENESSE（阿法诺肽）植入剂处方信息，DailyMed。
 
 ## 监管
