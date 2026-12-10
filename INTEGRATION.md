@@ -179,6 +179,12 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | ASPIRO / AT132 | ASPIRO / AT132 | AAV8-MTM1 XLMTM trial with fatal cholestatic liver failure | Shieh 2023 |
 
+| MLMT | MLMT | Multi-luminance mobility test (Luxturna endpoint) | Russell 2017 |
+
+| CHOP INTEND | CHOP INTEND | Infant motor scale used in SMA trials | Mendell 2017 |
+
+| Cholestatic liver failure | 胆汁淤积性肝衰竭 | ASPIRO treated-participant death pattern | Shieh 2023 |
+
 ## Proposed new groups (owner approval needed)
 
 None required for these pages. Optional future subsection under Cyborg: “Medical ID & payments” vs “Grinder culture” — propose only.

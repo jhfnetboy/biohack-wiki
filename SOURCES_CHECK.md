@@ -1247,3 +1247,10 @@ Registry-only company pages (en+zh). Primary anchors: NCT06152237, NCT05878860, 
 | companies/neurogene (+zh) | NCT05898620 NGN-401; NCT05228145 CLN5 — registry-only |
 | Russell 28712537 MLMT 1.8 | see abs fetch in notes |
 | Mendell 29091557 15 infants / 8% historical | see abs fetch |
+
+### Russell 2017 + Mendell 2017 re-verify
+
+| Citation | Page claim | Abstract | Result |
+| --- | --- | --- | --- |
+| Russell PMID 28712537 | Mean bilateral MLMT +1.8 (SD 1.1) at 1 year | Intervention 1.8 (SD 1.1) vs control 0.2 (1.0); diff 1.6; p=0.0013; mITT 20/9 | **Match** |
+| Mendell PMID 29091557 | All 15 event-free at 20 mo vs 8% historical | Exact match; high-dose CHOP INTEND +9.8/+15.4 | **Match** |
