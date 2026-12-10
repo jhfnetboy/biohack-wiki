@@ -59,6 +59,18 @@ sources:
     title: "Prokopidis K et al. (2023). Creatine memory meta-analysis (benchmark supplement cognition methods). Nutr Rev 81(4):416-427"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31413233/"
+    title: "Saitsu Y et al. (2019). Improvement of cognitive functions by oral Hericium erinaceus: 12-week RCT. Biomed Res 40(4):125-131"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32581767/"
+    title: "Li IC et al. (2020). Erinacine A-enriched Hericium mycelia in mild AD: pilot double-blind RCT. Front Aging Neurosci 12:155"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38141002/"
+    title: "Muhanna M et al. (2024). ALSUntangled #73: Lion's Mane. Amyotroph Lateral Scler Frontotemporal Degener 25(3-4):420-423"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 21
 ---
@@ -69,6 +81,8 @@ sidebar:
 | 问题 | 简短答案 | 证据 |
 | --- | --- | --- |
 | MCI（Mori 2009）？ | 小型日本 RCT 中 16 周认知量表优于安慰剂；停用后评分回落。 | 小型 RCT |
+| 老年认知（Saitsu 2019）？ | 12 周 RCT：MMSE 信号；其他测验不甚清晰。 | 小型 RCT |
+| 轻度 AD 菌丝体试点（Li 2020）？ | 49 周试点 MMSE/IADL 信号；产业关联；非定论。 | 试点 RCT |
 | 年轻成人，慢性（Docherty 2023）？ | 单次给药后 Stroop 更快；28 天压力趋势；小预试验，混杂阴性。 | 预试验 RCT |
 | 急性认知/情绪（2025）？ | 综合认知或情绪无显著效应；90 分钟一项钉板分测验改善。 | RCT |
 | 大型决定性健康成人试验？ | 本页来源未见（CT.gov：17 条 Hericium）。 | 缺口 |
@@ -95,6 +109,10 @@ Surendran 等（2025）发现急性标准化子实体提取物相对安慰剂对
 
 Menon 等（2025）系统评价 *H. erinaceus* 作为补充剂的用途、报告获益与副作用（含稀疏认知 RCT/试点）。有助于梳理文献；**不能**把上述小样本/混杂人体 RCT 升级为决定性健康成人认知声称。
 
+- **Saitsu 等（2019）。** 子实体 *H. erinaceus* 12 周随机双盲安慰剂平行对照；终点含 MMSE、Benton 视觉保持与标准词语成对联想学习（S-PA）。作者报告口服后 MMSE 显著改善/防止恶化，并推测多种成分（含 hericenones）影响神经网络。**小样本认知组套；以 MMSE 为主的信号**——本身不足以确立痴呆预防。
+- **Li 等（2020）。** 富含 erinacine A 的 *H. erinaceus* 菌丝体用于轻度阿尔茨海默病的 49 周试点双盲安慰剂对照（NCT04065061）。作者报告相对安慰剂更好的 MMSE 与 IADL 轨迹、对比敏感度差异及部分生物标志/影像趋势；若干因胃肠/皮疹退出。作者有产业关联（Grape King Bio）。**轻度 AD 试点信号——非确定性疾病修饰声称；此处不写方案用量。**
+- **Muhanna 等（2024）。** ALSUntangled #73 审阅狮鬃菇用于 ALS 兴趣（抗炎/神经保护机制钩子）。面向临床的证据审计（不同适应症）——提醒蘑菇营销常跑在适应症特异人体数据前面。
+
 ## 争议与未决问题
 
 - **物种/部位/提取物标准化**（子实体 vs 菌丝；溶剂；erinacine 含量）在产品与试验间很少可比——Mori 用干粉；Surendran 2025 用标准化子实体提取物；Docherty 2023 用商业补充剂形式。
@@ -107,6 +125,8 @@ Menon 等（2025）系统评价 *H. erinaceus* 作为补充剂的用途、报告
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
 | 可能改善 MCI 认知评分（小试验） | C | Mori 2009 |
+| Erinacine 菌丝体轻度 AD 试点 | C（试点，产业） | Li 2020 |
+| Saitsu 2019 老年 MMSE 信号 | B/C | Saitsu 2019 |
 | 健康成人可靠的急性整体认知提升 | 不支持 | Surendran 2025 综合阴性 |
 | 压力/情绪获益 | 不确定 / 预试验 | Docherty 2023 趋势 |
 
