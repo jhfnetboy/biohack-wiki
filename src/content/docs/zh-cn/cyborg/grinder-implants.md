@@ -96,7 +96,8 @@ Heffernan 等（2022）分析 insertables 为何引发社会反弹。Gangadharba
 ## 典型装置类别（仅描述）
 
 - [RFID/NFC 芯片](/zh-cn/cyborg/rfid-nfc-implants/)：门禁或支付。
-- [磁体植入](/zh-cn/cyborg/magnet-implants/)：电磁感觉。
+- [磁体植入](/zh-cn/cyborg/magnet-implants/)
+- [感官增强](/zh-cn/cyborg/sensory-augmentation/)：电磁感觉。
 - 实验传感器（Circadia）对受监管的[植入式传感器](/zh-cn/cyborg/implantable-sensors/)。
 
 Neuralink 等神经接口**不是** grinder 玩具；见[神经科技](/zh-cn/neurohacking/)。
@@ -105,6 +106,9 @@ Neuralink 等神经接口**不是** grinder 玩具；见[神经科技](/zh-cn/ne
 
 感染、游走、涂层失效、电池灼伤与 MRI 不相容主导临床医生评论（ABC 2025；芯片见 Fram 2020）。[生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)汇总 ISO 10993、欧盟附件 XVI 与 R v BM。本站硬规则：**无操作说明**。
 
+
+
+Grinders 的磁体/NFC 实践与 [感官增强](/zh-cn/cyborg/sensory-augmentation/)（North Sense、Eyeborg）共享身体改造文化，但证据与监管路径不同：前者多为社区植入物，后者常为穿孔锚定或艺术装置。
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
@@ -127,6 +131,7 @@ Neuralink 等神经接口**不是** grinder 玩具；见[神经科技](/zh-cn/ne
 - [赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)
 - [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
 - [磁体植入](/zh-cn/cyborg/magnet-implants/)
+- [感官增强](/zh-cn/cyborg/sensory-augmentation/)
 - [赛博格史](/zh-cn/cyborg/cyborg-history/)
 - [植入生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)
 - [DIY 基因治疗宣称](/zh-cn/genetic/diy-gene-therapy/)

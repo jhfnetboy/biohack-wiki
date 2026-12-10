@@ -55,6 +55,14 @@ sources:
     title: "Assaf BT (2024). Systemic Toxicity of Recombinant Adeno-Associated Virus Gene Therapy Vectors. Toxicol Pathol 52(8):523-530"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/14567964/"
+    title: "Raper SE et al. (2003). Fatal SIRS after adenoviral OTCD gene transfer (Gelsinger)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/14564000/"
+    title: "Hacein-Bey-Abina S et al. (2003). LMO2-associated clonal T cell proliferation after SCID-X1 gene therapy"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 21
 ---
@@ -82,6 +90,12 @@ sidebar:
 Assaf（2024）综述高剂量全身 rAAV（**>1×10¹⁴ vg/kg** 主题）可急性或延迟出现肝毒性、与补体/内皮损伤相关的血栓性微血管病及人–NHP 不完全一致——有助于解读 AAV 肝警告与体内编辑器递送相关暂停。
 
 体外 CRISPR（Casgevy）继承移植毒性。体内 LNP CRISPR 在 2025 年 ATTR-CM 工作中显示肝信号（见[体内编辑](/zh-cn/genetic/in-vivo-editing/)）。AAV 有自身的肝与免疫问题。
+
+
+
+## 历史基线（CRISPR 药物之前）
+
+现代脱靶测定建立在更早的基因治疗灾难之上。**1999 年 Gelsinger** 腺病毒 OTCD 死亡（肝脏 Ad5 输注后致命 SIRS）与 γ-逆转录病毒矫正后的 **SCID-X1 LMO2 驱动白血病**，让监管明白：递送免疫与插入致癌可以抹掉临床胜利。详见[基因治疗安全史](/zh-cn/genetic/gene-therapy-safety-history/)（Raper 2002/2003；Hacein-Bey-Abina 2003）。CRISPR 项目仍继承这一课：既要测全基因组附带损害，也要测递送栈的器官毒性。
 
 ## DIY 角度
 

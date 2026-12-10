@@ -56,6 +56,14 @@ sources:
     title: "Heffernan KJ et al. (2022). Socio-technical context for insertable devices"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://newatlas.com/cyborg-nest-north-sense/47282/"
+    title: "New Atlas (2017). North Sense magnetic-north sensory product"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.wired.com/story/cyborg-moon-ribas-implants/"
+    title: "WIRED (2017). Cyborg Nest / Moon Ribas / North Sense"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 1
 ---
@@ -83,6 +91,12 @@ Clynes 与 Kline 的宇航员控制论写作把赛博格定为扩展稳态的人
 ## Grinder 时代
 
 2010 年代见证磁体、NFC 与实验传感器的社区实践（见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)），以及职场/支付芯片报道。受监管传感器如 Eversense（2018）提供对照案例。
+
+
+
+## 感官增强分支
+
+在 RFID 与磁体之外，公开的赛博格艺术/产品追求**新感官**：Harbisson 的色→声天线（Eyeborg）、Ribas 的地震传感器，以及 Cyborg Nest 的 **North Sense**（2017 报道）。证据限度见[感官增强](/zh-cn/cyborg/sensory-augmentation/)（新闻 + 一例 Eyeborg 神经影像个案）——不是获批医疗假体。
 
 ## 边界说明
 

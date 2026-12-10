@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 18:34:34  (high-value wave append)
+Generated: 2026-12-10 18:37:15  (wave2 WHO/history deepens)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1388,3 +1388,12 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 | 200 | — | ABC News (2025). Grindfest — DIY implant culture / MRI caution context | https://abcnews.com/US/diy-biohacker-community-gathers-compare-implants-seek-cybernetic... |
 
 **Flags in this wave:** none (FDA 401 treated as known intermittent if present).
+
+
+## Wave2 deepen append (2026-12-10 ~18:37 +07)
+
+- `genetic/germline-editing-ethics` (+zh): WHO recommendations nine areas + position paper ISBN 9789240030404 (HTTP 200)
+- `genetic/editing-safety` (+zh): historical baseline linking Gelsinger/SCID-X1; PMIDs 14567964, 14564000
+- `cyborg/cyborg-history` (+zh): North Sense 2017 timeline + sensory branch
+- `cyborg/implantable-sensors` (+zh): boundary with sensory augmentation
+

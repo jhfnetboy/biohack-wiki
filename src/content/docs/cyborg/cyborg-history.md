@@ -76,6 +76,7 @@ sidebar:
 | Harbisson antenna | mid-2000s onward | Colour-to-sound; UK passport photo narrative (NatGeo 2017) |
 | Grindhouse Circadia | 2013 | Tim Cannon subdermal biosensor (museum/Guinness) |
 | Grindfest culture | 2010s–2020s | Community meetup coverage (ABC 2025) |
+| North Sense / Cyborg Nest | 2017 | Body-anchored magnetic-north vibrator; Harbisson–Ribas ecosystem (New Atlas; WIRED) |
 
 
 ## Term origin (1960)
@@ -94,6 +95,10 @@ Manfred Clynes and Nathan Kline introduced “cyborg” in 1960 in the astronaut
 
 WIRED UK (2012) chronicled magnet implants and Grindhouse Wetware’s push for open-source bodyhacking. Powerhouse Museum holds Cannon’s **Circadia 1.0**, implanted October 2013 in Essen by body-modification artist Steve Haworth, removed January 2014; Guinness lists Cannon as first to implant a bio-monitoring computer (2013). ABC News (2025) describes Grindfest meetups and heavily implanted practitioners—still a niche culture.
 
+## Sensory augmentation branch
+
+Beyond RFID and magnets, public cyborg art/products pursued **new senses**: Harbisson’s colour-to-sound antenna (Eyeborg), Ribas’s seismic sensor, and Cyborg Nest’s **North Sense** (2017 press). Those projects are documented under [Sensory augmentation](/cyborg/sensory-augmentation/) with evidence limits (journalism + one Eyeborg neuroimaging case study)—not as cleared medical prostheses.
+
 ## Boundary note
 
 Cochlear implants and retinal prostheses are life-changing medical sensory devices; this wiki files limb prostheses primarily under [bionics](/bionic/) and neural interfaces under [neurotech](/neurohacking/). See also the boundary topic [cochlear implants](/cyborg/cochlear-implants/). They are conceptual neighbours, not duplicates of RFID/magnet grinder topics.
@@ -108,6 +113,7 @@ Cochlear implants and retinal prostheses are life-changing medical sensory devic
 | 2004 | FDA Class II pathway for implantable RF patient-ID transponders | 21 CFR / guidance |
 | mid-2000s | Harbisson antenna / passport narrative | Secondary press |
 | 2012–2014 | Grinder magnet culture; Circadia implant | WIRED; museum |
+| 2017 | North Sense sensory augmentation product launch coverage | New Atlas; WIRED |
 | 2017–2022 | Workplace and payment chip adoption reports | AP; BBC |
 | 2018 | Eversense implantable CGM FDA approval (regulated contrast) | FDA |
 
@@ -138,6 +144,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Cochlear implants (boundary)](/cyborg/cochlear-implants/)
 - [RFID and NFC implants](/cyborg/rfid-nfc-implants/)
 - [Magnet implants](/cyborg/magnet-implants/)
+- [Sensory augmentation](/cyborg/sensory-augmentation/)
 - [Grinder implants](/cyborg/grinder-implants/)
 - [Neurotech overview](/neurohacking/)
 - [Medical disclaimer](/disclaimer/)
