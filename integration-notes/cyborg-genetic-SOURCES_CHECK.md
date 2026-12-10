@@ -1548,3 +1548,9 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 ## Wave26 append — Cong/Mali 2013 mammalian editing numbers (2026-12-10 ~20:55 +07)
 
 - `genetic/crispr-cas9` (+zh): Cong PMID 23287718 multiplex/nickase human+mouse; Mali PMID 23287722 AAVS1 rates 10–25%/8–13%/2–4% + ~190k gRNA resource (PubMed 203).
+
+
+## Wave27 append — PRECISE II Clarke + CRYSTAL-AF/CHAMPION numbers + Barrangou spacers (2026-12-10 ~21:00 +07)
+
+- `cyborg/implantable-sensors` (+zh): Christiansen PRECISE II Clarke 99.3% A+B; Sanna CRYSTAL-AF 8.9% vs 1.4% AF at 6 mo (PMID 24963567); Abraham CHAMPION HF hosp HR 0.70 / 39% reduction (PMID 21315441) (PubMed 203).
+- `genetic/crispr-cas9` (+zh): Barrangou *Science* 2007 PMID 17379808 spacer acquisition/specificity (PubMed 203).
