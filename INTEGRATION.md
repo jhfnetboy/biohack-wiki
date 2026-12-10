@@ -18,6 +18,9 @@ link('Racetams', '吡拉西坦类', 'ราเซแทม', 'biochemical/nootro
 link('Creatine and cognition', '肌酸与认知', 'ครีเอทีนและการรู้คิด', 'biochemical/nootropics/creatine'),
 link('Prescription stimulants', '处方兴奋剂', 'ยากระตุ้นตามใบสั่ง', 'biochemical/nootropics/prescription-stimulants'),
 link('Psychedelic microdosing', '迷幻药微剂量', 'ไมโครโดสไซคีเดลิก', 'biochemical/nootropics/psychedelic-microdosing'),
+link('Bacopa', '假马齿苋', 'บาโคพา', 'biochemical/nootropics/bacopa'),
+link('Ginkgo (GEM)', '银杏', 'แปะก๊วย', 'biochemical/nootropics/ginkgo'),
+link('Nicotine (non-smoking)', '尼古丁', 'นิโคติน', 'biochemical/nootropics/nicotine'),
 ```
 
 ### Hormones (`biochemical/hormones`)
@@ -87,6 +90,9 @@ link('Calorie restriction (CALERIE)', '热量限制（CALERIE）', 'การจ
 - `biochemical/nootropics/creatine.md`
 - `biochemical/nootropics/prescription-stimulants.md`
 - `biochemical/nootropics/psychedelic-microdosing.md`
+- `biochemical/nootropics/bacopa.md`
+- `biochemical/nootropics/ginkgo.md`
+- `biochemical/nootropics/nicotine.md`
 
 ### Hormones
 - `biochemical/hormones/index.md` (upgraded)
@@ -197,7 +203,7 @@ Propose (do not create layout changes without permission). Sourced anchors only:
 
 ## Skipped / deferred
 
-- Extra nootropics beyond 6 (nicotine, bacopa, ginkgo, citicoline, lion's mane) — still below 10–12 target; deepen next.
+- Extra nootropics: added bacopa, ginkgo, nicotine (now 9). Still short of 10–12; citicoline/lion's mane/rhodiola deferred.
 - Enclomiphene 503A Category 1 list status — FDA list download unauthorized; noted on page.
 - NIA ITP HTML — bot challenge (405/verify); program facts from NIA search summaries + PubMed ITP papers.
 - ODS fact sheets — 403; not used.
