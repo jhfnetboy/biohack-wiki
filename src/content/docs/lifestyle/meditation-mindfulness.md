@@ -37,6 +37,10 @@ sources:
     title: "Goldberg SB et al. (2022). Prevalence of meditation-related adverse effects in a population-based sample in the United States. Psychother Res 32:291-305"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42380667/"
+    title: "Lee EK et al. (2026). Mindfulness based interventions for blood pressure reduction: systematic and umbrella review of existing meta-analyses. J Hum Hypertens 40:689-701"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Meditation and mindfulness programs are widely used for stress, anxiety, sleep and well-being, and are built into many consumer apps and wearables. The research is large but uneven: benefits are clearest for some psychological outcomes and weaker or absent for others, and adverse effects are reported. This page summarises systematic reviews. It is not medical advice.
@@ -59,11 +63,13 @@ Meditation and mindfulness programs are widely used for stress, anxiety, sleep a
 | Rusch 2019 (*Ann N Y Acad Sci*) | Systematic review and meta-analysis of 18 randomised trials, 1,654 participants, with active controls | Compared with specific active controls (such as evidence-based sleep treatments), low strength of evidence of no effect on sleep quality; compared with nonspecific active controls, moderate strength of evidence of improved sleep quality (effect size 0.33 post-intervention; 0.54 at follow-up).[^rus] | Preliminary; depends on control type. |
 | Shi 2017 (*J Hypertens*) | Meta-analysis of 19 randomised trials of meditation and blood pressure | Ambulatory-monitoring studies: systolic change −3.77 mmHg for non-transcendental meditation, −2.49 mmHg (not significant) for transcendental meditation; office measurements gave larger systolic reductions.[^shi] | Small samples; differences by measurement method. |
 | Goldberg 2022 (*Psychother Res*) | US population-based survey; 470 reported lifetime meditation exposure, 434 completed the adverse-effects follow-up | 32.3% endorsed a general adverse-effect item and 50.0% at least one specific item; 10.4% reported effects lasting a month or more; anxiety, traumatic re-experiencing and emotional sensitivity were most common; 10.6% reported some functional impairment; childhood adversity was linked to higher risk.[^gol] | Self-report survey, not a trial. |
+| Lee 2026 (*J Hum Hypertens*) | Systematic and umbrella review of 11 systematic reviews and meta-analyses of mindfulness-based interventions for blood pressure | Most reviews reported systolic and diastolic reductions, with substantial heterogeneity and wide confidence intervals; all reviews were rated low or critically low quality except a high-quality Cochrane review, which found systolic −6.08 mmHg (95% CI −12.79 to 0.63) versus active controls; adverse-event reporting limited.[^lee] | Review of reviews; heterogeneous populations. |
 
 [^goy]: Goyal M et al., JAMA Intern Med 2014;174:357–368.
 [^rus]: Rusch HL et al., Ann N Y Acad Sci 2019;1445:5–16.
 [^shi]: Shi L et al., J Hypertens 2017;35:696–706.
 [^gol]: Goldberg SB et al., Psychother Res 2022;32:291–305.
+[^lee]: Lee EK et al., J Hum Hypertens 2026;40:689–701.
 
 ## Controversies and open questions
 
@@ -71,6 +77,7 @@ Meditation and mindfulness programs are widely used for stress, anxiety, sleep a
 - **Heterogeneous practices.** Mindfulness, transcendental meditation and app-based programs differ; results from one do not transfer automatically.
 - **Adverse effects are under-studied.** Trials rarely report harms systematically, while survey data suggest unpleasant experiences are common.
 - **Consumer apps and wearables.** Claims about "stress scores" or guided sessions are not the same as the programs tested in trials.
+- **Blood pressure evidence quality.** Lee 2026 found most reviews of mindfulness for blood pressure were of low or critically low methodological quality, and confidence intervals were wide.
 
 ## Evidence summary
 
