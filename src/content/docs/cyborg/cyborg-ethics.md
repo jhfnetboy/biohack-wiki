@@ -122,6 +122,8 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [MRI and implants](/cyborg/mri-and-implants/)
+- [Payment implants](/cyborg/payment-implants/)
 - [Workplace microchipping](/cyborg/workplace-microchipping/)
 - [Implant biocompatibility and regulation](/cyborg/implant-biocompatibility-regulation/)
 - [Grinder implants](/cyborg/grinder-implants/)

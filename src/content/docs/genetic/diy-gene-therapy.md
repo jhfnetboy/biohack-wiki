@@ -127,6 +127,7 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Editing safety](/genetic/editing-safety/)
 - [Germline editing ethics](/genetic/germline-editing-ethics/)
 - [CRISPR-Cas9](/genetic/crispr-cas9/)
 - [Evidence and safety](/overview/evidence-and-safety/)

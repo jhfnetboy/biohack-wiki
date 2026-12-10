@@ -124,3 +124,9 @@ None required for these pages. Optional future subsection under Cyborg: “Medic
 ## Note
 
 `studies/` and `trials/` owned by another writer — not edited in this branch.
+
+## Overnight company tally (enrich/cyborg-genetic)
+
+Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou.
+
+Neuro stubs unchanged: Neuralink, Precision Neuroscience, Blackrock.

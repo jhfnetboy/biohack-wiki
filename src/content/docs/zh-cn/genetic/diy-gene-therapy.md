@@ -126,6 +126,7 @@ Zayner 公开注射 CRISPR 材料，并通过 The Odin 销售 DIY 生物学试�
 
 ## 另见
 
+- [编辑安全性](/zh-cn/genetic/editing-safety/)
 - [生殖系编辑伦理](/zh-cn/genetic/germline-editing-ethics/)
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)

@@ -118,6 +118,8 @@ sidebar:
 
 ## 另见
 
+- [MRI 与植入物](/zh-cn/cyborg/mri-and-implants/)
+- [支付植入](/zh-cn/cyborg/payment-implants/)
 - [职场微芯片](/zh-cn/cyborg/workplace-microchipping/)
 - [植入生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)
 - [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)
