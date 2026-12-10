@@ -22,6 +22,10 @@ sources:
     title: "Madeo F et al. (2019). Spermidine: a physiological autophagy inducer acting as an anti-aging vitamin in humans? Autophagy 15(1):165-168"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42169618/"
+    title: "Alsaleh G et al. (2026). Spermidine pilot RCT: immune senescence and vaccine responses in healthy older adults. Aging Cell 25(6):e70545"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/37118547/"
     title: "Hofer SJ et al. (2022). Mechanisms of spermidine-induced autophagy and geroprotection. Nat Aging 2(12):1112-1129"
     accessed: "2026-12-10"
@@ -80,6 +84,7 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 | Proven human lifespan benefit? | Not established. | — |
 
 ## Evidence
+- **Alsaleh 等（2026）。** 双盲安慰剂对照试点（n=40，>65 岁）在第三剂 SARS-CoV-2 疫苗后：口服亚精胺约 13 周耐受良好。疫苗无应答者显示淋巴细胞衰老签名；亚精胺与**无应答者**中刺突特异性 IgG、记忆 B 召回与中和活性改善相关，并有 B 细胞自噬对齐的 scRNA-seq 信号。免疫学试点——**不是**认知或寿命声称；不覆盖 SmartAge 记忆主终点阴性。
 
 - **Madeo et al. (2019).** Viewpoint framing spermidine as a physiological autophagy inducer and possible "anti-aging vitamin" in humans — hypothesis-generating, not a trial result.
 - **Hofer et al. (2022).** Review of mechanisms of spermidine-induced autophagy and geroprotection.

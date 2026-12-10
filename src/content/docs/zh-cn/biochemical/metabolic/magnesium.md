@@ -58,6 +58,10 @@ sources:
     title: "Mah J et al. (2021). Oral magnesium for insomnia in older adults: systematic review and meta-analysis. BMC Complement Med Ther 21(1):125"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33441476/"
+    title: "Chan V et al. (2022). Dietary supplements and sleep quality: systematic review and meta-analysis. Postgrad Med J 98(1158):285-293"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -78,6 +82,7 @@ sidebar:
 - **Simental-Mendía 等（2016）。** 更早关于胰岛素敏感性与血糖控制的 RCT 荟萃分析——支持这些生物标志信号。
 - **Askari 等（2021）。** 肥胖指标的剂量–反应荟萃——为完整性打开；不能替代糖尿病结局试验。
 - **Mah 等（2021）。** 三项 RCT（151 名老年人）口服镁 vs 安慰剂治疗失眠。入睡潜伏期相对安慰剂 −17.36 分钟（95% CI −27.27 至 −7.44）；总睡眠时间 +16.06 分钟（不显著）。作者判断证据为低/极低质量且偏倚风险中–高——不足以给出坚定临床建议。
+- **Chan 等（2022）。** 膳食补充剂与睡眠质量的更广荟萃——镁处于若干低确定性信号剂之间；引作睡眠补充声称并非镁专属的背景。
 
 ## 机制笔记
 

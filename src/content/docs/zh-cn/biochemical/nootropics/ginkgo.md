@@ -26,6 +26,10 @@ sources:
     title: "DeKosky ST et al. (2008). Ginkgo biloba for prevention of dementia: a randomized controlled trial (GEM). JAMA 300(19):2253-62"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41678913/"
+    title: "Tiemtad P et al. (2026). Bacopa vs Ginkgo cognitive effects: NMA in healthy adults. Phytomedicine 153:157915"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/20040554/"
     title: "Snitz BE et al. (2009). Ginkgo biloba for preventing cognitive decline in older adults: a randomized trial. JAMA 302(24):2663-70"
     accessed: "2026-12-10"
@@ -81,6 +85,7 @@ sidebar:
 - **DeKosky 等（2008）。** GEM 痴呆预防 RCT：523 例新发痴呆。痴呆率 3.3 vs 2.9 /100 人年（银杏 vs 安慰剂）。全因痴呆 HR 1.12（0.94–1.33）；AD HR 1.16（0.97–1.39）。对 MCI 进展无效应。
 - **Snitz 等（2009）。** GEM 认知下降分析：记忆、注意、视空间、语言与执行功能年下降率组间无差异。
 - **GuidAge（Vellas 等 2012）。** 法国基层 RCT：2 854 名 ≥70 岁自诉记忆主诉者随机至标准化银杏提取物（EGb761）或安慰剂，随访 5 年。很可能阿尔茨海默：61 vs 73（1.2 vs 1.4 /100 人年；HR 0.84，0.60–1.18；p=0.306）——**不是**显著预防效应。死亡与卒中计数相近。Schneider 同期评论将 GuidAge 列为植物痴呆预防的关键阴性教训。
+- **Tiemtad 等（2026）。** 健康成人相对 Bacopa 的 NMA（见 [Bacopa](/zh-cn/biochemical/nootropics/bacopa/)）：**不能**推翻 GEM/GuidAge 痴呆预防阴性——人群与终点不同。
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “ginkgo biloba dementia” 列出 20 条记录。
 

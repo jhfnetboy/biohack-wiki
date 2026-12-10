@@ -58,6 +58,10 @@ sources:
     title: "Mah J et al. (2021). Oral magnesium for insomnia in older adults: systematic review and meta-analysis. BMC Complement Med Ther 21(1):125"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33441476/"
+    title: "Chan V et al. (2022). Dietary supplements and sleep quality: systematic review and meta-analysis. Postgrad Med J 98(1158):285-293"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -79,6 +83,7 @@ Magnesium is an essential mineral involved in insulin signalling and hundreds of
 - **Simental-Mendía et al. (2016).** Earlier meta-analysis of RCTs on insulin sensitivity and glucose control — supports a signal on those biomarkers.
 - **Askari et al. (2021).** Dose-response meta-analysis on obesity measures — opened for completeness; not a substitute for diabetes outcome trials.
 - **Mah et al. (2021).** Three RCTs (151 older adults) of oral magnesium vs placebo for insomnia. Sleep onset latency −17.36 min vs placebo (95% CI −27.27 to −7.44); total sleep time +16.06 min (not significant). Authors judge evidence low/very-low quality with moderate-to-high bias risk — insufficient for firm clinical recommendations.
+- **Chan et al. (2022).** Broader meta of dietary supplements for sleep quality — magnesium sits among several agents with mixed/low-certainty signals; cited as context that sleep-supplement claims are not magnesium-specific.
 
 ## Mechanism notes
 
