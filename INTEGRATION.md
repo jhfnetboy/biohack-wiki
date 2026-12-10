@@ -232,3 +232,12 @@ Propose (do not create layout changes without permission). Sourced anchors only:
 - `biochemical/longevity-compounds/17a-estradiol.md`
 - `biochemical/longevity-compounds/lithium.md`
 - `goals/longevity/blueprint-bryan-johnson.md`
+
+## Page counts (2026-12-10 evening +07)
+
+- Nootropics: 13 files (12 compounds + index)
+- Hormones: 11
+- Metabolic: 12
+- Longevity-compounds: 13 (incl. acarbose, 17α-E, lithium)
+- Goals/longevity: 5 (incl. Blueprint)
+- SOURCES_CHECK.md present on branch

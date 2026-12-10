@@ -71,6 +71,8 @@ sidebar:
 
 ## 另见
 
+- [Blueprint 案例（批评）](/zh-cn/goals/longevity/blueprint-bryan-johnson/)
+
 - [间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)
 - [NIA ITP](/zh-cn/goals/longevity/nia-itp/)
 - [延寿目标](/zh-cn/goals/longevity/)

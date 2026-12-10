@@ -99,3 +99,4 @@ No calorie targets, fasting schedules or clinical CR programs.
 - [Intermittent fasting](/biochemical/metabolic/intermittent-fasting/)
 - [NIA ITP](/goals/longevity/nia-itp/)
 - [Extend goal](/goals/longevity/)
+- [Blueprint case study (critique)](/goals/longevity/blueprint-bryan-johnson/)

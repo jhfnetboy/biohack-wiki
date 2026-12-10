@@ -59,6 +59,10 @@ sources:
     title: "ClinicalTrials.gov search: creatine cognition (170 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28615996/"
+    title: "Kreider RB et al. (2017). ISSN position stand: safety and efficacy of creatine in exercise, sport, and medicine. J Int Soc Sports Nutr 14:18"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
