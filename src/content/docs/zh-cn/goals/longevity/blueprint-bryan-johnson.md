@@ -31,6 +31,10 @@ sources:
     title: "Moqri M et al. (2023). Biomarkers of aging for identification and evaluation of longevity interventions. Cell 186(18):3758-3775"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42399672/"
+    title: "Cipriano A et al. (2026). Immune aging biomarkers for clinical trials. Nat Med 32(7):2368-2382"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/36277076/"
     title: "Higgins-Chen AT et al. (2022). Computational solution for epigenetic-clock reliability; implications for trials and longitudinal tracking. Nat Aging 2(7):644-661"
     accessed: "2026-12-10"
@@ -82,6 +86,10 @@ Bryan Johnson 的 **Blueprint**（亦围绕 “Don't Die” 品牌）是高调�
 这些应视为**自我报告与营销相邻文档**，而非同行评审试验结果。
 
 ## 独立批评 — 生物标志物与时钟
+
+### Cipriano 等（2026）（Nature Medicine）
+
+Cipriano 等提出临床试验中**免疫衰老生物标志**的转化框架（评价标准；偏好多维免疫功能指标、炎症衰老评分与功能测定，而非单一嘈杂时钟）。部分对照健康寿命竞赛试验设计需求。强化 Moqri 观点：消费者仪表盘并非自动达到试验级终点。
 
 ### Moqri 等 2023（Cell）
 

@@ -21,6 +21,10 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging: An expanding universe. Cell (PMID 36599349)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36599298/"
+    title: "López-Otín C et al. (2023). Meta-hallmarks of aging and cancer. Cell Metab 35(1):12-35"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/40773213/"
     title: "Kritchevsky SB et al. (2025). Geroscience: a translational review. JAMA 334(12):1094-1102"
     accessed: "2026-12-10"
@@ -94,6 +98,7 @@ López-Otín 等（2023）提出成为标志的三前提：与年龄相关的表
 ## 争议
 
 - **清单式思维：** 把标志当买药清单并非 López-Otín 等的主张。
+- **López-Otín 等（2023）— 元标志（Cell Metabolism）。** 将重叠的衰老/癌症标志框为元分析：部分（基因组不稳定、表观遗传改变、慢性炎症、生态失调）为共享“元标志”；其他（端粒磨损、干细胞耗竭）主要为抗肿瘤发生的拮抗标志；自噬与细胞衰老为情境依赖。有助于警示：干预每个衰老标志并非自动对癌症中性。
 - **生物标志物记分板**继承时钟噪声与验证缺口（[Blueprint 批评](/zh-cn/goals/longevity/blueprint-bryan-johnson/)）。
 
 ## 另见
