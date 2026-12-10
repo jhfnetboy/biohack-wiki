@@ -84,7 +84,7 @@ sidebar:
 
 ## 人体证据
 
-- **Singh et al. (2022).** Randomised, placebo-controlled trial in middle-aged adults (NCT03464500), two doses for 4 months. Muscle strength improved (~12%). Clinically meaningful improvements noted for VO2 peak and 6-minute walk, but peak power output (primary endpoint) did not significantly improve. Plasma acylcarnitines and CRP fell.
+- **Singh 等（2022）。** 中年成人随机安慰剂对照试验（NCT03464500），两个剂量组约 4 个月。肌力改善约 12%。VO₂peak 与 6 分钟步行有临床意义改善报告，但峰值功率（主要终点）未显著改善。血浆酰基肉碱与 CRP 下降。
 - **Liu et al. (2022).** 66 older adults (mean age 71.7). Urolithin A improved muscle endurance (contractions until fatigue) in first dorsal interosseus and tibialis anterior at 2 months vs placebo; several acylcarnitines, ceramides and CRP were lower at 4 months.
 - **Dao 等（2026）。** 5 项口服 UA vs 安慰剂 RCT（n=236）系统评价。仅 6 分钟步行距离可定量荟萃（k=2）且汇总均差**未**达统计显著；GRADE 低。其他结局异质性过大无法合并——对过度解读单试验肌肉信号是清醒综合。**不复述方案用量。**
 - **Denk et al. (2025).** Randomised, placebo-controlled trial on age-related immune decline — cited for expanding endpoints beyond muscle.
