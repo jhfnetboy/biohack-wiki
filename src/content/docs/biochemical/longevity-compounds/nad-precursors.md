@@ -34,6 +34,14 @@ sources:
     title: "Freeberg KA et al. (2023). Dietary supplementation with NAD+-boosting compounds in humans: current knowledge and future directions. J Gerontol A Biol Sci Med Sci 78(12):2435-2448"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37994989/"
+    title: "Orr ME et al. (2024). Nicotinamide riboside in older adults with MCI: randomised placebo-controlled pilot. Geroscience 46(1):665-682"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38871717/"
+    title: "McDermott MM et al. (2024). Nicotinamide riboside for peripheral artery disease: NICE RCT. Nat Commun 15(1):5046"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/28068222/"
     title: "Mills KF et al. (2016). Long-term NMN mitigates age-associated physiological decline in mice. Cell Metab 24(6):795-806"
     accessed: "2026-12-10"
@@ -71,12 +79,16 @@ Interest spiked after mouse NMN/NR papers and direct-to-consumer NAD+ clinics. F
 | Does NR raise NAD+ metabolites in humans? | Yes in a crossover RCT (Martens 2018). | RCT |
 | NMN and muscle insulin sensitivity? | Increased disposal in prediabetic women (Yoshino 2021). | RCT |
 | Clear anti-aging clinical benefit? | Freeberg 2023: clinical evidence remains unclear. | Narrative synthesis |
+| NR in MCI (Orr 2024)? | NAD+ rose; cognition stable (pilot n=20). | Pilot RCT |
+| NR in PAD (NICE 2024)? | 6-min walk improved vs placebo; needs larger trial. | RCT |
 
 ## Human evidence
 
 - **Martens et al. (2018).** 2×6-week randomised, double-blind, placebo-controlled crossover: chronic NR was well tolerated and stimulated NAD+ metabolism in healthy middle-aged and older adults, with initial insights into physiological function.
 - **Yoshino et al. (2021).** 10-week RCT in postmenopausal women with prediabetes who were overweight or obese: NMN increased insulin-stimulated glucose disposal (clamp) and muscle insulin signalling vs no change on placebo.
 - **Freeberg et al. (2023).** Review of chronic oral NAD+ precursors in humans concludes that while precursors raise NAD+-related measures, "the clinical evidence that raising NAD+ concentrations can improve physiological function is unclear."
+- **Orr et al. (2024).** Placebo-controlled randomised pilot in older adults with MCI (n=20). Target NR regimen over 10 weeks safely raised blood NAD+ ~2.6-fold; MoCA and other neurocognitive/psychometric metrics remained stable (no cognition change). Cerebral blood flow reductions in default-mode network were reported but would not survive multiple-comparisons correction. Exploratory epigenetic-clock signals were noted. Authors call for a larger, longer trial. **No regimen amounts reproduced here.**
+- **McDermott et al. (2024) — NICE.** Among 90 people with PAD, 6 months of NR improved 6-minute walk vs placebo (+7.0 vs −10.6 m; between-group +17.6 m). Among ≥75% adherers, NR improved walk by ~31 m; adding resveratrol did not add benefit beyond NR alone. Authors call for a larger confirmatory trial — disease-specific function, not a general anti-aging claim.
 
 ## Mouse context (not human proof)
 
@@ -103,6 +115,8 @@ On 10 December 2026, ClinicalTrials.gov listed 133 records for "nicotinamide rib
 | NR elevates NAD+ metabolism in older adults | A | Martens 2018 |
 | NMN can improve muscle insulin sensitivity in a defined group | A | Yoshino 2021 |
 | NAD+ precursors proven to extend human healthspan | Not supported | Freeberg 2023 |
+| NR improves MCI cognition | Not supported (pilot) | Orr 2024 |
+| NR can improve walking distance in PAD | B | McDermott 2024 |
 
 ## Limits
 
@@ -110,6 +124,7 @@ No doses, brands or IV NAD protocols.
 
 ## See also
 
+- [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
 - [Metformin](/biochemical/longevity-compounds/metformin/)
 - [Rapamycin](/biochemical/longevity-compounds/rapamycin/)
 - [Longevity compounds index](/biochemical/longevity-compounds/)

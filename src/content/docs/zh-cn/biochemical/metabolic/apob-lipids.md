@@ -79,18 +79,33 @@ sidebar:
 
 ## 证据
 
+- **FOURIER（Sabatine 等 2017）。** PCSK9 抑制剂 evolocumab 降低 LDL-C（48 周相对安慰剂约 59%）与主要 CV 终点（9.8% vs 11.3%，HR 0.85）——积极降低 apoB 颗粒的结局试验示例（报告血脂指标为 LDL-C）。不是“apoB 补充剂”研究。
 - **Sniderman 等（2019）。** 叙事综述结论：apoB“统一、放大并简化”传统血脂标志关于 apoB 脂蛋白致动脉粥样硬化风险的信息。
 - **Glavinovic 等（2022）。** 生理学综述解释 apoB 为何可优于 LDL-C 与 non-HDL-C：LDL 颗粒通常主导致动脉粥样硬化颗粒数；甘油三酯与 LDL-C 浓度可能掩盖该关系；决定 VLDL/LDL 颗粒数 vs 每粒胆固醇质量的机制造成不一致——这是 apoB 预测优势的基础（异常 β 脂蛋白血症等特例除外）。
 - **Sniderman 等（2024）。** 讨论 apoB、非 HDL-C 与甘油三酯不一致及预防含义。
 - **Sehayek 等（2025）。** apoB、LDL-C 与非 HDL-C 作为 CV 风险标志的系统综述。
 - 结局背景：[icosapent ethyl](/zh-cn/biochemical/metabolic/omega-3/) 在 REDUCE-IT 降低事件；混合高剂量 omega-3 CA 在 STRENGTH 未降低——甘油三酯相关策略具有制剂特异性。
 
+## 未决问题
+
+- 实施：指南采纳中 apoB vs LDL-C 一线目标
+- 达到 apoB 目标后的残余风险——炎症、Lp(a)
+
+## 争议
+
+- **指南采纳** apoB vs 非 HDL-C 因国家而异，本页未完整映射。
+- **直接面向消费者的“高级血脂面板”** 不能替代风险评估与已证明疗法（他汀、标签药物）。
+
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| ApoB 是致动脉粥样硬化颗粒数的连贯标志 | B | Sniderman 2019；Sehayek 2025 |
+| ApoB 是致动脉粥样硬化颗粒数的连贯标志 | B | Sniderman 2019；Sehayek 2025；Glavinovic 2022 |
 | 任何降 TG 补充剂等同 REDUCE-IT | A，不支持 | STRENGTH 2020 vs REDUCE-IT 2019 |
+
+## 限度
+
+不提供血脂目标、药物选择或补充剂方案。
 
 ## 另见
 

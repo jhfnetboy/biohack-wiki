@@ -261,3 +261,7 @@ Rhodiola Olsson SHR-5 added with Punja negative contrast retained. Thin ZH magne
 ## Evening note 19:26 +07
 
 ZH catch-up: ketosis, intermittent fasting, NIA ITP, berberine, SGLT2, taurine expanded to EN depth. EN ITP glance +canagliflozin row. npm check OK.
+
+## Evening note 19:27 +07
+
+NAD precursors: Orr MCI (null cognition) + NICE PAD walk benefit. ZH adrenal / apoB / lion’s mane / NAD expanded. Gap pages citicoline & lion’s mane already substantive EN+ZH.

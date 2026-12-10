@@ -167,3 +167,8 @@ EN+ZH; npm check OK.
 - rhodiola: Olsson 2009 SHR-5 (PMID 19016404) — no tablet/mg amounts
 - ZH magnesium full mirror; ZH calorie-restriction full; ZH rhodiola/spermidine
 - spermidine: SmartAge null emphasis
+
+## Deepen batch ~19:27 +07
+
+- nad-precursors: Orr 2024 MCI NR pilot (37994989); McDermott 2024 NICE PAD (38871717) — no 1 g/day
+- ZH: adrenal-fatigue, apoB (FOURIER+controversies), lions-mane, nad-precursors full
