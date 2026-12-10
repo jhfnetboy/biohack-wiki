@@ -68,6 +68,10 @@ sources:
     title: "Cortese S et al. (2018). Comparative efficacy/tolerability of ADHD medications: SR and network meta-analysis. Lancet Psychiatry 5(9):727-738"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37166701/"
+    title: "Radonjić NV et al. (2023). Nonstimulant medications for ADHD in adults: SR/MA. CNS Drugs 37(5):381-397"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -104,6 +108,8 @@ sidebar:
 
 - **Cortese 等（2018）。** 跨年龄 ADHD 药物网络荟萃（133 项双盲 RCT；约 12 周疗效分析中儿童/青少年约 1 万、成人约 8 千）。青少年中所有纳入药物在临床医生评定的 ADHD 核心症状上均优于安慰剂；综合疗效与耐受性，作者倾向儿童/青少年短期首选**哌甲酯**、成人首选**苯丙胺类**，并呼吁长期结局研究。属**获批 ADHD 治疗证据**——非健康成人神经增强背书（PMID: 30097390）。
 
+- **Radonjić 等（2023）。** 成人 ADHD 非兴奋剂药物系统综述/荟萃（更新 Cortese 2018 NMA 检索至 2022 年 3 月；荟萃 18 项，n=4,308）。托莫西汀（15 项 RCT）、胍法辛（2）与维拉嗪 ER（1）在 ADHD 症状上优于安慰剂；托莫西汀耐受性差于安慰剂。作者结论：所研非兴奋剂疗效优于安慰剂，而安慰剂总体可接受性/耐受性更好。与 Cortese 获批 ADHD 兴奋剂偏好互补——**非**健康成人增强（PMID: 37166701）。
+
 ## 争议与风险
 
 - **感知差距。** 用户觉得更专注、更有动力；测得的提升很小。
@@ -115,6 +121,7 @@ sidebar:
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 成人 ADHD 非兴奋剂 > 安慰剂（托莫西汀等） | A | Radonjić 2023 |
 | ADHD 药物：青少年短期首选哌甲酯；成人苯丙胺类 | A | Cortese 2018 NMA |
 | 哌甲酯小幅改善睡眠充足健康成人的回忆、持续注意和抑制控制 | A，效应小 | Roberts 2020；Ilieva 2015 |
 | 右旋苯丙胺改善睡眠充足健康成人的认知 | A，Roberts 2020 不支持 | Roberts 2020 |

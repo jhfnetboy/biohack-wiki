@@ -61,6 +61,10 @@ sources:
     title: "van Vliet NA et al. (2021). Thyroid dysfunction and cognitive function: IPD analysis. JAMA Intern Med 181(11):1440-1450"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25266247/"
+    title: "Jonklaas J et al. (2014). ATA guidelines for the treatment of hypothyroidism. Thyroid 24(12):1670-751"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -97,6 +101,8 @@ On 10 December 2026, ClinicalTrials.gov returned 110 records for "subclinical hy
 
 The US Synthroid label lists indications for hypothyroidism and for TSH suppression with surgery and radioiodine in thyroid cancer. Its boxed warning reads: "NOT FOR TREATMENT OF OBESITY OR FOR WEIGHT LOSS", noting that thyroid hormones "should not be used for the treatment of obesity or for weight loss". Rules for non-prescription thyroid products sold as supplements were not reviewed for this page.
 
+- **Jonklaas et al. (2014; ATA).** American Thyroid Association task-force guideline on hypothyroidism treatment: levothyroxine monotherapy should remain the **standard of care**. No consistently strong evidence that alternatives (LT4+LT3 combination, thyroid extracts, compounded products, etc.) are superior for health outcomes. Calls for better euthyroidism biomarkers beyond TSH, mechanistic T3 work, and long-term trials of combination/extracts. Anchors this page against “adrenal/thyroid optimisation” wellness framing (PMID: 25266247).
+
 ## Controversies and risks
 
 - **"Optimal TSH" marketing** has no support from the trials above for people with mild TSH elevation.
@@ -107,6 +113,7 @@ The US Synthroid label lists indications for hypothyroidism and for TSH suppress
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| LT4 monotherapy remains hypothyroidism standard of care | A (guideline) | Jonklaas 2014 ATA |
 | Levothyroxine improves symptoms or quality of life in subclinical hypothyroidism | A, not supported | Feller 2018; TRUST 2017 |
 | Strong recommendation against routine treatment of subclinical hypothyroidism in adults | Guideline (GRADE) | Bekkering 2019 |
 | CHD risk higher at TSH ≥ 10 | B | Rodondi 2010 |

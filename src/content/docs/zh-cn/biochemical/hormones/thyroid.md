@@ -61,6 +61,10 @@ sources:
     title: "van Vliet NA et al. (2021). Thyroid dysfunction and cognitive function: IPD analysis. JAMA Intern Med 181(11):1440-1450"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25266247/"
+    title: "Jonklaas J et al. (2014). ATA guidelines for the treatment of hypothyroidism. Thyroid 24(12):1670-751"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -98,6 +102,8 @@ sidebar:
 
 美国 Synthroid 说明书列出甲状腺功能减退，以及甲状腺癌手术与放射性碘治疗后的 TSH 抑制适应证。黑框警告写道：“不得用于治疗肥胖或减肥”，并指出甲状腺激素“不应用于治疗肥胖或减肥”。作为补充剂销售的非处方甲状腺产品规则本页未审阅。
 
+- **Jonklaas 等（2014；ATA）。** 美国甲状腺协会甲状腺功能减退治疗任务组指南：左甲状腺素单药应仍为**标准治疗**。无一致强证据表明替代方案（LT4+LT3 联合、甲状腺提取物、复方等）在健康结局上更优。呼吁超越 TSH 的更好安甲状腺状态生物标志、T3 机理研究及联合/提取物长期试验。锚定本页，对抗“肾上腺/甲状腺优化”养生框架（PMID: 25266247）。
+
 ## 争议与风险
 
 - **“优化 TSH”营销**对轻度 TSH 升高者没有上述试验支持。
@@ -108,6 +114,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| LT4 单药仍为甲减标准治疗 | A（指南） | Jonklaas 2014 ATA |
 | 左甲状腺素改善亚临床甲减的症状或生活质量 | A，不支持 | Feller 2018；TRUST 2017 |
 | 强烈建议反对常规治疗成人亚临床甲减 | 指南（GRADE） | Bekkering 2019 |
 | TSH≥10 时 CHD 风险更高 | B | Rodondi 2010 |
