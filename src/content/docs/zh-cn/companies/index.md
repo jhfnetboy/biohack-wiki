@@ -54,6 +54,8 @@ sidebar:
 - [REGENXBIO](/zh-cn/companies/regenxbio/)
 - [Solid Biosciences](/zh-cn/companies/solid-biosciences/)
 
+- [Passage Bio](/zh-cn/companies/passage-bio/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

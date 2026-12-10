@@ -54,6 +54,8 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 - [REGENXBIO](/companies/regenxbio/)
 - [Solid Biosciences](/companies/solid-biosciences/)
 
+- [Passage Bio](/companies/passage-bio/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)

@@ -84,6 +84,19 @@ Zayner 公开注射 CRISPR 材料，并通过 The Odin 销售 DIY 生物学试�
 
 2018-02-04 Traywick 在生物黑客大会上 Facebook Live 注射未经试验的疱疹治疗（Mullin，MIT TR）。即便其他生物黑客也批评该噱头。Traywick 于 2018-04-29 死亡；其维基条目汇总的二级来源（引用 BBC、Washingtonian、Bloomberg 等）称其在华盛顿特区感觉剥夺舱中被发现，死因列为溺水，毒理报告有氯胺酮。**本站不断言二月注射导致死亡。**
 
+
+## 获批 vs DIY 对照表
+
+| 维度 | 受监管示例（[Casgevy](/zh-cn/genetic/casgevy/)） | DIY / 试剂盒营销 |
+| --- | --- | --- |
+| 生产 | GMP、放行检测 | 未表征试剂 |
+| 脱靶包 | IND 级正交检测 | 缺失 |
+| 同意 / IRB | 正式方案 | 社交媒体表演 |
+| 法律地位 | 获批药品 / 临床试验 | FDA 警告禁止自我给药 |
+| 结局证据 | 多中心试验 | 轶事 / 直播 |
+
+教育要点是能力 ≠ 疗法。见[编辑安全性](/zh-cn/genetic/editing-safety/)。
+
 ## 受监管医学对照
 
 [Casgevy](/zh-cn/genetic/casgevy/) 在 CRISPR 编辑成为获批药物前，需要多中心试验、清髓方案与监管审评。教育要点是：**编辑能力 ≠ 安全疗法**。

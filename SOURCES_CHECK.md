@@ -1148,3 +1148,28 @@ URL JSON: `notes-cyborg-genetic/urlcheck_rocket_abeona_ultra.json` — **21/21**
 | genetic/editing-safety (+zh) | — | — | See-also Sarepta |
 
 URL JSON: `urlcheck_asc_rgx_solid.json`.
+
+## Domain-wide URL sweep (Asia/Bangkok evening 2026-12-10)
+
+Extracted **267** unique `sources.url` values from genetic + cyborg + companies (en + zh-cn).
+
+| Result | Count |
+| --- | --- |
+| 2xx/3xx | **255** |
+| Soft 401/403/429 | **10** (FDA/corporate Cloudflare patterns; PubMed/registry primary) |
+| Hard | **2** |
+
+Hard items and remediation:
+
+| URL | Code | Fix |
+| --- | --- | --- |
+| `https://www.ionispharma.com/` | 405 | Replaced on Ionis company pages with EMA Spinraza EPAR (200) |
+| `https://doi.org/10.1056/NEJMoa2206663` | intermittent urllib disconnect | `curl -L` → 302 NEJM; PubMed 36516090 remains primary on Krystal pages |
+
+JSON: `notes-cyborg-genetic/urlcheck_domain_sweep_20261210_evening.json`  
+Summary: `notes-cyborg-genetic/urlcheck_domain_sweep_summary.md`
+
+### Content deepen same pass
+
+- `genetic/diy-gene-therapy` (+zh): approved vs DIY contrast table
+- `genetic/polygenic-scores` (+zh): “what a PRS is not” section

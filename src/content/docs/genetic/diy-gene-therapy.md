@@ -85,6 +85,19 @@ Zayner publicly injected CRISPR material and sells DIY biology kits via The Odin
 
 On 4 Feb 2018 Traywick injected an untested herpes treatment on Facebook Live at a biohacking conference (Mullin, MIT TR). Even other biohackers criticised the stunt. Traywick died on 29 April 2018; secondary sources summarised in his Wikipedia article (citing BBC, Washingtonian, Bloomberg and others) state he was found in a sensory-deprivation tank in Washington, D.C., with drowning listed as cause and ketamine reported in toxicology. **This wiki does not assert that the February injection caused the death**.
 
+
+## Approved vs DIY contrast table
+
+| Dimension | Regulated example ([Casgevy](/genetic/casgevy/)) | DIY / kit marketing |
+| --- | --- | --- |
+| Manufacturing | GMP, release testing | Uncharacterised reagents |
+| Off-target package | IND-grade orthogonal assays | Absent |
+| Consent / IRB | Formal protocols | Social-media spectacle |
+| Legal status | Approved medicine / clinical trial | FDA warns against self-administration |
+| Outcome evidence | Multi-centre trials | Anecdotes / livestreams |
+
+The educational takeaway is capability ≠ therapy. See [Editing safety](/genetic/editing-safety/).
+
 ## What regulated medicine looks like instead
 
 [Casgevy](/genetic/casgevy/) required multi-centre trials, myeloablative protocols, and regulator review before CRISPR editing became an approved medicine. That contrast is the educational point: **editing capability ≠ safe therapy**.
