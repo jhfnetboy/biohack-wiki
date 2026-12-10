@@ -207,3 +207,5 @@ esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 362164
 - 2026-12-10 19:43 Asia/Bangkok: Creatine Xu 2024 cognition MA (PMID 39070254) + Almeida 2026 umbrella (PMID 43092893); caffeine/theanine Payne 2025 detail deepen; AKG Cui earlier.
 
 - 2026-12-10 19:45 Asia/Bangkok: Miller 2024 ITP (PMID 38753230) late-start canagliflozin male↑/female↓ + AKG null; CITP overview Driscoll 2025 (PMID 40178707). Added to nia-itp, sglt2, AKG EN+ZH.
+
+- 2026-12-10 19:45 Asia/Bangkok: Rhodiola Wang 2025 endurance meta (PMID 41080184).
