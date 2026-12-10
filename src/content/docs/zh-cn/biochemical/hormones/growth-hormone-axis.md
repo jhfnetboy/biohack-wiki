@@ -70,6 +70,10 @@ sources:
     title: "Dutta D et al. (2022). Long-acting GH in adult GH deficiency: SR/MA of efficacy and safety. Diabetes Metab Syndr 16(2):102421"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12425705/"
+    title: "Blackman MR et al. (2002). GH and/or sex steroids in healthy aged adults: RCT. JAMA 288(18):2282-2292"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -126,6 +130,7 @@ Guevara-Aguirre 等（2011）随访 22 年厄瓜多尔携带生长激素受体�
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
 | AGHD 中长效 GH ≈ 每日 GH 身体组成 | A/B | Dutta 2022 |
+| GH±性激素升瘦体重/降脂；不良事件常见（健康老年 RCT） | A | Blackman 2002 |
 | GH 适度改善健康老年人的体成分 | A，小效应 | Liu 2007 |
 | GH 是有益的抗衰老治疗 | A，不支持 | Liu 2007 |
 | GH 增强运动表现 | A，不支持 | Liu 2008 |

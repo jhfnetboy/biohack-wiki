@@ -71,6 +71,10 @@ sources:
     title: "Muhanna M et al. (2024). ALSUntangled #73: Lion's Mane. Amyotroph Lateral Scler Frontotemporal Degener 25(3-4):420-423"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31118969/"
+    title: "Vigna L et al. (2019). Hericium erinaceus mood/sleep in overweight/obesity under diet. Evid Based Complement Alternat Med 2019:7865614"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 21
 ---
@@ -109,6 +113,8 @@ Surendran 等（2025）发现急性标准化子实体提取物相对安慰剂对
 
 Menon 等（2025）系统评价 *H. erinaceus* 作为补充剂的用途、报告获益与副作用（含稀疏认知 RCT/试点）。有助于梳理文献；**不能**把上述小样本/混杂人体 RCT 升级为决定性健康成人认知声称。
 
+- **Vigna 等（2019）。** 77 名超重/肥胖并伴情绪和/或睡眠和/或暴食症状、处于低热量饮食者的开放临床系列：口服猴头菇 8 周与抑郁、焦虑与睡眠问卷改善及循环 pro-BDNF 升高相关，BDNF 无显著变化。无对照且有饮食共干预——相对 Saitsu 认知 RCT 属假说生成的情绪/睡眠色彩，**非**疾病治疗声称。**无方案用量**（PMID: 31118969）。
+
 - **Saitsu 等（2019）。** 子实体 *H. erinaceus* 12 周随机双盲安慰剂平行对照；终点含 MMSE、Benton 视觉保持与标准词语成对联想学习（S-PA）。作者报告口服后 MMSE 显著改善/防止恶化，并推测多种成分（含 hericenones）影响神经网络。**小样本认知组套；以 MMSE 为主的信号**——本身不足以确立痴呆预防。
 - **Li 等（2020）。** 富含 erinacine A 的 *H. erinaceus* 菌丝体用于轻度阿尔茨海默病的 49 周试点双盲安慰剂对照（NCT04065061）。作者报告相对安慰剂更好的 MMSE 与 IADL 轨迹、对比敏感度差异及部分生物标志/影像趋势；若干因胃肠/皮疹退出。作者有产业关联（Grape King Bio）。**轻度 AD 试点信号——非确定性疾病修饰声称；此处不写方案用量。**
 - **Muhanna 等（2024）。** ALSUntangled #73 审阅狮鬃菇用于 ALS 兴趣（抗炎/神经保护机制钩子）。面向临床的证据审计（不同适应症）——提醒蘑菇营销常跑在适应症特异人体数据前面。
@@ -126,6 +132,7 @@ Menon 等（2025）系统评价 *H. erinaceus* 作为补充剂的用途、报告
 | --- | --- | --- |
 | 可能改善 MCI 认知评分（小试验） | C | Mori 2009 |
 | Erinacine 菌丝体轻度 AD 试点 | C（试点，产业） | Li 2020 |
+| 超重饮食队列情绪/睡眠问卷改善（无对照） | C | Vigna 2019 |
 | Saitsu 2019 老年 MMSE 信号 | B/C | Saitsu 2019 |
 | 健康成人可靠的急性整体认知提升 | 不支持 | Surendran 2025 综合阴性 |
 | 压力/情绪获益 | 不确定 / 预试验 | Docherty 2023 趋势 |

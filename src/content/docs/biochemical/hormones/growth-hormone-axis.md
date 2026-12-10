@@ -71,6 +71,10 @@ sources:
     title: "Dutta D et al. (2022). Long-acting GH in adult GH deficiency: SR/MA of efficacy and safety. Diabetes Metab Syndr 16(2):102421"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12425705/"
+    title: "Blackman MR et al. (2002). GH and/or sex steroids in healthy aged adults: RCT. JAMA 288(18):2282-2292"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -129,6 +133,7 @@ GH-releasing hormone analogues and secretagogues are filed under peptides: [tesa
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Long-acting GH ≈ daily GH on body composition in AGHD | A/B | Dutta 2022 |
+| GH±sex steroids raise LBM/lower fat; AEs frequent (healthy elderly RCT) | A | Blackman 2002 |
 | GH improves body composition modestly in healthy older adults | A, small effect | Liu 2007 |
 | GH is a beneficial anti-aging therapy | A, not supported | Liu 2007 |
 | GH enhances athletic performance | A, not supported | Liu 2008 |

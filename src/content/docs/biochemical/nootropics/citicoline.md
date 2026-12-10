@@ -71,6 +71,10 @@ sources:
     title: "Icel E et al. (2026). The use of citicoline in ophthalmology: a systematic review. Beyoglu Eye J 11(1):1-12"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18046877/"
+    title: "Fioravanti M, Yanagi M (2006). Citicoline (Cognizin) in cognitive impairment: narrative/meta overview. Clin Interv Aging 1(3):247-251"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
@@ -131,6 +135,7 @@ Que et al. (2021) systematically reviewed citicoline as Parkinson's adjuvant the
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Historical citicoline memory meta claim (optimistic overview) | C | Fioravanti 2006 |
 | Citicoline slows glaucoma progression | Not supported (SR) | Prinz 2023 |
 | May aid cognition in MCI/dementia cohorts (low-quality data) | B/C | Bonvicini 2023 |
 | Mild vascular CI open study (IDEALE) | C (open, non-randomised) | Cotroneo 2013 |

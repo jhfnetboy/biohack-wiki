@@ -71,6 +71,10 @@ sources:
     title: "Muhanna M et al. (2024). ALSUntangled #73: Lion's Mane. Amyotroph Lateral Scler Frontotemporal Degener 25(3-4):420-423"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31118969/"
+    title: "Vigna L et al. (2019). Hericium erinaceus mood/sleep in overweight/obesity under diet. Evid Based Complement Alternat Med 2019:7865614"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 21
 ---
@@ -127,6 +131,7 @@ Menon et al. (2025) systematically review supplement uses, reported benefits and
 | --- | --- | --- |
 | May improve MCI cognitive scores (small trial) | C | Mori 2009 |
 | Erinacine mycelia mild-AD pilot | C (pilot, industry) | Li 2020 |
+| Mood/sleep questionnaire gains in overweight diet cohort (uncontrolled) | C | Vigna 2019 |
 | Saitsu 2019 MMSE signal in older adults | B/C | Saitsu 2019 |
 | Reliable acute global cognition boost in healthy adults | Not supported | Surendran 2025 composites null |
 | Stress/mood benefit | Uncertain / pilot | Docherty 2023 trend |
