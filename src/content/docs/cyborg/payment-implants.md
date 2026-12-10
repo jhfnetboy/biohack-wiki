@@ -86,6 +86,11 @@ BBC (2022) profiles users paying in shops with a wave of the hand and quotes Wal
 
 Payment implants inherit the **cloneability lesson** from medical RFID IDs (Halamka 2006) unless tokenisation and cryptography are independently audited—company marketing claims are not such audits.
 
+
+## Tokenisation caveat
+
+Payment networks may tokenise card credentials after an implant tap, but that does not automatically make the implant’s local UID uncloneable. Security claims need vendor documentation that separates (1) local NFC UID behaviour from (2) network payment authorisation. Halamka’s identification-vs-authentication distinction still applies to door-access style uses.
+
 ## Controversies
 
 - Revocation after relationship or account changes.

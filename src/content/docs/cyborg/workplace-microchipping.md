@@ -89,6 +89,11 @@ Those figures are journalism, not a clinical trial.
 
 Wisconsin’s early ban on forced implantation shows legislatures separated **voluntary** from **compelled** chipping. Foster & Jaeger (2008) flagged coercion and privacy for VeriChip-era tags. Gangadharbatla (2020) found age, gender, usefulness, ease, self-efficacy, risk and privacy all predicted embedded-tech adoption intent.
 
+
+## Soft coercion
+
+Even where forced implantation is banned, career incentives can make “voluntary” programmes feel mandatory. Ethicists and labour advocates treat that gap as the live policy problem: statutes that only forbid physical force may miss promotion, scheduling, or access privileges tied to chips. Documented Three Square Market coverage emphasised voluntariness and snack/door convenience—not a controlled labour study of refusal costs.
+
 ## Controversies
 
 - Soft coercion (“opt in” cultures).
