@@ -1061,3 +1061,9 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
 | --- | --- | --- |
 | companies/regeneron | Gillmore 34215024 numbers; NCT04601051; regeneron.com 403 secondary skipped | OK |
 | companies/orchard-therapeutics | Fumagalli 35065785 (n=29; interpretation); FDA Lenmeldy 18 Mar 2024 letter on product page; EMA Libmeldy | verify HTTP below |
+
+## 2026-12-10 ~18:01 UTC+7 — number spot-check + cochlear CT 637
+
+Spot-checked page numbers against previously fetched abstracts / known sources:
+- Casgevy Frangoul 29/30 (97%); RNA Adams mNIS −6.0; Editas Pierce 64%/12 adults; bluebird Kanter 35/Hb 8.5; BioMarin Ozelo 41.9/83.8%; Sangamo Tebas 1517 & 11–28%; Ionis Finkel 41%/51%; Leqvio Ray 52.3%/1561; Fitzgerald clocks 3.23 years — all matched.
+- Cochlear implant ClinicalTrials.gov totalCount **637** on 10 Dec 2026 added to cochlear pages.
