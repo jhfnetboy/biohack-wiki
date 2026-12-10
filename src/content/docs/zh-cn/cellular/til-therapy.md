@@ -47,6 +47,14 @@ sources:
     title: "Amaria RN et al. (2025). Entering a new era of tumor-infiltrating lymphocyte cell therapy innovation. Cytotherapy 27:864-873"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12242449/"
+    title: "Dudley ME et al. (2002). Cancer regression and autoimmunity in patients after clonal repopulation with antitumor lymphocytes. Science 298:850-854"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21498393/"
+    title: "Rosenberg SA et al. (2011). Durable complete responses in heavily pretreated patients with metastatic melanoma using T-cell transfer immunotherapy. Clin Cancer Res 17:4550-4557"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 22
 ---
@@ -65,6 +73,10 @@ sidebar:
 ## 工作原理
 
 lifileucel 是一种自体的、集中生产的 TIL 产品。切除肿瘤病灶并运送到中心设施进行 22 天的生产流程；随后患者接受非清髓性淋巴清除、单次 lifileucel 输注和最多六剂高剂量白介素-2（Sarnaik 等，2021；Chesney 等，2022）。
+
+## 历史
+
+Dudley 等（2002）报告了在非清髓性预处理后，向转移性黑色素瘤患者过继转移经选择的肿瘤反应性 T 细胞，出现持续的克隆性重建、转移性黑色素瘤消退以及自身免疫性黑素细胞破坏。Rosenberg 等（2011）在三项连续试验中，在淋巴清除后用自体 TIL 加白介素-2 治疗了 93 名转移性黑色素瘤患者；客观缓解率分别为 49%、52% 和 72%。93 名患者中有 20 人（22%）达到肿瘤完全消退，其中 19 人的完全消退持续超过 3 年。
 
 ## 临床结果
 
@@ -95,6 +107,8 @@ lifileucel 是一种自体的、集中生产的 TIL 产品。切除肿瘤病灶�
 | Chesney 2022 | 汇总 2 期，153 名患者 | IRC ORR 31.4%；中位 OS 13.9 个月 | 单臂 |
 | Rohaan 2022 | 随机 3 期，168 名患者，TIL 对伊匹木单抗 | 中位 PFS 7.2 对 3.1 个月；HR 0.50 | 开放标签；对照为伊匹木单抗 |
 | Medina 2025 | C-144-01 的 5 年随访 | 中位缓解持续时间 36.5 个月；5 年 OS 19.7% | 单臂 |
+| Dudley 2002 | 过继转移，转移性黑色素瘤 | 克隆性重建；肿瘤消退；自身免疫性黑素细胞破坏 | 小；早期 |
+| Rosenberg 2011 | 93 名患者，三项连续试验 | ORR 49%、52%、72%；22% 完全消退 | 单臂；连续 |
 | Hu 2025 | FDA 批准摘要 | 2024 年 2 月 16 日加速批准；黑框警告 | 监管摘要 |
 
 ## 证据小结

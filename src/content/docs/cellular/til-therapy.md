@@ -48,6 +48,14 @@ sources:
     title: "Amaria RN et al. (2025). Entering a new era of tumor-infiltrating lymphocyte cell therapy innovation. Cytotherapy 27:864-873"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12242449/"
+    title: "Dudley ME et al. (2002). Cancer regression and autoimmunity in patients after clonal repopulation with antitumor lymphocytes. Science 298:850-854"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21498393/"
+    title: "Rosenberg SA et al. (2011). Durable complete responses in heavily pretreated patients with metastatic melanoma using T-cell transfer immunotherapy. Clin Cancer Res 17:4550-4557"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 22
 ---
@@ -66,6 +74,10 @@ Tumor-infiltrating lymphocyte (TIL) therapy takes immune cells that have entered
 ## How it works
 
 Lifileucel is an autologous, centrally manufactured TIL product. Tumour lesions are resected and shipped to a central facility for a 22-day manufacturing process; patients then receive non-myeloablative lymphodepletion, a single infusion of lifileucel and up to six doses of high-dose interleukin-2 (Sarnaik et al., 2021; Chesney et al., 2022).
+
+## History
+
+Dudley et al. (2002) reported adoptive transfer of selected tumour-reactive T cells to patients with metastatic melanoma after non-myeloablative conditioning, with persistent clonal repopulation, regression of metastatic melanoma and onset of autoimmune melanocyte destruction. Rosenberg et al. (2011) treated 93 patients with metastatic melanoma with autologous TILs plus interleukin-2 after lymphodepletion in three sequential trials; objective response rates were 49%, 52% and 72%. Twenty of 93 patients (22%) achieved complete tumour regression, and 19 had ongoing complete regressions beyond 3 years.
 
 ## Clinical results
 
@@ -96,6 +108,8 @@ Expert consensus guidelines cover patient eligibility, tumour tissue procurement
 | Chesney 2022 | Pooled phase 2, 153 patients | IRC ORR 31.4%; median OS 13.9 months | Single arm |
 | Rohaan 2022 | Randomised phase 3, 168 patients, TIL vs ipilimumab | Median PFS 7.2 vs 3.1 months; HR 0.50 | Open-label; comparator is ipilimumab |
 | Medina 2025 | 5-year follow-up of C-144-01 | Median duration of response 36.5 months; 5-year OS 19.7% | Single arm |
+| Dudley 2002 | Adoptive transfer, metastatic melanoma | Clonal repopulation; tumour regression; autoimmune melanocyte destruction | Small; early |
+| Rosenberg 2011 | 93 patients, three sequential trials | ORR 49%, 52%, 72%; 22% complete regression | Single arm; sequential |
 | Hu 2025 | FDA approval summary | Accelerated approval 16 Feb 2024; Boxed Warning | Regulatory summary |
 
 ## Evidence summary
