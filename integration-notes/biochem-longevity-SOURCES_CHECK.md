@@ -1,6 +1,8 @@
 # Sources check — enrich/biochem-longevity
 
 Checked at: 2026-12-10 17:54 +07
+
+(Partial recount note at 20:00 +07 below.)
 EN pages: 54; ZH mirrors: 54 (sources copied from EN via zhsrc; URLs verified on EN set).
 Unique PMIDs: 208; DOIs: 0; NCTs: 2; source URLs: 295.
 
@@ -215,3 +217,10 @@ esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 362164
 - 2026-12-10 19:48 Asia/Bangkok: Ginkgo Tan 2021 warfarin–herb interaction SR (PMID 32478963); ALA Han; Bacopa Feng; Mg Basit; GlyNAC Sekhar.
 
 - 2026-12-10 19:49 Asia/Bangkok: NAD NOPARK Brakedal 2026 NR early PD phase 3 null/worse (PMID 42848371, no mg); D-Health Neale 2025; Farhat stimulants.
+
+## Update 2026-12-10 20:00 +07 (overnight enrich continue)
+
+Unique PMIDs across biochemical + goals/longevity EN+ZH content paths: **316** (was 208 at 17:54 check).
+New batches since round-1 merge include STOP-NIDDM, Yan IR NMA, PEARL, LeBoff, EVAPORATE, SMART-C, Prokopidis/Gallagher NAD, Huffman CALERIE, Qin DHEA, Stuber, Szigeti 2024, Mekala GH, Gitlin lithium, etc.
+Full re-verify of all PMIDs not re-run this hour; new PubMed URLs follow same eutils-verified add pattern via pm.py.
+Keep maturity clinical-partial on acarbose/lithium; Blueprint topic/cross-cutting unchanged.

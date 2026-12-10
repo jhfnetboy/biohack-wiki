@@ -304,3 +304,9 @@ Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, li
 - 2026-12-10 19:48 Asia/Bangkok: Ginkgo Tan 2021 warfarin–herb interaction SR (PMID 32478963); ALA Han; Bacopa Feng; Mg Basit; GlyNAC Sekhar.
 
 - 2026-12-10 19:49 Asia/Bangkok: NAD NOPARK Brakedal 2026 NR early PD phase 3 null/worse (PMID 42848371, no mg); D-Health Neale 2025; Farhat stimulants.
+
+## Overnight continue (2026-12-10 evening → target 05:00 +07)
+
+Branch `enrich/biochem-longevity` remains based on merged origin/main (integrator frontmatter fixes preserved: acarbose/lithium `clinical-partial`, Blueprint `topic`/`cross-cutting`).
+Writer constraints unchanged: no doses; no astro.config / studies / trials / deploy edits; `npm run check` before each push.
+Priority gaps citicoline / lion's mane / rhodiola already present and further deepened; thin pages continue receiving verified PubMed deepenings + ZH parity bullets.
