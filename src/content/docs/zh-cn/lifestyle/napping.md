@@ -21,16 +21,12 @@ riskNotes: "仅为观察性关联；小睡可能是潜在疾病、夜间睡眠�
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
-  - url: "https://pubmed.ncbi.nlm.nih.gov/39153335/"
-    title: "Yang YB et al. (2024). To nap or not? Evidence from a meta-analysis of cohort studies of habitual daytime napping and health outcomes. Sleep Med Rev 78:101989"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34639511/"
+    title: "Dutheil F et al. (2021). Effects of a Short Daytime Nap on the Cognitive Performance: A Systematic Review and Meta-Analysis. Int J Environ Res Public Health 18:"
     accessed: "2026-12-10"
     type: "primary"
-  - url: "https://pubmed.ncbi.nlm.nih.gov/26051864/"
-    title: "Zhong G et al. (2015). Daytime napping and mortality from all causes, cardiovascular disease, and cancer: a meta-analysis of prospective cohort studies. Sleep Med 16:811-9"
-    accessed: "2026-12-10"
-    type: "primary"
-  - url: "https://pubmed.ncbi.nlm.nih.gov/32858276/"
-    title: "Pan Z et al. (2020). Association of napping and all-cause mortality and incident cardiovascular diseases: a dose-response meta analysis of cohort studies. Sleep Med 74:165-172"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36472580/"
+    title: "Li J et al. (2023). Daytime Napping and Cognitive Health in Older Adults: A Systematic Review. J Gerontol A Biol Sci Med Sci 78:1853-1860"
     accessed: "2026-12-10"
     type: "primary"
 ---
@@ -44,6 +40,7 @@ sources:
 | 习惯性小睡与死亡率有关吗？ | 在观察性研究中是：合并的队列研究显示全因死亡率较高。 | Zhong 2015；Pan 2020；Yang 2024 |
 | 小睡时长重要吗？ | 是：30 分钟或更长的小睡与较高的死亡、心血管和代谢疾病风险相关；较短的小睡没有显著风险。 | Yang 2024 |
 | 小睡可能是标志而非原因吗？ | 可能：综述指出潜在偏倚，且疾病会导致更多小睡。 | Zhong 2015 |
+| 小睡短期内有助于警觉性吗？ | 在实验室研究中是：小睡后认知表现，尤其是警觉性，有所改善。 | Dutheil 2021；Li 2023 |
 
 ## 主要研究
 
@@ -52,16 +49,21 @@ sources:
 | Zhong 2015（*Sleep Med*） | 12 项前瞻性队列的荟萃分析，130,068 名受试者 | 白天小睡与全因死亡率升高相关（HR 1.22，95% CI 1.14–1.31）；与心血管（HR 1.20，0.96–1.50）或癌症死亡率无显著关联。[^zho] | 纳入研究有限；潜在偏倚。 |
 | Pan 2020（*Sleep Med*） | 剂量反应荟萃分析，20 项队列，313,651 名参与者 | 小睡与全因死亡率相关（HR 1.19，1.12–1.26）；与新发心血管疾病总体无关联，但女性、老年人和长时间小睡者风险较高；小睡时间与心血管疾病呈 J 形曲线；与全因死亡率呈正线性关系。[^pan] | 观察性；小睡时长为自报。 |
 | Yang 2024（*Sleep Med Rev*） | 44 项队列研究的荟萃分析，1,864,274 名受试者 | 习惯性小睡增加全因死亡率、心血管疾病、代谢疾病和癌症的风险，降低认知障碍和肌少症的风险；30 分钟或更长的小睡风险较高，较短的小睡没有显著风险。[^yan] | 观察性；小睡定义异质。 |
+| Dutheil 2021（*Int J Environ Res Public Health*） | 关于短时间白天小睡的系统综述和荟萃分析，11 项研究（几乎都是实验室研究），381 名参与者 | 小睡后小睡组的认知表现改善（效应量 0.18，95% CI 0.09–0.27），尤其是警觉性；睡眠惯性期内的结果相互矛盾。[^dut] | 实验室研究；不涉及长期健康。 |
+| Li 2023（*J Gerontol A Biol Sci Med Sci*） | 系统综述，35 项关于老年人小睡与认知的研究（23 项观察性，12 项干预） | 观察性研究提示小睡时长与认知功能之间可能存在倒 U 形关联：与不小睡和长时间小睡相比，短时间和中等时间的小睡有利于老年人的认知健康；干预研究的结果部分不一致。[^lij] | 小睡测量方法异质；作者呼吁更严谨的研究。 |
 
 [^zho]: Zhong G 等，Sleep Med 2015;16:811–819。
 [^pan]: Pan Z 等，Sleep Med 2020;74:165–172。
 [^yan]: Yang YB 等，Sleep Med Rev 2024;78:101989。
+[^dut]: Dutheil F 等，Int J Environ Res Public Health 2021;18:10212。
+[^lij]: Li J 等，J Gerontol A Biol Sci Med Sci 2023;78:1853–1860。
 
 ## 争议与悬而未决的问题
 
 - **标志还是原因。** 长时间小睡可能反映睡眠呼吸暂停、抑郁、疾病或夜间睡眠差，因此这种关联不一定意味着小睡本身有害。
 - **结局不一。** Yang 2024 发现某些结局风险较高，但认知障碍和肌少症风险较低。
 - **可穿戴设备的小睡检测。** 消费级设备检测小睡的准确性不一；见[睡眠追踪](/zh-cn/quantified-self/sleep-tracking/)。
+- **短期警觉性与长期风险。** 实验室研究发现小睡后警觉性更好，而队列研究将习惯性长时间小睡与较高死亡率相关联；两者回答的是不同的问题（单次小睡的短期效果，与多年间的习惯性模式）。
 
 ## 证据小结
 
@@ -70,6 +72,7 @@ sources:
 | 习惯性长时间小睡与较高死亡率相关 | C | 观察性队列荟萃分析 |
 | 短时间小睡无害 | C | Yang 2024 中无显著风险；观察性 |
 | 小睡导致伤害 | 未确立 | 无试验 |
+| 短时间小睡能在之后不久改善警觉性和认知表现 | B | 实验室荟萃分析（Dutheil 2021） |
 
 等级遵循本维基的[证据等级](/zh-cn/overview/evidence-and-safety/)。
 
