@@ -91,6 +91,7 @@ Interest spiked after mouse NMN/NR papers and direct-to-consumer NAD+ clinics. F
 | Does NR raise NAD+ metabolites in humans? | Yes in a crossover RCT (Martens 2018). | RCT |
 | NMN and muscle insulin sensitivity? | Increased disposal in prediabetic women (Yoshino 2021). | RCT |
 | Clear anti-aging clinical benefit? | Freeberg 2023: clinical evidence remains unclear. | Narrative synthesis |
+| NMN/NR preserve muscle mass/function (60+)? | Prokopidis 2025 meta: not supported on SMI/HGS/gait. | SR/MA |
 | NR in MCI (Orr 2024)? | NAD+ rose; cognition stable (pilot n=20). | Pilot RCT |
 | NR in PAD (NICE 2024)? | 6-min walk improved vs placebo; needs larger trial. | RCT |
 
@@ -98,6 +99,8 @@ Interest spiked after mouse NMN/NR papers and direct-to-consumer NAD+ clinics. F
 
 - **Martens et al. (2018).** 2×6-week randomised, double-blind, placebo-controlled crossover: chronic NR was well tolerated and stimulated NAD+ metabolism in healthy middle-aged and older adults, with initial insights into physiological function.
 - **Yoshino et al. (2021).** 10-week RCT in postmenopausal women with prediabetes who were overweight or obese: NMN increased insulin-stimulated glucose disposal (clamp) and muscle insulin signalling vs no change on placebo.
+- **Prokopidis et al. (2025).** Systematic review/meta-analysis of NMN/NR RCTs vs placebo on sarcopenia-related measures in adults (mean ages ~61–83). No significant pooled effects on skeletal muscle index, handgrip strength, gait speed or 5-chair-stand; narrative synthesis similarly unsupportive for several strength/performance outcomes. Authors conclude current evidence does **not** support NMN/NR for preserving muscle mass and function in older adults — important counterweight to NAD+ wellness marketing.
+- **Gallagher et al. (2026).** PRISMA systematic review of NAD+ supplementation framed for anti-aging/wellness claims. Useful map of the human literature beside Freeberg 2023 — still does not convert metabolite rises into proven hard aging outcomes.
 - **Freeberg et al. (2023).** Review of chronic oral NAD+ precursors in humans concludes that while precursors raise NAD+-related measures, "the clinical evidence that raising NAD+ concentrations can improve physiological function is unclear."
 - **Orr et al. (2024).** Placebo-controlled randomised pilot in older adults with MCI (n=20). Target NR regimen over 10 weeks safely raised blood NAD+ ~2.6-fold; MoCA and other neurocognitive/psychometric metrics remained stable (no cognition change). Cerebral blood flow reductions in default-mode network were reported but would not survive multiple-comparisons correction. Exploratory epigenetic-clock signals were noted. Authors call for a larger, longer trial. **No regimen amounts reproduced here.**
 - **McDermott et al. (2024) — NICE.** Among 90 people with PAD, 6 months of NR improved 6-minute walk vs placebo (+7.0 vs −10.6 m; between-group +17.6 m). Among ≥75% adherers, NR improved walk by ~31 m; adding resveratrol did not add benefit beyond NR alone. Authors call for a larger confirmatory trial — disease-specific function, not a general anti-aging claim.
@@ -126,6 +129,7 @@ On 10 December 2026, ClinicalTrials.gov listed 133 records for "nicotinamide rib
 | --- | --- | --- |
 | NR elevates NAD+ metabolism in older adults | A | Martens 2018 |
 | NMN can improve muscle insulin sensitivity in a defined group | A | Yoshino 2021 |
+| NMN/NR preserve older-adult muscle mass/function | A, not supported | Prokopidis 2025 |
 | NAD+ precursors proven to extend human healthspan | Not supported | Freeberg 2023 |
 | NR improves MCI cognition | Not supported (pilot) | Orr 2024 |
 | NR can improve walking distance in PAD | B | McDermott 2024 |
