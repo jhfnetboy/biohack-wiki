@@ -66,6 +66,10 @@ sources:
     title: "Forbes SC et al. (2022). Effects of creatine supplementation on brain function and health. Nutrients 14(5):921"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34199420/"
+    title: "Forbes SC et al. (2021). Meta-analysis: creatine ingestion strategies, lean mass and strength in older adults. Nutrients 13(6)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -96,6 +100,8 @@ Rae et al. (2003) describe creatine as a temporal and spatial buffer for ATP and
 - **Depression.** Lyoo et al. (2012) randomised women with major depressive disorder starting an SSRI to creatine or placebo augmentation; the creatine group improved more on the HAM-D from week 2 through week 8, with no difference in adverse-event frequency. This is one trial.
 - **Almeida et al. (2026).** Umbrella of SRs/MAs across health and performance: outcome-specific signals (selected strength/power/lean-mass/physical-function and some cognition); endurance/recovery/inflammation/mental-health mixed. Authors stress **no high AMSTAR-2 confidence reviews**, substantial primary-study reuse across syntheses, and limited long-term renal-safety evidence despite neutral short-term GFR/injury-marker signals in the synthesised literature.
 
+- **Forbes et al. (2021).** Updated meta-analyses of creatine vs placebo **during resistance training** in older adults: overall, creatine augments lean-tissue mass and strength gains from RT versus placebo (independent of ingestion strategy in the primary pooled contrast). Subanalyses suggest strategy-dependent strength signals, and training-day-only protocols also favoured creatine for lean mass/strength in their models. **Muscle/strength lane** complementary to the cognition metas (Avgerinos/Prokopidis) on this page — not a loading or “brain-boost” recipe; amounts omitted (PMID: 34199420).
+
 ## Regulation
 
 - **EU.** EFSA's negative 2024 opinion means that application did not support an authorised claim about cognitive function.
@@ -112,6 +118,7 @@ Rae et al. (2003) describe creatine as a temporal and spatial buffer for ATP and
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Creatine + RT augments lean mass/strength in older adults | A | Forbes 2021 |
 | Improves memory in healthy adults | A, moderate certainty, heterogeneous | Prokopidis 2023; Xu 2024 |
 | Umbrella confidence high across creatine domains | Not supported (AMSTAR-2) | Almeida 2026 |
 | Improves overall cognition or executive function | A, not supported | Xu 2024; EFSA 2024 |

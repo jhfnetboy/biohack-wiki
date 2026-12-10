@@ -67,6 +67,10 @@ sources:
     title: "Forbes SC et al. (2022). Effects of creatine supplementation on brain function and health. Nutrients 14(5):921"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34199420/"
+    title: "Forbes SC et al. (2021). Meta-analysis: creatine ingestion strategies, lean mass and strength in older adults. Nutrients 13(6)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -96,6 +100,8 @@ Rae 等（2003）把肌酸描述为胞质和线粒体中 ATP 与 ADP 的时间�
 - **EFSA（2024）**为申请方的声称评估了 21 项加 2 项干预研究。急性工作记忆效应只在两项短期高摄入研究中出现，在较低摄入或持续服用时未见；反应抑制的发现是孤立的；三项患者研究不支持有作用。专家组结论是“因果关系尚未确立”。
 - **抑郁。** Lyoo 等（2012）将开始服用 SSRI 的女性重度抑郁症患者随机分到肌酸或安慰剂增效组；肌酸组从第 2 周到第 8 周 HAM-D 改善更多，不良事件频率无差别。这只是一项试验。
 - **Almeida 等（2026）。** 健康与表现领域系统评价/荟萃的伞状综述：结局特异信号（含部分力量/功率/瘦体重/体能与部分认知）；耐力/恢复/炎症/心理健康混杂。作者强调**无高 AMSTAR-2 信心综述**、综合间原发研究大量复用，以及长期肾脏安全证据有限（尽管所综合文献中短期 GFR/损伤标志偏中性）。
+
+- **Forbes 等（2021）。** 老年成人抗阻训练期间肌酸 vs 安慰剂的更新荟萃：总体而言，肌酸增强 RT 带来的瘦组织质量与力量增益（主汇总不依赖摄入策略）。亚分析提示力量信号与策略相关；仅训练日使用的方案在其模型中亦有利于瘦组织/力量。属**肌肉/力量路径**，与本页认知荟萃（Avgerinos/Prokopidis）互补——非负荷或“脑增强”配方；不列用量（PMID: 34199420）。
 
 ## 监管
 

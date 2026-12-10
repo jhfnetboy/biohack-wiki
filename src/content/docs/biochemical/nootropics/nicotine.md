@@ -65,6 +65,10 @@ sources:
     title: "Lindson N et al. (2024). Electronic cigarettes for smoking cessation. Cochrane Database Syst Rev 1(1):CD010216"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29852054/"
+    title: "Hartmann-Boyce J et al. (2018). Nicotine replacement therapy versus control for smoking cessation. Cochrane Database Syst Rev 5(5):CD000146"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -86,6 +90,8 @@ Nicotine stimulates nicotinic acetylcholine receptors and is sometimes discussed
 - **Heishman et al. (2010).** Meta-analysis of 41 double-blind placebo-controlled lab studies (1994–2008) in nonsmokers or non-deprived/minimally deprived smokers: significant positive effects on fine motor, alerting attention (accuracy and RT), orienting attention RT, short-term episodic memory accuracy and working-memory RT (effect sizes ~0.16–0.44). Authors argue effects are not merely withdrawal relief — still **not** a green light for never-smoker “focus” products given dependence liability.
 
 On 10 December 2026, ClinicalTrials.gov listed **254** records for "nicotine cognition" (broad search; most are smoking-cessation or disease-context trials, not consumer nootropic protocols).
+
+- **Hartmann-Boyce et al. (2018) — Cochrane NRT.** High-certainty synthesis: licensed nicotine replacement forms (gum, patch, nasal spray, inhalator, oral tablets/lozenges) increase long-term quit success vs control (pooled RR ~1.55; ~50–60% relative increase in quitting). Effect largely independent of behavioural-support intensity; site irritation common, rare non-ischaemic chest pain/palpitations noted. **Labelled smoking-cessation evidence** — orthogonal to never-smoker cognition pilots (Newhouse/Majdi) and not an endorsement of recreational nicotine (PMID: 29852054).
 
 ## Mechanism notes
 
@@ -115,6 +121,7 @@ NRT products were developed for smoking cessation. Separate "cognitive enhanceme
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Licensed NRT increases long-term quit rates | A | Hartmann-Boyce 2018 Cochrane |
 | Transdermal nicotine can improve attention in studied samples | A | Majdi 2021; Heishman 2010 |
 | MCI pilot cognitive signals | B/C | Newhouse 2012 |
 | Nicotine is a safe general cognitive enhancer | Not supported | Dependence/harm context |

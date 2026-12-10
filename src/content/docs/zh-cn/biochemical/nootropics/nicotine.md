@@ -66,6 +66,10 @@ sources:
     title: "Lindson N et al. (2024). Electronic cigarettes for smoking cessation. Cochrane Database Syst Rev 1(1):CD010216"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29852054/"
+    title: "Hartmann-Boyce J et al. (2018). Nicotine replacement therapy versus control for smoking cessation. Cochrane Database Syst Rev 5(5):CD000146"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -87,6 +91,8 @@ sidebar:
 - **Lindson 等（2024）— Cochrane。** 电子烟用于**戒烟**的持续性系统综述（88 项；高确定性：尼古丁电子烟戒烟率高于 NRT）。此处仅作为标签**戒烟**证据背景——与从不吸烟者认知贴片（Newhouse/Majdi）是不同问题。**不**背书娱乐性电子烟或袋装“专注”产品；FDA/CDC 烟草页上的青少年/产品危害关切仍在。
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “nicotine cognition” 列出 **254** 条（宽检索；多为戒烟或疾病语境，而非消费益智方案）。
+
+- **Hartmann-Boyce 等（2018）— Cochrane NRT。** 高确定性综合：获批尼古丁替代形式（口香糖、贴剂、鼻喷、吸入器、口含片）相对对照提高长期戒烟成功（汇总 RR 约 1.55；戒烟相对增加约 50–60%）。效应大体不依赖行为支持强度；常见给药部位刺激，罕见非缺血性胸痛/心悸。属**获批戒烟证据**——与从不吸烟者认知试点（Newhouse/Majdi）正交，且不支持娱乐性尼古丁（PMID: 29852054）。
 
 ## 机制笔记
 
@@ -114,6 +120,7 @@ NRT 产品为戒烟开发。从未吸烟者与 MCI（Newhouse 2012）中的“�
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 获批 NRT 提高长期戒烟率 | A | Hartmann-Boyce 2018 Cochrane |
 | 透皮尼古丁可改善注意 | A | Majdi 2021 |
 | MCI 预试验认知信号 | B/C | Newhouse 2012 |
 | 尼古丁是安全的一般认知增强剂 | 不支持 | 依赖/危害背景 |
