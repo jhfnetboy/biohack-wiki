@@ -1,0 +1,131 @@
+---
+title: "Caffeine and L-theanine"
+titleZh: "咖啡因与 L-茶氨酸"
+description: "What controlled trials show for caffeine, L-theanine and the pair on attention and mood, the FDA caffeine safety statements, and the limits of the evidence."
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "caffeine"
+  - "L-theanine"
+  - "theanine"
+  - "tea stack"
+compoundClass:
+  - "methylxanthine (caffeine)"
+  - "amino acid (L-theanine)"
+mechanism: "Caffeine blocks adenosine receptors (McLellan 2016). The mechanism of L-theanine in humans is not settled in the sources opened."
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - enhance
+maturity: "commercial"
+regulatoryStatus: "In the US, caffeine is a common food ingredient. FDA says pure and highly concentrated caffeine sold in bulk is dangerous and has acted against it. L-theanine is sold as a supplement ingredient."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27612937/"
+    title: "McLellan TM, Caldwell JA, Lieberman HR (2016). A review of caffeine's effects on cognitive, physical and occupational performance. Neurosci Biobehav Rev 71:294-312"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18006208/"
+    title: "Haskell CF et al. (2008). The effects of L-theanine, caffeine and their combination on cognition and mood. Biol Psychol 77(2):113-22"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18681988/"
+    title: "Owen GN et al. (2008). The combined effects of L-theanine and caffeine on cognitive performance and mood. Nutr Neurosci 11(4):193-8"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29420994/"
+    title: "Kahathuduwa CN et al. (2018). L-theanine and caffeine improve target-specific attention to visual stimuli by decreasing mind wandering: an fMRI study. Nutr Res 49:67-78"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40789769/"
+    title: "Nawarathna GS et al. (2025). High-dose L-theanine-caffeine combination improves measures of selective attention in acutely sleep-deprived young adults: crossover RCT. Br J Nutr 134(3):195-204"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28899506/"
+    title: "Mancini E et al. (2017). Green tea effects on cognition, mood and human brain function: a systematic review. Phytomedicine 34:26-37"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40314930/"
+    title: "Payne ER et al. (2025). Effects of tea or its bioactive compounds L-theanine or L-theanine plus caffeine on cognition, sleep, and mood in healthy participants: systematic review and meta-analysis of RCTs. Nutr Rev 83(10):1873-1891"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much"
+    title: "FDA Consumer Update. Spilling the Beans: How Much Caffeine is Too Much?"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/search?term=L-theanine"
+    title: "ClinicalTrials.gov search: L-theanine (60 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+sidebar:
+  order: 10
+---
+
+Caffeine is the most widely used psychoactive substance in food, and L-theanine is an amino acid found in tea. "Caffeine plus L-theanine" is one of the most common nootropic stacks because tea already contains both. This page covers what each does in controlled trials, what the pair adds, and what regulators say about caffeine safety. It does not give amounts to take.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| Does caffeine improve alertness and attention? | Yes, consistently. Effects on memory and higher executive function are less consistent. | Review of many RCTs (McLellan 2016) |
+| Does adding L-theanine help? | Small crossover RCTs found better attention-switching and fewer distraction errors with the pair than with placebo. | Small RCTs; one 2025 meta-analysis |
+| Is it safe? | FDA cites a daily level not generally linked to negative effects for most adults. Pure and highly concentrated powders are dangerous. | Regulator statement |
+| Does it raise IQ or long-term cognition? | No study opened shows that. | — |
+
+## Mechanism
+
+- **Caffeine** blocks adenosine receptors. McLellan et al. (2016), reviewing military and occupational research, report that after low to moderate intakes, alertness, vigilance, attention and reaction time improve, while effects on memory and on judgment and decision making are less consistent. With restricted sleep, repeated caffeine helped maintain physical and cognitive performance.
+- **L-theanine** is an amino acid in *Camellia sinensis* tea. The sources opened for this page do not establish its mechanism in humans. Mancini et al. (2017), reviewing green-tea studies, conclude that the cognitive effects of tea "cannot be attributed to a single constituent", and that benefits were seen under the combined influence of caffeine and L-theanine, with a lesser effect from either alone.
+
+## Human evidence
+
+- **Haskell et al. (2008)**, a randomised, placebo-controlled, double-blind crossover trial, tested L-theanine, caffeine and both. Caffeine alone sped digit vigilance and improved rapid visual information processing (RVIP) accuracy. The combination also gave faster simple reaction time, faster numeric working memory, better sentence verification accuracy, and lower "headache" and "tired" ratings. L-theanine alone *increased* headache ratings and reduced correct serial-seven subtractions.
+- **Owen et al. (2008)** (n = 27, crossover) found that the combination improved both speed and accuracy on an attention-switching task at 60 minutes and reduced distraction in a memory task, while caffeine alone improved subjective alertness and later accuracy.
+- **Kahathuduwa et al. (2018)** ran a 4-way crossover fMRI study in 9 healthy men. L-theanine and the combination gave faster responses to targets; the authors link this to reduced mind-wandering network activity. The sample is very small.
+- **Nawarathna et al. (2025)** tested the combination in 37 overnight sleep-deprived adults on a traffic-scene attention task, with reaction time and a P3b event-related potential. The title reports improved selective attention.
+- **Payne et al. (2025)**, a systematic review and meta-analysis of RCTs in healthy people, concludes that theanine plus caffeine, and theanine alone, "could be beneficial" for cognitive and mood outcomes, and calls for research with tea-equivalent amounts in free-living people.
+
+On 10 December 2026, ClinicalTrials.gov returned 60 records for "L-theanine".
+
+## Regulation
+
+- **United States.** FDA's consumer page says that for most adults FDA has cited 400 milligrams a day as "an amount not generally associated with negative effects", with wide individual variation. FDA estimates that toxic effects such as seizures can occur with rapid intake of around 1,200 milligrams, which is less than half a teaspoon of pure caffeine. FDA says pure and highly concentrated caffeine products "can have serious health consequences, including death". These are safety statements from FDA, not a recommended intake.
+- **L-theanine** is sold as a supplement ingredient. No FDA approval of L-theanine for any cognitive claim was found.
+- **Other jurisdictions.** EU, Thai and Chinese rules on caffeine content and theanine were not opened for this page.
+
+## Industry and commercial picture
+
+Caffeine reaches people mainly through coffee, tea, soft drinks and energy drinks. "Focus" products that pair synthetic caffeine with L-theanine are a common supplement format. No independent market-size estimate was opened for this page. This page names no brand and lists no price.
+
+## Controversies and risks
+
+- **Concentrated powders.** FDA's warning above is the main acute hazard: a small amount of pure powder can reach a toxic amount.
+- **Small, acute studies.** Most combination trials are single-dose crossovers with dozens of participants or fewer. They measure minutes to hours, not months.
+- **Individual variation.** FDA notes wide variation in sensitivity and clearance. Pregnancy, some heart conditions and some medicines change the picture; ask a clinician.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Caffeine improves alertness, vigilance and reaction time | A | Many RCTs, reviewed by McLellan 2016 |
+| Caffeine improves memory and complex decision making | A, inconsistent | Same review |
+| Caffeine + L-theanine improves attention-task accuracy more than placebo, acutely | A, small trials | Haskell 2008, Owen 2008, Payne 2025 meta-analysis |
+| The pair beats caffeine alone | A, mixed | Some outcomes favour the pair in Haskell 2008; not consistent across trials |
+| Long-term cognitive benefit | No evidence found | — |
+
+Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
+
+## Limits
+
+This page gives no amounts, ratios, timing or product picks. The FDA figures above are quoted as regulator safety statements only.
+
+## See also
+
+- [Nootropics overview](/biochemical/nootropics/)
+- [Modafinil and armodafinil](/biochemical/nootropics/modafinil/)
+- [Creatine and cognition](/biochemical/nootropics/creatine/)
+- [Evidence and safety](/overview/evidence-and-safety/)
+- [Medical disclaimer](/disclaimer/)
