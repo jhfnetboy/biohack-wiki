@@ -67,7 +67,7 @@ Public site (opened 10 Dec 2026): clinical-stage genome-editing company. Partner
 
 ## Products and pipeline
 
-- **nex-z / NTLA-2001.** Gillmore 2021/2025 and Fontana 2024 report deep serum TTR reductions after a single infusion in ATTR polyneuropathy and cardiomyopathy cohorts.
+- **nex-z / NTLA-2001.** Gillmore 2021/2025 and Fontana 2024 report deep serum TTR reductions after a single infusion in ATTR polyneuropathy and cardiomyopathy cohorts (Fontana: n=36 ATTR-CM; mean TTR **−89%** at day 28 and **−90%** at 12 months).
 - **MAGNITUDE (NCT06128629).** Phase 3 ATTR-CM; paused after grade 4 liver injury (CGTLive Oct 2025); subsequent patient death and FDA clinical-hold reporting (GEN Nov 2025).
 
 ## Regulatory record

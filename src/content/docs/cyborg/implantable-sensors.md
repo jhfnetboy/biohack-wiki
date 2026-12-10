@@ -115,6 +115,7 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Senseonics](/companies/senseonics/)
 - [Continuous glucose monitors](/quantified-self/cgm/)
 - [Grinder implants](/cyborg/grinder-implants/)
 - [Cyborg overview](/cyborg/)
