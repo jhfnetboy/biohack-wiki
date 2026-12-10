@@ -44,7 +44,7 @@ Small molecules studied for slowing aging — that are not peptides — are file
 
 | Page | What it covers | Headline evidence |
 | --- | --- | --- |
-| [Rapamycin](/biochemical/longevity-compounds/rapamycin/) | mTOR inhibitor; ITP mice; Mannick immune trials | C mice / A immune endpoints |
+| [Rapamycin](/biochemical/longevity-compounds/rapamycin/) | mTOR; ITP mice; Mannick immune 2014–2021 | C mice / A immune endpoints |
 | [NAD+ precursors](/biochemical/longevity-compounds/nad-precursors/) | NR, NMN | A: NAD rises; clinical benefit unclear |
 | [Metformin / TAME](/biochemical/longevity-compounds/metformin/) | Diabetes drug as geroscience candidate | B: concept; labeled for T2DM |
 | [Senolytics](/biochemical/longevity-compounds/senolytics/) | D+Q pilots | B: IPF pilots |
@@ -65,6 +65,7 @@ Small molecules studied for slowing aging — that are not peptides — are file
 | 2014 | ITP: acarbose and 17α-estradiol extend male mouse lifespan. | Harrison 2014 |
 | 2017 | Drinking-water lithium and dementia incidence (Denmark). | Kessing 2017 |
 | 2020 | Canagliflozin extends male (not female) heterogeneous-mouse lifespan (+14% median). | Miller 2020 |
+| 2021 | Mannick phase 2b/3 mTOR immune-aging trials in older adults. | Mannick 2021 |
 | 2014–2018 | Mannick trials: mTOR/TORC1 inhibition and elderly immune function. | Mannick 2014, 2018 |
 | 2016 | Barzilai et al. propose metformin / TAME framing. | Barzilai 2016 |
 | 2018 | Martens: NR elevates NAD+ in older adults. | Martens 2018 |

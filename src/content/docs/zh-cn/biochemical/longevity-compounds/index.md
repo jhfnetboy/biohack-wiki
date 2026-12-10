@@ -43,7 +43,7 @@ sidebar:
 
 | 页面 | 内容 | 主要证据 |
 | --- | --- | --- |
-| [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/) | mTOR；ITP 小鼠；Mannick 免疫试验 | C 小鼠 / A 免疫终点 |
+| [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/) | mTOR；ITP 小鼠；Mannick 免疫 2014–2021 | C 小鼠 / A 免疫终点 |
 | [NAD+ 前体](/zh-cn/biochemical/longevity-compounds/nad-precursors/) | NR、NMN | A：NAD 升高；临床获益仍不清 |
 | [二甲双胍 / TAME](/zh-cn/biochemical/longevity-compounds/metformin/) | 降糖药作为老年科学候选 | B：概念；标签为 T2DM |
 | [衰老细胞清除剂](/zh-cn/biochemical/longevity-compounds/senolytics/) | D+Q 试点 | B：IPF 试点 |
@@ -63,6 +63,7 @@ sidebar:
 | 2014 | ITP：阿卡波糖与 17α-雌二醇优先延长雄鼠寿命 | Harrison 2014 |
 | 2017 | 饮用水锂与痴呆发病率（丹麦） | Kessing 2017 |
 | 2020 | 卡格列净延长雄性异质小鼠寿命（+14% 中位） | Miller 2020 |
+| 2021 | Mannick 老年 mTOR 免疫衰老 2b/3 期试验 | Mannick 2021 |
 | 2023 | Singh：牛磺酸缺乏作为衰老驱动因素 | Singh 2023 |
 
 ## 其他链接
