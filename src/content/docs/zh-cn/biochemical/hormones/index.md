@@ -50,11 +50,11 @@ sidebar:
 | [甲状腺](/zh-cn/biochemical/hormones/thyroid/) | 左甲状腺素、亚临床甲减试验、减肥黑框警告 | A：轻度 TSH 升高时无症状获益 |
 | [DHEA](/zh-cn/biochemical/hormones/dhea/) | 作为补充剂销售的肾上腺雄激素；衰老与阴道用普拉睾酮 | A/B：全身抗衰老获益未证实；局部阴道产品有研究 |
 | [生长激素轴](/zh-cn/biochemical/hormones/growth-hormone-axis/) | 成人 GH、抗衰老宣传、美国法规与进口警报 | A：Liu 综述；抗衰老用途的法律限制 |
-| [褪黑素](/zh-cn/biochemical/hormones/melatonin/) | 非处方睡眠激素；含量准确性与儿童误服 | A：入睡略加快；产品含量变异大 |
+| [褪黑素](/zh-cn/biochemical/hormones/melatonin/) | OTC 睡眠；时差 Cochrane vs AASM 失眠谨慎 | A：时差获益；失眠荟萃幅度小 |
 | [合成代谢类固醇与 SARMs](/zh-cn/biochemical/hormones/anabolic-steroids-sarms/) | 非医疗 AAS 与实验性 SARMs | B：心肝损害；产品标签不符 |
 | [皮质醇与“肾上腺疲劳”](/zh-cn/biochemical/hormones/adrenal-fatigue/) | 有争议的健康标签 vs 肾上腺皮质功能减退 | B：不能作为诊断成立 |
 | [克罗米芬与恩氯米芬](/zh-cn/biochemical/hormones/clomiphene-enclomiphene/) | 用于男性性腺功能减退/生育意图的 SERM | A：可升高 TT；恩氯米芬未获 FDA 批准 |
-| [女性睾酮治疗](/zh-cn/biochemical/hormones/testosterone-in-women/) | 绝经后 HSDD；2019 全球共识 | A：性功能中度改善；不推荐复方制剂 |
+| [女性睾酮治疗](/zh-cn/biochemical/hormones/testosterone-in-women/) | 绝经后 HSDD；2019 全球共识 + ISSWSH 2021 | A：HSDD 适应症；不推荐复配 T |
 
 ## 起源：简要时间线
 

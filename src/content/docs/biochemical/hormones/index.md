@@ -50,11 +50,11 @@ Steroid and thyroid hormones sit in this biochemical domain. Peptide and protein
 | [Thyroid](/biochemical/hormones/thyroid/) | Levothyroxine, subclinical hypothyroidism trials, weight-loss boxed warning | A: no symptom gain in mild TSH elevation |
 | [DHEA](/biochemical/hormones/dhea/) | Adrenal androgen sold as a supplement; aging and vaginal prasterone | A/B: systemic aging benefits not shown; local vaginal product studied |
 | [Growth hormone axis](/biochemical/hormones/growth-hormone-axis/) | Adult GH, anti-aging claims, US statute and import alert | A: Liu review; legal limits on anti-aging use |
-| [Melatonin](/biochemical/hormones/melatonin/) | Sleep hormone sold OTC; content accuracy and pediatric ingestions | A: small sleep-onset gains; product variability |
+| [Melatonin](/biochemical/hormones/melatonin/) | Sleep OTC; jet-lag Cochrane vs AASM insomnia caution | A: jet-lag benefit; modest insomnia metas |
 | [Anabolic steroids and SARMs](/biochemical/hormones/anabolic-steroids-sarms/) | Non-medical AAS and experimental SARMs | B: heart and liver harms; mislabelled products |
-| [Cortisol and "adrenal fatigue"](/biochemical/hormones/adrenal-fatigue/) | Contested wellness label vs adrenal insufficiency | B: no substantiation as a diagnosis |
+| [Cortisol and "adrenal fatigue"](/biochemical/hormones/adrenal-fatigue/) | Contested wellness label vs real PAI (Bornstein 2016) | B: no substantiation as a diagnosis |
 | [Clomiphene and enclomiphene](/biochemical/hormones/clomiphene-enclomiphene/) | SERMs for male hypogonadism / fertility intent | A: raise TT; enclomiphene not FDA-approved |
-| [Testosterone in women](/biochemical/hormones/testosterone-in-women/) | Postmenopausal HSDD; Global Consensus 2019 | A: moderate sexual-function gains; compounded T not recommended |
+| [Testosterone in women](/biochemical/hormones/testosterone-in-women/) | Postmenopausal HSDD; Global Consensus 2019 + ISSWSH 2021 | A: HSDD indication; compounded T not recommended |
 
 ## Origins: a short timeline
 
@@ -68,7 +68,10 @@ Steroid and thyroid hormones sit in this biochemical domain. Peptide and protein
 | 2007–2008 | Liu systematic reviews: GH in healthy elderly has small body-composition effects and frequent adverse events. | Liu 2007/2008 |
 | 2016 | Cadegiani and Kater: "adrenal fatigue does not exist" after a 58-study review. | Cadegiani 2016 |
 | 2017 | Van Wagoner et al.: most internet "SARM" products are mislabelled. | Van Wagoner 2017 |
+| 2002 | Cochrane: melatonin for jet lag (Herxheimer). | Herxheimer 2002 |
+| 2016 | Endocrine Society CPG: primary adrenal insufficiency (contrast to "adrenal fatigue"). | Bornstein 2016 |
 | 2019 | Global Consensus: only evidence-based female T indication is postmenopausal HSDD after biopsychosocial assessment. | Davis 2019 |
+| 2021 | ISSWSH guideline: systemic testosterone for HSDD in women. | Parish 2021 |
 | 2023 | TRAVERSE: testosterone noninferior to placebo for major adverse cardiac events in hypogonadal men. | Lincoff 2023 |
 | 2025–2026 | FDA class-wide testosterone labeling changes (CV language, blood pressure); June 2026 request to remove age-related hypogonadism limitation. | FDA |
 
