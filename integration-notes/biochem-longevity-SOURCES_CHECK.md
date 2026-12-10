@@ -224,3 +224,7 @@ Unique PMIDs across biochemical + goals/longevity EN+ZH content paths: **316** (
 New batches since round-1 merge include STOP-NIDDM, Yan IR NMA, PEARL, LeBoff, EVAPORATE, SMART-C, Prokopidis/Gallagher NAD, Huffman CALERIE, Qin DHEA, Stuber, Szigeti 2024, Mekala GH, Gitlin lithium, etc.
 Full re-verify of all PMIDs not re-run this hour; new PubMed URLs follow same eutils-verified add pattern via pm.py.
 Keep maturity clinical-partial on acarbose/lithium; Blueprint topic/cross-cutting unchanged.
+
+## Update 2026-12-10 20:08 +07
+Unique PMIDs (biochemical + goals/longevity EN+ZH): **328**.
+Continuing overnight deepenings; npm run check before each push; MAIN_OK.
