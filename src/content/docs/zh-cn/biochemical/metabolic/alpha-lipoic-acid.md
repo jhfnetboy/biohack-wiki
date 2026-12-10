@@ -30,6 +30,10 @@ sources:
     title: "Ziegler D et al. (2006). Oral ALA improves symptomatic diabetic polyneuropathy: SYDNEY 2 trial. Diabetes Care 29(11):2365-70"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12610036/"
+    title: "Ametov AS et al. (2003). Sensory symptoms of diabetic polyneuropathy improved with ALA: SYDNEY trial (IV). Diabetes Care 26(3):770-6"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/14984445/"
     title: "Ziegler D et al. (2004). ALA for symptomatic diabetic polyneuropathy: meta-analysis. Diabet Med 21(2):114-21"
     accessed: "2026-12-10"
@@ -74,6 +78,7 @@ sidebar:
 | 改善神经病变症状评分？ | 2023 荟萃分析对总症状评分与总体满意度有利。 | RCT 荟萃分析 |
 | 改善神经传导/振动阈？ | 该分析中往往不利。 | 荟萃分析 |
 | 硬结局（溃疡、截肢）？ | 这些症状荟萃未确立。 | — |
+| SYDNEY 静脉 RCT？ | 短程静脉疗程改善 TSS（医院场景）。 | RCT |
 | SYDNEY 2 口服 RCT？ | 5 周 TSS 优于安慰剂；胃肠不良事件随暴露升高。 | RCT |
 
 ## 简史
@@ -83,6 +88,7 @@ ALA 以抗氧化/微循环叙事进入神经病变照护；口服荟萃（如 Hs
 ## 人体证据
 
 - **Hsieh 等（2023）。** 10 项 RCT（1,242 人）口服 ALA vs 安慰剂。总症状评分（作者报告剂量相关趋势）、神经功能残疾评分与总体满意度结果有利。VAS、振动觉阈、NIS-LL 与神经传导结果不利。作者呼吁更多预防神经症状的研究。
+- **Ametov 等（2003）— SYDNEY（静脉）。** 症状性糖尿病感觉运动多发神经病变中短程**静脉** ALA vs 安慰剂的平行双盲 RCT（n=120）。ALA 组 Total Symptom Score 改善更大（基线平均下降约 5.7 vs 1.8 分；p<0.001）；各 TSS 条目、神经损害评分与总体疗效亦偏向 ALA。**静脉方案不是补充剂建议**，也不可与口服产品互换。
 - **Ziegler 等（2006）— SYDNEY 2。** 多中心随机双盲安慰剂对照口服 ALA 试验（糖尿病远端对称性多发神经病变，181 人随机）。5 周内 ALA 组 Total Symptom Score 降幅大于安慰剂；刺痛/灼痛与总体疗效亦偏向 ALA。神经损害评分数值改善。胃肠不良事件随更高口服暴露带增加。**本站不复述方案用量。**
 - **Ziegler 等（2004）。** 较早的 ALA 症状性糖尿病多发神经病变荟萃——后续口服荟萃（Hsieh 2023）的更新基础。
 - **Salinas 等（2026）。** 系统评价/荟萃（15 篇；12 篇进入结局分析）覆盖生化、临床、炎症与功能参数；摘要强调尚无根治，管理仍以血糖控制与症状缓解为中心。
