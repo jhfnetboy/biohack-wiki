@@ -51,55 +51,60 @@ sources:
     title: "FDA: human genome editing is gene therapy"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24597865/"
+    title: "Tebas P et al. (2014). Gene editing of CCR5 in autologous CD4 T cells of persons infected with HIV. N Engl J Med 370(10):901-10"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---
-
-Before CRISPR’s RNA-guided simplicity, gene editing used protein-guided nucleases: zinc-finger nucleases (ZFNs) and transcription activator-like effector nucleases (TALENs). They proved editing was clinically thinkable—and they are harder to reprogram than Cas9.
+Zinc-finger nucleases (ZFNs) and transcription activator–like effector nucleases (TALENs) are protein-guided genome editors that preceded CRISPR’s RNA-guided wave. They still appear in clinical and manufacturing stories and clarify what “programmable nuclease” meant before Cas9. This page is historical and comparative—not a design tutorial.
 
 ## At a glance
 
 | Question | Short answer | Evidence |
 | --- | --- | --- |
-| ZFN idea | Zinc-finger DNA-binding domains fused to FokI nuclease. | Kim 1994/1996 |
-| Efficient human gene correction | Urnov et al. (2005) corrected an endogenous human gene with designed ZFNs. | *Nature* |
-| TALEN architecture | Miller et al. (2011) described an efficient TALE nuclease architecture; Hockemeyer 2011 in pluripotent cells. | *Nat Biotechnol* |
-| Why CRISPR won mindshare | RNA retargeting vs redesigning protein binders each locus. | Jinek 2012; Nobel 2020 context |
+| ZFN breakthrough | Urnov et al. (2005) showed efficient endogenous human gene correction with designed ZFNs. | *Nature* |
+| TALEN architecture | Miller et al. (2011) reported an efficient TALE nuclease architecture; Hockemeyer 2011 applied TALENs in human pluripotent cells. | *Nat Biotechnol* |
+| Human ZFN trial | Tebas et al. (2014): autologous CCR5-ZFN CD4 cells in HIV; modified cells persisted (est. half-life 48 weeks). | *NEJM* |
+| vs CRISPR | Protein redesign per target vs shared Cas9 + new guide RNA. | Field history |
 
 ## What they are
 
-ZFNs pair custom zinc-finger arrays with the FokI cleavage domain so that dimerisation cuts DNA at a chosen site. TALENs use TALE DNA-binding repeats with similar FokI logic. Both create double-strand breaks that engage cellular repair—same high-level repair biology as early CRISPR nucleases.
+ZFNs fuse engineered Cys2His2 zinc-finger DNA-binding arrays to the FokI nuclease domain; dimers cut DNA. TALENs replace the fingers with TALE repeats that each prefer one base, again with FokI. Both create targeted double-strand breaks that cells repair by NHEJ or HDR—same repair logic later used by CRISPR nucleases, but with heavier protein engineering per locus.
 
-## Landmark papers
+## Landmark papers and clinical note
 
-- Kim et al. 1994/1996 — chimeric restriction enzymes / zinc-finger–FokI fusions.
-- Urnov et al. 2005 — high-efficiency endogenous human gene correction with ZFNs.
-- Miller et al. 2011; Hockemeyer et al. 2011 — TALEN toolkits for efficient editing and stem-cell engineering.
-- Jinek et al. 2012 — RNA-programmable Cas9 shifts the field’s centre of gravity.
+1. **Urnov 2005** — designed ZFNs enable efficient endogenous human gene correction (*Nature*).
+2. **Miller 2011** — TALE nuclease architecture for efficient genome editing (*Nat Biotechnol*).
+3. **Hockemeyer 2011** — TALEN engineering of human pluripotent cells.
+4. **Tebas 2014 (CCR5 ZFN, HIV).** Infusion of ZFN-modified autologous CD4 T cells: median CD4 count rose from **448** to **1517**/mm³ at week 1 (P&lt;0.001); CCR5-modified cells were **13.9%** of circulating CD4 cells at 1 week with estimated mean half-life **48 weeks**. During treatment interruption, modified cells declined more slowly than unmodified (−1.81 vs −7.25 cells/day; P=0.02). One serious adverse event attributed to a transfusion reaction. HIV RNA became undetectable in one of four evaluable patients during that report’s window.
 
 ## Clinical and industry notes
 
-ZFN programmes (historically Sangamo and partners) entered human trials for indications such as HIV co-receptor editing; this page does not catalogue every trial. TALENs saw manufacturing and immunotherapy uses. CRISPR later dominated new programme starts because guide RNAs are faster to iterate. Human use of any of these editors is gene therapy under FDA framing.
+ZFN/TALEN programmes entered humans before CRISPR scaled. Many pipelines later switched platforms for design speed, but protein-guided editors remain relevant where IP, specificity, or manufacturing history favour them. See [CRISPR-Cas9](/genetic/crispr-cas9/) and [editing safety](/genetic/editing-safety/).
 
 ## Evidence summary
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
-| ZFNs can correct endogenous human genes in cells | A (cells) | Urnov 2005 |
-| TALENs efficiently edit human cells | A (cells) | Miller 2011; Hockemeyer 2011 |
+| ZFNs can correct endogenous human genes in cells | A/D bridge | Urnov 2005 |
+| TALENs enable efficient genome editing architectures | A/methods | Miller 2011; Hockemeyer 2011 |
+| CCR5-ZFN–modified T cells can persist in people with HIV | A | Tebas 2014 |
+| ZFN/TALEN fully obsolete after CRISPR | Overstated | Ongoing niche use |
 
 ## Open questions
 
 - Where do ZFN/TALEN platforms retain IP or specificity advantages over CRISPR in 2026 pipelines?
 - Can protein-guided nucleases reduce certain guide-RNA off-target classes enough to matter clinically?
 
-
 ## Limits
 
-This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
+This page does not give doses, titration schedules, injection or implantation technique, preparation steps, nuclease design parameters, or places to purchase a product.
 
 ## See also
 
 - [CRISPR-Cas9](/genetic/crispr-cas9/)
-- [Editing safety and off-targets](/genetic/editing-safety/)
+- [Base and prime editing](/genetic/base-and-prime-editing/)
+- [Editing safety](/genetic/editing-safety/)
 - [Medical disclaimer](/disclaimer/)
