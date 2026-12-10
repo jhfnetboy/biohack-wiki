@@ -130,9 +130,9 @@ National laws differ; many jurisdictions ban reproductive germline editing outri
 
 ## Open questions
 
-- How should international governance handle jurisdiction shopping for heritable edits?
-- What evidence standard would ever justify clinical germline editing for monogenic disease—if any?
-- How do somatic CRISPR successes get mis-cited as arguments for embryo editing?
+- How should national statutes implement WHO’s transparency and accountability themes without freezing somatic editing research?
+- What evidence threshold would satisfy the Lander 2019 “broad societal consensus” criterion—if any?
+- How should jurisdictions handle reproductive tourism when bans are uneven?
 
 
 ## Limits

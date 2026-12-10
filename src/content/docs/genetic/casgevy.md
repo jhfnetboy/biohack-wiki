@@ -106,6 +106,10 @@ MHRA’s November 2023 interim figures were 28/29 (97%) SCD patients free of sev
 - **US.** SCD 8 Dec 2023; TDT 16 Jan 2024. Same-day SCD approvals also included Lyfgenia (lovo-cel), a lentiviral gene therapy with a boxed warning for hematologic malignancy—distinct from Casgevy.
 - **EU.** EMA EPAR: authorised; Commission decision / MA issued **9 Feb 2024**; CHMP opinion 14 Dec 2023.
 
+
+## Conditioning and residual risk
+
+Exa-cel efficacy comes with **myeloablative busulfan** conditioning risks familiar from autologous transplant: cytopenias, infection, infertility counselling themes, and secondary malignancy vigilance. Frangoul 2024 and Locatelli 2024 reported safety resembling myeloablative autologous transplant and no cancers in those reports’ windows—but long-term registries remain essential. Bluebird’s Lyfgenia carries a boxed warning for hematologic malignancy (lentiviral integrating vector)—a distinct modality risk highlighted in the same FDA SCD announcement day.
 ## Controversies and risks
 
 - **Myeloablation toxicity** (cytopenias, mucositis, infection risk) dominates acute safety.
