@@ -1,17 +1,54 @@
 ---
 title: "细胞与再生"
 titleZh: "细胞与再生"
-description: "活细胞和组织作为零件：干细胞、重编程和组织工程。教育性存根。没有操作流程或诊所，也不是医疗建议。"
+description: "把活细胞与组织当作「部件」：干细胞、重编程、表观遗传时钟与组织工程——学术源流、里程碑论文与进展。科普内容，不含操作方案或诊所信息。"
 entityType: "navigation"
 domain: "cellular"
 domains:
   - "cellular"
 evidenceLevel: "unrated"
-lastReviewed: "2026-11-20"
+lastReviewed: "2026-12-10"
 status: "reviewed"
 goals:
   - restore
   - extend
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13951335/"
+    title: "Gurdon JB (1962). The developmental capacity of nuclei taken from intestinal epithelium cells of feeding tadpoles. J Embryol Exp Morphol 10:622-40"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13464965/"
+    title: "Thomas ED et al. (1957). Intravenous infusion of bone marrow in patients receiving radiation and chemotherapy. N Engl J Med 257:491-6"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/8493529/"
+    title: "Langer R, Vacanti JP (1993). Tissue engineering. Science 260:920-6"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/9804556/"
+    title: "Thomson JA et al. (1998). Embryonic stem cell lines derived from human blastocysts. Science 282:1145-7"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/16904174/"
+    title: "Takahashi K, Yamanaka S (2006). Induction of pluripotent stem cells from mouse fibroblast cultures by defined factors. Cell 126:663-76"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18035408/"
+    title: "Takahashi K et al. (2007). Induction of pluripotent stem cells from adult human fibroblasts by defined factors. Cell 131:861-72"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24138928/"
+    title: "Horvath S (2013). DNA methylation age of human tissues and cell types. Genome Biol 14:R115"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27984723/"
+    title: "Ocampo A et al. (2016). In vivo amelioration of age-associated hallmarks by partial reprogramming. Cell 167:1719-33"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.nobelprize.org/prizes/medicine/2012/summary/"
+    title: "2012 年诺贝尔生理学或医学奖（Gurdon 与 Yamanaka，成熟细胞重编程为多能性）"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
@@ -19,3 +56,59 @@ sidebar:
 import DomainLanding from '../../../../components/landing/DomainLanding.astro';
 
 <DomainLanding slug="cellular" />
+
+## 学术源流
+
+再生医学源于一个挑衅性的问题：一个已分化的细胞能否被送回更早、更灵活的状态？
+
+- **1957 年** —— E. Donnall Thomas 完成首次人体骨髓输注，这是[造血干细胞移植](/zh-cn/cellular/hsct/)的起点，也是最古老的常规细胞疗法（Thomas 等，1957）。
+- **1962 年** —— John Gurdon 证明蛙卵能把一个成熟肠细胞的细胞核重编程成完整蝌蚪，说明「分化」是可逆的（Gurdon，1962）。
+- **1993 年** —— Robert Langer 与 Joseph Vacanti 把**组织工程**确立为一个领域，将细胞与支架结合（Langer & Vacanti，1993）。见[组织工程](/zh-cn/cellular/tissue-engineering/)。
+- **1998 年** —— James Thomson 建立首批人类胚胎干细胞系（Thomson 等，1998），开启了——也在政治上复杂化了——人类多能细胞研究。
+- **2006–2007 年** —— Shinya Yamanaka 用四个因子把小鼠、随后是人的皮肤细胞重编程为[诱导多能干细胞](/zh-cn/cellular/ipsc/)（Takahashi & Yamanaka，2006；Takahashi 等，2007），绕过胚胎，并与 Gurdon 共获 **2012 年诺贝尔奖**。
+- **2013 年** —— Steve Horvath 的[表观遗传时钟](/zh-cn/cellular/epigenetic-clocks/)让「生物学年龄」可由 DNA 甲基化测量（Horvath，2013）。
+- **2016 年** —— Ocampo 等证明周期性的*部分*重编程在不致癌的前提下逆转了小鼠的衰老特征，开启[部分重编程](/zh-cn/cellular/partial-reprogramming/)返老还童领域。
+
+## 里程碑论文
+
+| 年份 | 贡献 | 文献 |
+| --- | --- | --- |
+| 1957 | 首次人体骨髓移植 | Thomas 等，N Engl J Med |
+| 1962 | 核重编程（克隆蛙） | Gurdon，J Embryol Exp Morphol |
+| 1993 | 确立组织工程 | Langer & Vacanti，Science |
+| 1998 | 首批人类胚胎干细胞系 | Thomson 等，Science |
+| 2006 | 四因子诱导小鼠 iPSC | Takahashi & Yamanaka，Cell |
+| 2007 | 人类 iPSC | Takahashi 等，Cell |
+| 2013 | DNA 甲基化年龄（「表观遗传时钟」） | Horvath，Genome Biol |
+| 2016 | 部分重编程让小鼠返老还童 | Ocampo 等，Cell |
+
+每个条目页均列出各自完整、已核验的来源。
+
+## 里程碑与批准（均有出处）
+
+- **2012 年** —— 诺贝尔生理学或医学奖授予 Gurdon 与 Yamanaka，表彰细胞重编程。
+- **2024 年** —— FDA 批准首个间充质基质细胞疗法 Ryoncil（remestemcel-L），用于儿童激素难治性移植物抗宿主病；见[MSC 疗法](/zh-cn/cellular/msc-therapy/)。
+- **2024 年** —— FDA 批准 Symvess，一种去细胞组织工程血管；见[组织工程](/zh-cn/cellular/tissue-engineering/)。
+- **2026 年** —— 日本首次有条件批准一种 iPSC 来源的细胞产品（用于一种血液病）；见[iPSC](/zh-cn/cellular/ipsc/)。
+
+日期与批准均记录在相应条目页上。
+
+## 本组关键概念
+
+- [诱导多能干细胞（iPSC）](/zh-cn/cellular/ipsc/)
+- [部分（表观遗传）重编程](/zh-cn/cellular/partial-reprogramming/)
+- [表观遗传时钟](/zh-cn/cellular/epigenetic-clocks/)
+- [端粒与端粒酶](/zh-cn/cellular/telomeres/)
+- [造血干细胞移植](/zh-cn/cellular/hsct/)
+- [间充质基质细胞（MSC）疗法](/zh-cn/cellular/msc-therapy/)
+- [CAR-T 与工程化细胞疗法](/zh-cn/cellular/car-t/)
+- [外泌体与细胞外囊泡](/zh-cn/cellular/exosomes/)
+- [治疗性血浆置换与「年轻血液」](/zh-cn/cellular/plasma-exchange/)
+- [组织工程与类器官](/zh-cn/cellular/tissue-engineering/)
+- [富血小板血浆（PRP）](/zh-cn/cellular/prp/)
+- [干细胞诊所与未经证实的疗法](/zh-cn/cellular/stem-cell-clinics/)
+- [细胞衰老、SASP 与 senolytics](/zh-cn/cellular/senescence-sasp/)
+- [异种移植（基因编辑猪器官）](/zh-cn/cellular/xenotransplantation/)
+- [类器官](/zh-cn/cellular/organoids/)
+
+另见[证据与安全](/zh-cn/overview/evidence-and-safety/)，了解本站如何给证据分级。

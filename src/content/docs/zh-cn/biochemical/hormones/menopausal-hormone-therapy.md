@@ -123,3 +123,4 @@ sidebar:
 - [DHEA](/zh-cn/biochemical/hormones/dhea/)
 - [女性睾酮治疗](/zh-cn/biochemical/hormones/testosterone-in-women/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [妇女健康倡议（WHI）激素治疗试验与 ELITE](/zh-cn/trials/whi-hormone-therapy/)

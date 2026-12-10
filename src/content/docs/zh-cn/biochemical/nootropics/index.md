@@ -113,3 +113,7 @@ sidebar:
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 
 本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
+
+## 相关页面
+
+- [健康成人的认知增强：兴奋剂、莫达非尼、肌酸、咖啡因加茶氨酸与脑训练](/zh-cn/studies/cognitive-enhancement-healthy-adults/)

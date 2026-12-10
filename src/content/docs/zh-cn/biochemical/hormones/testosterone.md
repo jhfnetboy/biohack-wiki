@@ -129,3 +129,4 @@ sidebar:
 - [DHEA](/zh-cn/biochemical/hormones/dhea/)
 - [生长激素轴](/zh-cn/biochemical/hormones/growth-hormone-axis/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [TRAVERSE：睾酮治疗与心血管安全性](/zh-cn/trials/traverse/)

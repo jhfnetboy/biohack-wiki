@@ -1,11 +1,11 @@
 ---
 title: "Case study: Bryan Johnson's Blueprint (with critique)"
 titleZh: "案例：Bryan Johnson 的 Blueprint（含批评）"
-description: "N-of-1 longevity protocol publicised by Bryan Johnson: what the first-party site claims, how aging clocks are used as scoreboards, and independent limits on epigenetic clocks and biomarkers (Moqri 2023; Higgins-Chen 2022). No prices or regimens."
-entityType: "protocol"
-domain: "goals"
+description: "Bryan Johnson's publicised N-of-1 longevity protocol: what the first-party site claims, aging clocks as scoreboards, and independent limits on clocks and biomarkers."
+entityType: "topic"
+domain: "cross-cutting"
 domains:
-  - "goals"
+  - "cross-cutting"
 aliases:
   - "Project Blueprint"
   - "Don't Die"

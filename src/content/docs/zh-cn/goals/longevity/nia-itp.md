@@ -91,3 +91,4 @@ sidebar:
 - [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/)
 - [长寿化合物](/zh-cn/biochemical/longevity-compounds/)
 - [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
+- [雷帕霉素与 NIA 干预测试计划（2009–2016）](/zh-cn/studies/itp-rapamycin-2009/)

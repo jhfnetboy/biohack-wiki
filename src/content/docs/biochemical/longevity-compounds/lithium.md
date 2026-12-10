@@ -1,7 +1,7 @@
 ---
 title: "Lithium, dementia risk and aging hypotheses"
 titleZh: "锂、痴呆风险与衰老假说"
-description: "Trace lithium in drinking water and dementia epidemiology (Kessing 2017; conflicting cohorts), microdose Alzheimer pilots, and why psychiatric lithium labeling is a different evidence lane. No microdose or off-label protocols."
+description: "Trace lithium in drinking water and dementia epidemiology, microdose Alzheimer pilots, and why psychiatric lithium labeling is a different evidence lane. No protocols."
 entityType: "compound"
 domain: "biochemical"
 domains:
@@ -18,7 +18,7 @@ layer: "intervene"
 goals:
   - extend
   - restore
-maturity: "clinical"
+maturity: "clinical-partial"
 regulatoryStatus: "Lithium salts are FDA-approved mood stabilizers for bipolar disorder as labeled. Trace environmental exposure and Alzheimer 'microdose' ideas are not approved longevity or dementia-prevention indications."
 lastReviewed: "2026-12-10"
 status: "reviewed"

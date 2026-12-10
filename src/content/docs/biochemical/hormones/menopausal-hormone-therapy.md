@@ -129,3 +129,4 @@ No regimen, product, route or duration advice. Decisions about hormone therapy b
 - [Hormones overview](/biochemical/hormones/)
 - [DHEA](/biochemical/hormones/dhea/)
 - [Medical disclaimer](/disclaimer/)
+- [Women's Health Initiative hormone therapy trials and ELITE](/trials/whi-hormone-therapy/)

@@ -1,0 +1,116 @@
+---
+title: "Sensory augmentation"
+titleZh: "感官增强"
+description: "North Sense magnetoreception, Neil Harbisson’s Eyeborg, Moon Ribas seismic sense, and Cyborg Foundation/Nest culture—with evidence limits and no implant how-to."
+entityType: "topic"
+domain: "cyborg"
+domains:
+  - "cyborg"
+aliases:
+  - "North Sense"
+  - "Cyborg Nest"
+  - "Neil Harbisson"
+  - "Moon Ribas"
+  - "Cyborg Foundation"
+  - "Eyeborg"
+  - "sensory substitution"
+evidenceLevel: "C"
+layer: "augment"
+goals:
+  - enhance
+maturity: "highly-experimental"
+regulatoryStatus: "Consumer sensory anchors (e.g. North Sense titanium piercings + vibrating compass module) are body-modification / consumer electronics hybrids, not FDA-cleared sensory prostheses. Distinct from regulated cochlear implants."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://newatlas.com/cyborg-nest-north-sense/47282/"
+    title: "New Atlas (11 Jan 2017). Cyborg Nest North Sense — magnetic north vibration"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.wired.com/story/cyborg-moon-ribas-implants/"
+    title: "WIRED (15 Mar 2017). Cyborg Nest / Moon Ribas earthquake sensor and North Sense"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.cyborgarts.com/"
+    title: "Cyborg Arts / Harbisson–Ribas project site"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25926778/"
+    title: "Alfaro A et al. (2015). Hearing colors: an example of brain plasticity (Eyeborg SSD neuroimaging). Front Syst Neurosci 9:86"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36478943/"
+    title: "Heffernan KJ et al. (2022). Insertables socio-technical context. Front Psychol 13:991345"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/7276478/"
+    title: "Wishnitzer R et al. (1981). Subcutaneous fingertip magnets — related magnet sense ancestry"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://api.crossref.org/works/10.1080/01969722.2018.1448223"
+    title: "Harrison, Warwick & Ruiz (2018). Subdermal Magnetic Implants experimental study (Crossref)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://abcnews.com/US/diy-biohacker-community-gathers-compare-implants-seek-cybernetic/story?id=119677409"
+    title: "ABC News (2025). Grindfest — DIY implant culture / MRI caution context"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 12
+---
+
+**Sensory augmentation** means adding a channel the body did not evolve—magnetoreception, colour-as-sound, seismic vibration—via worn or body-anchored devices. Landmark public cases include **North Sense** (Cyborg Nest), **Neil Harbisson’s Eyeborg**, and **Moon Ribas’s** earthquake sensor. Evidence is a mix of journalism, art practice, and sparse neuroimaging—not large clinical trials. **No implantation instructions here.**
+
+## At a glance
+
+| Project | Claimed sense | Source type |
+| --- | --- | --- |
+| North Sense (Cyborg Nest, ~2017) | Matchbox-sized silicone module vibrates when facing magnetic north; anchored via **titanium bar piercings** below the collarbone; USB charge; no GPS/network by design | New Atlas; WIRED |
+| Neil Harbisson / Eyeborg | Antenna converts colour frequencies to sound; self-described cyborg artist; Cyborg Arts site | cyborgarts.com; Alfaro 2015 |
+| Moon Ribas | Online seismic sensor vibrating at the arm; performance art | WIRED 2017 |
+| Alfaro et al. 2015 | fMRI/DTI/MRS case study of a colour-blind Eyeborg user after ~8 years continuous use — plasticity signals discussed | *Front Syst Neurosci* |
+| Fingertip magnets | Related DIY magnetoreception lineage | Wishnitzer 1981; Harrison 2018 |
+
+## North Sense (Cyborg Nest)
+
+New Atlas (Jan 2017) and WIRED (Mar 2017) describe North Sense as Cyborg Nest’s first product: a waterproof, roughly matchbox-sized compass module that vibrates when the wearer faces north. Attachment uses **two titanium piercing bars**; the module itself is removable but founders argued continuous wear is required for perceptual adaptation (“you can’t turn hearing off”). Co-founders Liviu Babitz and Scott Cohen were early wearers; artists **Neil Harbisson** and **Moon Ribas** were linked to the Nest/Cyborg Foundation ecosystem in that coverage. Design intentionally omitted GPS and network connectivity—orientation as a *sense*, not a tracked gadget. Contemporary press quoted launch pricing; **this wiki does not list prices or vendors as shopping guidance**.
+
+## Harbisson, Ribas, and the Cyborg Foundation / Arts line
+
+Harbisson’s antenna (Eyeborg) maps colour to audible frequencies; Ribas’s practice centres on feeling earthquakes via a vibrating implant/sensor. Their public sites and interviews frame cyborg identity and the push to extend senses legally and culturally. Alfaro et al. (2015) evaluated a colour-blind subject using Eyeborg with multimodal neuroimaging after about **eight years** of continuous use, discussing possible adaptive brain changes. That is an **n≈1 plasticity case study**, not proof of clinical benefit or safety for consumers.
+
+## Relation to magnet implants and grinders
+
+Subdermal fingertip magnets ([Magnet implants](/cyborg/magnet-implants/)) are a parallel “feel EM fields” path studied in HCI papers (Harrison/Warwick/Ruiz 2018) and grinder culture. North Sense is closer to a **body-anchored wearable** than a fully enclosed neodymium bead, but both sell a magnetoreception narrative. Heffernan et al. (2022) place insertables in a contested socio-technical frame; Grindfest journalism (ABC 2025) reiterates infection and **MRI** cautions for heavily implanted people.
+
+## Boundary with medical sensory prostheses
+
+[Cochlear implants](/cyborg/cochlear-implants/) are regulated Class III-style medical devices restoring hearing via clinical pathways. North Sense / Eyeborg-style projects are **art and consumer body-mod**. Collapsing them into “medical cyborg upgrades” overstates evidence and understates consent, infection, and imaging risks.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| North Sense vibrates for magnetic north via pierced anchors | Documented (press) | New Atlas; WIRED |
+| Continuous Eyeborg use associated with imaging signs of plasticity in one subject | C | Alfaro 2015 |
+| Sensory augmentation improves health outcomes in RCTs | No evidence found | — |
+| DIY/body-mod sensory implants carry infection and MRI issues | Expert caution / case logic | ABC; magnet literature |
+
+## Open questions
+
+- Can controlled longitudinal studies separate novelty buzz from durable spatial cognition gains with North Sense–class devices?
+- What piercing/infection complication rates occur when consumer “organs” are anchored by body piercers rather than surgical teams?
+- How should regulators treat sensory-augmentation products that make cognitive or medical claims?
+
+## Limits
+
+This page does not give doses, titration schedules, injection or implantation technique, piercing protocols, preparation steps, or places to purchase a product.
+
+## See also
+
+- [Magnet implants](/cyborg/magnet-implants/)
+- [Grinder implants](/cyborg/grinder-implants/)
+- [Cochlear implants](/cyborg/cochlear-implants/)
+- [Cyborg ethics and consent](/cyborg/cyborg-ethics/)
+- [Cyborg history](/cyborg/cyborg-history/)
+- [Medical disclaimer](/disclaimer/)

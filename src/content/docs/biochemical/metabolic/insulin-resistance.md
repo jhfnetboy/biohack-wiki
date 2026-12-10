@@ -98,3 +98,4 @@ No cutoffs, supplement stacks, or insulin-sensitiser regimens.
 - [SGLT2 inhibitors](/biochemical/metabolic/sglt2-inhibitors/)
 - [ApoB and lipids](/biochemical/metabolic/apob-lipids/)
 - [Metabolic health overview](/biochemical/metabolic/)
+- [Diabetes Prevention Program: lifestyle versus metformin, with 15-year follow-up](/trials/diabetes-prevention-program/)

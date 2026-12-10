@@ -92,3 +92,5 @@ sidebar:
 - [酮症与酮酯](/zh-cn/biochemical/metabolic/ketosis-ketone-esters/)
 - [胰岛素抵抗](/zh-cn/biochemical/metabolic/insulin-resistance/)
 - [代谢健康总览](/zh-cn/biochemical/metabolic/)
+- [限时进食：进食时间窗的随机试验](/zh-cn/studies/time-restricted-eating/)
+- [限时进食](/zh-cn/lifestyle/time-restricted-eating/)

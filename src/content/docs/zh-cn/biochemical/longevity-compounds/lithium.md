@@ -18,7 +18,7 @@ layer: "intervene"
 goals:
   - extend
   - restore
-maturity: "clinical"
+maturity: "clinical-partial"
 regulatoryStatus: "锂盐是按标签批准的双相情感障碍心境稳定剂。环境痕量暴露与阿尔茨海默“微剂量”设想并非批准的长寿或痴呆预防适应症。"
 lastReviewed: "2026-12-10"
 status: "reviewed"

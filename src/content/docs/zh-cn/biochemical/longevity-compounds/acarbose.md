@@ -17,7 +17,7 @@ layer: "intervene"
 goals:
   - extend
   - restore
-maturity: "clinical"
+maturity: "clinical-partial"
 regulatoryStatus: "FDA 批准的口服降糖药（2 型糖尿病，按标签）。小鼠寿命发现并不构成已批准的衰老适应症。"
 lastReviewed: "2026-12-10"
 status: "reviewed"

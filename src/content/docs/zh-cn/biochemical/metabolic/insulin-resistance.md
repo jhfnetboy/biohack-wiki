@@ -81,3 +81,4 @@ sidebar:
 - [SGLT2 抑制剂](/zh-cn/biochemical/metabolic/sglt2-inhibitors/)
 - [ApoB 与血脂](/zh-cn/biochemical/metabolic/apob-lipids/)
 - [代谢健康总览](/zh-cn/biochemical/metabolic/)
+- [糖尿病预防计划（DPP）：生活方式对比二甲双胍，15 年随访](/zh-cn/trials/diabetes-prevention-program/)
