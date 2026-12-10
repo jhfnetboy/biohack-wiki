@@ -108,6 +108,11 @@ Zettler et al. (2019) and FDA consumer pages stress that genetic biohacking sits
 | High-dose systemic AAV associated with hepatotoxicity/TMA themes | B (review) | Assaf 2024 |
 | Gene-therapy delivery can cause fatal liver injury | Regulatory + cases | FDA 2025; 2025 trial reports |
 
+
+## Nuclease vs base/prime trade-offs
+
+Nuclease editors (Cas9) create DSBs and therefore inherit Kosicki-type large-deletion risk at on-target sites. Base and prime editors were designed to reduce DSB dependence, but they introduce their own guide-independent and guide-dependent error modes (deaminase off-targets; pegRNA quality). IND packages should not treat a “no DSB” slogan as a complete off-target story—orthogonal assays remain required.
+
 ## Open questions
 
 - What minimal off-target panel should IND packages require for base versus nuclease editors?

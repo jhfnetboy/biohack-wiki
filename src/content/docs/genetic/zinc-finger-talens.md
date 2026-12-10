@@ -96,6 +96,11 @@ Tebas et al. (*NEJM* 2014; NCT00842634) infused ZFN-disrupted *CCR5* autologous 
 | Week-1 median CD4 | 1517 /mm³ (from 448) | Tebas 2014 |
 | Undetectable HIV RNA in ATI | 1 of 4 evaluable | Tebas 2014 |
 
+
+## Why CRISPR displaced most programmes
+
+ZFNs and TALENs require protein redesign for each new target; CRISPR retargets with a guide RNA. That engineering asymmetry—not a claim that CRISPR is always safer—explains platform popularity after 2012–2013. Clinical ZFN work (Tebas 2014) remains historically important proof that programmable nucleases can enter humans.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |
