@@ -70,6 +70,10 @@ sources:
     title: "DailyMed search: acarbose (FDA labeling for diabetes indication)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12876091/"
+    title: "Chiasson JL et al. (2003). Acarbose and risk of CVD and hypertension in IGT (STOP-NIDDM). JAMA 290(4):486-94"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 31
 ---
@@ -88,6 +92,8 @@ Acarbose slows intestinal carbohydrate digestion via α-glucosidase inhibition, 
 | --- | --- | --- |
 | Male mouse median lifespan (2014 ITP)? | +22% (P&lt;0.0001); female +5% (P=0.01). | Multi-site ITP |
 | Dose follow-up (2019)? | Three dietary concentrations each changed survival (log-rank); higher doses ~16–17% male median, ~4–5% female. | ITP |
+| STOP-NIDDM diabetes prevention (IGT)? | Relative hazard 0.75 for incident diabetes vs placebo. | Large RCT |
+| STOP-NIDDM CVD/HTN secondary? | Reported lower CVD and hypertension risk; debated secondary endpoints. | RCT secondary |
 | Approved to treat aging in humans? | No. Approved antidiabetic as labeled. | Label / regulators |
 | Human aging RCTs conclusive? | Not in sources opened here (few CT.gov "acarbose aging" hits). | Gap |
 
@@ -103,6 +109,12 @@ Herrera et al. (2023) examined early vs late-life acarbose (and rapamycin) on ph
 ## Combination ITP note
 
 - **Strong et al. (2022).** ITP report on lifespan benefits for **rapamycin plus acarbose** (and for captopril) in genetically heterogeneous mice — combination geroscience signal, still animal multi-site work. Does **not** create a human longevity indication or a stacking protocol.
+
+## Human evidence (STOP-NIDDM)
+
+- **Chiasson et al. (2002).** Multicentre RCT in impaired glucose tolerance (714 acarbose / 715 placebo randomised; modified ITT after small exclusions). Over mean ~3 years, diabetes developed in 32% vs 42% (relative hazard 0.75, 95% CI 0.63–0.90; p=0.0015); acarbose also increased reversion to normal glucose tolerance. Early discontinuation was more common on acarbose (flatulence/diarrhoea). Landmark **diabetes-prevention** evidence in IGT — labelled antidiabetic pharmacology, not a longevity trial. **No regimen amounts reproduced.**
+- **Chiasson et al. (2003).** STOP-NIDDM secondary analysis on CVD and hypertension in IGT (n=1368 modified ITT; mean follow-up ~3.3 years). Acarbose associated with lower risk of cardiovascular events (HR 0.51, 95% CI 0.28–0.95) and incident hypertension (HR 0.66, 0.49–0.89) vs placebo as reported; myocardial infarction drove much of the CVD signal. Later commentary debated these secondary endpoints — treat as supportive/controversial CV signals beside the clearer diabetes-prevention primary result, **not** a human lifespan claim.
+- **Chiasson (2006).** Narrative overview of STOP-NIDDM diabetes, hypertension and CVD findings for clinicians.
 
 ## Human context
 
@@ -121,6 +133,8 @@ Herrera et al. (2023) examined early vs late-life acarbose (and rapamycin) on ph
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Acarbose delays diabetes in IGT (STOP-NIDDM) | A | Chiasson 2002 |
+| STOP-NIDDM secondary CVD/HTN benefit | B (secondary; debated) | Chiasson 2003 |
 | Extends HET3 mouse lifespan (male &gt; female) | D→C (replicated ITP) | Harrison 2014, 2019 |
 | Rapamycin+acarbose combo lifespan (mice) | D (ITP combo) | Strong 2022 |
 | Approved T2D drug (labeled use) | A (regulatory) | DailyMed / labels |
