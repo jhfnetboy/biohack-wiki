@@ -64,6 +64,10 @@ sources:
     title: "Hodis HN et al. (2016). Vascular effects of early vs late postmenopausal estradiol (ELITE). N Engl J Med 374(13):1221-31"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38653905/"
+    title: "Chlebowski RT et al. (2024). Randomized trials of estrogen-alone and breast cancer incidence: a meta-analysis. Breast Cancer Res Treat 206(1):177-184"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -81,6 +85,7 @@ sidebar:
 | 美国说明书有何变化？ | 2025–2026 删除多数黑框风险表述（CVD、乳腺癌、痴呆）；保留单用雌激素的子宫内膜癌警告。 | FDA |
 
 ## 人体证据
+- **Chlebowski 等（2024）。** 10 项仅雌激素 vs 安慰剂随机试验荟萃（14,282 人；591 例乳腺癌）。总体 RR 0.77（95% CI 0.65–0.91；p=0.002），支持仅雌激素降低乳腺癌发病率——与 WHI CEE 单药方向一致，并与许多观察性队列相反。支持对 WHI 作制剂/方案敏感解读（子宫切除后仅雌激素 ≠ 雌+孕）。**不是**无症状女性的长寿或防癌适应症。
 - **Manson 等（2024）。** JAMA 对 WHI 随机试验的临床实践综述：口服 CEE+MPA（或子宫切除后单用 CEE）**不**支持用于预防 CVD、痴呆或其他慢性病；激素治疗对中重度血管舒缩及其他绝经症状**有效**。早期绝经获益加上相对晚期启动更低的不良事件率，支持无禁忌、有困扰症状者在 60 岁前启动。WHI 亦**不**支持常规向所有绝经后女性推荐钙+维生素 D 防骨折。当代实践框架——非长寿适应证。
 
 
@@ -112,6 +117,7 @@ sidebar:
 | 血管舒缩症状最有效治疗 | A | NAMS 2022（RCT 证据） |
 | 雌孕激素升高乳腺癌风险 | A | WHI 2002；Manson 2013 |
 | 预防骨折 | A | WHI 2002；NAMS 2022 |
+| 仅雌激素降低乳腺癌发病率（RCT 荟萃） | A | Chlebowski 2024 |
 | 对长期全因死亡率总体无影响 | A | Manson 2017 |
 | 60 岁前或绝经后 10 年内开始更有利 | A，亚组分析 | Manson 2013、2017；NAMS 2022 |
 

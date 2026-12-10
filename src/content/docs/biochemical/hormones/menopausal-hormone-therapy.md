@@ -68,6 +68,10 @@ sources:
     title: "Hodis HN et al. (2016). Vascular effects of early vs late postmenopausal estradiol (ELITE). N Engl J Med 374(13):1221-31"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38653905/"
+    title: "Chlebowski RT et al. (2024). Randomized trials of estrogen-alone and breast cancer incidence: a meta-analysis. Breast Cancer Res Treat 206(1):177-184"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -85,6 +89,7 @@ Menopausal hormone therapy (MHT, often called HRT) uses estrogen, with a progest
 | What changed in US labels? | Most boxed-warning risk statements (CVD, breast cancer, dementia) removed from 2025–2026; endometrial cancer warning for estrogen alone kept. | FDA |
 
 ## Human evidence
+- **Chlebowski et al. (2024).** Meta-analysis of 10 randomised trials of estrogen-alone vs placebo (14,282 participants; 591 incident breast cancers). Overall RR 0.77 (95% CI 0.65–0.91; p=0.002) favouring lower breast-cancer incidence with estrogen-alone — aligning with WHI CEE-alone direction and contrasting many observational cohort findings. Supports formulation/regimen-aware reading of WHI (estrogen-alone after hysterectomy ≠ estrogen+progestin). **Not** a longevity or cancer-prevention indication for asymptomatic women.
 - **Manson et al. (2024).** JAMA clinical-practice review of WHI randomised trials: oral CEE+MPA (or CEE alone after hysterectomy) is **not** supported for preventing CVD, dementia or other chronic diseases; hormone therapy **is** effective for moderate-to-severe vasomotor and other menopausal symptoms. Benefits in early menopause plus lower adverse-effect rates vs later start support initiation before age 60 for symptomatic women without contraindications. WHI also does **not** support routinely recommending calcium+vitamin D for fracture prevention in all postmenopausal women. Contemporary practice framing — not a longevity indication.
 
 
@@ -123,6 +128,7 @@ On 10 December 2026, ClinicalTrials.gov returned 5,728 records for "menopausal h
 | Most effective treatment for vasomotor symptoms | A | NAMS 2022 (RCT evidence) |
 | Estrogen plus progestin increases breast cancer risk | A | WHI 2002; Manson 2013 |
 | Prevents fractures | A | WHI 2002; NAMS 2022 |
+| Estrogen-alone lowers breast cancer incidence (RCT meta) | A | Chlebowski 2024 |
 | No effect on long-term all-cause mortality overall | A | Manson 2017 |
 | More favourable when started under 60 or within 10 years | A, subgroup analyses | Manson 2013, 2017; NAMS 2022 |
 
