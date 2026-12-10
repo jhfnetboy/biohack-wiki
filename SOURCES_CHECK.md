@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 18:43:24  (wave7 AU MRT + Luxturna durability)
+Generated: 2026-12-10 18:44:16  (wave8 Casgevy pediatric)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1424,4 +1424,11 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 - MRT: NHMRC Australia phased introduction Oct 2022 (Maeve’s Law amendments overview) — WebFetch verified
 - AAV Luxturna: Maguire 2021 PMID 33798654 MLMT 1.7/2.4 at 4y/3y; 71% lowest-light pass
 - CRISPR pages: link to gene-therapy-safety-history
+
+
+
+## Wave8 append
+
+- Casgevy: Frangoul 2026 PMID 42274009 — ages 5–11; 8/8 TI and 8/8 VOC-free among ≥16 mo evaluable; all grade 3/4 AEs; 2 busulfan-related severe VOD, 1 death
+- Implant biocompatibility: sensory-augmentation see-also
 
