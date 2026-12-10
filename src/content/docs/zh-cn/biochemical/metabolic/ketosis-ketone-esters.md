@@ -24,6 +24,18 @@ sources:
     title: "Cox PJ et al. (2016). Nutritional ketosis alters fuel preference and endurance performance in athletes. Cell Metab 24(2):256-68"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42063954/"
+    title: "Bonnechère B et al. (2026). Exogenous ketone bodies and cognition: systematic review and meta-analysis. Front Nutr 13:1802531"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40040390/"
+    title: "Graybeal AJ et al. (2025). Ketone ester supplementation, cognition and appetite with/without MetS: randomized crossover. J Diet Suppl 22(3):382-400"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41313689/"
+    title: "Stubbs BJ et al. (2025). Daily ketone ester in healthy older adults: exploratory function/QoL pilot RCT. J Frailty Aging 14(6):100106"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31586177/"
     title: "Margolis LM, O'Fallon KS (2020). Utility of ketone supplementation to enhance physical performance: systematic review. Adv Nutr 11(2):412-419"
     accessed: "2026-12-10"
@@ -74,6 +86,9 @@ sidebar:
 
 - **Cox 等（2016）。** 39 名高水平运动员五项研究，使用酮酯且无热量限制。酮症降低肌糖酵解与血浆乳酸，为氧化磷酸化提供替代底物，并在糖原正常、共摄入碳水与胰岛素升高时仍增加肌内甘油三酯氧化。论文框架是耐力含义而非临床疾病结局。
 - **Margolis 与 O'Fallon（2020）。** 酮补充提升体能的系统评价——结论是作为一般增强剂效用未定。
+- **Bonnechère 等（2026）。** 外源性酮体（EK）对认知的系统评价/荟萃（综述 38 项/41 方案；荟萃 29 方案，n=1,117）。相对安慰剂，EK 与适度认知改善相关（SMD 0.29，95% CI 0.16–0.41）。报告的亚组组间差异未达统计显著。作者呼吁更大规模长期试验——**不是**品牌或剂量指南。
+- **Graybeal 等（2025）。** 配对交叉 RCT（n=10 MetS + n=10 非 MetS）：KE 后工作记忆指标改善、血糖下降见于两组；主观食欲仅非 MetS 下降。小样本急性研究——MetS 状态可能修饰行为反应。
+- **Stubbs 等（2025）。** 健康社区 ≥65 岁成人中每日酮酯 vs 热量匹配安慰剂的 12 周双盲平行试点（随机 30；完成 23）。探索性体能、认知或生活质量终点**无统计显著纵向组间差异**。安全/耐受框架；更大衰弱前期试验计划中。
 - **癫痫 — Cochrane（Martin 等 2016）。** 儿童/青少年七项 RCT（该更新无成人）；设计异质未能荟萃；各试验无发作与发作减少率差异大。与运动酮酯不同的基础系统评价车道。
 - **癫痫。** Ruan 等（2022）与 Pizzo 等（2022）总览生酮饮食用于癫痫的系统评价/荟萃——临床营养适应症，异于运动饮料。
 

@@ -69,7 +69,7 @@ CALERIE's human value is controlled energy restriction without malnutrition, wit
 
 - **Kraus et al. (2019) — CALERIE phase 2 exploratory outcomes.** 218 adults started 25% CR (n=143) or ad libitum control (n=75). Achieved intake reduction 11.9% vs 0.8%; weight −7.5 kg vs +0.1 kg. Persistent improvements in LDL-C, total/HDL ratio, systolic and diastolic blood pressure, CRP and insulin sensitivity index over 2 years.
 - **Das et al. (2023).** Muscle transcriptomic analyses from CALERIE — CR modulates stress-response and longevity-related gene transcription.
-- Related behavioural work: Dorling et al. (2025) examine physical activity energy expenditure during prolonged CR in CALERIE.
+- **Dorling et al. (2025).** CALERIE phase 2 analyses of physical activity energy expenditure and healthspan-related markers during prolonged CR — behavioural/energy-expenditure colour on how participants adapt activity under restriction (not a lifespan endpoint).
 
 ## History
 

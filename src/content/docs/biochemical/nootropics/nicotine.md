@@ -25,6 +25,10 @@ sources:
     title: "Majdi A et al. (2021). Transdermal nicotine delivery on cognitive outcomes: a meta-analysis. Acta Neurol Scand 144(2):179-191"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20414766/"
+    title: "Heishman SJ et al. (2010). Meta-analysis of acute nicotine/smoking effects on human performance. Psychopharmacology 210(4):453-69"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/26187342/"
     title: "Fond G et al. (2015). Innovative mechanisms for pharmaceutical cognitive enhancement: systematic review. Psychiatry Res 229(1-2):12-20"
     accessed: "2026-12-10"
@@ -75,6 +79,7 @@ Nicotine stimulates nicotinic acetylcholine receptors and is sometimes discussed
 
 - **Newhouse et al. (2012).** Six-month double-blind pilot RCT in MCI (74 enrolled; 67 completed). Primary CPT improved with nicotine; clinician-rated global improvement was not significant; secondary attention, memory and psychomotor speed improved; patient/informant ratings improved; tolerability in nonsmokers described as excellent. Pilot only — not a consumer "focus" protocol.
 - **Majdi et al. (2021).** Meta-analysis of 31 publications (978 subjects): nicotine patches boosted cognitive function in healthy adults (SMD 0.233, 0.111–0.355) and improved attention (SMD 0.231, 0.106–0.356); memory enhancement was not statistically significant (SMD 0.270, −0.293–0.833). Heterogeneity was modest overall and higher for memory.
+- **Heishman et al. (2010).** Meta-analysis of 41 double-blind placebo-controlled lab studies (1994–2008) in nonsmokers or non-deprived/minimally deprived smokers: significant positive effects on fine motor, alerting attention (accuracy and RT), orienting attention RT, short-term episodic memory accuracy and working-memory RT (effect sizes ~0.16–0.44). Authors argue effects are not merely withdrawal relief — still **not** a green light for never-smoker “focus” products given dependence liability.
 
 On 10 December 2026, ClinicalTrials.gov listed **254** records for "nicotine cognition" (broad search; most are smoking-cessation or disease-context trials, not consumer nootropic protocols).
 
@@ -104,7 +109,7 @@ NRT products were developed for smoking cessation. Separate "cognitive enhanceme
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
-| Transdermal nicotine can improve attention in studied samples | A | Majdi 2021 |
+| Transdermal nicotine can improve attention in studied samples | A | Majdi 2021; Heishman 2010 |
 | MCI pilot cognitive signals | B/C | Newhouse 2012 |
 | Nicotine is a safe general cognitive enhancer | Not supported | Dependence/harm context |
 

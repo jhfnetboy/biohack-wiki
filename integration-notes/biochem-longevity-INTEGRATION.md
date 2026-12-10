@@ -278,3 +278,5 @@ Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, li
 - 2026-12-10 19:35 Asia/Bangkok: ALA Shen 2026 NMA (PMID 42643396)+SYDNEY; GlyNAC Lizzo 2022 null primary (PMID 35821844)+ZH rewrite; AKG Gyanwali 2022 (PMID 34952764); SGLT2 CREDENCE human bullets EN+ZH.
 
 - 2026-12-10 19:36 Asia/Bangkok: Bacopa/Ginkgo Tiemtad 2026 NMA (PMID 41678913, no dose tiers); Spermidine Alsaleh 2026 vaccine pilot (PMID 42169618, no mg); Mg Chan 2022; AKG ZH human section + Gyanwali.
+
+- 2026-12-10 19:37 Asia/Bangkok: Ketone esters Bonnechère 2026 cognition meta (PMID 42063954), Graybeal 2025, Stubbs 2025 OA null pilot (no grams); nicotine Heishman 2010; CALERIE Dorling expand EN+ZH.
