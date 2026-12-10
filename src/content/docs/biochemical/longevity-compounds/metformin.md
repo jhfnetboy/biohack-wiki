@@ -84,6 +84,7 @@ Metformin descended from herbal guanidine chemistry into a foundational oral ant
 | --- | --- | --- |
 | Approved for aging? | No — approved for T2DM glycemic control. | Regulator |
 | Why the longevity interest? | Protective associations vs age-related diseases; hallmark-attenuation reviews. | Reviews |
+| UKPDS metformin legacy (to 24y post-trial)? | Death/MI risk reductions persist (Adler 2024) — diabetes-care legacy, not aging label. | Long-term follow-up |
 | What is TAME? | Proposed outcomes trial to test metformin against aging-related multimorbidity (Barzilai 2016). | Concept paper |
 | Major labelled risk? | Lactic acidosis boxed warning. | FDA metformin information |
 
@@ -93,6 +94,7 @@ Labeled action centres on hepatic glucose production and insulin sensitivity in 
 
 ## Human / conceptual evidence
 
+- **Adler et al. (2024) — UKPDS 91.** Extended post-trial NHS-linked follow-up to 24 years after the original UKPDS interventional period. Glycaemic and **metformin legacy effects showed no sign of waning**. Early intensive glycaemic control with metformin vs conventional control retained overall relative risk reductions of about 20% for death from any cause and 31% for myocardial infarction (absolute risk reductions ~4.9% and ~6.2% in the paper’s summary). Supports near-lifelong complication-risk reduction from early intensive diabetes control — **labelled T2DM evidence, not an aging indication or TAME substitute.**
 - **Barzilai et al. (2016).** Argues metformin has protective effects against several age-related diseases in humans and "will be tested in the TAME trial" as a step toward next-generation aging drugs. This is a programmatic paper, not TAME results.
 - **Justice et al. (2018).** TAME Biomarkers Workgroup report: framework for selecting blood-based biomarkers for geroscience-guided trials — infrastructure around the TAME concept, not metformin aging-outcome results.
 - **Kulkarni et al. (2022).** Geroscience-guided prioritization of FDA-approved drugs for aging targets; metformin remains a frequently discussed candidate among repurposing lists — still not an aging indication.
@@ -122,6 +124,7 @@ Metformin hydrochloride products are indicated as adjuncts to diet and exercise 
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Metformin is approved to treat T2DM hyperglycemia | A (label) | FDA |
+| Early metformin intensive control: lasting death/MI legacy | A (diabetes outcomes) | Adler UKPDS 91 |
 | Metformin is proven to extend human lifespan | Not supported | — |
 | TAME-style aging outcomes are published and definitive | Not shown in sources opened | Barzilai 2016 is a plan |
 
