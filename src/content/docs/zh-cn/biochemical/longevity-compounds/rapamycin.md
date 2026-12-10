@@ -67,54 +67,49 @@ sources:
 sidebar:
   order: 10
 ---
-
 > 本页为英文条目的中文镜像，核心数据与来源与英文版一致。具有小鼠 ITP 寿命数据与人体免疫衰老试验的 mTOR 抑制剂：Harrison 2009、Mannick 研究、移植标签适应证，以及为何长寿剂量仍属实验。
 
-
-Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppressant. In mice it is one of the most reproducible lifespan-extending drugs in the NIA Interventions Testing Program. Human aging trials so far focus on immune function, not lifespan. This page separates those layers. It gives no longevity doses or intermittent schedules.
+雷帕霉素（西罗莫司）抑制 mTOR，是获批的移植免疫抑制剂。在小鼠中，它是 NIA 干预测试计划（ITP）中可重复性最强的延寿药物之一。人体衰老试验迄今聚焦免疫功能，而非寿命。本页分开这些层次。不提供长寿剂量或间歇方案。
 
 ## 一览
 
 | 问题 | 简短答案 | 证据 |
 | --- | --- | --- |
-| Extends mouse lifespan (ITP)? | Yes — even when started late (Harrison 2009). | Multi-site mouse RCT-like design |
-| Human aging outcome proven? | Not for lifespan; immune function signals in Mannick trials. | RCTs of immune endpoints |
-| Approved indication? | Renal transplant rejection prophylaxis (label). | FDA label |
-| Boxed warning? | Immunosuppression, infection, malignancy risk. | Label |
+| 延长小鼠寿命（ITP）？ | 是——即使晚启动（Harrison 2009）。 | 多站点小鼠 RCT 样设计 |
+| 人体衰老结局已证明？ | 寿命方面否；Mannick 试验有免疫功能信号。 | 免疫终点 RCT |
+| 获批适应证？ | 肾移植排斥预防（标签）。 | FDA 标签 |
+| 黑框警告？ | 免疫抑制、感染、恶性肿瘤风险。 | 标签 |
 
 ## 小鼠证据（ITP）
 
-- **Harrison et al. (2009).** Rapamycin fed from 600 days of age extended median and maximal lifespan in genetically heterogeneous mice at three sites. Based on age at 90% mortality, lifespan increased 14% in females and 9% in males. Starting at 270 days also increased survival.
-- **Strong et al. (2022).** Rapamycin plus acarbose from 9 months produced longer male lifespan than prior rapamycin-only cohorts; female combination was neither higher nor lower than prior rapamycin-only. Captopril gave a small female lifespan increase.
+- **Harrison 等（2009）。** 自 600 日龄起饲喂雷帕霉素，在三站点遗传异质性小鼠中延长中位与最大寿命。按 90% 死亡年龄，雌性寿命增 14%、雄性增 9%。自 270 日龄启动亦增加存活。
+- **Strong 等（2022）。** 自 9 月龄起雷帕霉素联合阿卡波糖，雄性寿命长于既往仅雷帕霉素队列；雌性联合既不高于也不低于既往仅雷帕霉素。卡托普利使雌性寿命小幅增加。
 
 ## 人体证据
 
+- **Mannick 等（2014）。** RAD001（依维莫司）使老年志愿者流感疫苗应答提高约 20%，并降低表达 PD-1 的 T 细胞。
+- **Mannick 等（2018）。** 264 名老年受试者 2a 期 RCT：6 周 TORC1 抑制（试验方案臂）（BEZ235 + RAD001）与一年内报告感染更少及该治疗组疫苗应答改善相关。
 - **Mannick 等（2021）。** 口服 RTB101（mTOR 抑制剂）在 ≥65 岁成人冬季季节目的 2b/3 期项目。2b 期汇总分析中，一种每日一次 RTB101 方案相对汇总安慰剂减少实验室确认 RTI（34/176 vs 50/180；OR 0.60，90% CI 0.39–0.92；p=0.02）。3 期（n=1024）**未**降低临床症状性呼吸道疾病（26% vs 25%；OR 1.07，p=0.65）。IFN 诱导抗病毒基因相对安慰剂上调；耐受性描述良好。作者呼吁细化终点/人群。**不是寿命试验；不复述方案用量。**
 
-
-
-- **Mannick et al. (2014).** RAD001 (everolimus) enhanced influenza vaccine response by about 20% in elderly volunteers and reduced PD-1–expressing T cells.
-- **Mannick et al. (2018).** Phase 2a RCT in 264 elderly subjects: low-dose TORC1 inhibition (BEZ235 + RAD001) for 6 weeks was associated with fewer reported infections over a year and improved vaccine responses in that treatment group.
-
-On 10 December 2026, ClinicalTrials.gov listed 39 records for "rapamycin aging".
+截至 2026-12-10，ClinicalTrials.gov 检索 “rapamycin aging” 列出 39 条记录。
 
 ## 监管
 
-Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13 years receiving renal transplants (DailyMed). The boxed warning covers immunosuppression, infection and malignancy risk, and advises against use in liver or lung transplant patients as labelled. Longevity is not an approved indication.
+西罗莫司适应证为 ≥13 岁接受肾移植患者的器官排斥预防（DailyMed）。黑框警告覆盖免疫抑制、感染与恶性肿瘤风险，并建议按标签不用于肝或肺移植患者。长寿不是获批适应证。
 
 ## 争议
 
-- **"Longevity clinics" dosing** extrapolates from mice and short human immune trials; hard aging outcomes in humans are not established.
-- **Immunosuppression risk** is why the labelled product carries a boxed warning.
-- Combination strategies (e.g. with acarbose) remain mouse ITP findings ([NIA ITP](/zh-cn/goals/longevity/nia-itp/)).
+- **“长寿诊所”给药** 从小鼠与短程人体免疫试验外推；人体硬衰老结局尚未确立。
+- **免疫抑制风险** 是标签产品带黑框警告的原因。
+- 联合策略（如与阿卡波糖）仍是小鼠 ITP 发现（见 [NIA ITP](/zh-cn/goals/longevity/nia-itp/)）。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Rapamycin extends lifespan in heterogeneous mice | C (animal) but multi-site ITP | Harrison 2009; Strong 2022 |
-| mTOR inhibition improves elderly vaccine/infection endpoints | A | Mannick 2014, 2018 |
-| Proven to extend human lifespan | 不支持 | — |
+| 雷帕霉素延长异质性小鼠寿命 | C（动物）但是多站点 ITP | Harrison 2009；Strong 2022 |
+| mTOR 抑制改善老年疫苗/感染终点 | A | Mannick 2014、2018、2021 |
+| 已证明延长人类寿命 | 不支持 | — |
 
 ## 局限
 
@@ -122,7 +117,7 @@ Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13
 
 ## 另见
 
-- [NIA Interventions Testing Program](/zh-cn/goals/longevity/nia-itp/)
-- [Senolytics](/zh-cn/biochemical/longevity-compounds/senolytics/)
-- [Metformin and TAME](/zh-cn/biochemical/longevity-compounds/metformin/)
-- [Longevity compounds index](/zh-cn/biochemical/longevity-compounds/)
+- [NIA 干预测试计划](/zh-cn/goals/longevity/nia-itp/)
+- [衰老细胞清除剂](/zh-cn/biochemical/longevity-compounds/senolytics/)
+- [二甲双胍与 TAME](/zh-cn/biochemical/longevity-compounds/metformin/)
+- [长寿化合物索引](/zh-cn/biochemical/longevity-compounds/)
