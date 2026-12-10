@@ -67,6 +67,10 @@ sources:
     title: "openFDA 510(k) record K191083: Coapt COMPLETE CONTROL System Gen2, 24 May 2019"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29062019/"
+    title: "Hargrove LJ et al. (2017). Myoelectric Pattern Recognition Outperforms Direct Control for Transhumeral Amputees with Targeted Muscle Reinnervation: A Randomized Clinical Trial. Sci Rep 7(1):13840 doi:10.1038/s41598-017-14386-w"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -105,6 +109,7 @@ sidebar:
 | Hargrove 2013，*NEJM* | 1 名膝上截肢者 | 肌电解码加传感器实现跨地形的顺畅切换。 |
 | Biddiss 2007，*Prosthet Orthot Int* | 25 年调查综述 | 成人中身体驱动假肢弃用率 26%、电动假肢 23%，各研究差异很大。 |
 | Salminger 2022，*Disabil Rehabil* | 上肢截肢者队列 | 弃用率 44%；最常见的抱怨是舒适度和重量；2006 年后没有改善。 |
+| Hargrove 2017，*Sci Rep* | 8 名接受 TMR 的经肱骨截肢者；随机交叉家庭试验，每种控制方式 6–8 周 | 模式识别在南安普顿手功能评估（p = 0.04）和衣夹移位任务（p = 0.02）上优于直接控制；8 人中有 7 人偏好模式识别。两名作者在一家肌电控制公司有经济利益（研究未使用该公司产品）。 |
 
 ## 监管
 

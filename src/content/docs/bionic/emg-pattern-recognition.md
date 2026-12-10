@@ -67,6 +67,10 @@ sources:
     title: "openFDA 510(k) record K191083: Coapt COMPLETE CONTROL System Gen2, 24 May 2019"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29062019/"
+    title: "Hargrove LJ et al. (2017). Myoelectric Pattern Recognition Outperforms Direct Control for Transhumeral Amputees with Targeted Muscle Reinnervation: A Randomized Clinical Trial. Sci Rep 7(1):13840 doi:10.1038/s41598-017-14386-w"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -105,6 +109,7 @@ When a muscle contracts it produces small electrical signals that electrodes on 
 | Hargrove 2013, *NEJM* | 1 above-knee amputee | EMG decoding plus sensors gave seamless transitions across terrain. |
 | Biddiss 2007, *Prosthet Orthot Int* | Review of 25 years of surveys | Rejection rates in adults of 26% for body-powered and 23% for electric devices, with wide variation between studies. |
 | Salminger 2022, *Disabil Rehabil* | Upper-limb amputee cohort | 44% rejection; comfort and weight were the commonest complaints; no improvement after 2006. |
+| Hargrove 2017, *Sci Rep* | 8 transhumeral amputees with TMR; randomised cross-over home trial, 6–8 weeks per control method | Pattern recognition performed better than direct control on the Southampton Hand Assessment Procedure (p = 0.04) and clothespin relocation (p = 0.02); 7 of 8 preferred pattern recognition. Two authors have a financial interest in a myoelectric-control company (no company products used). |
 
 ## Regulation
 
