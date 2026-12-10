@@ -57,6 +57,10 @@ sources:
     title: "Dao T et al. (2026). Urolithin A supplementation and muscle health outcomes: systematic review of RCTs. Front Nutr 13:1834344"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40839339/"
+    title: "Whitfield J et al. (2025). Urolithin A in highly trained male distance runners: performance, recovery, mitochondrial biomarkers. Sports Med 55(12):3183-3200"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---

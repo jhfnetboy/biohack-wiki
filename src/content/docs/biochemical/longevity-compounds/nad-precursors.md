@@ -60,6 +60,10 @@ sidebar:
 
 NAD+ levels fall with age in many tissues in animal work. Oral precursors — mainly nicotinamide riboside (NR) and nicotinamide mononucleotide (NMN) — raise NAD+-related metabolites in humans. Whether that improves hard clinical outcomes is still unsettled. This page covers key trials and a 2023 human evidence review. It gives no doses.
 
+## History
+
+Interest spiked after mouse NMN/NR papers and direct-to-consumer NAD+ clinics. Freeberg 2023 is the sober human synthesis: metabolites rise; functional benefit remains unclear.
+
 ## At a glance
 
 | Question | Short answer | Evidence |

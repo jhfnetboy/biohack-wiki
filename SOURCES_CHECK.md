@@ -129,3 +129,7 @@ Re-checked built `dist/goals/longevity/nia-itp/index.html` and zh twin: both sti
 ## Follow-up PMIDs (2026-12-10 ~18:32 +07)
 
 E-utilities OK: 37952131 (SELECT), 22232050 (Newhouse), 22747190 (Pase), 35616942 (Schwarz SmartAge), plus earlier evening batch.
+
+## Follow-up (18:40 +07)
+
+Added/verified Whitfield 2025 urolithin runners (PMID 40839339) — TT null; RPE/CK signals.
