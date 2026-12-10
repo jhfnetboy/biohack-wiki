@@ -75,6 +75,8 @@ sidebar:
 
 - [Encoded Therapeutics](/zh-cn/companies/encoded-therapeutics/)
 
+- [Jaguar Gene Therapy](/zh-cn/companies/jaguar-gene-therapy/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

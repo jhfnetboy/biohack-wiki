@@ -75,6 +75,8 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 
 - [Encoded Therapeutics](/companies/encoded-therapeutics/)
 
+- [Jaguar Gene Therapy](/companies/jaguar-gene-therapy/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)
