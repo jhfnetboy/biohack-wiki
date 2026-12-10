@@ -53,6 +53,10 @@ sources:
     title: "Faraone SV et al. (2020). Nonmedical use of prescription stimulants (PCE/diversion context). Neurosci Biobehav Rev"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22232050/"
+    title: "Newhouse P et al. (2012). Nicotine treatment of mild cognitive impairment: 6-month double-blind pilot RCT. Neurology 78(2):91-101"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 18
 ---
@@ -68,6 +72,7 @@ Nicotine stimulates nicotinic acetylcholine receptors and is sometimes discussed
 
 ## Human evidence
 
+- **Newhouse et al. (2012).** Six-month double-blind pilot RCT in MCI (74 enrolled; 67 completed). Primary CPT improved with nicotine; clinician-rated global improvement was not significant; secondary attention, memory and psychomotor speed improved; patient/informant ratings improved; tolerability in nonsmokers described as excellent. Pilot only — not a consumer "focus" protocol.
 - **Majdi et al. (2021).** Meta-analysis of 31 publications (978 subjects): nicotine patches boosted cognitive function in healthy adults (SMD 0.233, 0.111–0.355) and improved attention (SMD 0.231, 0.106–0.356); memory enhancement was not statistically significant (SMD 0.270, −0.293–0.833). Heterogeneity was modest overall and higher for memory.
 
 ## Open questions

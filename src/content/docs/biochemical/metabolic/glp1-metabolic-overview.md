@@ -53,6 +53,10 @@ sources:
     title: "Liu D et al. (2022). Calorie restriction ± TRE (non-pharmacologic weight context). N Engl J Med 386(16):1495-1504"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37952131/"
+    title: "Lincoff AM et al. (2023). Semaglutide and cardiovascular outcomes in obesity without diabetes (SELECT). N Engl J Med 389(24):2221-2232"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---
@@ -66,11 +70,13 @@ GLP-1 receptor agonists and related incretin drugs are among the most effective 
 | Class overview | Mechanisms, labelled uses, class risks | [GLP-1 agonists](/peptides/glp-1-agonists/) |
 | Semaglutide | Individual agent page | [Semaglutide](/peptides/semaglutide/) |
 | Tirzepatide | Dual GIP/GLP-1 agonist; large obesity RCT | [Tirzepatide](/peptides/tirzepatide/); Jastreboff 2022 |
+| SELECT (semaglutide, obesity without T2D) | Primary CV events ↓ (HR 0.80) | Lincoff 2023; [semaglutide](/peptides/semaglutide/) |
 | How they compare to SGLT2i | Different mechanisms; both have outcome data in diabetes | [SGLT2 inhibitors](/biochemical/metabolic/sglt2-inhibitors/) |
 
 ## Landmark metabolic evidence (pointer)
 
 - **SURMOUNT-1 (Jastreboff et al. 2022).** Tirzepatide once weekly for obesity — large phase III weight-management RCT (see peptide page for full unpacking). This metabolic page does not re-litigate secondary end points.
+- **SELECT (Lincoff et al. 2023).** 17,604 adults with overweight/obesity **without** diabetes: semaglutide vs placebo; primary CV endpoint 6.5% vs 8.0% (HR 0.80, 95% CI 0.72–0.90). Discontinuations for adverse events higher with semaglutide (16.6% vs 8.2%). Outcome evidence beyond glycaemia — details and labelled use on [semaglutide](/peptides/semaglutide/).
 - Lifestyle weight loss without drugs remains relevant context ([intermittent fasting](/biochemical/metabolic/intermittent-fasting/); Liu 2022 calorie restriction ± TRE).
 
 ## What this page deliberately does not do

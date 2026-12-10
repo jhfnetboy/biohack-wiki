@@ -67,6 +67,10 @@ Alpha-lipoic acid (ALA, thioctic acid) is an antioxidant sold for nerve symptoms
 | Improve nerve conduction / vibration thresholds? | Often not favourable in that analysis. | Meta-analysis |
 | Hard outcomes (ulcers, amputations)? | Not established by these symptom metas. | — |
 
+## History
+
+ALA entered neuropathy care as an antioxidant/microcirculation story; oral meta-analyses (e.g. Hsieh 2023) now focus on symptom scores more than nerve-conduction disease modification.
+
 ## Human evidence
 
 - **Hsieh et al. (2023).** 10 RCTs (1,242 patients) of oral ALA vs placebo in diabetic polyneuropathy. Favourable results for total symptoms score (with a dose-related trend reported by the authors), neurological disability score and global satisfaction. Results for visual analogue scale, vibration perception threshold, NIS-LL and nerve conduction studies were not favourable. The authors call for more research on preventing neurological symptoms.

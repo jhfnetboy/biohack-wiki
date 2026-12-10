@@ -76,12 +76,12 @@ Glycine and cysteine availability can limit glutathione (GSH) synthesis. NAC don
 
 | Study | Design | Main reported findings |
 | --- | --- | --- |
-| Kumar 2021 | Pilot in older adults | Broad improvements: GSH, OxS, mitochondria, inflammation, insulin resistance, endothelial function, genotoxicity, strength, cognition (author-reported) |
+| Kumar 2021 | Pilot in older adults (24 weeks on, then 12 weeks off) | Broad improvements while on; **benefits declined after stopping** for 12 weeks (author-reported) |
 | Kumar 2023 (NCT01870193) | RCT, 16 weeks; OA vs YA baseline contrast | OA: GSH deficiency and multiple defects vs YA; GlyNAC (not placebo) improved/corrected defects; safe/well tolerated as reported |
 
 ## Human evidence
 
-- **Kumar et al. (2021).** Pilot clinical trial: GlyNAC in older adults improved glutathione deficiency, oxidative stress, mitochondrial dysfunction, inflammation, insulin resistance, endothelial dysfunction, genotoxicity, muscle strength and cognition measures as reported by the authors.
+- **Kumar et al. (2021).** Pilot: 24 weeks of GlyNAC in older adults improved GSH deficiency, OxS, mitochondrial measures, inflammation, IR, endothelial function, genotoxicity, cognition, strength, gait and body composition as reported; benefits **declined after 12 weeks off** — durability not automatic.
 - **Kumar et al. (2023).** Randomised clinical trial (NCT01870193): compared with young adults, older adults had GSH deficiency and multiple defects; GlyNAC (not placebo) improved/corrected these defects over 16 weeks and was described as safe and well tolerated.
 
 ## Controversies and open questions

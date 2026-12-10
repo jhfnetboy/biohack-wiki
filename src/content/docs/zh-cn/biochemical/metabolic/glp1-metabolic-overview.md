@@ -53,6 +53,10 @@ sources:
     title: "Liu D et al. (2022). Calorie restriction ± TRE (non-pharmacologic weight context). N Engl J Med 386(16):1495-1504"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37952131/"
+    title: "Lincoff AM et al. (2023). Semaglutide and cardiovascular outcomes in obesity without diabetes (SELECT). N Engl J Med 389(24):2221-2232"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---

@@ -53,6 +53,10 @@ sources:
     title: "Cohen PA et al. (2021). Unapproved drugs in cognitive enhancement supplements (product-quality context). Neurol Clin Pract"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22747190/"
+    title: "Pase MP et al. (2012). Cognitive-enhancing effects of Bacopa monnieri: systematic review of RCTs. J Altern Complement Med 18(7):647-52"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -69,6 +73,7 @@ sidebar:
 
 ## Human evidence
 
+- **Pase et al. (2012).** Systematic review of randomised controlled human trials of Bacopa for cognition — earlier qualitative synthesis preceding Kongkeaw meta-analysis.
 - **Kongkeaw et al. (2014).** Nine RCTs (518 subjects; 437 in meta-analysis). Bacopa shortened Trail Making B (−17.9 ms, −24.6 to −11.2) and reduced choice reaction time (−10.6 ms, −12.1 to −9.2). Authors conclude potential to improve cognition, particularly speed of attention, but call for large head-to-head trials with standardised preparations.
 - **Calabrese et al. (2008).** Randomised, double-blind, placebo-controlled trial in elderly adults: Bacopa improved AVLT delayed word recall and Stroop performance vs placebo; depression and anxiety scores moved favourably; digit tasks and blood pressure unchanged. Adverse events were mainly stomach upset.
 

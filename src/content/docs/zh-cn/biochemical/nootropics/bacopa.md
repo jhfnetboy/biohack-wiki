@@ -53,6 +53,10 @@ sources:
     title: "Cohen PA et al. (2021). Unapproved drugs in cognitive enhancement supplements (product-quality context). Neurol Clin Pract"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22747190/"
+    title: "Pase MP et al. (2012). Cognitive-enhancing effects of Bacopa monnieri: systematic review of RCTs. J Altern Complement Med 18(7):647-52"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---

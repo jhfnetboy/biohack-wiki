@@ -61,6 +61,10 @@ Calorie restriction (CR) without malnutrition is the classic non-drug interventi
 | Cardiometabolic markers? | Improved lipids, blood pressure, CRP, insulin sensitivity. | RCT |
 | Human lifespan proven? | Not by CALERIE (2-year risk markers, not mortality). | — |
 
+## Mechanism notes
+
+CALERIE's human value is controlled energy restriction without malnutrition, with cardiometabolic risk markers as primary public outcomes. Muscle transcriptomic follow-ons (Das 2023) ask whether CR shifts longevity-related gene programmes — mechanistic colour, not proof of lifespan extension.
+
 ## Human evidence
 
 - **Kraus et al. (2019) — CALERIE phase 2 exploratory outcomes.** 218 adults started 25% CR (n=143) or ad libitum control (n=75). Achieved intake reduction 11.9% vs 0.8%; weight −7.5 kg vs +0.1 kg. Persistent improvements in LDL-C, total/HDL ratio, systolic and diastolic blood pressure, CRP and insulin sensitivity index over 2 years.

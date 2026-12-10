@@ -53,6 +53,10 @@ sources:
     title: "Faraone SV et al. (2020). Nonmedical use of prescription stimulants (PCE/diversion context). Neurosci Biobehav Rev"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22232050/"
+    title: "Newhouse P et al. (2012). Nicotine treatment of mild cognitive impairment: 6-month double-blind pilot RCT. Neurology 78(2):91-101"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 18
 ---

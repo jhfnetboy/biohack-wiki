@@ -121,3 +121,7 @@ Built `dist/goals/longevity/nia-itp/index.html` and zh twin both include `<meta 
 ## Follow-up PMIDs (~18:01 +07)
 
 Batch-checked OK via esummary: 28615996, 33865376, 38016844, 36190980, 35029144, 11279722, 32990681, 42559151.
+
+## Reconfirm ITP noindex (2026-12-10 18:30 +07)
+
+Re-checked built `dist/goals/longevity/nia-itp/index.html` and zh twin: both still `<meta name="robots" content="noindex, nofollow"/>`. `dist/_headers` still `X-Robots-Tag: noindex, nofollow`. `src/lib/indexing.ts` still hard-returns noindex. Gap pages EN+ZH present (citicoline, lions-mane, rhodiola, blueprint, 17a-estradiol, acarbose, lithium).
