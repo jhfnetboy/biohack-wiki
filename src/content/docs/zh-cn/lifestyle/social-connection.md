@@ -38,6 +38,10 @@ sources:
     title: "Hoang P et al. (2022). Interventions Associated With Reduced Loneliness and Social Isolation in Older Adults: A Systematic Review and Meta-analysis. JAMA Netw Open 5:e2236676"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38945174/"
+    title: "Duffner LA et al. (2024). Facing the Next 'Geriatric Giant'-A Systematic Literature Review and Meta-Analysis of Interventions Tackling Loneliness and Social Isolation Among Older Adults. J Am Med Dir Assoc 25:105110"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 社会联系——与他人关系的质量和数量——越来越多地与睡眠、运动和饮食一起被讨论为健康因素。一些生物黑客会追踪它，但证据主要是观察性的。本页概述队列研究和干预试验的荟萃分析，不是医疗建议。
@@ -59,11 +63,13 @@ sources:
 | Valtorta 2016（*Heart*） | 高收入国家纵向研究的系统综述和荟萃分析 | 社会关系差：新发冠心病增加 29%（RR 1.29，95% CI 1.04–1.59），卒中增加 32%（RR 1.32，1.04–1.68）。[^val] | 观察性；呼吁开展干预试验。 |
 | Nakou 2025（*Aging Clin Exp Res*） | 86 项老年人前瞻性或纵向研究的系统综述和荟萃分析 | 全因死亡率：孤独 HR 1.14（1.10–1.18），社会孤立 HR 1.35（1.27–1.43），独居 HR 1.21（1.13–1.30）；异质性大。[^nak] | 仅老年人；异质性。 |
 | Hoang 2022（*JAMA Netw Open*） | 70 项老年人随机试验的系统综述（8,259 名参与者）；44 项孤独荟萃分析 | 大多数干预效果较小；长期护理中的动物疗法和视频通话效果最大，但异质性高；总体证据质量很低。[^hoa] | 每种干预的研究少；仅英文试验。 |
+| Duffner 2024（*J Am Med Dir Assoc*） | 关于老年人（65 岁以上）孤独和社会孤立干预的系统综述和荟萃分析；67 项研究用于叙述性综合 | 55.9%（孤独）和 50.0%（社会孤立）的研究报告了显著的干预效果；对 27 项研究（1,756 名参与者）的荟萃分析提示孤独干预总体有中等效果（d = −0.47，95% CI −0.62 至 −0.32）；异质性很大。[^duf] | 干预措施异质；仅老年人。 |
 
 [^hol]: Holt-Lunstad J 等，PLoS Med 2010;7:e1000316。
 [^val]: Valtorta NK 等，Heart 2016;102:1009–1016。
 [^nak]: Nakou A 等，Aging Clin Exp Res 2025;37:29。
 [^hoa]: Hoang P 等，JAMA Netw Open 2022;5:e2236676。
+[^duf]: Duffner LA 等，J Am Med Dir Assoc 2024;25:105110。
 
 ## 争议与悬而未决的问题
 
