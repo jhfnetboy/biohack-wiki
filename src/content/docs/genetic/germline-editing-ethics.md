@@ -61,6 +61,14 @@ sources:
     title: "WHO (12 Jul 2021). Human genome editing: recommendations (ISBN 9789240030381)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.who.int/news/item/26-07-2019-statement-on-governance-and-oversight-of-human-genome-editing"
+    title: "WHO (26 Jul 2019). Statement on governance and oversight of human genome editing — DG accepts interim germline clinical-application pause"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.who.int/health-topics/human-genome-editing/"
+    title: "WHO. Human genome editing health topic — somatic vs germline vs heritable definitions; cites DG 2019 statement"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://www.who.int/publications/i/item/9789240030404"
     title: "WHO (12 Jul 2021). Human genome editing: position paper (ISBN 9789240030404)"
     accessed: "2026-12-10"
@@ -93,6 +101,7 @@ Germline (heritable) genome editing changes DNA in embryos, gametes, or germline
 
 - **Nov 2018.** He Jiankui’s claim of CRISPR-edited babies triggered international outcry (Cyranoski & Ledford, *Nature*).
 - **Mar 2019.** Lander, Baylis, Zhang, Charpentier and co-authors urged a moratorium on heritable genome editing.
+- **26 Jul 2019.** WHO DG statement accepts Committee interim advice: clinical germline genome editing would be **irresponsible at this time**; regulators should not approve such applications yet.
 - **Dec 2019 / Jan 2020 reporting.** A Chinese court sentenced He to **three years** in prison for illegal medical practice.
 - **12 Jul 2021.** WHO released a governance framework for human genome editing.
 - Somatic (non-heritable) therapies such as [Casgevy](/genetic/casgevy/) proceeded on a separate, regulated path.
@@ -109,6 +118,8 @@ On **12 Jul 2021** WHO published two companion documents:
 2. ***Human genome editing: recommendations*** (ISBN **9789240030381**) — policy recommendations aimed at Member States and other actors.
 
 The **Lander et al.** (*Nature* 2019; PMID 30867611) comment — co-authored by Baylis, Zhang, Charpentier and others — urged a **moratorium on clinical heritable genome editing** until safety, efficacy, and broad societal consensus criteria could be met. That statement is distinct from WHO’s later institutional framework but is part of the same post–He Jiankui governance turn.
+
+Separately, after its **18–19 March 2019** meeting, WHO’s Expert Advisory Committee issued an interim recommendation that **“it would be irresponsible at this time for anyone to proceed with clinical applications of human germline genome editing.”** On **26 Jul 2019** WHO published a Director-General statement accepting that interim advice and telling regulatory/ethics authorities to **refrain from approving** clinical germline genome-editing applications until implications are properly considered (WHO news item; restated on WHO’s human genome editing topic page). That DG statement sits **before** the July 2021 framework/recommendations/position-paper trio.
 
 WHO’s public description of the governance framework emphasises **accountability** alongside stewardship themes spanning **somatic and germline/heritable** uses. The companion recommendations (ISBN 9789240030381) address Member States and other actors. This wiki summarises titles and high-level themes from the publication landing pages; it is not a substitute for the full PDFs.
 
@@ -132,7 +143,7 @@ WHO’s recommendations landing page (ISBN **9789240030381**) states that the Ex
 8. Ethical values and principles for use by WHO  
 9. Review of the recommendations  
 
-A companion **position paper** summarises the governance framework plus these recommendations. The framework document (ISBN **9789240030060**, 87 pages per WHO listing) is described as drawing good practices from emerging-technology governance, identifying values/principles, reviewing tools/institutions/processes, and presenting **seven scenarios** for how components work in practice. This wiki cites the WHO publication pages’ overviews—not a full PDF paraphrase of every scenario.
+A companion **position paper** (ISBN **9789240030404**, **6 pages** per WHO listing) summarises the governance framework plus these recommendations—explicitly described on the WHO publication page as a short overview of the two longer companions. The framework document (ISBN **9789240030060**, 87 pages per WHO listing) is described as drawing good practices from emerging-technology governance, identifying values/principles, reviewing tools/institutions/processes, and presenting **seven scenarios** for how components work in practice. This wiki cites the WHO publication pages’ overviews—not a full PDF paraphrase of every scenario.
 
 Those nine areas are the practical checklist Member States and institutions are meant to operationalise after He Jiankui: registries, travel, illegal activity, IP, and public engagement sit beside high-level leadership.
 
@@ -141,6 +152,7 @@ Those nine areas are the practical checklist Member States and institutions are 
 | Document | Date | Role |
 | --- | --- | --- |
 | Lander et al. moratorium comment | Mar 2019 | Scientist-led call to pause clinical heritable editing |
+| WHO DG germline statement | 26 Jul 2019 | Accepts interim “irresponsible at this time” advice; no clinical approvals yet |
 | WHO governance framework | 12 Jul 2021 | Institutional stewardship framework (ISBN 9789240030060) |
 | WHO recommendations | 12 Jul 2021 | Companion recommendations (ISBN 9789240030381) |
 | WHO position paper | 12 Jul 2021 | Summary of framework + recommendations (ISBN 9789240030404) |

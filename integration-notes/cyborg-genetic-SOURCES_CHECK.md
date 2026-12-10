@@ -1483,3 +1483,8 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 ## Wave15 append — Hordeaux high-dose AAV NHP sinusoid injury (2026-12-10 ~19:35 +07)
 
 - `genetic/aav-gene-therapy` (+zh): Hordeaux *Mol Ther* 2024 PMID 38327046 — macaque ≥1×10¹⁴ GC/kg IV AAV: day-3 transaminitis/thrombocytopenia/complement; sinusoidal endothelial injury (PubMed 203).
+
+
+## Wave16 append — WHO DG Jul 2019 germline statement (2026-12-10 ~19:50 +07)
+
+- `genetic/germline-editing-ethics` (+zh): WHO news 26 Jul 2019 (HTTP 200) — Committee interim “irresponsible at this time” + DG Tedros acceptance; health-topics page restates; position paper listed as **6 pages** (ISBN 9789240030404).
