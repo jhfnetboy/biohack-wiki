@@ -41,6 +41,10 @@ sources:
     title: "Li J et al. (2023). Daytime Napping and Cognitive Health in Older Adults: A Systematic Review. J Gerontol A Biol Sci Med Sci 78:1853-1860"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35297533/"
+    title: "Li P et al. (2023). Daytime napping and Alzheimer's dementia: A potential bidirectional relationship. Alzheimers Dement 19:158-168"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 白天小睡在许多国家很常见，可穿戴设备常把它计入总睡眠。队列研究将习惯性小睡与健康结局相关联，但结果取决于小睡时长，而且小睡可能是其他问题的征兆。本页概述队列研究的荟萃分析，不是医疗建议。
@@ -63,12 +67,14 @@ sources:
 | Yang 2024（*Sleep Med Rev*） | 44 项队列研究的荟萃分析，1,864,274 名受试者 | 习惯性小睡增加全因死亡率、心血管疾病、代谢疾病和癌症的风险，降低认知障碍和肌少症的风险；30 分钟或更长的小睡风险较高，较短的小睡没有显著风险。[^yan] | 观察性；小睡定义异质。 |
 | Dutheil 2021（*Int J Environ Res Public Health*） | 关于短时间白天小睡的系统综述和荟萃分析，11 项研究（几乎都是实验室研究），381 名参与者 | 小睡后小睡组的认知表现改善（效应量 0.18，95% CI 0.09–0.27），尤其是警觉性；睡眠惯性期内的结果相互矛盾。[^dut] | 实验室研究；不涉及长期健康。 |
 | Li 2023（*J Gerontol A Biol Sci Med Sci*） | 系统综述，35 项关于老年人小睡与认知的研究（23 项观察性，12 项干预） | 观察性研究提示小睡时长与认知功能之间可能存在倒 U 形关联：与不小睡和长时间小睡相比，短时间和中等时间的小睡有利于老年人的认知健康；干预研究的结果部分不一致。[^lij] | 小睡测量方法异质；作者呼吁更严谨的研究。 |
+| Li P 2023（*Alzheimers Dement*） | 使用体动记录仪测量白天小睡的老年人纵向队列 | 老年人随年龄增长小睡更长、更频繁，而阿尔茨海默病性痴呆的进展使小睡时长和频率的年增长增加一倍以上；更长、更频繁的小睡与更高的阿尔茨海默病性痴呆风险相关；过度小睡与一年后认知较差之间呈双向相关。[^lip] | 观察性；不能证明小睡导致痴呆。 |
 
 [^zho]: Zhong G 等，Sleep Med 2015;16:811–819。
 [^pan]: Pan Z 等，Sleep Med 2020;74:165–172。
 [^yan]: Yang YB 等，Sleep Med Rev 2024;78:101989。
 [^dut]: Dutheil F 等，Int J Environ Res Public Health 2021;18:10212。
 [^lij]: Li J 等，J Gerontol A Biol Sci Med Sci 2023;78:1853–1860。
+[^lip]: Li P 等，Alzheimers Dement 2023;19:158–168。
 
 ## 争议与悬而未决的问题
 
