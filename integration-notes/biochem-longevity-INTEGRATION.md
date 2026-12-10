@@ -302,3 +302,5 @@ Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, li
 - 2026-12-10 19:47 Asia/Bangkok: Mg Basit 2026 prediabetes meta (PMID 41641401); GlyNAC Sekhar 2021 narrative (PMID 34587244); metformin/rapamycin ZH rewrite earlier.
 
 - 2026-12-10 19:48 Asia/Bangkok: Ginkgo Tan 2021 warfarin–herb interaction SR (PMID 32478963); ALA Han; Bacopa Feng; Mg Basit; GlyNAC Sekhar.
+
+- 2026-12-10 19:49 Asia/Bangkok: NAD NOPARK Brakedal 2026 NR early PD phase 3 null/worse (PMID 42848371, no mg); D-Health Neale 2025; Farhat stimulants.
