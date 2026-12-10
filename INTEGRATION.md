@@ -103,6 +103,7 @@ link('Calorie restriction (CALERIE)', '热量限制（CALERIE）', 'การจ
 - `biochemical/nootropics/citicoline.md`
 - `biochemical/nootropics/lions-mane.md`
 - `biochemical/nootropics/rhodiola.md`
+- `biochemical/longevity-compounds/acarbose.md`
 
 ### Hormones
 - `biochemical/hormones/index.md` (upgraded)
@@ -228,3 +229,6 @@ Propose (do not create layout changes without permission). Sourced anchors only:
 
 - `npm run check` passed before longevity and metabolic pushes.
 - `SITE_URL=https://biohack-wiki.pages.dev npm run build` — "All internal links are valid."
+- `biochemical/longevity-compounds/17a-estradiol.md`
+- `biochemical/longevity-compounds/lithium.md`
+- `goals/longevity/blueprint-bryan-johnson.md`

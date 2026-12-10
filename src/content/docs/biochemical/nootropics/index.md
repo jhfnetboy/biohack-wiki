@@ -86,6 +86,10 @@ sidebar:
 13. Cohen PA et al. (2021). Five unapproved drugs found in cognitive enhancement supplements. [PMID 34484905](https://pubmed.ncbi.nlm.nih.gov/34484905/)
 14. Prokopidis K et al. (2023). Creatine and memory: meta-analysis of RCTs. Nutr Rev. [PMID 35984306](https://pubmed.ncbi.nlm.nih.gov/35984306/)
 15. EFSA NDA Panel (2024). Creatine and improvement in cognitive function: health-claim opinion. [PMID 39564533](https://pubmed.ncbi.nlm.nih.gov/39564533/)
+16. Dávalos A et al. (2012). Citicoline ICTUS stroke trial. Lancet. [PMID 22691567](https://pubmed.ncbi.nlm.nih.gov/22691567/)
+17. Ishaque S et al. (2012). Rhodiola rosea for fatigue: systematic review. [PMID 22643043](https://pubmed.ncbi.nlm.nih.gov/22643043/)
+18. Mori K et al. (2009). Hericium erinaceus MCI RCT. Phytother Res. [PMID 18844328](https://pubmed.ncbi.nlm.nih.gov/18844328/)
+19. Bonvicini M et al. (2023). Citicoline dementia meta-analysis. Nutrients. [PMID 36678257](https://pubmed.ncbi.nlm.nih.gov/36678257/)
 
 ## What the evidence says overall
 

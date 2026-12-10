@@ -82,6 +82,12 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 
 Jardiance (empagliflozin) DailyMed indications include: reducing cardiovascular death and heart-failure hospitalisation in adults with heart failure; reducing cardiovascular death in adults with type 2 diabetes and established cardiovascular disease; and improving glycemic control with diet and exercise in adults with type 2 diabetes. Other class members have overlapping but not identical labels. These are prescription-only medicines.
 
+## Open questions
+
+- How much of CV/kidney benefit is glucose-independent?
+- Role in non-diabetic heart failure and CKD — already expanding labels; longevity extrapolation still speculative
+- Genital infection and euglycemic DKA risk communication for wellness audiences
+
 ## Controversies and risks
 
 - **Not a wellness supplement.** Outcome benefits were shown in labelled disease populations, not in healthy biohackers.

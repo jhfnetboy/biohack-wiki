@@ -95,6 +95,12 @@ Van Wagoner et al. (2017) bought 44 products sold online as SARMs. Only 23 (52%)
 - **Sport.** Anti-doping lists were not opened for this page.
 - Other countries were not checked.
 
+## Open questions
+
+- SARM liver/lipid signals in larger independent cohorts
+- Post-cycle hypogonadism recovery evidence quality
+- Anti-doping vs clinical hypogonadism lanes — keep separate
+
 ## Controversies and risks
 
 - **"Safer than steroids" marketing** is not backed by approval-grade safety data; the documented harms overlap with AAS.

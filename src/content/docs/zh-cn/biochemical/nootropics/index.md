@@ -61,6 +61,9 @@ sidebar:
 | 2004 | FDA 告知一名通知人吡拉西坦“不是膳食成分”（2010 年警告信引用）。 | [吡拉西坦类](/zh-cn/biochemical/nootropics/racetams/) |
 | 2010 | EMA 以超说明书使用和滥用可能为由，将莫达非尼限定于发作性睡病。 | EMA 2010 |
 | 2015 | Ilieva 荟萃分析：兴奋剂对健康认知的作用“可能有限”。 | Ilieva 2015 |
+| 2012 | ICTUS：胞磷胆碱在急性缺血性卒中中无效（n=2298）。 | Dávalos 2012 |
+| 2012 | Ishaque：红景天疲劳证据矛盾 / 高偏倚。 | Ishaque 2012 |
+| 2009 | Mori：日本 MCI 小型猴头菇 RCT。 | Mori 2009 |
 | 2020 | Roberts 荟萃分析：莫达非尼和哌甲酯效应小，右旋苯丙胺无效应。 | Roberts 2020 |
 | 2021 | 自我设盲微剂量试验（n = 191）发现与安慰剂无差别。实验室检测在“益智”补充剂中发现五种未获批药物。 | Szigeti 2021；Cohen 2021 |
 | 2023 | FDA 要求更新处方兴奋剂全类别黑框警告。 | FDA 2023 |
@@ -83,6 +86,10 @@ sidebar:
 13. Cohen PA 等（2021）。认知增强补充剂中发现五种未获批药物。[PMID 34484905](https://pubmed.ncbi.nlm.nih.gov/34484905/)
 14. Prokopidis K 等（2023）。肌酸与记忆：RCT 荟萃分析。Nutr Rev。[PMID 35984306](https://pubmed.ncbi.nlm.nih.gov/35984306/)
 15. EFSA NDA 专家组（2024）。肌酸与认知功能改善：健康声称意见。[PMID 39564533](https://pubmed.ncbi.nlm.nih.gov/39564533/)
+16. Dávalos A 等（2012）。胞磷胆碱 ICTUS 卒中试验。Lancet。[PMID 22691567](https://pubmed.ncbi.nlm.nih.gov/22691567/)
+17. Ishaque S 等（2012）。红景天疲劳系统综述。[PMID 22643043](https://pubmed.ncbi.nlm.nih.gov/22643043/)
+18. Mori K 等（2009）。猴头菇 MCI RCT。Phytother Res。[PMID 18844328](https://pubmed.ncbi.nlm.nih.gov/18844328/)
+19. Bonvicini M 等（2023）。胞磷胆碱痴呆荟萃。Nutrients。[PMID 36678257](https://pubmed.ncbi.nlm.nih.gov/36678257/)
 
 ## 证据总体怎么说
 

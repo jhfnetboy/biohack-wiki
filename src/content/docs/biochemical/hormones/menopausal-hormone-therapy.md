@@ -92,6 +92,12 @@ On 10 December 2026, ClinicalTrials.gov returned 5,728 records for "menopausal h
 - AP reported that the original boxed-warning language stays available lower in the label, and that some doctors questioned the process.
 - EU, Chinese, Thai and Australian positions were not checked for this page.
 
+## Open questions
+
+- Timing hypothesis nuance for individual absolute risks
+- Compounded bioidentical marketing vs regulated products
+- Breast, stroke and VTE absolute risks by age/time-since-menopause strata
+
 ## Controversies and risks
 
 - **What WHI showed on breast cancer.** The 2025 FDA release described a "statistically non-significant increase" in breast cancer diagnosis. The 2002 paper's interval was 1.00–1.59 (nominal), and the 2013 cumulative follow-up reported HR 1.28 (1.11–1.48) for estrogen plus progestin. Readers should look at both.

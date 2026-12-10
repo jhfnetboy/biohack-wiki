@@ -107,6 +107,11 @@ On 10 December 2026, ClinicalTrials.gov returned 20 records for "piracetam".
 - **Cohen, Zakharevich and Gerona (2020)** bought products labelled as piracetam supplements: 8 of 10 samples from 4 brands contained piracetam, at 85% to 118% of the labelled amount, and label directions could lead to daily exposures far above typical pharmaceutical amounts.
 - **Cohen et al. (2021)** tested 10 cognitive-enhancement supplements and found omberacetam and aniracetam plus three other unapproved drugs (phenibut, vinpocetine and picamilon). Several drugs were undeclared, several declared drugs were absent, and 9 of 12 declared quantities were inaccurate.
 
+## Open questions
+
+- Any residual clinical niche after Cochrane dementia nulls?
+- Contaminated "nootropic" blends — ongoing market surveillance needs
+
 ## Controversies and risks
 
 - **Sponsor influence.** The positive 2002 meta-analysis was led by the manufacturer; the independent Cochrane review was negative on specific outcomes.
