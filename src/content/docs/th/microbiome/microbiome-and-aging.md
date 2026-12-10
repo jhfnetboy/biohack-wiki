@@ -138,7 +138,7 @@ O'Toole และ Jeffery (2015) ให้ภาพรวมของไมโ�
 
 ## ดูเพิ่มเติม
 
-- [เครื่องหมายของความชรา](/th/goals/longevity/hallmarks-of-aging/)
+- [เครื่องหมายของความชราสิบสองข้อ (2023)](/th/goals/longevity/hallmarks-of-aging/)
 - [การปลูกถ่ายจุลินทรีย์อุจจาระ (FMT)](/th/microbiome/fmt/)
 - [ไมโครไบโอมลำไส้ของทารก](/th/microbiome/infant-microbiome/)
 - [พรีไบโอติก ใยอาหาร และกรดไขมันสายสั้น](/th/microbiome/prebiotics-fiber/)
