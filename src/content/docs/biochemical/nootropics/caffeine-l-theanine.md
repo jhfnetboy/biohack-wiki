@@ -64,6 +64,14 @@ sources:
     title: "Giesbrecht T et al. (2010). L-theanine and caffeine improve cognitive performance and subjective alertness. Nutr Neurosci 13(6):283-90"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20182035/"
+    title: "Nehlig A. (2010). Is caffeine a cognitive enhancer? J Alzheimers Dis 20 Suppl 1:S85-94"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26677204/"
+    title: "Nehlig A. (2016). Effects of coffee/caffeine on brain health and disease: what should I tell my patients? Pract Neurol 16(2):89-95"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -96,6 +104,8 @@ On 10 December 2026, ClinicalTrials.gov returned 60 records for "L-theanine".
 - **Giesbrecht et al. (2010).** Randomised controlled lab study: L-theanine + caffeine combination improved cognitive performance and increased subjective alertness vs control conditions as reported — classic combination trial often cited in consumer “smart coffee” framing. Small acute lab signal; does not establish chronic wellness benefit or replace sleep.
 
 
+- **Nehlig (2010; 2016).** Narrative syntheses of caffeine and cognition/brain health: caffeine does not usually change learning/memory overall — facilitation mainly with passively presented material or under suboptimal alertness; working-memory effects mixed; reaction time commonly improved; long-term memory largely unaffected. Low exposures can improve hedonic tone/reduce anxiety while higher exposures may increase anxiety in sensitive people. The 2016 practice-facing review notes food-regulator conclusions that typical coffee/caffeine consumption within guidance levels is not considered harmful, lists alertness/concentration/mood benefits, sleep disturbance and anxiety in sensitive subsets, and observational associations of lifelong coffee with lower cognitive-decline and Parkinson/Alzheimer risk — **observational**, not proof of dementia prevention. Complements Giesbrecht caffeine+L-theanine RCTs on this page (PMID: 20182035; 26677204). **No cup-counts or mg amounts reproduced.**
+
 ## Regulation
 
 - **United States.** FDA's consumer page says that for most adults FDA has cited 400 milligrams a day as "an amount not generally associated with negative effects", with wide individual variation. FDA estimates that toxic effects such as seizures can occur with rapid intake of around 1,200 milligrams, which is less than half a teaspoon of pure caffeine. FDA says pure and highly concentrated caffeine products "can have serious health consequences, including death". These are safety statements from FDA, not a recommended intake.
@@ -122,6 +132,7 @@ Caffeine reaches people mainly through coffee, tea, soft drinks and energy drink
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Caffeine reliably enhances learning/memory overall | Not supported (narrative) | Nehlig 2010 |
 | Caffeine improves alertness, vigilance and reaction time | A | Many RCTs, reviewed by McLellan 2016 |
 | Caffeine improves memory and complex decision making | A, inconsistent | Same review |
 | Caffeine + L-theanine improves attention-task accuracy more than placebo, acutely | A, small trials | Haskell 2008, Owen 2008, Payne 2025 meta-analysis |

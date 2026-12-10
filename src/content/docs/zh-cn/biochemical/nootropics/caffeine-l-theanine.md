@@ -64,6 +64,14 @@ sources:
     title: "Giesbrecht T et al. (2010). L-theanine and caffeine improve cognitive performance and subjective alertness. Nutr Neurosci 13(6):283-90"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20182035/"
+    title: "Nehlig A. (2010). Is caffeine a cognitive enhancer? J Alzheimers Dis 20 Suppl 1:S85-94"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26677204/"
+    title: "Nehlig A. (2016). Effects of coffee/caffeine on brain health and disease: what should I tell my patients? Pract Neurol 16(2):89-95"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -96,6 +104,8 @@ sidebar:
 - **Giesbrecht 等（2010）。** 随机对照实验室研究：L-茶氨酸 + 咖啡因组合相对对照改善认知表现并提高主观警觉——常被消费“聪明咖啡”叙事引用的经典组合试验。小样本急性实验室信号；不确立慢性健康获益，也不能替代睡眠。
 
 
+- **Nehlig（2010；2016）。** 咖啡因与认知/脑健康的叙事综合：咖啡因通常不改变学习/记忆总体——主要在被动呈现材料或警觉不足时促进；工作记忆效应混合；反应时常见改善；长期记忆大体不受影响。较低暴露可改善快感/降低焦虑，而较高暴露可在敏感者中增加焦虑。2016 面向实践的综述指出食品监管机构认为指导范围内的典型咖啡/咖啡因摄入不视为有害，列出警觉/专注/情绪获益、敏感亚群睡眠干扰与焦虑，以及终身咖啡与较低认知下降及帕金森/阿尔茨海默风险的观察性关联——**观察性**，非痴呆预防证明。与本页 Giesbrecht 咖啡因+茶氨酸 RCT 互补（PMID: 20182035；26677204）。**不复述杯数或毫克用量。**
+
 ## 监管
 
 - **美国。** FDA 的消费者页面说，对大多数成人，FDA 引用每天 400 毫克作为“一般不会带来负面影响的量”，个体差异很大。FDA 估计，快速摄入约 1,200 毫克（不到半茶匙纯咖啡因）就可能出现癫痫发作等毒性反应。FDA 表示，纯咖啡因和高浓度咖啡因产品“可能造成严重健康后果，包括死亡”。这些是 FDA 的安全表述，不是推荐摄入量。
@@ -116,6 +126,7 @@ sidebar:
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 咖啡因总体可靠增强学习/记忆 | 不支持（叙事） | Nehlig 2010 |
 | 咖啡因改善警觉、警戒和反应时间 | A | 大量 RCT，见 McLellan 2016 综述 |
 | 咖啡因改善记忆和复杂决策 | A，不一致 | 同一综述 |
 | 咖啡因 + L-茶氨酸急性提高注意任务准确率，优于安慰剂 | A，小型试验 | Haskell 2008、Owen 2008、Payne 2025 荟萃分析 |
