@@ -69,6 +69,14 @@ sources:
     title: "Andreux PA et al. (2019). Urolithin A first-in-human: safety and mitochondrial/cellular health molecular signature. Nat Metab 1(6):595-603"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27400265/"
+    title: "Ryu D et al. (2016). Urolithin A induces mitophagy and prolongs lifespan in C. elegans; muscle function in rodents. Nat Med 22(8):879-888"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34030963/"
+    title: "D'Amico D et al. (2021). Impact of the natural compound urolithin A on health, disease, and aging. Trends Mol Med 27(7):687-699"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -110,6 +118,8 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| UA 诱导线粒体自噬；延长线虫寿命；啮齿类肌功能 | D（动物） | Ryu 2016 |
+| UA 衰老/肌肉生物学转化综述 | B（综述） | D'Amico 2021 |
 | UA 安全/可生物利用；线粒体基因特征（老年人） | B | Andreux 2019 |
 | UA can improve selected muscle performance measures | A | Singh 2022; Liu 2022 |
 | UA extends human lifespan | 不支持 | — |

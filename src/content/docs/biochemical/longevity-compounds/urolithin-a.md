@@ -69,6 +69,14 @@ sources:
     title: "Andreux PA et al. (2019). Urolithin A first-in-human: safety and mitochondrial/cellular health molecular signature. Nat Metab 1(6):595-603"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27400265/"
+    title: "Ryu D et al. (2016). Urolithin A induces mitophagy and prolongs lifespan in C. elegans; muscle function in rodents. Nat Med 22(8):879-888"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34030963/"
+    title: "D'Amico D et al. (2021). Impact of the natural compound urolithin A on health, disease, and aging. Trends Mol Med 27(7):687-699"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -125,6 +133,8 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| UA induces mitophagy; extends C. elegans lifespan; rodent muscle function | D (animal) | Ryu 2016 |
+| Translational review of UA aging/muscle biology | B (review) | D'Amico 2021 |
 | UA safe/bioavailable; mitochondrial gene signature (older adults) | B | Andreux 2019 |
 | UA can improve selected muscle performance measures | A | Singh 2022; Liu 2022; Zhao 2024 (selected metrics) |
 | 6MWT improved across UA RCTs (pooled) | A, not supported (GRADE low) | Dao 2026 |
