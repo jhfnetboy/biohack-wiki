@@ -1221,3 +1221,10 @@ Summary: `notes-cyborg-genetic/urlcheck_domain_sweep_summary.md`
 | PMID 37977713 | Shieh *Lancet Neurol* 2023 ASPIRO | Abstract: doses 1.3e14 & 3.5e14 vg/kg; 3 unexpected deaths → higher dose stopped; 4 treated deaths with cholestatic liver failure; trial paused | **Match** page |
 | NCT03199469 | Astellas sponsor; ACTIVE_NOT_RECRUITING API | **Match** |
 | Pages | companies/astellas-at132 (+zh); genetic/aav-gene-therapy (+zh) ASPIRO subsection | Added |
+
+### Gillmore 2021 + GenSight
+
+| Citation | Check | Result |
+| --- | --- | --- |
+| Gillmore PMID 34215024 | Day-28 TTR −52% (0.1 mg/kg) and −87% (0.3 mg/kg); n=6; NCT04601051 | **Match** in-vivo-editing |
+| companies/gensight-biologics | NCT03293524/02652780/02652767 COMPLETED | Registry-only; no invented vision numbers |

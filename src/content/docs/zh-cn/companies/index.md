@@ -64,6 +64,8 @@ sidebar:
 
 - [Astellas Gene Therapies（AT132）](/zh-cn/companies/astellas-at132/)
 
+- [GenSight Biologics](/zh-cn/companies/gensight-biologics/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

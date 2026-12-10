@@ -64,6 +64,8 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 
 - [Astellas Gene Therapies (AT132)](/companies/astellas-at132/)
 
+- [GenSight Biologics](/companies/gensight-biologics/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)
