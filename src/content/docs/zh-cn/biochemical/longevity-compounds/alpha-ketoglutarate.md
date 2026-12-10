@@ -25,6 +25,10 @@ sources:
     title: "Asadi Shahmirzadi A et al. (2020). Alpha-ketoglutarate extends lifespan and compresses morbidity in aging mice. Cell Metab 32(3):447-456.e6"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42166733/"
+    title: "Pabis K et al. (2026). Supplements and drugs associated with biological age in exceptionally healthy cohort. Aging Cell 25(6):e70517"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32877686/"
     title: "Rhoads TW, Anderson RM (2020). Alpha-ketoglutarate, the metabolite that regulates aging in mice (preview). Cell Metab 32(3):323-325"
     accessed: "2026-12-10"
@@ -119,3 +123,5 @@ No doses or "biological age" product claims.
 - [NIA ITP](/zh-cn/goals/longevity/nia-itp/)
 - [GlyNAC](/zh-cn/biochemical/longevity-compounds/glynac/)
 - [Longevity compounds index](/zh-cn/biochemical/longevity-compounds/)
+
+- **Pabis 等（2026）。** 4 260 名“健康爱好者”横断面队列，专有 9-CpG 唾液时钟（平均绝对误差约 5.4 年）。84 种补充剂中，一种商业缓释钙-AKG+维生素产品（“Rejuvant”）在协变量调整后与约 1.8 年更低 Age Residual 相关；自报“常规 AKG”关联小得多且不显著。**观察性、购买者队列、专有时钟**——假设生成、营销相邻证据，不是长寿结局 RCT。
