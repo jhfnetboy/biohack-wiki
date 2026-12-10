@@ -1020,3 +1020,13 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
 | companies/novartis-leqvio | Ray 32187462 (1561/1617; LDL −52.3%/−49.9%; site AE 2.6%/4.7%); EMA Leqvio 200 | OK |
 | cyborg/grinder-implants | Gangadharbatla 32426543 (N=1063); WIRED story 200; Powerhouse 200; Frontiers Heffernan 200 | OK |
 | zh-cn/genetic/editing-safety | Assaf prose paragraph added under 递送与系统安全 | editorial |
+
+## 2026-12-10 ~17:55 UTC+7 — uniQure/Spark + cochlear/biocompat/PRS/clocks
+
+| Page | Sources checked | Result |
+| --- | --- | --- |
+| companies/uniqure | FDA Hemgenix product (prior text 22 Nov 2022); EMA Hemgenix intermittent 429 this pass (was 200 earlier) | OK with flake note |
+| companies/spark-therapeutics | Russell 28712537; FDA Luxturna 200; NCT00999609 200; EMA Luxturna 200; EurekAlert 403 | OK; EurekAlert bot-block — FDA/Lancet primary |
+| cyborg/cochlear-implants | Boundary table editorial; FDA MRI URL already 200 | editorial |
+| cyborg/implant-biocompatibility-regulation | Annex XVI snapshot editorial | editorial |
+| genetic/polygenic-scores + epigenetic-clocks | OQ deepen | editorial |

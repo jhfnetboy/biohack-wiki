@@ -86,6 +86,11 @@ Cleared/approved implants (for example medical RFID ID systems, [Eversense](/cyb
 
 EU MDR **Annex XVI** brings certain products **without** an intended medical purpose into the device regime, including “products intended to be totally or partially introduced into the human body through surgically invasive means for the purpose of modifying the anatomy… with the exception of tattooing products and piercings.” That matters for some aesthetic implants; exact classification needs qualified regulatory advice.
 
+
+## Annex XVI snapshot (EU)
+
+EU MDR **Annex XVI** lists product groups without an intended medical purpose that nonetheless fall under device-like rules when they share risk profiles with medical devices. Aesthetic implants and some invasive products are the classic examples discussed in policy commentary. Lifestyle NFC chips marketed as “not medical devices” may still face biocompatibility and clinical-evaluation expectations when member states or notified bodies treat them as Annex XVI-adjacent. Exact classification is fact-specific; this wiki does not give compliance advice.
+
 ## Consent and criminal law (England & Wales example)
 
 Commentaries on **R v BM [2018] EWCA Crim 560** explain that the Court of Appeal treated serious body modifications (ear removal, nipple removal, tongue splitting) performed by a tattooist as grievous bodily harm to which consent was no defence—unlike tattooing/piercing within recognised exceptions. Grinders should not assume “consent makes it legal” for invasive procedures outside medical practice.
@@ -108,8 +113,9 @@ Clinicians quoted in ABC’s Grindfest coverage emphasise infection, inflammatio
 
 ## Open questions
 
-- Will more countries apply MDR-like Annex XVI logic to lifestyle implants sold as “jewellery”?
-- What evidence package should separate research insertables from illegal surgical practice?
+- Will more member states treat consumer NFC implants as Annex XVI-adjacent products?
+- Can ISO 10993 testing packages for lifestyle chips be published without implying therapeutic claims?
+- How often do clinics refuse elective implant complication care when devices lack IFU/UDI trails?
 
 
 ## Limits

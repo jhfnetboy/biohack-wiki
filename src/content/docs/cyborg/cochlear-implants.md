@@ -87,6 +87,17 @@ Peer-reviewed complication literature continues (for example Scarpa et al. 2026 
 
 On **10 Dec 2026**, ClinicalTrials.gov listed **637** studies for the query “cochlear implant”. That count is a research-activity signal, not a quality grade. Landmark efficacy trials are historical and numerous; new work often targets processing strategies, bilateral implantation, MRI-compatible designs, and paediatric timing.
 
+
+## Boundary table (cochlear vs lifestyle implants)
+
+| Dimension | Cochlear implants | Typical grinder NFC/magnet |
+| --- | --- | --- |
+| Indication | Documented severe–profound hearing loss pathways | Elective lifestyle / access / sensation |
+| Evidence | Decades of clinical literature; regulated trials | Anecdote / HCI demos |
+| Labelling | Device standards; MRI conditions published (FDA page) | Usually no MR Conditional label |
+| Consent model | Clinical informed consent | Variable; may not legalise serious surgery (R v BM) |
+| Wiki stance | Boundary case under Cyborg | Covered as culture/risk, never how-to |
+
 ## Controversies and boundary issues
 
 - **Deaf-culture and identity debates.** Some communities contest paediatric implantation as cultural erasure; others emphasise language access. This page records that the debate exists; it does not adjudicate it.
@@ -105,9 +116,10 @@ On **10 Dec 2026**, ClinicalTrials.gov listed **637** studies for the query “c
 
 ## Open questions
 
-- How will fully implantable processors change infection and revision rates versus external processors?
-- What equity gaps remain in paediatric age-at-implant and language outcomes globally?
-- How should cyborg-studies scholarship treat CI users versus elective RFID grinders without collapsing both into one “implant” category?
+- How should public “cyborg” narratives keep cochlear medical devices distinct from elective RFID grinders?
+- What fraction of cochlear users still face MRI access barriers despite labelled pathways?
+- Can Annex XVI-style rules for non-medical implants borrow cochlear MRI labelling practice without implying medical benefit?
+
 
 ## Limits
 

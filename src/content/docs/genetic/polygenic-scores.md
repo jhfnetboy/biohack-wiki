@@ -117,9 +117,10 @@ FDA’s **22 Nov 2013** warning letter ordered 23andMe to stop marketing Persona
 
 ## Open questions
 
-- How much ancestry-diverse GWAS data is enough before clinical adult PRS reporting is equitable?
-- Will regulators ever clear embryo PRS tools, or will professional guidelines remain a hard stop?
-- How should DTC firms communicate absolute versus relative risk without implying destiny?
+- How should clinical labs report ancestry-dependent PRS calibration gaps without discouraging underrepresented patients?
+- Can PRS-informed screening pathways show hard-endpoint benefit in prospective trials?
+- Where should consumer genomics stop marketing relative-risk percentiles as “diagnoses”?
+- How do polygenic scores interact with monogenic findings when both are returned together?
 
 
 ## Limits
