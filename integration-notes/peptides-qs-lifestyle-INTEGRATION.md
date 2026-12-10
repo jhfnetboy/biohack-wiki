@@ -1,7 +1,7 @@
 # Integration notes — peptides, quantified-self, lifestyle
 
 Branch: `enrich/peptides-qs-lifestyle` (writer: peptides / quantified-self / lifestyle).
-Updated 2026-12-10 (UTC+7), at branch head `c6af10b`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
+Updated 2026-12-10 (UTC+7), at branch head `20747f4`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
 All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Thai pages were created. `npm run check` and `SITE_URL=https://biohack-wiki.pages.dev npm run build` both pass. Nothing was deployed.
 
 ---
@@ -28,6 +28,11 @@ All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Tha
 | Elamipretide (SS-31) | peptides | 4 | New: FDA accelerated approval for Barth syndrome (19 Sept 2025), MMPOWER-3 phase 3 negative, TAZPOWER open-label extension; no doses, no prices. Only 4 sources because few primary sources were verified |
 | Mouth taping during sleep | lifestyle | 5 | New: Lee 2022 small mild-OSA study, Rhee 2025 and Fangmeyer 2025 reviews, Alshehri 2026 nasal-obstruction meta-analysis; safety concern when nose is blocked |
 | Caffeine: sleep, performance and health | lifestyle | 5 | New: Gardiner 2023 sleep meta-analysis, Clark 2017 review, Grgic 2020 umbrella review, Ding 2014 coffee/CVD cohorts, Juliano 2004 withdrawal; no intake limits or timing rules |
+| Meditation and mindfulness | lifestyle | 4 | New: Goyal 2014 (anxiety/depression), Rusch 2019 (sleep, control-dependent), Shi 2017 (blood pressure), Goldberg 2022 (adverse effects survey) |
+| Social connection, loneliness and health | lifestyle | 4 | New: Holt-Lunstad 2010, Valtorta 2016, Nakou 2025 cohort meta-analyses; Hoang 2022 intervention trials |
+| Sedentary behaviour and sitting breaks | lifestyle | 4 | New: Ekelund 2019 accelerometer cohorts, Loh 2020 sitting-break trials, Wu 2023 patterns, WHO 2020 guidelines |
+| Daytime napping | lifestyle | 3 | New: Zhong 2015, Pan 2020, Yang 2024 cohort meta-analyses; nap-length dependent |
+| Hydration and water intake | lifestyle | 3 | New: Kostelnik 2021 urine colour, Wittbrodt 2018 dehydration and cognition, Majdi 2021 water intake and mortality |
 
 Each has an en and a zh-cn version.
 
@@ -104,6 +109,12 @@ Proposed new top-level groups: none required. Optional later split: "Environment
 | Photobiomodulation | 光生物调节 | Use of red/near-infrared light to affect cells, proposed via cytochrome c oxidase. | https://pubmed.ncbi.nlm.nih.gov/28070154/ |
 | Growth-hormone secretagogue | 生长激素促分泌素 | Compound that makes the pituitary release growth hormone (e.g. ipamorelin, CJC-1295). | https://pubmed.ncbi.nlm.nih.gov/28400207/ |
 | Thymosin alpha-1 | 胸腺素 α1 | Immunomodulatory peptide approved in some countries; sepsis phase 3 trial negative. | https://pubmed.ncbi.nlm.nih.gov/39814420/ |
+| Emideltide (DSIP) | Emideltide（δ 睡眠诱导肽） | Nine-amino-acid peptide proposed as a sleep factor; FDA staff proposed not adding it to the 503A Bulks List. | see `peptides/emideltide-dsip` |
+| Sermorelin | 舍莫瑞林 | GHRH(1-29); formerly sold as Geref, discontinued 2008. | see `peptides/sermorelin` |
+| Larazotide | Larazotide | Oral eight-amino-acid tight-junction regulator studied in celiac disease; phase 3 discontinued. | see `peptides/larazotide` |
+| Elamipretide (SS-31) | Elamipretide（SS-31） | Mitochondria-targeted cardiolipin-binding peptide; FDA accelerated approval for Barth syndrome (2025). | see `peptides/elamipretide-ss-31` |
+| Sedentary behaviour | 久坐行为 | Sitting or reclining while awake with very low energy use. | see `lifestyle/sedentary-behaviour` |
+| Social isolation vs loneliness | 社会孤立与孤独 | Objective lack of social contact versus the subjective feeling of being alone. | see `lifestyle/social-connection` |
 
 Earlier glossary suggestions (pulse oximetry, occult hypoxemia, HRV, VO2max, zone 2, time-restricted eating, circadian rhythm, brown adipose tissue, peptide, SPPS, GLP-1 agonist, kisspeptin, 503A compounding, evidence level, maturity, CoA, De Novo) are unchanged.
 

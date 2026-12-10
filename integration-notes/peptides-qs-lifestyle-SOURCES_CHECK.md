@@ -114,3 +114,18 @@ FTC and justice.gov, Fierce Pharma, Boehringer, the Federal Register request-acc
 - Other URLs: 140; 100 returned 200. Non-200: 403 x19, 400 x11 (accessdata.fda.gov), 404 x4, 401 x3, 405 x2, 000 x1.
 - `lifestyle/mouth-taping`: Lee 2022 (20 patients; median AHI 8.3 to 4.7 events/h), Rhee 2025 (10 studies, 213 patients; asphyxiation risk with nasal obstruction), Fangmeyer 2025 (9 studies; little consensus) and Alshehri 2026 (nasal obstruction +13.78 events/h AHI) checked against abstracts; all match. Chadwick 2024 is a viewpoint with no abstract; cited by title only.
 - `lifestyle/caffeine-and-sleep`: Gardiner 2023 (−45 min total sleep, −7% efficiency, +9 min latency, +12 min wake after sleep onset), Ding 2014 (36 cohorts, 1,279,804 participants, lowest CVD risk at 3 to 5 cups/day), Grgic 2020 and Juliano 2004 (headache incidence 50%) match their abstracts. The page gives no intake limits or timing rules.
+
+## Rerun at `20747f4` (adds meditation, social connection, sedentary behaviour, napping and hydration)
+
+- Scope now 74 pages, 788 source entries, 671 unique URLs.
+- PubMed: 531 unique PMIDs, all exist. The automated title/author/year match flagged 27 rows; the two extra rows compared with the previous run are also abbreviation/accent differences (e.g. "Electrocardiogram" vs "ECG", accented author names).
+- DOI: 516 PMIDs carry a DOI; 480 resolved through Crossref, 36 got HTTP 429 and all 36 redirect on doi.org (HTTP 302).
+- Other URLs: 140; 107 returned 200. Non-200: 403 x19, 404 x4, 401 x4, 400 x3 (accessdata.fda.gov), 405 x2 (arstechnica), 000 x1 (web.archive.org). Same bot-blocked or archived sites as before.
+- The five new lifestyle pages cite PubMed sources only:
+  - `lifestyle/meditation-mindfulness`: Goyal 2014 (47 trials, 3515 participants), Rusch 2019 (18 trials, 1654), Shi 2017 ("Nineteen studies met the eligibility criteria"), Goldberg 2022 (32.3% / 50.0% adverse-effect items) match.
+  - `lifestyle/social-connection`: Holt-Lunstad 2010 (148 studies, 308,849; OR 1.50), Valtorta 2016, Nakou 2025, Hoang 2022 match.
+  - `lifestyle/sedentary-behaviour`: Ekelund 2019 (eight studies, n = 36,383; median follow-up 5.8 years), Loh 2020, Wu 2023, Bull 2020 match.
+  - `lifestyle/napping`: Yang 2024, Zhong 2015, Pan 2020 match.
+  - `lifestyle/hydration`: Kostelnik 2021 (r 0.40 to 0.93), Wittbrodt 2018 (33 studies), Majdi 2021 (116,816 participants; total water and CVD mortality ES 0.86) match.
+- en/zh number comparison: no new differences on these five pages.
+- No intake rules, session lengths or prices on these pages.
