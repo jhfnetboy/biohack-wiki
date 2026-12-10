@@ -30,6 +30,10 @@ sources:
     title: "Ferracioli-Oda E, Qawasmi A, Bloch MH (2013). Meta-analysis: melatonin for the treatment of primary sleep disorders. PLoS One 8(5):e63773"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33417003/"
+    title: "Fatemeh G et al. (2022). Melatonin supplementation and sleep quality (PSQI): SR/MA of RCTs. J Neurol 269(1):205-216"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/27998379/"
     title: "Sateia MJ et al. (2017). Clinical practice guideline for the pharmacologic treatment of chronic insomnia in adults: an AASM guideline. J Clin Sleep Med 13(2):307-349"
     accessed: "2026-12-10"
@@ -80,6 +84,7 @@ sidebar:
 ## 人体证据
 
 - **Ferracioli-Oda、Qawasmi 与 Bloch（2013）。** 19 项 RCT，1,683 名原发性睡眠障碍者：褪黑素缩短入睡潜伏期 7.06 分钟，增加总睡眠时间 8.25 分钟，改善睡眠质量（SMD 0.22）。作者称效应“温和”但持续使用未消退，绝对获益小于其他失眠药，副作用相对温和。
+- **Fatemeh 等（2022）。** 23 项 RCT 荟萃：成人（多种疾病）中褪黑素对匹兹堡睡眠质量指数（PSQI）WMD −1.24（95% CI −1.77 至 −0.71），异质性大（I² ~81%）。补充 Ferracioli-Oda 原发性失眠潜伏期荟萃——绝对效应仍温和；非剂量指南。
 - **AASM 指南（Sateia 等 2017）。** 推荐 12：“我们建议临床医生不要把褪黑素用作成人入睡或维持失眠的治疗（相对不治疗）”（弱）。备注称基于某一低暴露试验。
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “melatonin insomnia” 返回 437 条。

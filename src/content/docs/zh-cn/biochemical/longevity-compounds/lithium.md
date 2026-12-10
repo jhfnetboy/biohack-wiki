@@ -59,6 +59,10 @@ sources:
     title: "Forlenza OV et al. (2019). Long-term lithium in older adults with amnestic MCI: RCT. Br J Psychiatry 215(5):668-674"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36049127/"
+    title: "Damiano RF et al. (2023). Cognitive/functional state 13 years after lithium MCI trial: cross-sectional recall. Braz J Psychiatry 45(1):46-49"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 32
 ---

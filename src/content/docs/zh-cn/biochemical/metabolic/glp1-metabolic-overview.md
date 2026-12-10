@@ -25,6 +25,10 @@ sources:
     title: "Jastreboff AM et al. (2022). Tirzepatide once weekly for the treatment of obesity (SURMOUNT-1). N Engl J Med 387(3):205-216"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40156846/"
+    title: "Lee MMY et al. (2025). Long-acting injectable and oral GLP-1RA: CV, kidney, mortality meta-analysis of RCTs. Diabetes Care 48(5):846-859"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://biohack-wiki.pages.dev/peptides/glp-1-agonists/"
     title: "BioHack Wiki. GLP-1 receptor agonists (peptides section overview)"
     accessed: "2026-12-10"
@@ -92,6 +96,7 @@ GLP-1 受体激动剂及相关肠促胰素药物是 2 型糖尿病与慢性体�
 - **Drucker（2025）。** GLP-1 类疗法综述，覆盖糖尿病、肥胖与扩展适应症——说明本桥接页为何与肽类专论并存。
 - **SELECT（Lincoff 等 2023）。** 17,604 名超重/肥胖**无**糖尿病成人：司美格鲁肽 vs 安慰剂；主要 CV 终点 6.5% vs 8.0%（HR 0.80，0.72–0.90）。不良事件停药更高（16.6% vs 8.2%）。超越血糖的结局证据——细节与标签用途见 [司美格鲁肽](/zh-cn/peptides/semaglutide/)。
 - **Sattar 等（2022）。** SURPASS T2D 七项试验（≥26 周）预设 CV 荟萃：4 887 名替尔泊肽 vs 2 328 对照；MACE-4 HR 0.80（0.57–1.11）——相对对照**未增加**主要 CV 事件（不是已完成的 CVOT 优效声称）。
+- **Lee 等（2025）。** 10 项大型安慰剂对照长效 GLP-1RA T2D 心肾结局试验荟萃（n=71,351），含口服司美格鲁肽（SOUL）与 FLOW：MACE 约降 14%、心衰住院约降 14%、肾脏复合约降 17%、全因死亡约降 12%；该分析中皮下 vs 口服途径无显著异质性；汇总未见严重低血糖、视网膜病变或胰腺事件增加。标签药物结局证据——非长寿适应证。
 - **Kosiborod 等（2024）。** SELECT、FLOW、STEP-HFpEF 与 STEP-HFpEF DM 中有 HFpEF 史者的受试者水平汇总（22 282 中的 3 743）：每周一次皮下司美格鲁肽降低 CV 死亡或 HF 恶化事件（HR 0.69，0.53–0.89）及单独 HF 恶化事件（HR 0.59，0.41–0.82）；单独 CV 死亡不显著（HR 0.82，0.57–1.16）。**本桥接页不写方案用量**——标签用途见肽类页。
 - 无药生活方式减重仍是相关语境（[间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)；Liu 2022 热量限制 ± TRE）。
 

@@ -201,3 +201,5 @@ esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 362164
 - 2026-12-10 19:40 Asia/Bangkok: Taurine Nie 2026 cardiometabolic meta (PMID 41275513), Guan 2020, Acharjee 2023 commentary; no dose ranges.
 
 - 2026-12-10 19:40 Asia/Bangkok: Omega-3 Bassuk 2023 VITAL update (PMID 36378553, no g/day); 17a Mau 2020 adipose ITP (PMID 31353414); DHEA Maggio 2015 cognition review (PMID 24794824).
+
+- 2026-12-10 19:42 Asia/Bangkok: Melatonin Fatemeh 2022 PSQI meta (PMID 33417003); lithium Damiano 2023 long-term recall (PMID 36049127; maturity clinical-partial unchanged); GLP-1 Lee 2025 long-acting injectable+oral CV/kidney/mortality meta (PMID 40156846).
