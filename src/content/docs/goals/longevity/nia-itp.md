@@ -107,6 +107,8 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 
 ## How to use ITP results on this wiki
 
+- **Partridge et al. (2020).** Nature Reviews Drug Discovery overview of ageing-drug discovery pipelines, including multi-site mouse programmes like the ITP as a key preclinical filter before human translation — reinforces why ITP positives still need dedicated human trials.
+
 - Positive ITP mouse data are **not** human approvals.
 - Compound pages live under [longevity compounds](/biochemical/longevity-compounds/) or other biochemical sections; ITP is the testing framework.
 - Human translation requires separate trials (e.g. Mannick mTOR immune studies for rapamycin-class biology).
