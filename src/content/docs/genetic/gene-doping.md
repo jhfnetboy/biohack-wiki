@@ -75,6 +75,10 @@ WADA’s Prohibited List groups gene and cell doping under **M3**. Companion WAD
 
 Mesonzhnik et al. (*Drug Testing and Analysis*, 2026) review how rAAV therapeutics create a dual-use problem: powerful medicine, plausible doping vector. They summarise two decades of strategies for long-term detection of gene doping and note that **no confirmed athletic case** had been officially identified at the time of writing. Absence of confirmed cases is **not** proof of absence of attempts; it partly reflects detection difficulty (tissue targeting, low blood DNA levels, distinguishing therapy from doping).
 
+Mesonzhnik et al. emphasise that rAAV’s long expression window is exactly why anti-doping science prioritises it—and why **absence of confirmed cases** partly reflects hard detection (tissue targeting, low circulating DNA, distinguishing therapy from doping), not proof that attempts never occur. Athletes receiving legitimate gene therapy create a documentation challenge for laboratories separating authorised treatment from M3 violations.
+
+
+
 ## Safety and ethics (non-instructional)
 
 Non-medical gene transfer inherits the full risk catalogue of viral vectors—immune reactions (see [Gene therapy safety history](/genetic/gene-therapy-safety-history/)), insertional issues for integrating vectors, hepatotoxicity themes for high-dose AAV ([AAV gene therapy](/genetic/aav-gene-therapy/)), and unknown long-term effects in healthy athletes. Fair-play and coercion (young athletes pressured by entourages) sit alongside biomedical risk.

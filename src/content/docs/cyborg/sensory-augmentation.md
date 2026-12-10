@@ -79,6 +79,10 @@ New Atlas (Jan 2017) and WIRED (Mar 2017) describe North Sense as Cyborg Nest’
 
 Harbisson’s antenna (Eyeborg) maps colour to audible frequencies; Ribas’s practice centres on feeling earthquakes via a vibrating implant/sensor. Their public sites and interviews frame cyborg identity and the push to extend senses legally and culturally. Alfaro et al. (2015) evaluated a colour-blind subject using Eyeborg with multimodal neuroimaging after about **eight years** of continuous use, discussing possible adaptive brain changes. That is an **n≈1 plasticity case study**, not proof of clinical benefit or safety for consumers.
 
+Alfaro et al. compared the long-term Eyeborg user with controls using **fMRI**, **DTI**, and **¹H-MRS**. They reported changes in functional neural patterns, structural connectivity, and cortical topography in visual and auditory cortex relative to controls, while explicitly noting they **cannot claim** continuous Eyeborg use is the sole cause. That caveat matters for readers who treat a single-subject imaging paper as proof of a consumer “sixth sense” product.
+
+
+
 ## Relation to magnet implants and grinders
 
 Subdermal fingertip magnets ([Magnet implants](/cyborg/magnet-implants/)) are a parallel “feel EM fields” path studied in HCI papers (Harrison/Warwick/Ruiz 2018) and grinder culture. North Sense is closer to a **body-anchored wearable** than a fully enclosed neodymium bead, but both sell a magnetoreception narrative. Heffernan et al. (2022) place insertables in a contested socio-technical frame; Grindfest journalism (ABC 2025) reiterates infection and **MRI** cautions for heavily implanted people.
