@@ -51,6 +51,10 @@ sources:
     title: "Mooijaart SP et al. (2019). Levothyroxine and thyroid-related symptoms in adults aged 80 and older with subclinical hypothyroidism. JAMA 322(20):1977-1986 (context: hormone treatment of non-specific tiredness)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26760044/"
+    title: "Bornstein SR et al. (2016). Diagnosis and treatment of primary adrenal insufficiency: Endocrine Society CPG. J Clin Endocrinol Metab 101(2):364-89"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 17
 ---

@@ -52,6 +52,10 @@ sources:
     title: "Mooijaart SP et al. (2019). Levothyroxine and thyroid-related symptoms in adults aged 80 and older with subclinical hypothyroidism. JAMA 322(20):1977-1986 (context: hormone treatment of non-specific tiredness)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26760044/"
+    title: "Bornstein SR et al. (2016). Diagnosis and treatment of primary adrenal insufficiency: Endocrine Society CPG. J Clin Endocrinol Metab 101(2):364-89"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 17
 ---
@@ -68,6 +72,7 @@ sidebar:
 
 ## Evidence
 
+- **Bornstein et al. Endocrine Society CPG (2016).** Evidence-based diagnosis and treatment of **primary adrenal insufficiency** — the real disease that "adrenal fatigue" marketing should not be confused with.
 - **Cadegiani and Kater (2016).** From 3,470 articles, 58 studies met criteria (33 in healthy people, 25 in symptomatic patients). The most-used tests were awakening cortisol, cortisol awakening response and salivary cortisol rhythm. The review concluded "there is no substantiation that 'adrenal fatigue' is an actual medical condition". An erratum was published.
 - **Endocrine Society (2022).** "No scientific proof exists to support adrenal fatigue as a true medical condition." The society warns that the real cause of symptoms may be missed and that supplements sold for adrenal fatigue "could hurt you".
 - **Commentaries.** Ross et al. (2018, "We are tired of 'adrenal fatigue'") and Mullur (2018) discuss the label in clinical practice; both were opened at title level.
