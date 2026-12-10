@@ -88,3 +88,4 @@ sources:
 - [冥想与正念](/zh-cn/lifestyle/meditation-mindfulness/)
 - [压力与皮质醇追踪](/zh-cn/quantified-self/stress-cortisol-tracking/)
 - [催产素（鼻喷）](/zh-cn/peptides/oxytocin/)
+- [接触自然、绿地与森林浴](/zh-cn/lifestyle/nature-exposure/)

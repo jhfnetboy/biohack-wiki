@@ -171,6 +171,7 @@ Windred 等（2024）让 88,905 名 UK Biobank 参与者佩戴光传感器一周
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [昼夜节律类型](/zh-cn/lifestyle/chronotype-circadian-misalignment/)
 - [蓝光与睡眠](/zh-cn/lifestyle/blue-light/)
+- [接触自然、绿地与森林浴](/zh-cn/lifestyle/nature-exposure/)
 
 [^lew]: Lewy AJ 等，Science 1980;210:1267–1269。
 [^cze]: Czeisler CA 等，Science 1999;284:2177–2181。

@@ -171,6 +171,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Chronotype](/lifestyle/chronotype-circadian-misalignment/)
 - [Blue light and sleep](/lifestyle/blue-light/)
+- [Nature exposure, greenspace and forest bathing](/lifestyle/nature-exposure/)
 
 [^lew]: Lewy AJ et al., Science 1980;210:1267–1269.
 [^cze]: Czeisler CA et al., Science 1999;284:2177–2181.

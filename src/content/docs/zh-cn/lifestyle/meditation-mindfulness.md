@@ -93,3 +93,4 @@ sources:
 - [压力与皮质醇追踪](/zh-cn/quantified-self/stress-cortisol-tracking/)
 - [睡眠](/zh-cn/lifestyle/sleep/)
 - [社会联系、孤独与健康](/zh-cn/lifestyle/social-connection/)
+- [接触自然、绿地与森林浴](/zh-cn/lifestyle/nature-exposure/)

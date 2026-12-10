@@ -93,3 +93,4 @@ This page does not give practice schedules, session lengths or app recommendatio
 - [Stress and cortisol tracking](/quantified-self/stress-cortisol-tracking/)
 - [Sleep](/lifestyle/sleep/)
 - [Social connection, loneliness and health](/lifestyle/social-connection/)
+- [Nature exposure, greenspace and forest bathing](/lifestyle/nature-exposure/)
