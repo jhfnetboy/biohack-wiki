@@ -9,6 +9,7 @@ All pages exist in English and Simplified Chinese (`zh-cn/<same path>`). No Thai
 ```js
 link('Utah array', '犹他阵列', 'อาร์เรย์ยูทาห์', 'neurohacking/bci/utah-array'),
 link('ECoG', 'ECoG 皮层脑电', 'ECoG', 'neurohacking/bci/ecog'),
+link('Intracortical microstimulation', '皮层内微刺激', 'การกระตุ้นไมโครในเปลือกสมอง', 'neurohacking/bci/intracortical-microstimulation'),
 ```
 
 ### Neurotech → Neuromodulation (`neurohacking/neuromodulation`)
