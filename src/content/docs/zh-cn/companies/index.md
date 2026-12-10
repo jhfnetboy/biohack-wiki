@@ -73,6 +73,8 @@ sidebar:
 
 - [Neurogene](/zh-cn/companies/neurogene/)
 
+- [Encoded Therapeutics](/zh-cn/companies/encoded-therapeutics/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

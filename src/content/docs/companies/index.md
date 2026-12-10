@@ -73,6 +73,8 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 
 - [Neurogene](/companies/neurogene/)
 
+- [Encoded Therapeutics](/companies/encoded-therapeutics/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)
