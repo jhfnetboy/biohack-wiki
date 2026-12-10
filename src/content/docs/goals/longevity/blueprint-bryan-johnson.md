@@ -87,6 +87,10 @@ Treat these as **self-reports and marketing-adjacent documentation**, not as pee
 
 ## Independent critique — biomarkers and clocks
 
+### Cipriano et al. 2026 (Nature Medicine)
+
+Cipriano and colleagues propose a translational framework for **immune aging biomarkers** in clinical trials (evaluation criteria; preference for multidimensional immune-function metrics, inflammaging scores and functional assays over single noisy clocks). Framed partly against healthspan-competition trial design needs. Reinforces Moqri’s point that consumer dashboards are not automatically trial-grade endpoints.
+
 ### Moqri et al. 2023 (Cell)
 
 Moqri and colleagues argue that biomarkers of aging are essential to evaluate longevity interventions on realistic timescales, but that the field still lacks standards and consensus on what makes a biomarker reliable for clinical use. They propose terminology, classification and validation steps. **Implication for Blueprint-style dashboards:** a large pile of improving lab numbers is not automatically a validated aging endpoint.
