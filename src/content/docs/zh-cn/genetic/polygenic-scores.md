@@ -58,6 +58,18 @@ sources:
     title: "CNN (6 Apr 2017). At-home genetic test for 10 diseases gets first FDA approval"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34635206/"
+    title: "Lencz T et al. (2021). Utility of polygenic embryo screening for disease depends on the selection strategy. eLife 10:e64716"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35852518/"
+    title: "Polyakov A, Amor DJ, Savulescu J et al. (2022). Polygenic risk score for embryo selection—not ready for prime time. Hum Reprod"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38879662/"
+    title: "Siermann M et al. (2024). Polygenic embryo screening: quo vadis? J Assist Reprod Genet"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 17
 ---

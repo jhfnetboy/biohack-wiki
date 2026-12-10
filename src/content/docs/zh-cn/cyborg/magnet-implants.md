@@ -90,6 +90,12 @@ Wishnitzer（1981）是医学病例笔记，不是“新感官”疗效试验。
 感染与异物反应适用于任何植入。MRI 可造成力矩/产热风险——见 [MRI 与植入物](/zh-cn/cyborg/mri-and-implants/)。涂层失效可导致组织染色或毒性关切。
 
 
+
+
+## 相关：North Sense 与感官增强
+
+Cyborg Nest 的 **North Sense**（2017 报道：New Atlas；WIRED）是硅胶封装的罗盘模块，朝向磁北时振动，经**胸部钛条穿孔**锚定，而非完全包埋的钕磁珠。它同属磁感应叙事，但更接近体表锚定可穿戴。见[感官增强](/zh-cn/cyborg/sensory-augmentation/)了解 Harbisson/Ribas 背景与证据限度。所开来源中，两路径均无 RCT 支持的健康宣称。
+
 ## 临床 vs DIY 框架
 
 Wishnitzer（1981）是关于赌徒指尖磁体的手外科病例笔记——不是“第六感”产品试验。后来的 HCI 论文把磁体当作工程传感器。把这些体裁混成医疗获益主张的营销，不被本页打开的来源支持。

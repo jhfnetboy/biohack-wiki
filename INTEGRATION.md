@@ -20,12 +20,13 @@ link('MRI and implants', 'MRI 与植入物', 'MRI กับชิปฝัง', 
 link('Cyborg ethics and consent', '赛博格伦理与同意', 'จริยธรรมไซบอร์ก', 'cyborg/cyborg-ethics'),
 link('VeriChip and medical ID', 'VeriChip 与医用身份植入', 'VeriChip', 'cyborg/verichip-and-medical-id'),
 link('Cochlear implants (boundary)', '人工耳蜗（边界）', 'ประสาทหูเทียม', 'cyborg/cochlear-implants'),
+link('Sensory augmentation', '感官增强', 'เสริมประสาทสัมผัส', 'cyborg/sensory-augmentation'),
 ```
 
 Existing: Overview + Grinder implants (upgraded from stub).
 
 Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
-`crispr-cas9`, `base-and-prime-editing`, `casgevy`, `aav-gene-therapy`, `in-vivo-editing`, `germline-editing-ethics`, `diy-gene-therapy`, `polygenic-scores`, `epigenetic-clocks`, `rna-therapeutics`, `zinc-finger-talens`, `editing-safety`.
+`crispr-cas9`, `base-and-prime-editing`, `casgevy`, `aav-gene-therapy`, `in-vivo-editing`, `germline-editing-ethics`, `diy-gene-therapy`, `polygenic-scores`, `epigenetic-clocks`, `rna-therapeutics`, `zinc-finger-talens`, `editing-safety`, `gene-therapy-safety-history`, `epigenome-editing`, `mitochondrial-replacement-therapy`, `gene-doping`.
 
 ## Suggested company pages (optional, under `companies/`)
 

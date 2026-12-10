@@ -122,6 +122,10 @@ National laws differ; many jurisdictions ban reproductive germline editing outri
 | ISSCR guidelines update | 2021 | Scientific-society stem-cell / clinical-translation norms (Lovell-Badge et al.) |
 | Casgevy approvals | 2023–2024 | Somatic CRISPR path under drug/device regulation — not germline |
 
+## Adjacent: mitochondrial donation is not nuclear CRISPR
+
+UK-regulated [mitochondrial replacement therapy](/genetic/mitochondrial-replacement-therapy/) (HFEA mitochondrial donation) replaces cytoplasm/mtDNA rather than CRISPR-editing the nuclear genome. WHO’s 2021 genome-editing framework and recommendations primarily address **human genome editing** stewardship; MRT is a related reproductive-genetics pathway with its own national licence model. Public debate that collapses MRT and He Jiankui–style nuclear edits into one “designer baby” slogan obscures both science and law.
+
 ## Controversies
 
 - **Cosmetic or enhancement germline edits** remain speculative and ethically contested.

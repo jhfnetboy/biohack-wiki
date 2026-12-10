@@ -95,6 +95,12 @@ Wishnitzer (1981) is a medical case note, not an efficacy trial for a “new sen
 Reported and discussed risks include infection, encapsulation, magnet corrosion if coatings fail, reduced fingertip sensitivity, interference with magnetic media/credit cards, and MRI contraindications. Quantitative incidence in DIY cohorts is poorly captured in peer-reviewed registries opened for this page.
 
 
+
+
+## Related: North Sense and sensory augmentation
+
+Cyborg Nest’s **North Sense** (2017 press: New Atlas; WIRED) is a silicone-enclosed compass module that vibrates when facing magnetic north, anchored by **titanium chest piercings** rather than a fully buried neodymium bead. It belongs to the same magnetoreception story as fingertip magnets but is closer to a body-anchored wearable. See [Sensory augmentation](/cyborg/sensory-augmentation/) for Harbisson/Ribas context and evidence limits. Neither pathway has RCT-backed health claims in sources opened for these pages.
+
 ## Clinical vs DIY framing
 
 Wishnitzer (1981) is a hand-surgery case note about gamblers’ fingertip magnets—not a trial of a “sixth sense” product. Later HCI papers treat magnets as engineering sensors. Marketing that blurs those genres into medical benefit claims is unsupported by the sources opened for this page.

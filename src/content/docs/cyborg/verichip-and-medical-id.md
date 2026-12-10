@@ -103,6 +103,10 @@ Halamka et al. (2006) separated **identification** (looking up a record from a s
 
 Halamka et al. (2006) showed that an implantable RF medical ID could be **cloned over the air**. That finding separates **identification** (looking up a record) from **authentication** (proving you are the person entitled to act). Modern NFC medical-ID apps that still key off a static UID inherit the same logic: useful as a pointer, weak as a secret. Pair with [Payment implants](/cyborg/payment-implants/) when vendors blur those roles.
 
+## Why it still matters for readers
+
+VeriChip is no longer the cultural centre of implant discourse—payment chips, workplace pilots, and grinder NFC beads took that role. The **regulatory shell** (21 CFR 880.6300) and the **Halamka spoofing result** remain the clearest peer-reviewed anchors when a vendor claims an implant is “secure ID.” If a product cannot explain how it avoids static-UID authentication failures, it has not answered 2006’s homework.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |

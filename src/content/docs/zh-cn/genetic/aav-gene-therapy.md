@@ -175,6 +175,8 @@ AAV 仍是视网膜、神经肌肉及其他罕见适应证中占主导的体内�
 - [Krystal Biotech](/zh-cn/companies/krystal-biotech/)（HSV 局部对比）
 - [MeiraGTx](/zh-cn/companies/meiragtx/)
 - [4D Molecular Therapeutics](/zh-cn/companies/four-d-mt/)
+- [基因治疗安全史](/zh-cn/genetic/gene-therapy-safety-history/)
+- [体育基因兴奋剂](/zh-cn/genetic/gene-doping/)
 - [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
 - [Casgevy](/zh-cn/genetic/casgevy/)
 - [基因概览](/zh-cn/genetic/)

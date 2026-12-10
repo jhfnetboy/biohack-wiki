@@ -13,6 +13,8 @@ aliases:
   - "Liz Parrish"
   - "Aaron Traywick"
   - "Ascendance Biomedical"
+  - "DIY CRISPR kit"
+  - "The Odin"
 evidenceLevel: "E"
 layer: "intervene"
 goals:
@@ -101,6 +103,23 @@ Zayner 公开注射 CRISPR 材料，并通过 The Odin 销售 DIY 生物学试�
 
 [Casgevy](/zh-cn/genetic/casgevy/) 在 CRISPR 编辑成为获批药物前，需要多中心试验、清髓方案与监管审评。教育要点是：**编辑能力 ≠ 安全疗法**。
 
+
+
+## DIY CRISPR / 基因治疗试剂盒——安全批判
+
+公开报道与 FDA 面向消费者材料汇聚到一个硬区分：
+
+| 典型营销说法 | 证据/监管实际说什么 |
+| --- | --- |
+| 「在家学 CRISPR」/ 质粒试剂盒 | 教育试剂不是获授权的人体基因治疗；用于人体即进入基因治疗监管（FDA 自我给药页）。 |
+| 名人自我注射证明安全 | 表演 ≠ 药代、生物分布或受控结局（Zayner / Traywick 报道）。 |
+| 海外抗衰老输注 | 细节未核实；本页未发现 BioViva 式自我实验的同行评议疗效包（Regalado 2015；Knoepfler）。 |
+| 「和 Casgevy 一样」 | Casgevy 需要多中心试验、预处理与 BLA 审评——见上文对照表。 |
+
+**安全主题（非操作）：** 感染；对病毒或细菌蛋白的免疫反应；若功能性编辑器进入人体细胞则可能有插入或脱靶基因组损害；未知生物分布；绝望患者跳过受监管医疗时的次生伤害。Zettler、Guerrini 与 Sherkow（2019）指出遗传生物黑客尴尬地横跨药品、器械与行医制度——**现有规则已使销售用于自我给药的 DIY 基因治疗产品违法**，即使标签写「非人体用」而营销暗示相反。
+
+本维基规则绝对：**无质粒图谱、无试剂盒购物清单、无注射手法。** 批判 ≠ 配方。
+
 ## 争议与风险
 
 - 感染、插入突变、免疫反应与未知生物分布。
@@ -144,6 +163,9 @@ FDA 面向消费者的材料警告基因治疗不可自我给药，营销用于�
 
 ## 另见
 
+- [基因治疗安全史](/zh-cn/genetic/gene-therapy-safety-history/)
+- [表观基因组编辑](/zh-cn/genetic/epigenome-editing/)
+- [体育基因兴奋剂](/zh-cn/genetic/gene-doping/)
 - [编辑安全性](/zh-cn/genetic/editing-safety/)
 - [生殖系编辑伦理](/zh-cn/genetic/germline-editing-ethics/)
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
