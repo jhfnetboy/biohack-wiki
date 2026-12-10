@@ -36,7 +36,7 @@ sources:
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/39555828/"
-    title: "Fontana M et al. (2024). CRISPR-Cas9 Gene Editing with Nexiguran Ziclumeran for ATTR Cardiomyopathy. N Engl J Med 391(23):2231-2241"（n=36；TTR 第28天 **−89%**，12月 **−90%**）
+    title: "Fontana M et al. (2024). CRISPR-Cas9 Gene Editing with Nexiguran Ziclumeran for ATTR Cardiomyopathy. N Engl J Med 391(23):2231-2241"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.cgtlive.com/view/intellia-phase-3-trials-transthyretin-amyloidosis-gene-editing-therapy-nex-z-hold-grade-4-liver-ae"
@@ -67,7 +67,7 @@ Intellia Therapeutics 开发体内 CRISPR 疗法。其记录最完整的项目 *
 
 ## 产品与管线
 
-- **nex-z / NTLA-2001。** Gillmore 2021/2025 与 Fontana 2024 报告 ATTR 多神经病与心肌病队列单次输注后血清 TTR 深度下降。
+- **nex-z / NTLA-2001。** Gillmore 2021/2025 与 Fontana 2024 报告 ATTR 多神经病与心肌病队列单次输注后血清 TTR 深度下降（Fontana：ATTR-CM n=36；第 28 天均 **−89%**，12 月 **−90%**）。
 - **MAGNITUDE（NCT06128629）。** ATTR-CM III 期；因 4 级肝损伤暂停（CGTLive 2025-10）；随后有患者死亡与 FDA 临床搁置报道（GEN 2025-11）。
 
 ## 监管记录
