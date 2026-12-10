@@ -67,6 +67,10 @@ sources:
     title: "EFSA NDA Panel (2024). Creatine cognition claim rejection (example of regulator bar for cognitive claims). EFSA J 22(11):e9100"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28367055/"
+    title: "Kasper S, Dienel A (2017). Rhodiola rosea extract in burnout symptoms: multicenter open-label exploratory trial. Neuropsychiatr Dis Treat 13:889-898"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 22
 ---
@@ -93,6 +97,7 @@ sidebar:
 Traditional adaptogen framing; proposed HPA-axis and monoaminergic effects remain incompletely mapped in rigorous human pharmacology (Ishaque 2012). Extract standardisation (e.g. SHR-5 in some trials) varies.
 
 ## Human evidence
+- **Kasper and Dienel (2017).** Multicentre open-label single-arm exploratory trial (n=118) of standardised *R. rosea* extract WS® 1375 over 12 weeks in outpatients with burnout symptoms. Most rating scales (burnout, stress, mood, disability) improved over time; adverse-event incidence was low as reported. **Open-label / no placebo** — hypothesis-generating for future RCTs, not confirmatory efficacy. Industry co-author (Schwabe). **No regimen amounts reproduced.**
 - **Edwards et al. (2012).** Multicentre open-label single-arm study (n=101) of standardised *Rhodiola rosea* extract WS® 1375 for 4 weeks in subjects with life-stress symptoms. Multiple stress, fatigue and disability questionnaires improved from baseline; adverse events mostly mild; no serious AEs reported. **Open-label / no placebo arm** — supportive tolerability and symptom-trend data, not confirmatory efficacy. **No regimen amounts reproduced.**
 
 
@@ -120,6 +125,8 @@ Punja et al. (2014) randomised 48 nursing students on shift work to *R. rosea* (
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| WS 1375 life-stress open-label | C (open) | Edwards 2012 |
+| WS 1375 burnout open exploratory | C (open) | Kasper 2017 |
 | Anti-fatigue adaptogen in general use | C / not established | Ishaque 2012 |
 | SHR-5 helps stress-related fatigue (single RCT) | C | Olsson 2009 |
 | Helps shift-work nursing fatigue | Not supported (signal harmful) | Punja 2014 |

@@ -67,6 +67,10 @@ sources:
     title: "EFSA NDA Panel (2024). Creatine cognition claim rejection (example of regulator bar for cognitive claims). EFSA J 22(11):e9100"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28367055/"
+    title: "Kasper S, Dienel A (2017). Rhodiola rosea extract in burnout symptoms: multicenter open-label exploratory trial. Neuropsychiatr Dis Treat 13:889-898"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 22
 ---
@@ -99,6 +103,10 @@ Ishaque 等（2012）筛 206 篇；11 篇纳入（10 篇描述为 RCT，1 篇 CC
 
 Olsson 等（2009）将 60 名符合疲劳综合征标准的成人随机至标准化 SHR-5 提取物或安慰剂，共 28 天。两组多项量表均改善（安慰剂效应）。相对安慰剂，SHR-5 在 Pines 倦怠量表与部分 Conners CPT II 注意指标（漏报、Hit RT SE、变异）上显著更优；觉醒皮质醇反应亦不同。未报告可归因于提取物的严重副作用。**本站不复述方案用量。** 品牌提取物试验的阳性信号需与 Ishaque 偏倚批评及 Punja 后来的阴性轮班 RCT 一并权衡。
 
+- **Edwards 等（2012）。** 多中心开放单臂研究（n=101）：标准化红景天提取物 WS® 1375，4 周，生活应激症状者。多项压力、疲劳与功能问卷相对基线改善；不良事件多为轻度；无严重 AE 报告。**开放/无安慰剂臂**——支持耐受与症状趋势，非确证疗效。**不复述方案用量。**
+
+- **Kasper 与 Dienel（2017）。** 多中心开放单臂探索性试验（n=118）：标准化 *R. rosea* 提取物 WS® 1375，12 周，门诊倦怠症状患者。多数评分量表（倦怠、压力、情绪、功能）随时间改善；报告不良事件发生率低。**开放/无安慰剂**——为未来 RCT 生成假说，非确证疗效。产业合著者（Schwabe）。**此处不复述方案用量。**
+
 ### Punja 2014 — 护生
 
 Punja 等（2014）将 48 名轮班护生随机至红景天（n=24）或安慰剂（n=24），共 42 天。Vitality 分量表均数变化在第 42 天显著偏向**安慰剂**（−17.3，95% CI −30.6 至 −3.9；p=0.011）。VAS-F 亦偏向安慰剂。不良事件计数无差异。作者结论：该情境下红景天加重疲劳，解释需谨慎。
@@ -114,6 +122,8 @@ Punja 等（2014）将 48 名轮班护生随机至红景天（n=24）或安慰�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| WS 1375 生活应激开放研究 | C（开放） | Edwards 2012 |
+| WS 1375 倦怠开放探索 | C（开放） | Kasper 2017 |
 | 一般用途抗疲劳适应原 | C / 未确立 | Ishaque 2012 |
 | SHR-5 有助于压力相关疲劳（单次 RCT） | C | Olsson 2009 |
 | 有助于轮班护生疲劳 | 不支持（有害信号） | Punja 2014 |
