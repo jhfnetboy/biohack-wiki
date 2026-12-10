@@ -73,6 +73,10 @@ sources:
     title: "Drucker DJ (2025). GLP-1-based therapies for diabetes, obesity and beyond. Nat Rev Drug Discov 24(8):631-650"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39181597/"
+    title: "Deanfield J et al. (2024). Semaglutide and CV outcomes in obesity with prevalent heart failure: SELECT prespecified analysis. Lancet 404(10454):773-786"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---
@@ -87,7 +91,8 @@ GLP-1 受体激动剂及相关肠促胰素药物是 2 型糖尿病与慢性体�
 | 替尔泊肽 | 双 GIP/GLP-1 激动剂；大型肥胖 RCT | [替尔泊肽](/zh-cn/peptides/tirzepatide/)；Jastreboff 2022 |
 | SELECT（无糖尿病肥胖） | 主要 CV 事件 ↓（HR 0.80） | Lincoff 2023；[司美格鲁肽](/zh-cn/peptides/semaglutide/) |
 | 替尔泊肽 SURPASS CV 荟萃 | MACE-4 HR 0.80（0.57–1.11）；相对对照未增加 CV 风险 | Sattar 2022 |
-| 司美格鲁肽 HFpEF 汇总事件 | CV 死亡/HF 事件 HR 0.69；HF 事件 HR 0.59 | Kosiborod 2024 |
+| 司美格鲁肽 HFpEF 汇总事件 |
+| SELECT 心衰既往亚组 | 预先设定 CV 结局分析 | Deanfield 2024 | CV 死亡/HF 事件 HR 0.69；HF 事件 HR 0.59 | Kosiborod 2024 |
 | 与 SGLT2i 比较 | 机制不同；二者在糖尿病中均有结局数据 | [SGLT2 抑制剂](/zh-cn/biochemical/metabolic/sglt2-inhibitors/) |
 
 ## 里程碑代谢证据（指针）
@@ -97,6 +102,7 @@ GLP-1 受体激动剂及相关肠促胰素药物是 2 型糖尿病与慢性体�
 - **SELECT（Lincoff 等 2023）。** 17,604 名超重/肥胖**无**糖尿病成人：司美格鲁肽 vs 安慰剂；主要 CV 终点 6.5% vs 8.0%（HR 0.80，0.72–0.90）。不良事件停药更高（16.6% vs 8.2%）。超越血糖的结局证据——细节与标签用途见 [司美格鲁肽](/zh-cn/peptides/semaglutide/)。
 - **Sattar 等（2022）。** SURPASS T2D 七项试验（≥26 周）预设 CV 荟萃：4 887 名替尔泊肽 vs 2 328 对照；MACE-4 HR 0.80（0.57–1.11）——相对对照**未增加**主要 CV 事件（不是已完成的 CVOT 优效声称）。
 - **Lee 等（2025）。** 10 项大型安慰剂对照长效 GLP-1RA T2D 心肾结局试验荟萃（n=71,351），含口服司美格鲁肽（SOUL）与 FLOW：MACE 约降 14%、心衰住院约降 14%、肾脏复合约降 17%、全因死亡约降 12%；该分析中皮下 vs 口服途径无显著异质性；汇总未见严重低血糖、视网膜病变或胰腺事件增加。标签药物结局证据——非长寿适应证。
+- **Deanfield 等（2024）。** SELECT 预先设定分析：肥胖且**已有心力衰竭**的参与者。将 Lincoff 2023 主要 MACE 结果延伸到心衰既往亚组——与 Kosiborod 汇总 HFpEF 事件分析互补。**本桥接页不写方案用量**；标签用法见 [司美格鲁肽](/zh-cn/peptides/semaglutide/)。
 - **Kosiborod 等（2024）。** SELECT、FLOW、STEP-HFpEF 与 STEP-HFpEF DM 中有 HFpEF 史者的受试者水平汇总（22 282 中的 3 743）：每周一次皮下司美格鲁肽降低 CV 死亡或 HF 恶化事件（HR 0.69，0.53–0.89）及单独 HF 恶化事件（HR 0.59，0.41–0.82）；单独 CV 死亡不显著（HR 0.82，0.57–1.16）。**本桥接页不写方案用量**——标签用途见肽类页。
 - 无药生活方式减重仍是相关语境（[间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)；Liu 2022 热量限制 ± TRE）。
 
