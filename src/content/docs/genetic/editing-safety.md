@@ -130,5 +130,6 @@ This page does not give doses, titration schedules, injection or implantation te
 - [CRISPR-Cas9](/genetic/crispr-cas9/)
 - [In-vivo gene editing](/genetic/in-vivo-editing/)
 - [AAV gene therapy](/genetic/aav-gene-therapy/)
+- [Sarepta Therapeutics](/companies/sarepta-therapeutics/) (Elevidys 2025 liver lesson)
 - [DIY gene therapy claims](/genetic/diy-gene-therapy/)
 - [Medical disclaimer](/disclaimer/)

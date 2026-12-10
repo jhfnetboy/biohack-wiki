@@ -1136,3 +1136,15 @@ PMID 33283989 abstract: ~80% alleles at BCL11A enhancer edited; transfusion inde
 | genetic/zinc-finger-talens (+zh) | — | — | See-also Precision BioSciences |
 
 URL JSON: `notes-cyborg-genetic/urlcheck_rocket_abeona_ultra.json` — **21/21** OK.
+
+### Batch addendum — Ascidian / REGENXBIO / Solid + RNA deepen
+
+| Page | Sources checked | Failures | Fixes |
+| --- | --- | --- | --- |
+| companies/ascidian-therapeutics (+zh) | NCT06467344/06445322; Anzalone 31634902 verified | none material | Registry-only; RNA exon ≠ DNA CRISPR caveat |
+| companies/regenxbio (+zh) | NCT03066258 REGENXBIO; NCT04704921/05296447 AbbVie | none | Explicit dual-sponsor note |
+| companies/solid-biosciences (+zh) | NCT07160634/03368742; FDA Elevidys 2025 context | none | No efficacy invented; Elevidys contrast not equivalence |
+| genetic/rna-therapeutics (+zh) | prior A-grade trials unchanged | — | Modality comparison table |
+| genetic/editing-safety (+zh) | — | — | See-also Sarepta |
+
+URL JSON: `urlcheck_asc_rgx_solid.json`.

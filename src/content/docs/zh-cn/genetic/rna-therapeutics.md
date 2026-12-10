@@ -93,6 +93,18 @@ ASO 结合转录本以调节剪接或促进降解。siRNA（RNAi）利用 RISC �
 
 EMA 对 Spinraza、Onpattro 与 Leqvio 的 EPAR 记录了这些模态的欧洲上市许可（2026-12-10 打开）。
 
+
+## 模态对比（高层）
+
+| 模态 | 典型作用 | 再给药 | 是否改变基因组？ |
+| --- | --- | --- | --- |
+| ASO（如 nusinersen） | 结合 RNA → 剪接或敲低 | 长期 | 否 |
+| GalNAc siRNA（如 inclisiran、patisiran 类） | RISC 介导 mRNA 切割 | 周期性 | 否 |
+| AAV 基因替换 | 递送表达盒 | 常一次（免疫限制） | 通常为附加体载荷 |
+| 体内 CRISPR / 碱基编辑器 | 编辑 DNA 序列 | 常一次 | 是 |
+
+已批准寡核苷酸**不是**基因组编辑器。混淆上述行的营销是常见 DIY/消费级误解——见[DIY 基因治疗宣称](/zh-cn/genetic/diy-gene-therapy/)。
+
 ## 产业图景
 
 Alnylam（RNAi）、Ionis（ASO）以及 Novartis（inclisiran）等伙伴主导特许经营。管线日益与瞄准同一蛋白（如 TTR、PCSK9）的体内基因编辑器竞争——见[体内编辑](/zh-cn/genetic/in-vivo-editing/)与 [Verve / Lilly](/zh-cn/companies/verve-therapeutics/)。本页不列价格。

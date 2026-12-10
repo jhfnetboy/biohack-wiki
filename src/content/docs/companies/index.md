@@ -50,6 +50,10 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 - [Abeona Therapeutics](/companies/abeona-therapeutics/)
 - [Ultragenyx](/companies/ultragenyx/)
 
+- [Ascidian Therapeutics](/companies/ascidian-therapeutics/)
+- [REGENXBIO](/companies/regenxbio/)
+- [Solid Biosciences](/companies/solid-biosciences/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)

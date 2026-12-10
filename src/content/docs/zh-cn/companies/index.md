@@ -50,6 +50,10 @@ sidebar:
 - [Abeona Therapeutics](/zh-cn/companies/abeona-therapeutics/)
 - [Ultragenyx](/zh-cn/companies/ultragenyx/)
 
+- [Ascidian Therapeutics](/zh-cn/companies/ascidian-therapeutics/)
+- [REGENXBIO](/zh-cn/companies/regenxbio/)
+- [Solid Biosciences](/zh-cn/companies/solid-biosciences/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

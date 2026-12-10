@@ -93,6 +93,18 @@ ASOs bind transcripts to modulate splicing or promote degradation. siRNA (RNAi) 
 
 EMA EPARs for Spinraza, Onpattro and Leqvio document European marketing authorisations for these modalities (opened 10 Dec 2026).
 
+
+## Modality comparison (high level)
+
+| Modality | Typical action | Redosing | Genome change? |
+| --- | --- | --- | --- |
+| ASO (e.g. nusinersen) | Bind RNA → splicing or knockdown | Chronic | No |
+| GalNAc siRNA (e.g. inclisiran, patisiran class) | RISC-mediated mRNA cleavage | Periodic | No |
+| AAV gene replacement | Deliver expression cassette | Often once (immunity limits) | Usually episomal payload |
+| In-vivo CRISPR / base editors | Edit DNA sequence | Often once | Yes |
+
+Approved oligos are **not** genome editors. Marketing that blurs those rows is a common DIY/consumer confusion—see [DIY gene therapy](/genetic/diy-gene-therapy/).
+
 ## Industry picture
 
 Alnylam (RNAi), Ionis (ASO), and partners such as Novartis (inclisiran) dominate franchises. Pipelines increasingly compete with in-vivo gene editors aimed at the same proteins (e.g. TTR, PCSK9)—see [in-vivo editing](/genetic/in-vivo-editing/) and [Verve / Lilly](/companies/verve-therapeutics/). This page lists no prices.
