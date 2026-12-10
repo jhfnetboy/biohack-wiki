@@ -152,6 +152,7 @@ Montes 等（2020）在跑步机和自由活动中测试了五款可穿戴设备
 - [Zone 2 与 VO2max 训练](/zh-cn/lifestyle/zone-2-training/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [每日步数与死亡率：队列与荟萃分析，2019–2025](/zh-cn/studies/daily-steps-and-mortality/)
+- [久坐行为与打断久坐](/zh-cn/lifestyle/sedentary-behaviour/)
 
 ## 开放问题
 

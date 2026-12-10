@@ -158,6 +158,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Zone 2 and VO2max training](/lifestyle/zone-2-training/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Daily steps and mortality: cohorts and meta-analyses, 2019–2025](/studies/daily-steps-and-mortality/)
+- [Sedentary behaviour and sitting breaks](/lifestyle/sedentary-behaviour/)
 
 [^tl04]: Tudor-Locke C, Bassett DR, Sports Med 2004;34:1–8.
 [^lee]: Lee IM et al., JAMA Intern Med 2019;179:1105–1112.
