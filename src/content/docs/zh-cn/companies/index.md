@@ -56,6 +56,9 @@ sidebar:
 
 - [Passage Bio](/zh-cn/companies/passage-bio/)
 
+- [Capsida Biotherapeutics](/zh-cn/companies/capsida-biotherapeutics/)
+- [Voyager Therapeutics](/zh-cn/companies/voyager-therapeutics/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

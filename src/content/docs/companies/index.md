@@ -56,6 +56,9 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 
 - [Passage Bio](/companies/passage-bio/)
 
+- [Capsida Biotherapeutics](/companies/capsida-biotherapeutics/)
+- [Voyager Therapeutics](/companies/voyager-therapeutics/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)

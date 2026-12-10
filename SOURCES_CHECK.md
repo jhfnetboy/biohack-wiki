@@ -1173,3 +1173,17 @@ Summary: `notes-cyborg-genetic/urlcheck_domain_sweep_summary.md`
 
 - `genetic/diy-gene-therapy` (+zh): approved vs DIY contrast table
 - `genetic/polygenic-scores` (+zh): “what a PRS is not” section
+
+### Number spot-checks + Capsida/Voyager
+
+| Citation | Page | Check | Result |
+| --- | --- | --- | --- |
+| Pierce 2024 PMID 38709228 | Editas / base-and-prime | 12 adults (median 37) + 2 children; 6 FST; 9 (64%) meaningful BCVA/red FST/mobility; no related SAE/DLT; NCT03872479 | **Match** |
+| Gori 2026 PMID 41358590 | base-and-prime / Prime Medicine | n=2 PM359 after busulfan; NADPH oxidase within 1 month; AEs consistent with conditioning | **Match** (follow-up months in article body already cited) |
+| Guide 2022 PMID 36516090 | Krystal | 31 pts; 67% vs 22% at 6 mo; 71% vs 20% at 3 mo; NCT04491604 | **Match** (prior batch) |
+| Frangoul 2021 PMID 33283989 | Casgevy lineage | ~80% alleles; TI; SCD VOE elimination (early 1+1) | **Match** (prior batch) |
+
+| Page | Sources | Notes |
+| --- | --- | --- |
+| companies/capsida-biotherapeutics (+zh) | NCT06983158 TERMINATED stopping rule; NCT07011771 WITHDRAWN | No efficacy invented |
+| companies/voyager-therapeutics (+zh) | NCT04885114 WITHDRAWN; whyStopped 2nd-gen note | No efficacy invented |
