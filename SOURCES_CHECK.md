@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 18:44:16  (wave8 Casgevy pediatric)
+Generated: 2026-12-10 18:45:59  (wave9 stem-cell embryo models)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1431,4 +1431,10 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - Casgevy: Frangoul 2026 PMID 42274009 — ages 5–11; 8/8 TI and 8/8 VOC-free among ≥16 mo evaluable; all grade 3/4 AEs; 2 busulfan-related severe VOD, 1 death
 - Implant biocompatibility: sensory-augmentation see-also
+
+
+
+## Wave9 append — stem-cell embryo models
+
+- NEW `genetic/stem-cell-embryo-models` (+zh): Yanagida 2021 blastoid PMID 33957081; Oldak 2023 day-14 SEM PMID 37673118; Liu/Polo 2022; ISSCR 2021. All sources HTTP 200/203.
 
