@@ -13,12 +13,20 @@ sidebar:
   order: 0
 ---
 
-A company page should separate what the company says about itself from independent regulatory records. None of that separation is done yet.
+A company page should separate what the company says about itself from independent regulatory records. The reviewed profiles below do this; the seeded stubs do not yet.
 
 ## Seeded stubs
 
 - [Neuralink](/companies/neuralink/)
 - [Precision Neuroscience](/companies/precision-neuroscience/)
 - [Blackrock Neurotech](/companies/blackrock-neurotech/)
+
+## Reviewed profiles
+
+Each profile separates regulatory records from company claims, lists validation studies, and notes controversies.
+
+- Wearables: [Oura](/companies/oura/), [WHOOP](/companies/whoop/), [AliveCor](/companies/alivecor/), [Natural Cycles](/companies/natural-cycles/)
+- Glucose and ketone sensing: [Dexcom](/companies/dexcom/), [Abbott (FreeStyle Libre, Lingo)](/companies/abbott-diabetes-care/)
+- Peptide drug makers: [Novo Nordisk](/companies/novo-nordisk/), [Eli Lilly](/companies/eli-lilly/)
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
