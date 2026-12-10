@@ -83,6 +83,7 @@ Apolipoprotein B (apoB) sits on atherogenic lipoprotein particles (LDL, VLDL, re
 | Does lowering TG always cut events? | Depends on agent (REDUCE-IT vs STRENGTH). | Large RCTs |
 
 ## Evidence
+- **Richardson et al. (2020).** Multivariable Mendelian randomisation of circulating lipoprotein lipids/apolipoproteins vs CHD risk. After accounting for apoB, associations of LDL-C and triglycerides with CHD attenuated substantially; HDL-C and apoA-I protective associations also attenuated toward the null once apoB was modelled. Authors conclude **apoB is the predominant trait** accounting for the lipoprotein–CHD aetiological relationship — mechanistic MR support for particle-number primacy beside Sehayek discordance epidemiology.
 - **Richardson et al. (2021).** Mendelian randomisation using first-degree-relative outcomes: genetically higher apoB associated with shorter parental lifespan (~0.5–0.9 years of life lost per SD in univariable models; stronger in multivariable MR) and higher heart-disease risk; multivariable analyses accounting for LDL-C also linked apoB to higher diabetes risk. Genetic causal framing complementary to Sehayek discordance epidemiology — still **not** a consumer apoB “optimisation protocol”.
 
 
