@@ -45,3 +45,13 @@ The first automated pass reported 22 failures. They were: parenthesised DOIs cut
 
 - Statements drawn from paywalled full texts were not re-read. Every figure cited to a paper was checked against its PubMed abstract only.
 - Thai pages do not exist; only sidebar labels were proposed.
+
+## Addendum: company pages (10 new, en+zh)
+
+Checked on 10 Dec 2026 (UTC+7) for `companies/{synchron,paradromics,medtronic-neuromodulation,neuropace,onward-medical,ottobock,ossur-embla-medical,cochlear-ltd,ekso-bionics,lifeward-rewalk}`.
+
+- 83 unique source URLs. PubMed, openFDA, ClinicalTrials.gov, Crossref and eCFR links all resolve; every PubMed abstract was read for the numbers quoted (for example Fisher 2010, Bronte-Stewart 2025, Herrin 2026, Kahle 2008, Hafner 2007).
+- Publisher and news sites that return 403 or a connection failure to scripts (BNP Paribas CIB, GoingPublic, BioSpace, GlobeNewswire, MedTech Dive, MassDevice, BioWorld, SEC EDGAR, doi.org for one Wiley DOI) were read through the sanctioned WebFetch tool or WebSearch instead; the content matches what the pages quote. No block was evaded.
+- Reuters links (2025 Ottobock IPO) returned 401 and were dropped from the Ottobock page.
+- Company, press-release and trade-press figures are labelled as company-reported on each page. Claims not verified are listed under "Not verified for this page".
+- No prices are quoted. The Cochlear FY26 price remark and the Touch Bionics deal value were left out on purpose.
