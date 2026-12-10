@@ -62,6 +62,10 @@ sources:
     title: "Manson JE et al. (2019). Marine n-3 fatty acids and prevention of CVD and cancer (VITAL omega-3 arm; shared trial platform). N Engl J Med 380(1):23-32"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30293909/"
+    title: "Bolland MJ et al. (2018). Vitamin D supplementation and musculoskeletal health: SR/MA and trial sequential analysis. Lancet Diabetes Endocrinol 6(11):847-858"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -98,6 +102,8 @@ sidebar:
 - 癌症死亡次要信号——假设生成，非主要胜出
 - 实用检测间隔 vs 人群补充政策
 
+- **Bolland 等（2018）。** 维生素 D vs 对照对肌肉骨骼结局的系统综述/荟萃与序贯分析（81 项 RCT；n=53,537）。总骨折汇总 RR ≈1.00，髋部骨折 ≈1.11（不显著），跌倒 ≈0.97；骨密度差异临床可忽略。高剂量 vs 低剂量及较高剂量亚组同样阴性；总骨折与跌倒达到无效边界。作者结论：该证据库几乎不支持用维生素 D 补充维持/改善肌肉骨骼健康——与 VITAL/LeBoff 骨折阴性互补（PMID: 30293909）。**不复述 IU 方案。**
+
 ## 争议
 
 - 针对癌症或心脏预防的“优化 25-OH-D”营销不被 VITAL 主要结果支持。
@@ -108,6 +114,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 维生素 D 预防骨折/跌倒或有意义提高 BMD | A，不支持 | Bolland 2018 |
 | 补充维生素 D 预防健康成人癌症 | A，不支持 | VITAL 2019 |
 | 补充维生素 D 预防主要 CVD（VITAL 主要） | A，不支持 | VITAL 2019 |
 | 补充维生素 D 降低全因死亡率 | A，不支持 | D-Health 2022 |
