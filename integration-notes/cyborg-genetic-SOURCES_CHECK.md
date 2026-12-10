@@ -1506,3 +1506,8 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - `cyborg/rfid-nfc-implants` (+zh): Fram 2020 dorsal first-web placement + fracture vignette; Wis. Act 482 primary.
 - `genetic/zinc-finger-talens` (+zh): Urnov *Nature* 2005 PMID 15806097 — >18% modified / ~7% biallelic IL2RG (PubMed 203).
+
+
+## Wave20 append — cochlear FDA MRI pathway detail (2026-12-10 ~20:35 +07)
+
+- `cyborg/cochlear-implants` (+zh): FDA CI MRI safety page (HTTP 200) — MR Conditional card; magnet reorient vs surgical removal vs bandaging kits; example field strengths 0.2/1.5/3.0T; contrast to unlabelled lifestyle implants.
