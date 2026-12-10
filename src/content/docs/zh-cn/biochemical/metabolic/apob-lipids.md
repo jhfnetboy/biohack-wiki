@@ -52,6 +52,10 @@ sources:
     title: "ClinicalTrials.gov search: apolipoprotein B cardiovascular (checked 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28304224/"
+    title: "Sabatine MS et al. (2017). Evolocumab and clinical outcomes in patients with CVD (FOURIER). N Engl J Med 376(18):1713-1722"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 19
 ---

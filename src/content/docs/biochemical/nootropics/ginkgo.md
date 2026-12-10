@@ -53,6 +53,10 @@ sources:
     title: "Kongkeaw C et al. (2014). Bacopa meta-analysis (contrast botanical with larger null trials). J Ethnopharmacol 151(1):528-35"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22959217/"
+    title: "Vellas B et al. (2012). GuidAge: long-term standardised Ginkgo for Alzheimer prevention. Lancet Neurol 11(10):851-9"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 17
 ---
@@ -66,11 +70,13 @@ sidebar:
 | Prevent all-cause dementia (GEM)? | No (HR 1.12, 0.94–1.33). | Large RCT |
 | Prevent Alzheimer's dementia? | No (HR 1.16, 0.97–1.39). | Large RCT |
 | Slow cognitive decline? | No domain showed a treatment difference. | Large RCT |
+| GuidAge Alzheimer prevention? | Null prevention trial (Vellas 2012). | Large RCT |
 
 ## Human evidence
 
 - **DeKosky et al. (2008).** GEM dementia-prevention RCT: 523 incident dementia cases. Dementia rates 3.3 vs 2.9 per 100 person-years (ginkgo vs placebo). HR for all-cause dementia 1.12 (0.94–1.33); for AD 1.16 (0.97–1.39). No effect on progression from MCI. Dropout low; adverse-effect profiles similar.
 - **Snitz et al. (2009).** GEM cognitive-decline analysis: annual decline rates did not differ between ginkgo and placebo in memory, attention, visuospatial, language or executive domains.
+- **GuidAge (Vellas et al. 2012).** Long-term standardised Ginkgo for Alzheimer prevention in a randomised placebo-controlled trial — another large prevention null contemporary with GEM.
 
 On 10 December 2026, ClinicalTrials.gov listed 20 records for "ginkgo biloba dementia".
 
@@ -94,6 +100,7 @@ Ginkgo biloba extracts entered Western dementia prevention research with large t
 | --- | --- | --- |
 | Ginkgo prevents dementia in older adults | A, not supported | DeKosky 2008 |
 | Ginkgo slows cognitive decline | A, not supported | Snitz 2009 |
+| GuidAge: prevents Alzheimer disease | A, not supported | Vellas 2012 |
 
 ## Limits
 

@@ -53,6 +53,10 @@ sources:
     title: "Kongkeaw C et al. (2014). Bacopa meta-analysis (contrast botanical with larger null trials). J Ethnopharmacol 151(1):528-35"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22959217/"
+    title: "Vellas B et al. (2012). GuidAge: long-term standardised Ginkgo for Alzheimer prevention. Lancet Neurol 11(10):851-9"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 17
 ---

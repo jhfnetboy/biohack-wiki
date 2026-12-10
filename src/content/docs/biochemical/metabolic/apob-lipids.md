@@ -52,6 +52,10 @@ sources:
     title: "ClinicalTrials.gov search: apolipoprotein B cardiovascular (checked 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28304224/"
+    title: "Sabatine MS et al. (2017). Evolocumab and clinical outcomes in patients with CVD (FOURIER). N Engl J Med 376(18):1713-1722"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 19
 ---
@@ -68,6 +72,7 @@ Apolipoprotein B (apoB) sits on atherogenic lipoprotein particles (LDL, VLDL, re
 
 ## Evidence
 
+- **FOURIER (Sabatine et al. 2017).** PCSK9 inhibitor evolocumab reduced LDL-C (≈59% vs placebo at 48 weeks) and the primary CV endpoint (9.8% vs 11.3%, HR 0.85, 95% CI 0.79–0.92) — an outcome-trial example of aggressive apoB-particle lowering (LDL-C is the reported lipid metric). Not an "apoB supplement" study.
 - **Sniderman et al. (2019).** Narrative review concludes apoB "unifies, amplifies, and simplifies" information from conventional lipid markers for atherogenic risk attributable to apoB lipoproteins.
 - **Sniderman et al. (2024).** Addresses discordance among apoB, non-HDL-C and triglycerides and implications for prevention.
 - **Sehayek et al. (2025).** Systematic review of apoB, LDL-C and non-HDL-C as CV risk markers — cited for contemporary synthesis.
