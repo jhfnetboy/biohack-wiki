@@ -87,6 +87,10 @@ Treat these as **self-reports and marketing-adjacent documentation**, not as pee
 
 Moqri and colleagues argue that biomarkers of aging are essential to evaluate longevity interventions on realistic timescales, but that the field still lacks standards and consensus on what makes a biomarker reliable for clinical use. They propose terminology, classification and validation steps. **Implication for Blueprint-style dashboards:** a large pile of improving lab numbers is not automatically a validated aging endpoint.
 
+### Belsky et al. 2022 — DunedinPACE
+
+Belsky and colleagues describe DunedinPACE, a DNA-methylation biomarker trained to measure *pace* of aging rather than a static “biological age.” Public longevity dashboards often cite pace clocks. They remain biomarkers under validation — not lifespan outcomes.
+
 ### Higgins-Chen et al. 2022 (Nature Aging)
 
 Technical noise in DNA methylation data can produce **deviations up to 9 years** between replicates for six prominent epigenetic clocks, limiting utility for individual longitudinal claims. Principal-component retraining improved replicate agreement (most within ~1.5 years) and association detection. **Implication:** single-person "I got younger by X years on clock Y" headlines are fragile unless measurement noise, batch effects and clock choice are handled with trial-grade methods.
