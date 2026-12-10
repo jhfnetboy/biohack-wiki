@@ -19,8 +19,8 @@ regulatoryStatus: "Voluntary implants may still implicate medical-device and lab
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
-  - url: "https://www.pressherald.com/2017/07/25/companys-new-perk-for-employees-microchip-implants/"
-    title: "AP via Press Herald (25 Jul 2017). Three Square Market >50 volunteers; ~$300; BioHax"
+  - url: "https://web.archive.org/web/20170811064350/http://www.pressherald.com/2017/07/25/companys-new-perk-for-employees-microchip-implants/"
+    title: "AP via Portland Press Herald / Wayback (25 Jul 2017 archived). Three Square Market >50 volunteers; ~$300; BioHax"
     accessed: "2026-12-10"
     type: "secondary"
   - url: "https://www.networkworld.com/article/839113/network-security-wisconsin-law-bars-forced-rfid-implants.html"
@@ -61,7 +61,7 @@ Workplace microchipping means employers offering (or hypothetically requiring) s
 
 | Fact | Detail | Source |
 | --- | --- | --- |
-| Three Square Market | River Falls, WI; “chip party” 1 Aug 2017; **>50** of ~**85** staff volunteered | AP |
+| Three Square Market | River Falls, WI; “chip party” 1 Aug 2017; **>50** of about **85** staff volunteered; ~$300 chips; BioHax partner | AP |
 | Partner / cost | BioHax; company-paid chips reported at about **$300** | AP |
 | Stated uses | Doors, computers, break-room purchases; no GPS per company | AP |
 | Forced implants | Wisconsin 2006 ban; **$10,000/day** fines until removal | Network World |
@@ -69,7 +69,7 @@ Workplace microchipping means employers offering (or hypothetically requiring) s
 
 ## What happened in 2017
 
-AP reporting described Three Square Market partnering with Sweden’s BioHax, hosting a voluntary implant event, and executives framing chips as convenience. Privacy scholar Michael Zimmer warned about **function creep**—today’s snack badge becoming tomorrow’s surveillance channel—even when GPS is absent.
+AP reporting (archived Press Herald) stated about **85** people worked at 32M and that more than **50** employees volunteered for implants; the company partnered with Sweden’s BioHax, hosting a voluntary implant event, and executives framing chips as convenience. Privacy scholar Michael Zimmer warned about **function creep**—today’s snack badge becoming tomorrow’s surveillance channel—even when GPS is absent.
 
 ## Law and ethics
 

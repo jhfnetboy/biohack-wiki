@@ -46,7 +46,7 @@ sources:
     title: "EU MDR Annex XVI"
     accessed: "2026-12-10"
     type: "primary"
-  - url: "https://www.pressherald.com/2017/07/25/companys-new-perk-for-employees-microchip-implants/"
+  - url: "https://web.archive.org/web/20170811064350/http://www.pressherald.com/2017/07/25/companys-new-perk-for-employees-microchip-implants/"
     title: "AP (2017). Workplace voluntary chips"
     accessed: "2026-12-10"
     type: "secondary"

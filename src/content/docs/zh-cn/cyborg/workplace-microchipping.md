@@ -19,8 +19,8 @@ regulatoryStatus: "Voluntary implants may still implicate medical-device and lab
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
-  - url: "https://www.pressherald.com/2017/07/25/companys-new-perk-for-employees-microchip-implants/"
-    title: "AP via Press Herald (25 Jul 2017). Three Square Market >50 volunteers; ~$300; BioHax"
+  - url: "https://web.archive.org/web/20170811064350/http://www.pressherald.com/2017/07/25/companys-new-perk-for-employees-microchip-implants/"
+    title: "AP via Portland Press Herald / Wayback (25 Jul 2017 archived). Three Square Market >50 volunteers; ~$300; BioHax"
     accessed: "2026-12-10"
     type: "secondary"
   - url: "https://www.networkworld.com/article/839113/network-security-wisconsin-law-bars-forced-rfid-implants.html"
@@ -60,7 +60,7 @@ sidebar:
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| 2017 事件 | 威斯康星 Three Square Market：约 85 人中逾 50 人自愿植入。 | AP |
+| 2017 事件 | 威斯康星 Three Square Market：约 **85** 名员工中逾 **50** 人自愿植入；芯片约 300 美元；BioHax 合作。 | AP |
 | 强制植入法 | 威斯康星 2006 年禁止强制微芯片，罚款每日 10,000 美元。 | Network World |
 | 伦理主题 | 同意质量、功能蔓延、监控。 | Foster 2008；新闻评论 |
 

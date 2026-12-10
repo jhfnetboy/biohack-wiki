@@ -36,7 +36,7 @@ sources:
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/39555828/"
-    title: "Fontana M et al. (2024). Nex-z for ATTR-CM. N Engl J Med"
+    title: "Fontana M et al. (2024). CRISPR-Cas9 Gene Editing with Nexiguran Ziclumeran for ATTR Cardiomyopathy. N Engl J Med 391(23):2231-2241"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.cgtlive.com/view/intellia-phase-3-trials-transthyretin-amyloidosis-gene-editing-therapy-nex-z-hold-grade-4-liver-ae"

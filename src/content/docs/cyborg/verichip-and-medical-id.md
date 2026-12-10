@@ -48,7 +48,7 @@ sources:
     accessed: "2026-12-10"
     type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32426543/"
-    title: "Gangadharbatla H (2020). Broader embedded-tech acceptance"
+    title: "Gangadharbatla H (2020). Biohacking: An exploratory study to understand the factors influencing the adoption of embedded technologies within the human body. Heliyon 6(5):e03931"
     accessed: "2026-12-10"
     type: "secondary"
 sidebar:

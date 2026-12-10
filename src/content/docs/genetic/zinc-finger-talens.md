@@ -40,7 +40,7 @@ sources:
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/22745249/"
-    title: "Jinek M et al. (2012). Programmable Cas9 (contrast)"
+    title: "Jinek M et al. (2012). A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity. Science 337(6096):816-21"
     accessed: "2026-12-10"
     type: "secondary"
   - url: "https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
