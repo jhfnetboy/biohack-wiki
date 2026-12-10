@@ -105,6 +105,13 @@ FDA’s **22 Nov 2013** warning letter ordered 23andMe to stop marketing Persona
 | Embryo PRS ready for routine clinical use | Not supported | Forzano 2022; ACMG 2024 |
 | DTC disease-risk claims need regulator authorisation in the US | Regulatory | FDA 2013/2017 |
 
+## Open questions
+
+- How much ancestry-diverse GWAS data is enough before clinical adult PRS reporting is equitable?
+- Will regulators ever clear embryo PRS tools, or will professional guidelines remain a hard stop?
+- How should DTC firms communicate absolute versus relative risk without implying destiny?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It does not interpret any individual’s genetic report.

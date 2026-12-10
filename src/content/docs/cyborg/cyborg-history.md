@@ -89,6 +89,12 @@ WIRED UK (2012) chronicled magnet implants and Grindhouse Wetware’s push for o
 
 Cochlear implants and retinal prostheses are life-changing medical sensory devices; this wiki files limb/sensory prostheses primarily under [bionics](/bionic/) and neural interfaces under [neurotech](/neurohacking/). They are conceptual neighbours, not duplicates of RFID/magnet grinder topics.
 
+## Open questions
+
+- How should museums and historians archive grinder artefacts without glamorising unsafe practice?
+- Where does “medical cyborg” (CI, pacemaker) rhetoric help or harm elective implant advocacy?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

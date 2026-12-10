@@ -70,6 +70,15 @@ Non-neural implants raise familiar bioethics questions with a cybernetic twist: 
 | Consent ≠ legality | R v BM: consent no defence to GBH for certain body mods by non-clinicians | EWCA 2018 |
 | Forced work chips | State bans (e.g. Wisconsin 2006) | Network World |
 
+## History snapshot
+
+- **2004–2008.** Medical ID implant pathway and early ethics/security papers (Foster & Jaeger; Halamka).
+- **2006.** Wisconsin forced-microchip ban (reported fine structure: $10,000/day).
+- **2017.** Three Square Market voluntary workplace chips (AP) revive coercion debates.
+- **2018.** R v BM clarifies that consent is not a defence to certain GBH body-modification offences in England & Wales.
+- **2017/2021 EU MDR.** Annex XVI brings some non-medical surgically invasive products into device rules.
+- **2022–2025.** Insertables sociology (Heffernan) and Grindfest clinician warnings (ABC) keep lifestyle implants contested.
+
 ## Themes
 
 **Autonomy.** Voluntary workplace offers (AP 2017) still risk soft coercion. Forced implantation bans draw a bright line.
@@ -87,6 +96,12 @@ Non-neural implants raise familiar bioethics questions with a cybernetic twist: 
 | Ethicists warned early about implantable RFID coercion/privacy | Documented | Foster 2008 |
 | Consent does not always legalise serious DIY surgery (E&W) | Legal fact | R v BM |
 | Public fully accepts grinder implants | Contested | Heffernan 2022 |
+
+## Controversies
+
+- Soft coercion via career incentives versus formal bans on forced chips.
+- Treating medical sensory prostheses (e.g. [cochlear implants](/cyborg/cochlear-implants/)) and elective RFID grinders as one “cyborg” moral category.
+- Data ownership when an implant points to a vendor or employer database.
 
 ## Open questions
 

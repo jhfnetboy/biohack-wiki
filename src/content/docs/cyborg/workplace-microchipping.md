@@ -90,6 +90,12 @@ Wisconsin’s early ban on forced implantation shows legislatures separated **vo
 | Forced microchipping banned in some states | Legal fact | WI 2006 |
 | Workplace chips improve productivity in RCTs | No evidence found | — |
 
+## Open questions
+
+- How should “voluntariness” be audited when non-chipped workers lose convenience or shifts?
+- Which jurisdictions beyond Wisconsin have enforceable forced-implant bans with real penalties?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

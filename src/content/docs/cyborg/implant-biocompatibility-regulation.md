@@ -106,6 +106,12 @@ Clinicians quoted in ABC’s Grindfest coverage emphasise infection, inflammatio
 | Some US states prohibit forced implants | Legal fact | Wisconsin 2006 |
 | Consent always legalises serious DIY surgery in England & Wales | False per R v BM commentaries | Case law summaries |
 
+## Open questions
+
+- Will more countries apply MDR-like Annex XVI logic to lifestyle implants sold as “jewellery”?
+- What evidence package should separate research insertables from illegal surgical practice?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It is not legal advice.

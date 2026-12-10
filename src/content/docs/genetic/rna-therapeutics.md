@@ -98,6 +98,13 @@ ASO/RNAi pipelines span rare disease, cardiometabolic, and CNS targets. On 10 De
 | Nusinersen helps infantile-onset SMA vs sham | A | Finkel 2017 |
 | Patisiran improves neuropathy outcomes in hATTR-PN | A | Adams 2018 |
 
+## Open questions
+
+- Which extrahepatic delivery chemistries will match GalNAc-liver success for CNS and muscle?
+- How durable must silencing be before patients prefer annual RNA doses over one-time editors?
+- What long-term safety surveillance is adequate for chronically dosed oligos?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

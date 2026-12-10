@@ -90,6 +90,12 @@ Reported and discussed risks include infection, encapsulation, magnet corrosion 
 | Magnets improve health outcomes | No evidence found | — |
 | DIY implantation carries infection/imaging risks | Expert caution / case logic | ABC clinician comments; hand-surgery literature on implants generally |
 
+## Open questions
+
+- Can controlled human MRI studies classify glass-coated magnet designs by field strength safely?
+- Do infection rates differ meaningfully between professional body-modification artists and medical settings?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, coating recipes, or places to purchase a product.

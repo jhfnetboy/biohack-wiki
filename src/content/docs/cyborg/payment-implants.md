@@ -90,6 +90,12 @@ BBC (2022) profiles users paying in shops with a wave of the hand and quotes Wal
 | Majority willingness in one 2021 survey | BBC-cited survey | E/secondary |
 | RCTs of health or financial outcomes | No evidence found | — |
 
+## Open questions
+
+- Do tokenised payment implants resist cloning better than static RFID UIDs in independent audits?
+- What consumer-protection rules should apply when an implant is the only way to access employer perks?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

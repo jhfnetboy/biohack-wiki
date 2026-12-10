@@ -91,6 +91,12 @@ Hand surgeons still meet patients with web-space chips (Fram 2020). Lifestyle NF
 | VeriChip-class tags are clonable over the air | B | Halamka 2006 |
 | Ethical risks include privacy and coercion | Documented | Foster 2008 |
 
+## Open questions
+
+- Are any Class II implantable RF patient-ID products still actively marketed in the US in 2026?
+- How should emergency departments treat hobbyist chips that mimic VeriChip form factors?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

@@ -90,6 +90,12 @@ Zettler et al. (2019) and FDA consumer pages stress that genetic biohacking sits
 | CRISPR DSBs can cause large deletions | A (cells) | Kosicki 2018 |
 | Gene-therapy delivery can cause fatal liver injury | Regulatory + cases | FDA 2025; 2025 trial reports |
 
+## Open questions
+
+- What minimal off-target panel should IND packages require for base versus nuclease editors?
+- How should n-of-1 neonatal editors document germline risk exclusion before dosing?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

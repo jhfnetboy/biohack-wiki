@@ -88,6 +88,12 @@ ZFN programmes (historically Sangamo and partners) entered human trials for indi
 | ZFNs can correct endogenous human genes in cells | A (cells) | Urnov 2005 |
 | TALENs efficiently edit human cells | A (cells) | Miller 2011; Hockemeyer 2011 |
 
+## Open questions
+
+- Where do ZFN/TALEN platforms retain IP or specificity advantages over CRISPR in 2026 pipelines?
+- Can protein-guided nucleases reduce certain guide-RNA off-target classes enough to matter clinically?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
