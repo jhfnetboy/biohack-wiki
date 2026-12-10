@@ -26,6 +26,10 @@ sources:
     title: "Harrison DE et al. (2009). Rapamycin fed late in life extends lifespan in genetically heterogeneous mice. Nature 460(7253):392-5"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27923560/"
+    title: "Nadon NL et al. (2017). NIA Interventions Testing Program overview (heterogeneous mouse model). EBioMedicine 21:3-4"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38753230/"
     title: "Miller RA et al. (2024). Lifespan effects: sodium thiosulfate, 16-hydroxyestriol, late-start canagliflozin (UM-HET3). Geroscience 46(5):4657-4670"
     accessed: "2026-12-10"
@@ -83,6 +87,8 @@ The National Institute on Aging Interventions Testing Program (ITP) is a peer-re
 
 ## Program
 
+Nadon et al. (2017) briefly restate the ITP’s multi-site, genetically heterogeneous mouse design for testing putative aging interventions proposed by the research community — the same framework behind the published lifespan positives below.
+
 NIA describes the ITP as designed to identify agents that extend lifespan and healthspan in mice, with investigators invited to propose interventions. Testing uses genetically heterogeneous mice at multiple laboratories to reduce genotype-specific artefacts. (NIA ITP pages returned a human-verification challenge to automated fetch on 10 Dec 2026; program description here follows the NIA "About the ITP" / landing page summaries captured via search plus the published papers below.)
 
 ## Published highlights (not a full inventory)
@@ -92,6 +98,7 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 - **Acarbose dose follow-up (Harrison 2019).** Three dietary concentrations; larger male than female effects replicated (~16–17% vs ~4–5% median at higher doses).
 - **Acarbose and other agents (Strong 2016).** Higher 17α-estradiol dose robustly extended male median and maximal lifespan; still male-only. Male mice also lived longer with several other agents in that cohort.
 - **Canagliflozin (Miller 2020).** SGLT2 inhibitor extended male median survival by 14% (and 90th-percentile age by 9%) in genetically heterogeneous mice across three sites; no female lifespan benefit — sex dimorphism again.
+- **Late-start canagliflozin and other agents (Miller 2024).** Canagliflozin started at 16 months still increased male median lifespan (~14%); OH-estriol increased male lifespan without female benefit and may harm females late-life; several other agents (including AKG in that cohort’s framing) did not benefit either sex. Extends the SGLT2i sex-dimorphism story and late-life-start theme.
 - **Rapamycin + acarbose; captopril (Strong 2022).** Combination started at 9 months produced longer male lifespan than prior rapamycin-only cohorts; female combination similar to prior rapamycin-only. Captopril gave a small (~4–5%) female lifespan increase.
 
 ## How to use ITP results on this wiki

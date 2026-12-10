@@ -26,6 +26,10 @@ sources:
     title: "Harrison DE et al. (2009). Rapamycin fed late in life extends lifespan in genetically heterogeneous mice. Nature 460(7253):392-5"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27923560/"
+    title: "Nadon NL et al. (2017). NIA Interventions Testing Program overview (heterogeneous mouse model). EBioMedicine 21:3-4"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38753230/"
     title: "Miller RA et al. (2024). Lifespan effects: sodium thiosulfate, 16-hydroxyestriol, late-start canagliflozin (UM-HET3). Geroscience 46(5):4657-4670"
     accessed: "2026-12-10"
@@ -91,6 +95,7 @@ NIA 将 ITP 描述为旨在识别延长小鼠寿命与健康寿命的干预，�
 - **阿卡波糖剂量随访（Harrison 2019）。** 三种饲料浓度；更大的雄性效应被重复（较高剂量约 16–17% vs 雌性约 4–5% 中位）。
 - **阿卡波糖与其他药物（Strong 2016）。** 更高 17α-雌二醇剂量稳健延长雄性中位与最大寿命；仍仅雄性。该队列中若干其他药物亦延长雄性寿命。
 - **卡格列净（Miller 2020）。** SGLT2 抑制剂在三站点遗传异质小鼠中延长雄性中位生存 14%（第 90 百分位年龄 +9%）；雌性无寿命获益——再次性别二态。
+- **晚启动卡格列净及其他（Miller 2024）。** 16 月龄启动卡格列净仍延长雄性中位寿命（约 14%）；羟雌三醇延长雄性寿命、无雌性获益且可能晚寿伤害雌性；若干其他受试物两性均无获益。扩展 SGLT2i 性别二态与晚启动主题。
 - **雷帕霉素 + 阿卡波糖；卡托普利（Strong 2022）。** 9 月龄起组合使雄性寿命长于既往仅雷帕霉素队列；雌性组合与既往仅雷帕霉素相似。卡托普利给雌性小幅（约 4–5%）寿命增加。
 
 ## 本站如何使用 ITP 结果
