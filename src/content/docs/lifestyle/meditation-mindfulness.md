@@ -92,3 +92,4 @@ This page does not give practice schedules, session lengths or app recommendatio
 - [Breathwork](/lifestyle/breathwork/)
 - [Stress and cortisol tracking](/quantified-self/stress-cortisol-tracking/)
 - [Sleep](/lifestyle/sleep/)
+- [Social connection, loneliness and health](/lifestyle/social-connection/)

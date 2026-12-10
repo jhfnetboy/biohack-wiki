@@ -147,6 +147,7 @@ This page does not interpret any person's cortisol result or stress score, and d
 - [Breathwork](/lifestyle/breathwork/)
 - [Alcohol](/lifestyle/alcohol/)
 - [Meditation and mindfulness](/lifestyle/meditation-mindfulness/)
+- [Social connection, loneliness and health](/lifestyle/social-connection/)
 
 [^ki]: Kirschbaum C, Pirke KM, Hellhammer DH, Neuropsychobiology 1993;28:76–81.
 [^di]: Dickerson SS, Kemeny ME, Psychol Bull 2004;130:355–391.

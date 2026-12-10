@@ -147,6 +147,7 @@ sources:
 - [呼吸练习](/zh-cn/lifestyle/breathwork/)
 - [酒精](/zh-cn/lifestyle/alcohol/)
 - [冥想与正念](/zh-cn/lifestyle/meditation-mindfulness/)
+- [社会联系、孤独与健康](/zh-cn/lifestyle/social-connection/)
 
 [^ki]: Kirschbaum C、Pirke KM、Hellhammer DH，Neuropsychobiology 1993;28:76–81。
 [^di]: Dickerson SS、Kemeny ME，Psychol Bull 2004;130:355–391。
