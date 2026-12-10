@@ -322,3 +322,17 @@ Deepened many biochem/longevity EN+ZH pages with verified PubMed only; `npm run 
 Notable restores/adds this leg: GlyNAC Lizzo/Sekhar EN parity; Madeo 2018 spermidine; Chen Mg cognition U-shape; Baicus ALA Cochrane; PEARL rapamycin body; Deanfield SELECT HF; lions-mane Saitsu/Li/ALSUntangled; UKPDS 91 metformin; Meta-hallmarks; Sherratt/RESPECT-EPA/Sheppard omega-3; Kasper rhodiola; IDEALE citicoline; Mau 17α; Prokopidis NAD muscle null; Yousefzadeh fisetin; Wanner SGLT2 safety; Richardson apoB MR; Petersen TRE; Forbes creatine; Lindson nicotine; Pencina TRAVERSE sexual; Chlebowski MHT estrogen-alone BC; T-women Islam/Sultana; Giesbrecht caffeine; Malykh racetams; Maruani melatonin; van Vliet thyroid; Saffati clomiphene; Dutta/Mekala GH; Deng IR NMA; Huffman CR; Khan SARM; STOP-NIDDM restore on acarbose; Elraiyah DHEA; Repantis moda.
 
 Integrator: no new glossary term requests identified this leg (used existing TRAVERSE/VITAL/ITP/etc.).
+
+## Enrichment progress — 2026-12-10 ~20:33 +07
+
+Branch `enrich/biochem-longevity` continues post-995bcc1 deepenings. Recent EN+ZH body+YAML adds (no dosing/prices; MAIN_OK; `npm run check` before each push):
+
+- Longevity compounds: rapamycin Bitto 2016; metformin Bannister 2014; senolytics Zhu 2015; lithium Forlenza 2011/2016; taurine Waldron 2018; urolithin Andreux 2019; hallmarks Chmielewski 2026
+- Nootropics: ginkgo Birks 2009; bacopa Downey 2013; creatine Forbes 2021; nicotine Hartmann-Boyce 2018
+- Metabolic: berberine Dong 2012; GLP-1 Badve 2025; apoB Sniderman Circ Res 2019; IF Trepanowski 2017; ALA Ziegler 2023; magnesium Barbagallo/Dominguez; ketones Myette-Côté/Croteau
+- Goals: calorie-restriction Ravussin 2015
+
+**Glossary terms for integrator:** none new identified this segment (no glossary.md edits).
+
+**Frontmatter preserved:** acarbose/lithium `maturity: clinical-partial`; Blueprint topic/cross-cutting untouched this segment.
+
