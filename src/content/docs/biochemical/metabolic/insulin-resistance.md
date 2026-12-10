@@ -71,6 +71,11 @@ Insulin resistance means tissues respond less well to insulin, often with higher
 - **González-González et al. (2022).** 38 studies, 215,878 participants. Higher HOMA-IR associated with incident T2DM (HR 1.87, 1.40–2.49), non-fatal MACE (HR 1.46, 1.08–1.97) and hypertension (HR 1.35, 1.15–1.59). No association with cancer mortality or fatal MACE in the available data; insufficient data for cancer incidence, dyslipidemia and NASH meta-analysis.
 - Related literature links insulin resistance measures to depression metabolic profiles (Fernandes 2022) and shows lifestyle metas that include HOMA-IR as an outcome (Patikorn 2021).
 
+## Open questions
+
+- Best pragmatic markers (HOMA-IR, OGTT, CGM patterns) for non-specialist tracking
+- How SGLT2/GLP-1 outcome benefits relate to insulin-resistance constructs vs weight and glucose per se
+
 ## Controversies
 
 - **Not a diagnosis.** Insulin resistance syndromes and diabetes need clinical criteria; HOMA-IR is a research/clinical adjunct.

@@ -94,6 +94,10 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
 No doses, brands as recommendations, or microbiome "hacks".
 
+## 未决问题
+
+线粒体生物标志物能否跨年龄与训练状态预测功能获益？食物基质 vs 补充剂比较；长期安全与线粒体自噬诱导剂的肿瘤生物学语境仍开放。
+
 ## 另见
 
 - [NAD+ precursors](/zh-cn/biochemical/longevity-compounds/nad-precursors/)

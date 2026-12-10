@@ -75,6 +75,12 @@ Urolithin A is a metabolite produced by some gut microbiomes from ellagitannins 
 
 On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
+## Open questions
+
+- Do mitochondrial biomarkers predict functional gains across ages and training statuses?
+- Independent food-matrix vs supplement comparisons
+- Long-term safety and cancer-biology context for mitophagy inducers
+
 ## Controversies
 
 - **Primary vs secondary endpoints.** Strength/endurance signals with a missed primary power endpoint in Singh 2022 deserve careful reading.

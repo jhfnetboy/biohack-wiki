@@ -73,6 +73,18 @@ Senolytics are agents proposed to selectively clear senescent cells — a hallma
 
 On 10 December 2026, ClinicalTrials.gov listed 22 records for "dasatinib quercetin".
 
+## History
+
+The senolytic idea — selectively clearing senescent cells — moved from mouse genetics to intermittent dasatinib+quercetin (D+Q) pilots in humans with idiopathic pulmonary fibrosis (IPF). Justice 2019 was first-in-human open-label; Nambiar 2023 added a randomised placebo-controlled feasibility/tolerability pilot.
+
+## Trial snapshot
+
+| Study | Design | Focus |
+| --- | --- | --- |
+| Justice 2019 | Open-label pilot, IPF | First-in-human D+Q signal / feasibility |
+| Nambiar 2023 | Phase I RCT pilot, IPF | Feasibility and tolerability vs placebo |
+
+
 ## Controversies and risks
 
 - **Oncology drug + supplement stacks** carry drug-specific toxicities; dasatinib is not a wellness product.

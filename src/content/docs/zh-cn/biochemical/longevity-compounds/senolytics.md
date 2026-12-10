@@ -76,6 +76,10 @@ Senolytics are agents proposed to selectively clear senescent cells — a hallma
 
 On 10 December 2026, ClinicalTrials.gov listed 22 records for "dasatinib quercetin".
 
+## 简史
+
+选择性清除衰老细胞的设想从小鼠遗传学走到 IPF 中间歇 D+Q 人体预试验：Justice 2019 开放标签；Nambiar 2023 随机安慰剂对照可行性/耐受性预试验。
+
 ## 争议 and risks
 
 - **Oncology drug + supplement stacks** carry drug-specific toxicities; dasatinib is not a wellness product.

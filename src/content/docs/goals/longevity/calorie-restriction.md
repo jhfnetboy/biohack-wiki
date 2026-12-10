@@ -67,6 +67,17 @@ Calorie restriction (CR) without malnutrition is the classic non-drug interventi
 - **Das et al. (2023).** Muscle transcriptomic analyses from CALERIE — CR modulates stress-response and longevity-related gene transcription.
 - Related behavioural work: Dorling et al. (2025) examine physical activity energy expenditure during prolonged CR in CALERIE.
 
+## History
+
+Animal CR lifespan effects date to early twentieth-century rodent work; modern geroscience treats CR as the reference non-pharmacologic intervention. CALERIE translated a *targeted* 25% restriction into humans who are not obese, measuring risk markers rather than mortality. Achieved restriction (~12%) was less than targeted — an adherence lesson for any lifestyle "protocol."
+
+## Open questions
+
+- Do cardiometabolic gains persist after CR ends?
+- How do CR and exercise energy expenditure trade off (Dorling 2025)?
+- Can locked aging biomarkers ([Moqri framework](/goals/longevity/blueprint-bryan-johnson/)) show reliable CR effects beyond standard labs?
+- Comparison of CR to time-restricted eating without calorie deficit ([IF page](/biochemical/metabolic/intermittent-fasting/)).
+
 ## Controversies
 
 - **Adherence gap.** Prescribed 25% vs achieved ~12% matters for interpreting animal-to-human translation.

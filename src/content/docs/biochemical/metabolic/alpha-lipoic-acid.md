@@ -72,6 +72,11 @@ Alpha-lipoic acid (ALA, thioctic acid) is an antioxidant sold for nerve symptoms
 - **Hsieh et al. (2023).** 10 RCTs (1,242 patients) of oral ALA vs placebo in diabetic polyneuropathy. Favourable results for total symptoms score (with a dose-related trend reported by the authors), neurological disability score and global satisfaction. Results for visual analogue scale, vibration perception threshold, NIS-LL and nerve conduction studies were not favourable. The authors call for more research on preventing neurological symptoms.
 - **Salinas et al. (2026).** Broader systematic review/meta-analysis on biochemical, clinical and inflammatory parameters in diabetic polyneuropathy — cited for newer pooled evidence (full numeric extraction limited on this pass).
 
+## Open questions
+
+- Neuropathy endpoints vs consumer "anti-aging antioxidant" claims — different evidence bars
+- IV vs oral bioavailability and which trials apply to supplements
+
 ## Controversies
 
 - **Symptom relief ≠ disease modification.** Improved scores do not automatically mean fewer ulcers or amputations.

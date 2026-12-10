@@ -70,6 +70,10 @@ sidebar:
 - **Kongkeaw 等（2014）。** 9 项 RCT（518 人；荟萃 437 人）。Bacopa 缩短 Trail Making B（−17.9 ms）并降低选择反应时（−10.6 ms）。
 - **Calabrese 等（2008）。** 老年双盲安慰剂对照试验：延迟词回忆与 Stroop 改善。
 
+## 简史与未决问题
+
+假马齿苋是阿育吠陀记忆草药；现代 RCT 多用标准化提取物。Kongkeaw 2014 荟萃显示注意速度信号，但提取物与量表异质。需要头对头标准化试验与停药后持久性数据。
+
 ## 另见
 
 - [认知增强总览](/zh-cn/biochemical/nootropics/)

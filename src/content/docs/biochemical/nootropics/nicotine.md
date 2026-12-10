@@ -70,6 +70,12 @@ Nicotine stimulates nicotinic acetylcholine receptors and is sometimes discussed
 
 - **Majdi et al. (2021).** Meta-analysis of 31 publications (978 subjects): nicotine patches boosted cognitive function in healthy adults (SMD 0.233, 0.111–0.355) and improved attention (SMD 0.231, 0.106–0.356); memory enhancement was not statistically significant (SMD 0.270, −0.293–0.833). Heterogeneity was modest overall and higher for memory.
 
+## Open questions
+
+- Can cognitive benefits be separated from addiction liability in never-smokers?
+- Patch vs gum vs pouch delivery — pharmacokinetics differ; this page does not rank consumer products.
+- Long-term neuropsychiatric outcomes of non-smoking nicotine for "focus" are poorly mapped.
+
 ## Controversies and risks
 
 - **Dependence.** Nicotine is addictive regardless of delivery form.

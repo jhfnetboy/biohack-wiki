@@ -69,6 +69,10 @@ sidebar:
 
 - **Majdi 等（2021）。** 31 篇文献（978 人）：贴剂提升健康成人认知（SMD 0.233）与注意力（SMD 0.231）；记忆不显著。
 
+## 未决问题
+
+认知获益能否与成瘾风险在从未吸烟者中分离？不同递送途径药代不同；本页不排名消费产品。
+
 ## 另见
 
 - [处方兴奋剂](/zh-cn/biochemical/nootropics/prescription-stimulants/)

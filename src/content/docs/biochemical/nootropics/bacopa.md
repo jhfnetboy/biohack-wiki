@@ -74,6 +74,16 @@ sidebar:
 
 On 10 December 2026, ClinicalTrials.gov listed 18 records for "bacopa".
 
+## History and preparation issues
+
+Bacopa (*Bacopa monnieri*) is an Ayurvedic memory herb. Modern RCTs usually test standardised extracts (e.g. CDRI-08 / KeenMind-type preparations in some trials). Meta-analytic attention-speed signals (Kongkeaw 2014) coexist with heterogeneity in extract, duration and cognitive batteries.
+
+## Open questions
+
+- Head-to-head trials of standardised extracts vs each other
+- Persistence of benefits after washout
+- Independent replication in large Western multicentre cohorts
+
 ## Controversies
 
 - **Extract standardisation** varies across products.

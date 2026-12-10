@@ -79,6 +79,12 @@ GLP-1 receptor agonists and related incretin drugs are among the most effective 
 - No duplicate safety tables already maintained on peptide pages.
 - No vendor or price information.
 
+## Open questions
+
+- Muscle and bone effects during rapid weight loss — measurement standards still evolving
+- Weight maintenance after stopping — behavioural vs pharmacologic determinants
+- Access, compounding quality and indication creep are policy issues outside trial efficacy
+
 ## See also
 
 - [GLP-1 receptor agonists](/peptides/glp-1-agonists/)
