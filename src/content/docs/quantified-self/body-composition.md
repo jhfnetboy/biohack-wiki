@@ -59,6 +59,18 @@ sources:
     title: "openFDA device classification API: body composition analyzers (21 CFR 870.2770)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20054195/"
+    title: "Bosy-Westphal A et al. (2008). Accuracy of bioelectrical impedance consumer devices for measurement of body composition in comparison to whole body magnetic resonance imaging and dual X-ray absorptiometry. Obes Facts 1:319-24"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36853902/"
+    title: "Dzator S et al. (2023). Agreement Between Dual-Energy X-ray Absorptiometry and Bioelectric Impedance Analysis for Assessing Body Composition in Athletes: A Systematic Review and Meta-Analysis. Clin J Sport Med 33:557-568"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30297760/"
+    title: "Ward LC (2019). Bioelectrical impedance analysis for body composition assessment: reflections on accuracy, clinical utility, and standardisation. Eur J Clin Nutr 73:194-199"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 8
 ---
@@ -104,6 +116,14 @@ Borga and colleagues (2018) compared fat-referenced MRI with DXA in 4,753 UK Bio
 
 The pattern across these studies is strong correlation with systematic, device-specific bias. Consumer bathroom scales were not tested in either study. No independent validation of a specific consumer scale was opened for this page.
 
+## More evidence on agreement
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Bosy-Westphal 2008 (*Obes Facts*) | 106 healthy adults (normal weight to obese); three foot-to-foot and one tetrapolar consumer BIA device versus whole-body MRI and DXA | Two bipolar and one tetrapolar device agreed well with the reference (r² 0.92–0.96; mean bias under 1.5% fat and under 1 kg muscle or lean mass); another bipolar device agreed less well (r² 0.82–0.84; mean bias about 3% fat). The 95% limits of agreement were narrowest for the tetrapolar device (−6.59 to 4.61% fat) and widest for bipolar devices (up to −14.54 to 8.58% fat). All foot-to-foot devices showed systematic bias for percent fat, the tetrapolar one did not.[^bw] | One lab; devices are from 2008. |
+| Dzator 2023 (*Clin J Sport Med*) | Systematic review and meta-analysis of BIA versus DXA in athletes: 8 athlete studies (n = 461), 5 in the meta-analysis | BIA overestimated fat-free mass by 2.78 kg (1.38–4.18) versus DXA; correlations were high but limits of agreement wide; the reviewers advise against using BIA interchangeably with DXA in athletes, note that DXA exposes people to low-dose ionising radiation and should be medically justified, and say BIA can be warranted for long-term use.[^dz] | Athletes only; small number of pooled studies. |
+| Ward 2019 (*Eur J Clin Nutr*) | Perspective review | Criticisms of BIA focus on absolute accuracy and on different analysers or equations not measuring identically; the author argues the errors are not dissimilar to those of "gold standard" methods, and that statistically significant but small differences can obscure practical equivalence; calls for standard protocols and a consensus on the minimal clinically important difference.[^wa] | Opinion piece, not a systematic review. |
+
 ## Why it matters: obesity and sarcopenia definitions
 
 - **Obesity.** The 2025 Lancet Commission (58 experts) wrote that BMI-based measures "can both underestimate and overestimate adiposity". It recommended using BMI only as a population-level surrogate, for epidemiology or for screening, and confirming excess adiposity by direct measurement of body fat where available, or by at least one anthropometric criterion such as waist circumference, waist-to-hip or waist-to-height ratio. Above a BMI of 40, it said excess adiposity can be assumed. It defined "clinical obesity" by organ dysfunction rather than by size alone.
@@ -125,6 +145,8 @@ BIA is built into home scales, some smartwatches and clinic analyzers. DXA body-
 - **Hydration.** BIA depends on body water. Kyle and colleagues limit its validity to people without significant fluid abnormalities.
 - **Comparing devices.** Values from different BIA devices, or from DXA scanners from different makers, are not interchangeable.
 - **Visceral-fat numbers.** Home devices report visceral-fat indices whose validation was not found. Even MRI and DXA disagree substantially on visceral fat (Borga 2018).
+- **Electrode arrangement.** In one comparison of consumer devices, foot-to-foot scales showed systematic bias and wider limits of agreement than a tetrapolar device, so the type of device matters (Bosy-Westphal 2008).
+- **How bad is the disagreement?** Reviewers disagree: a meta-analysis in athletes advises against using BIA interchangeably with DXA (Dzator 2023), while a perspective review argues BIA errors are not dissimilar to those of reference methods and calls for agreement on what difference matters clinically (Ward 2019).
 
 ## Evidence summary
 
@@ -148,3 +170,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Home blood tests and biomarker panels](/quantified-self/home-blood-tests/)
 - [GLP-1 receptor agonists](/peptides/glp-1-agonists/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+
+[^bw]: Bosy-Westphal A et al., Obes Facts 2008;1:319–324.
+[^dz]: Dzator S et al., Clin J Sport Med 2023;33:557–568.
+[^wa]: Ward LC, Eur J Clin Nutr 2019;73:194–199.
