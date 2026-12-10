@@ -68,6 +68,10 @@ sources:
     title: "Mannick JB et al. (2021). Targeting ageing biology with mTOR inhibitors to improve immune function in older adults: phase 2b and 3 RCTs. Lancet Healthy Longev 2(5):e250-e262"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27549339/"
+    title: "Bitto A et al. (2016). Transient rapamycin treatment can increase lifespan and healthspan in middle-aged mice. Elife 5:e16351"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -89,6 +93,8 @@ Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppress
 
 - **Harrison et al. (2009).** Rapamycin fed from 600 days of age extended median and maximal lifespan in genetically heterogeneous mice at three sites. Based on age at 90% mortality, lifespan increased 14% in females and 9% in males. Starting at 270 days also increased survival.
 - **Strong et al. (2022).** Rapamycin plus acarbose from 9 months produced longer male lifespan than prior rapamycin-only cohorts; female combination was neither higher nor lower than prior rapamycin-only. Captopril gave a small female lifespan increase.
+- **Bitto et al. (2016).** Transient (~3-month) rapamycin in middle-aged mice increased life expectancy substantially and improved healthspan measures, with microbiome remodeling reported; a female dose that did not extend lifespan shifted cancer spectrum toward aggressive hematopoietic cancers. Supports late-life/intermittent-treatment hypotheses in mice — **not** a human intermittent longevity protocol; PEARL remains the clearest short human safety/healthspan RCT companion. **No regimen amounts reproduced.**
+
 
 ## Human evidence
 

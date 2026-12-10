@@ -68,6 +68,10 @@ sources:
     title: "Mannick JB et al. (2021). Targeting ageing biology with mTOR inhibitors to improve immune function in older adults: phase 2b and 3 RCTs. Lancet Healthy Longev 2(5):e250-e262"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27549339/"
+    title: "Bitto A et al. (2016). Transient rapamycin treatment can increase lifespan and healthspan in middle-aged mice. Elife 5:e16351"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -88,6 +92,8 @@ sidebar:
 
 - **Harrison 等（2009）。** 自 600 日龄起饲喂雷帕霉素，在三站点遗传异质性小鼠中延长中位与最大寿命。按 90% 死亡年龄，雌性寿命增 14%、雄性增 9%。自 270 日龄启动亦增加存活。
 - **Strong 等（2022）。** 自 9 月龄起雷帕霉素联合阿卡波糖，雄性寿命长于既往仅雷帕霉素队列；雌性联合既不高于也不低于既往仅雷帕霉素。卡托普利使雌性寿命小幅增加。
+- **Bitto 等（2016）。** 中年小鼠短暂（约 3 个月）雷帕霉素显著提高预期寿命并改善健康寿命指标，并报告微生物组重塑；某一未延长寿命的雌性剂量使癌症谱转向侵袭性血液肿瘤。支持小鼠晚寿/间歇治疗假说——**不是**人类间歇长寿方案；PEARL 仍是最清晰的短程人体安全/健康寿命 RCT 伴侣。**不复述方案用量。**
+
 
 ## 人体证据
 
