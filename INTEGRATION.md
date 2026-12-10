@@ -32,7 +32,7 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Company | Why | Suggested path |
 | --- | --- | --- |
 | Biohax / Walletmor | Lifestyle implants (critical, no prices) | propose only |
-| Verve / Lilly | In-vivo PCSK9 deal | `companies/verve-therapeutics.md` |
+| Verve / Lilly | In-vivo PCSK9 deal | `companies/verve-therapeutics.md` (**written**) |
 | Vertex / CRISPR Therapeutics | Casgevy sponsors | `companies/vertex-crispr-casgevy.md` (**written**) |
 | Intellia Therapeutics | In-vivo CRISPR TTR | `companies/intellia.md` (**written**) |
 | Senseonics | Eversense | `companies/senseonics.md` (**written**) |
