@@ -77,6 +77,10 @@ sources:
     title: "Miller RA et al. (2020). Canagliflozin extends life span in male but not female heterogeneous mice. JCI Insight 5(21)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38771475/"
+    title: "Wanner C et al. (2024). Safety of empagliflozin: IPD meta-analysis from four large trials. Adv Ther 41(7):2826-2844"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -93,6 +97,7 @@ SGLT2 抑制剂（“flozin”类）使肾脏经尿排出更多葡萄糖。结�
 | 常见不良效应？ | 生殖器感染增加。 | 试验安全性 |
 
 ## 人体证据
+- **Wanner 等（2024）— 安全性 IPD 荟萃。** 汇总 EMPA-REG OUTCOME、EMPEROR-Reduced/Preserved 与 EMPA-KIDNEY 的个体安全性（恩格列净 vs 安慰剂）。严重 AE、致死 AE 与因 AE 停药总体相似；该汇总中严重生殖器感染相对安慰剂未升高，严重 UTI 模式按性别有所不同（作者报告）。为标签药物结局 CVOT 补充安全性色彩——**不是**长寿简报。
 - **EMPA-KIDNEY 长期随访（Herrington 等 2025）。** 恩格列净 CKD 结局试验后的试验后监测：合并活性期+试验后期主要终点 HR 0.79（0.72–0.87）；仅试验后期 HR 0.87（0.76–0.99），尽管两臂开放标签 SGLT2i 使用相近（约 40–43%）。随机停药后约 12 个月内仍见额外心肾获益信号——标签 CKD/心肾证据车道，**非**长寿主张。
 
 

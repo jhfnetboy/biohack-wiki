@@ -77,6 +77,10 @@ sources:
     title: "Miller RA et al. (2020). Canagliflozin extends life span in male but not female heterogeneous mice. JCI Insight 5(21)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38771475/"
+    title: "Wanner C et al. (2024). Safety of empagliflozin: IPD meta-analysis from four large trials. Adv Ther 41(7):2826-2844"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -94,6 +98,7 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 | Common adverse effect? | Genital infections increased. | Trial safety |
 
 ## Human evidence
+- **Wanner et al. (2024) — safety IPD meta.** Pooled individual-participant safety from EMPA-REG OUTCOME, EMPEROR-Reduced/Preserved and EMPA-KIDNEY (empagliflozin vs placebo). Serious AEs, fatal AEs and discontinuations for AEs were similar between arms overall; serious genital infections were not increased vs placebo in this pooled analysis, while serious UTI patterns differed by sex as reported. Complements outcome CVOTs with labelled-drug safety colour — **not** a longevity brief.
 - **EMPA-KIDNEY long-term follow-up (Herrington et al. 2025).** Post-trial monitoring after the active empagliflozin CKD outcome trial: combined active+post-trial primary-outcome HR 0.79 (0.72–0.87); post-trial-only HR 0.87 (0.76–0.99) despite similar open-label SGLT2i use (~40–43%) in both arms. Additional cardiorenal benefit signals persisted for up to ~12 months after randomised drug stop — labelled CKD/cardiorenal evidence lane, **not** a longevity claim.
 
 
