@@ -1254,3 +1254,9 @@ Registry-only company pages (en+zh). Primary anchors: NCT06152237, NCT05878860, 
 | --- | --- | --- | --- |
 | Russell PMID 28712537 | Mean bilateral MLMT +1.8 (SD 1.1) at 1 year | Intervention 1.8 (SD 1.1) vs control 0.2 (1.0); diff 1.6; p=0.0013; mITT 20/9 | **Match** |
 | Mendell PMID 29091557 | All 15 event-free at 20 mo vs 8% historical | Exact match; high-dose CHOP INTEND +9.8/+15.4 | **Match** |
+
+### Frangoul 2024 SCD re-verify
+
+| Citation | Claim on casgevy | Abstract | Result |
+| --- | --- | --- | --- |
+| PMID 38661449 | 44 received; median FU 19.3 mo; 29/30 (97%) VOC-free ≥12 mo; 30/30 free VOC hospitalisations; safety like busulfan auto-HSCT; no cancers | Exact match; NCT03745287 | **Match** |
