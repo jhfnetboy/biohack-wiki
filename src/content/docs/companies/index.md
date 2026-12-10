@@ -77,6 +77,8 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 - [Orchard Therapeutics](/companies/orchard-therapeutics/)
 - [PTC Therapeutics](/companies/ptc-therapeutics/)
 - [Caribou Biosciences](/companies/caribou-biosciences/)
+- [Allogene Therapeutics](/companies/allogene-therapeutics/)
+- [Tessera Therapeutics](/companies/tessera-therapeutics/)
 
 ## Neurotech stubs (pre-existing)
 

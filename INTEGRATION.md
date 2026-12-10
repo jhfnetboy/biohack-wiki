@@ -47,6 +47,8 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Orchard Therapeutics | Libmeldy/Lenmeldy MLD | `companies/orchard-therapeutics.md` (**written**) |
 | PTC Therapeutics | Ataluren / Translarna | `companies/ptc-therapeutics.md` (**written**) |
 | Caribou Biosciences | Allogeneic CRISPR CAR-T (registry) | `companies/caribou-biosciences.md` (**written**) |
+| Tessera Therapeutics | TSRA-196 / Gene Writing registry | `companies/tessera-therapeutics.md` (**written**) |
+| Allogene Therapeutics | ALLO-501 registry | `companies/allogene-therapeutics.md` (**written**) |
 | Regeneron | NTLA-2001 collaborator | `companies/regeneron.md` (**written**) |
 | uniQure | Hemgenix hemophilia B | `companies/uniqure.md` (**written**) |
 | Sangamo Therapeutics | Tebas CCR5 ZFN | `companies/sangamo-therapeutics.md` (**written**) |

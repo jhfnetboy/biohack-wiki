@@ -77,6 +77,8 @@ sidebar:
 - [Orchard Therapeutics](/zh-cn/companies/orchard-therapeutics/)
 - [PTC Therapeutics](/zh-cn/companies/ptc-therapeutics/)
 - [Caribou Biosciences](/zh-cn/companies/caribou-biosciences/)
+- [Allogene Therapeutics](/zh-cn/companies/allogene-therapeutics/)
+- [Tessera Therapeutics](/zh-cn/companies/tessera-therapeutics/)
 
 ## 神经技术 stubs（既有）
 
