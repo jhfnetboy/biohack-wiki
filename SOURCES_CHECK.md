@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 18:45:59  (wave9 stem-cell embryo models)
+Generated: 2026-12-10 18:47:13  (url sweep notes)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1437,4 +1437,11 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 ## Wave9 append — stem-cell embryo models
 
 - NEW `genetic/stem-cell-embryo-models` (+zh): Yanagida 2021 blastoid PMID 33957081; Oldak 2023 day-14 SEM PMID 37673118; Liu/Polo 2022; ISSCR 2021. All sources HTTP 200/203.
+
+
+
+## URL sweep notes (focus pages)
+
+- NHMRC mitochondrial-donation: curl egress 000; content verified via WebFetch tool (keep citation).
+- Intermittent FDA 401 / EurekAlert+ipscell 403 / some Wayback 000 — known; PubMed/DOI/primary regulators preferred when swapping.
 
