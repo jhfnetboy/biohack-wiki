@@ -1,7 +1,7 @@
 ---
 title: "RNA 治疗"
 titleZh: "RNA 治疗"
-description: "不切割 DNA 而改写 RNA 处理的反义寡核苷酸与 RNAi 药物：nusinersen、patisiran，以及它们与 CRISPR 的区别。"
+description: "不切割 DNA 的反义寡核苷酸与 RNAi 药物：nusinersen、patisiran、inclisiran 关键数字，以及它们与 CRISPR 的差别。"
 entityType: "topic"
 domain: "genetic"
 domains:
@@ -56,43 +56,61 @@ sources:
     title: "FDA self-administration gene therapy page (contrast: approved RNA drugs ≠ DIY kits)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32187462/"
+    title: "Ray KK et al. (2020). Two Phase 3 Trials of Inclisiran (ORION-10/11). N Engl J Med 382(16):1507-1519"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio"
+    title: "EMA EPAR: Leqvio (inclisiran)"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 19
 ---
-RNA 治疗包括反义寡核苷酸（ASO）、小干扰 RNA（siRNA）与相关模态，通过 RNA 层调节蛋白表达，通常不永久编辑基因组。多种产品已获批。本页覆盖标志性证据与产业节点，不是用药指南。
+RNA 治疗通过反义寡核苷酸（ASO）或 RNA 干扰（RNAi）改变细胞处理信使 RNA 的方式——通常**不永久切割基因组 DNA**。它们是最成功的核酸药物之一，也是对照一次性 CRISPR 编辑器的有用参照。此处无给药说明。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| 已获批例子 | 含 patisiran、inclisiran、nusinersen 等（适应证各异）。 | FDA/EMA 标签生态 |
-| 机制家族 | ASO、siRNA、适配体；mRNA 疫苗是相关但不同的类别。 | 综述 |
-| 相对 CRISPR | 多数 RNA 药可停用；一般不造成永久性 DNA 双链断裂。 | 机制对比 |
+| Nusinersen（Spinraza） | 婴儿型 SMA：运动里程碑应答 51%（37/73）对假手术 0%；无事件生存更好（HR 0.53）。 | Finkel 2017；EMA EPAR |
+| Patisiran（Onpattro） | hATTR：18 个月 mNIS+7 LS 均值变化 −6.0 对安慰剂 +28.0（差 −34.0；P&lt;0.001）。 | Adams 2018；EMA EPAR |
+| Inclisiran（Leqvio） | ORION-10/11：第 510 天 LDL-C 相对安慰剂降 52.3% / 49.9%。 | Ray 2020；EMA EPAR |
+| 相对 CRISPR | 停药后效应通常可逆；无故意 DNA 双链断裂。 | 机制 |
+| 试验体量 | 2026-12-10 ClinicalTrials.gov “antisense oligonucleotide” **224** 项。 | API |
 
 ## 它们是什么
 
-治疗性 RNA 结合转录本以阻断翻译、触发降解或调节剪接。脂质纳米粒与 GalNAc 偶联改善递送。与[体内基因编辑](/zh-cn/genetic/in-vivo-editing/)不同，效应通常随分子清除而消退。
+ASO 结合转录本以调节剪接或促进降解。siRNA（RNAi）利用 RISC 切割互补 mRNA。递送化学很关键：脂质纳米粒（patisiran）与 GalNAc 偶联（inclisiran）实现肝靶向。与 [Casgevy](/zh-cn/genetic/casgevy/) 或[体内 CRISPR](/zh-cn/genetic/in-vivo-editing/) 不同，获批 RNA 药通常是标签下的慢性或间歇再给药方案——不是一次性基因组编辑。
 
-## 标志性证据
+## 关键试验表
 
-已获批 siRNA/ASO 改变了 ATTR、LDL-C 与 SMA 等疾病的护理路径；具体终点见各标签与关键试验。COVID-19 mRNA 疫苗证明了核苷酸药物的规模化制造，但其免疫学目标不同于沉默疗法。
+| 产品 / 试验 | 设计快照 | 主要疗效信号 | 来源 |
+| --- | --- | --- | --- |
+| Nusinersen ENDEAR | 婴儿型 SMA vs 假手术 | 最终运动里程碑应答 **37/73（51%）** vs **0/37**；死亡/永久通气 HR **0.53**（P=0.005）；死亡 HR **0.37**（P=0.004） | Finkel *NEJM* 2017 |
+| Patisiran APOLLO | hATTR 多神经病；n=225（148/77） | 18 月 mNIS+7 LS 均值 **−6.0** vs **+28.0**（差 **−34.0**；P&lt;0.001）；Norfolk QOL-DN 差 **−21.1**（P&lt;0.001） | Adams *NEJM* 2018 |
+| Inclisiran ORION-10 / 11 | 最大他汀下高 LDL-C；n=1561 / 1617 | 第 510 天 LDL-C ↓ **52.3%**（95% CI 48.8–55.7）/ **49.9%**（46.6–53.1）对安慰剂 | Ray *NEJM* 2020 |
+
+EMA 对 Spinraza、Onpattro 与 Leqvio 的 EPAR 记录了这些模态的欧洲上市许可（2026-12-10 打开）。
 
 ## 产业图景
 
-Alnylam、Ionis、Novartis（inclisiran）等公司主导特许经营。本页不列价格。
+Alnylam（RNAi）、Ionis（ASO）以及 Novartis（inclisiran）等伙伴主导特许经营。管线日益与瞄准同一蛋白（如 TTR、PCSK9）的体内基因编辑器竞争——见[体内编辑](/zh-cn/genetic/in-vivo-editing/)与 [Verve / Lilly](/zh-cn/companies/verve-therapeutics/)。本页不列价格。
 
 ## 争议与风险
 
-- 脱靶寡核苷酸效应与注射部位/输注反应。
-- 对持续给药与冷链的依赖（因产品而异）。
-- 与一次性基因组编辑的边界营销混淆。
+- 注射部位与输注相关反应（ORION 中 inclisiran 部位 AE 多于安慰剂）。
+- 终身或多年度再给药 vs 一次性编辑器的权衡（疗效持久性 vs 不可逆性）。
+- DIY“基因治疗”营销错误混同获批寡核苷酸——FDA 禁止自我给药基因治疗试剂盒。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| 多种 RNA 治疗在人体适应证中有效 | A | 获批产品试验 |
-| RNA 药等同于基因组编辑 | 错误 | 机制 |
+| Nusinersen 相对假手术改善婴儿 SMA 运动里程碑与生存 | A | Finkel 2017 |
+| Patisiran 相对安慰剂改善 hATTR 神经病变评分 | A | Adams 2018 |
+| Inclisiran 在第 510 天使 LDL-C 相对安慰剂约降 50% | A | Ray 2020 |
+| 获批 RNA 药等同基因组编辑器 | 错误 | 机制 / 标签 |
 
 ## 未决问题
 
@@ -108,4 +126,5 @@ Alnylam、Ionis、Novartis（inclisiran）等公司主导特许经营。本页�
 
 - [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
 - [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)
+- [碱基编辑与先导编辑](/zh-cn/genetic/base-and-prime-editing/)
 - [医疗免责声明](/zh-cn/disclaimer/)

@@ -56,54 +56,67 @@ sources:
     title: "FDA self-administration gene therapy page (contrast: approved RNA drugs ≠ DIY kits)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32187462/"
+    title: "Ray KK et al. (2020). Two Phase 3 Trials of Inclisiran (ORION-10/11). N Engl J Med 382(16):1507-1519"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.ema.europa.eu/en/medicines/human/EPAR/leqvio"
+    title: "EMA EPAR: Leqvio (inclisiran)"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 19
 ---
-
-RNA therapeutics change how cells handle messenger RNA—via antisense oligonucleotides (ASOs) or RNA interference (RNAi)—usually **without permanently cutting genomic DNA**. They are among the most successful nucleic-acid medicines and a useful contrast to CRISPR. No dosing instructions here.
+RNA therapeutics change how cells handle messenger RNA—via antisense oligonucleotides (ASOs) or RNA interference (RNAi)—usually **without permanently cutting genomic DNA**. They are among the most successful nucleic-acid medicines and a useful contrast to one-time CRISPR editors. No dosing instructions here.
 
 ## At a glance
 
 | Question | Short answer | Evidence |
 | --- | --- | --- |
-| Nusinersen (Spinraza) | ASO for SMA; infantile-onset RCT vs sham showed motor/survival benefit. | Finkel 2017; EMA EPAR |
-| Patisiran (Onpattro) | LNP siRNA against TTR mRNA; improved neuropathy scores in hATTR. | Adams 2018; EMA EPAR |
-| vs CRISPR TTR knockout | Patisiran needs ongoing dosing; Intellia’s editor aims at one-time DNA knockout. | Adams; Gillmore 2021 |
-| DIY relevance | Approved RNA drugs are clinic-administered; FDA warns against DIY gene therapy kits. | FDA |
+| Nusinersen (Spinraza) | Infantile-onset SMA: motor-milestone response 51% (37/73) vs 0% sham; better event-free survival (HR 0.53). | Finkel 2017; EMA EPAR |
+| Patisiran (Onpattro) | hATTR: 18-mo mNIS+7 LS-mean change −6.0 vs +28.0 placebo (diff −34.0; P&lt;0.001). | Adams 2018; EMA EPAR |
+| Inclisiran (Leqvio) | ORION-10/11: day-510 LDL-C ↓52.3% / 49.9% vs placebo. | Ray 2020; EMA EPAR |
+| vs CRISPR | Effects usually reverse when dosing stops; no intentional DNA DSB. | Mechanism |
+| Trial volume | **224** ClinicalTrials.gov studies for “antisense oligonucleotide” on 10 Dec 2026. | API |
 
 ## What they are
 
-**ASOs** bind RNA to modulate splicing or promote degradation (nusinersen promotes inclusion of *SMN2* exon 7). **siRNA/RNAi** (patisiran) uses RNA-induced silencing complexes to cleave target mRNA. Delivery may be intrathecal (nusinersen) or LNP intravenous (patisiran).
+ASOs bind transcripts to modulate splicing or promote degradation. siRNA (RNAi) uses the RISC complex to cleave complementary mRNA. Delivery chemistries matter: lipid nanoparticles (patisiran) and GalNAc conjugates (inclisiran) enabled liver targeting. Unlike [Casgevy](/genetic/casgevy/) or [in-vivo CRISPR](/genetic/in-vivo-editing/), approved RNA drugs are typically chronic or intermittently redosed regimens under drug labels—not one-time genomic edits.
 
-## Landmark evidence
+## Key trials table
 
-**Nusinersen.** Finkel et al. (*NEJM* 2017): infantile-onset SMA; nusinersen vs sham. Motor-milestone and survival advantages led to widespread adoption; EMA maintains an EPAR for Spinraza.
+| Product / trial | Design snapshot | Primary efficacy signal | Source |
+| --- | --- | --- | --- |
+| Nusinersen ENDEAR | Infantile-onset SMA vs sham | Final motor-milestone response **37/73 (51%)** vs **0/37**; death/permanent ventilation HR **0.53** (P=0.005); death HR **0.37** (P=0.004) | Finkel *NEJM* 2017 |
+| Patisiran APOLLO | hATTR polyneuropathy; n=225 (148/77) | 18-mo mNIS+7 LS-mean **−6.0** vs **+28.0** (diff **−34.0**; P&lt;0.001); Norfolk QOL-DN diff **−21.1** (P&lt;0.001) | Adams *NEJM* 2018 |
+| Inclisiran ORION-10 / 11 | Elevated LDL-C on max statin; n=1561 / 1617 | Day 510 LDL-C ↓ **52.3%** (95% CI 48.8–55.7) / **49.9%** (46.6–53.1) vs placebo | Ray *NEJM* 2020 |
 
-**Patisiran.** Adams et al. (*NEJM* 2018): hereditary transthyretin amyloidosis with polyneuropathy; RNAi reduced TTR and improved modified Neuropathy Impairment Score+7 versus placebo. Adams et al. (*Lancet Neurol* 2021) reported longer open-label safety/efficacy follow-up.
+EMA EPARs for Spinraza, Onpattro and Leqvio document European marketing authorisations for these modalities (opened 10 Dec 2026).
 
 ## Industry picture
 
-ASO/RNAi pipelines span rare disease, cardiometabolic, and CNS targets. On 10 Dec 2026 ClinicalTrials.gov listed **224** studies for “antisense oligonucleotide”. Prices are not listed here.
+Alnylam (RNAi), Ionis (ASO), and partners such as Novartis (inclisiran) dominate franchises. Pipelines increasingly compete with in-vivo gene editors aimed at the same proteins (e.g. TTR, PCSK9)—see [in-vivo editing](/genetic/in-vivo-editing/) and [Verve / Lilly](/companies/verve-therapeutics/). This page lists no prices.
 
 ## Controversies and risks
 
-- Lifelong or chronic dosing burden vs one-time gene editing.
-- Procedure risks (intrathecal access; infusion reactions).
-- Confusion with unregulated “gene therapy” DIY claims.
+- Injection-site and infusion-related reactions (inclisiran site AEs more frequent than placebo in ORION).
+- Lifelong or multi-year redosing versus one-time editor trade-offs (efficacy durability vs irreversibility).
+- DIY “gene therapy” marketing falsely conflated with approved oligos—FDA prohibits self-administration gene-therapy kits.
 
 ## Evidence summary
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
-| Nusinersen helps infantile-onset SMA vs sham | A | Finkel 2017 |
-| Patisiran improves neuropathy outcomes in hATTR-PN | A | Adams 2018 |
+| Nusinersen improves motor milestones and survival vs sham in infantile SMA | A | Finkel 2017 |
+| Patisiran improves neuropathy scores vs placebo in hATTR | A | Adams 2018 |
+| Inclisiran lowers LDL-C ~50% vs placebo at day 510 | A | Ray 2020 |
+| Approved RNA drugs equal genome editors | False | Mechanism / labels |
 
 ## Open questions
 
 - Which extrahepatic delivery chemistries will match GalNAc-liver success for CNS and muscle?
 - How durable must silencing be before patients prefer annual RNA doses over one-time editors?
 - What long-term safety surveillance is adequate for chronically dosed oligos?
-
 
 ## Limits
 
@@ -113,5 +126,5 @@ This page does not give doses, titration schedules, injection or implantation te
 
 - [In-vivo gene editing](/genetic/in-vivo-editing/)
 - [AAV gene therapy](/genetic/aav-gene-therapy/)
-- [CRISPR-Cas9](/genetic/crispr-cas9/)
+- [Base and prime editing](/genetic/base-and-prime-editing/)
 - [Medical disclaimer](/disclaimer/)
