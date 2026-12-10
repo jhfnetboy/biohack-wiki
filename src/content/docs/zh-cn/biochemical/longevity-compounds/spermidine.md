@@ -58,6 +58,10 @@ sources:
     title: "Schwarz C et al. (2018). Safety and tolerability of spermidine in mice and older adults with SCD. Aging (Albany NY) 10(1):19-33"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35616942/"
+    title: "Schwarz C et al. (2022). Spermidine supplementation on cognition and biomarkers in SCD: RCT (SmartAge). JAMA Netw Open 5(5):e2213875"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---

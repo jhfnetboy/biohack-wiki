@@ -96,6 +96,7 @@ Nunes et al. (2013) reported that a microdose lithium regimen stabilized cogniti
 ## Controversies and open questions
 
 - **Conflicting epidemiology** (Denmark vs Scotland) warns against simple "add lithium to water/supplements" conclusions.
+- **Replication geography:** effect direction may depend on the absolute lithium range in the water supply; very low Scottish levels limited detection of any high-exposure benefit (Duthie 2023).
 - **Confounding:** geology, socioeconomic status, diagnosis practices and water treatment co-vary with lithium maps.
 - **Toxicity:** pharmacologic lithium requires serum monitoring; over-the-counter "lithium orotate" products are not interchangeable with evidence above and are not endorsed here.
 - **Open:** randomised prevention trials at truly trace exposures; biomarkers (GSK-3, imaging); sex interactions.
