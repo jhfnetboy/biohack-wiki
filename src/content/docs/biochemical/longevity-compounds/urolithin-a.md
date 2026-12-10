@@ -85,6 +85,7 @@ Urolithin A is a metabolite produced by some gut microbiomes from ellagitannins 
 
 - **Singh et al. (2022).** Randomised, placebo-controlled trial in middle-aged adults (NCT03464500), two doses for 4 months. Muscle strength improved (~12%). Clinically meaningful improvements noted for VO2 peak and 6-minute walk, but peak power output (primary endpoint) did not significantly improve. Plasma acylcarnitines and CRP fell.
 - **Liu et al. (2022).** 66 older adults (mean age 71.7). Urolithin A improved muscle endurance (contractions until fatigue) in first dorsal interosseus and tibialis anterior at 2 months vs placebo; several acylcarnitines, ceramides and CRP were lower at 4 months.
+- **Dao et al. (2026).** Systematic review of 5 RCTs (n=236) of oral UA vs placebo on muscle outcomes. Only 6-minute walk distance was quantitatively pooled (k=2) and the pooled mean difference was **not** statistically significant; GRADE rated low. Other outcomes were too heterogeneous to pool — a sobering synthesis against over-reading single-trial muscle signals. **No regimen amounts reproduced.**
 - **Denk et al. (2025).** Randomised, placebo-controlled trial on age-related immune decline — cited for expanding endpoints beyond muscle.
 - **Whitfield et al. (2025).** Double-blind parallel RCT in competitive male distance runners (n=42) during an altitude training camp. **3000 m time trial was not significantly improved** in either arm. Urolithin A lowered RPE and reduced post-trial creatine kinase AUC vs placebo. Aerobic-capacity interaction was not significant. Manufacturer co-authors are listed — interpret with that context. **No regimen amounts reproduced here.**
 - **Zhao et al. (2024).** Eight-week randomised, double-blind, placebo-controlled trial in resistance-trained male athletes (n=20). Vs placebo, UA improved maximum voluntary isometric contraction and repetitions-to-failure; 1RM bench/squat changes were not statistically significant. Inflammatory/oxidative marker patterns were mixed (between-group CRP favoured UA in the abstract). Small sample; athletic niche, not a longevity trial.
@@ -117,6 +118,7 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | UA can improve selected muscle performance measures | A | Singh 2022; Liu 2022; Zhao 2024 (selected metrics) |
+| 6MWT improved across UA RCTs (pooled) | A, not supported (GRADE low) | Dao 2026 |
 | UA improves elite running time-trial performance | Not supported | Whitfield 2025 |
 | UA extends human lifespan | Not supported | — |
 
