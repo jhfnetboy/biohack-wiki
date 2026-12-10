@@ -100,6 +100,12 @@ On 10 December 2026, ClinicalTrials.gov returned 60 records for "L-theanine".
 
 Caffeine reaches people mainly through coffee, tea, soft drinks and energy drinks. "Focus" products that pair synthetic caffeine with L-theanine are a common supplement format. No independent market-size estimate was opened for this page. This page names no brand and lists no price.
 
+## Open questions
+
+- Habituation and withdrawal confounding in chronic users studied acutely
+- L-theanine alone vs pair — which trials isolate the amino acid
+- Energy-drink epidemiology vs coffee/tea as caffeine vehicles
+
 ## Controversies and risks
 
 - **Concentrated powders.** FDA's warning above is the main acute hazard: a small amount of pure powder can reach a toxic amount.
