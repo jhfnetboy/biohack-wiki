@@ -80,6 +80,7 @@ No doses, titration schedules, injection or implantation technique, preparation 
 
 ## See also
 
+- [Regeneron](/companies/regeneron/)
 - [In-vivo gene editing](/genetic/in-vivo-editing/)
 - [CRISPR-Cas9](/genetic/crispr-cas9/)
 - [Medical disclaimer](/disclaimer/)

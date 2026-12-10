@@ -80,6 +80,7 @@ Intellia Therapeutics 开发体内 CRISPR 疗法。其记录最完整的项目 *
 
 ## 另见
 
+- [Regeneron](/zh-cn/companies/regeneron/)
 - [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
 - [医疗免责声明](/zh-cn/disclaimer/)
