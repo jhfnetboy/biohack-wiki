@@ -48,10 +48,10 @@ sidebar:
 | [维生素 D](/zh-cn/biochemical/metabolic/vitamin-d/) | VITAL 与 D-Health 预防试验 | A：VITAL 主要终点无获益；D-Health 死亡率阴性 |
 | [Omega-3 脂肪酸](/zh-cn/biochemical/metabolic/omega-3/) | VITAL、REDUCE-IT、STRENGTH | A：因制剂而异；icosapent ethyl 对标签人群有益 |
 | [小檗碱](/zh-cn/biochemical/metabolic/berberine/) | 用于血糖的生物碱 | A：汇总 FPG/HbA1c 下降；非美国获批降糖药 |
-| [SGLT2 抑制剂](/zh-cn/biochemical/metabolic/sglt2-inhibitors/) | Flozins、EMPA-REG、肾脏荟萃 | A：标签疾病中的心肾结局获益 |
+| [SGLT2 抑制剂](/zh-cn/biochemical/metabolic/sglt2-inhibitors/) | Flozins、EMPA-REG；ITP 卡格列净小鼠 | A：人体心肾结局；D 雄鼠寿命 |
 | [间歇性禁食 / TRE](/zh-cn/biochemical/metabolic/intermittent-fasting/) | 进食时机 vs 热量 | A：未明确优于热量限制 |
 | [酮症与酮酯](/zh-cn/biochemical/metabolic/ketosis-ketone-esters/) | 营养性酮症、酮酯、癫痫饮食 | B/A：燃料转换；癫痫临床用途 |
-| [镁](/zh-cn/biochemical/metabolic/magnesium/) | 口服镁与血糖指标 | A：荟萃分析中生物标志改善 |
+| [镁](/zh-cn/biochemical/metabolic/magnesium/) | 血糖标志 + 失眠荟萃 | A：FPG/HOMA 信号；睡眠荟萃质量低 |
 | [α-硫辛酸](/zh-cn/biochemical/metabolic/alpha-lipoic-acid/) | 糖尿病神经病变症状 | A：症状评分；传导结果不一 |
 | [胰岛素抵抗 / HOMA-IR](/zh-cn/biochemical/metabolic/insulin-resistance/) | 该指数预测什么 | B：糖尿病、高血压、非致命 MACE |
 | [ApoB 与血脂](/zh-cn/biochemical/metabolic/apob-lipids/) | 颗粒数 vs LDL-C | B：风险标志综合 |

@@ -47,14 +47,14 @@ Diet patterns, nutrients, cardiometabolic drugs and lab markers that shape energ
 | --- | --- | --- |
 | [Vitamin D](/biochemical/metabolic/vitamin-d/) | VITAL and D-Health prevention trials | A: no primary cancer/CVD benefit in VITAL; mortality null in D-Health |
 | [Omega-3 fatty acids](/biochemical/metabolic/omega-3/) | VITAL, REDUCE-IT, STRENGTH | A: agent-specific; icosapent ethyl helps labelled patients |
-| [Berberine](/biochemical/metabolic/berberine/) | Alkaloid sold for glucose | A: pooled FPG/HbA1c reductions; not a US approved antidiabetic |
-| [SGLT2 inhibitors](/biochemical/metabolic/sglt2-inhibitors/) | Flozins, EMPA-REG, kidney metas | A: CV and kidney outcome benefits in labelled disease |
+| [Berberine](/biochemical/metabolic/berberine/) | Alkaloid sold for glucose | A: FPG/HbA1c + Nazari 2024 umbrella; not US approved antidiabetic |
+| [SGLT2 inhibitors](/biochemical/metabolic/sglt2-inhibitors/) | Flozins, EMPA-REG; ITP canagliflozin mice | A: human CV/kidney outcomes; D male-mouse lifespan |
 | [Intermittent fasting / TRE](/biochemical/metabolic/intermittent-fasting/) | Timing vs calories | A: not clearly superior to calorie restriction |
 | [Ketosis and ketone esters](/biochemical/metabolic/ketosis-ketone-esters/) | Nutritional ketosis, esters, epilepsy diet | B/A: fuel shifts; epilepsy clinical use |
-| [Magnesium](/biochemical/metabolic/magnesium/) | Oral Mg and glucose markers | A: biomarker improvements in metas |
+| [Magnesium](/biochemical/metabolic/magnesium/) | Glucose markers + insomnia metas | A: FPG/HOMA signals; low-quality sleep meta |
 | [Alpha-lipoic acid](/biochemical/metabolic/alpha-lipoic-acid/) | Diabetic neuropathy symptoms | A: symptom scores; conduction mixed |
 | [Insulin resistance / HOMA-IR](/biochemical/metabolic/insulin-resistance/) | What the index predicts | B: diabetes, HTN, non-fatal MACE |
-| [ApoB and lipids](/biochemical/metabolic/apob-lipids/) | Particle number vs LDL-C | B: risk-marker synthesis |
+| [ApoB and lipids](/biochemical/metabolic/apob-lipids/) | Particle number vs LDL-C; FOURIER context | B/A: marker synthesis + CV outcome example |
 | [GLP-1 metabolic overview](/biochemical/metabolic/glp1-metabolic-overview/) | Bridge to peptide pages | A: pointers only |
 
 ## Origins: a short timeline
