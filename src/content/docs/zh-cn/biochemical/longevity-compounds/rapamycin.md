@@ -89,7 +89,7 @@ Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppress
 
 ## 人体证据
 
-- **Mannick 等（2021）。** 老年免疫功能的 mTOR 抑制 2b/3 期随机试验（Lancet Healthy Longevity）——扩展 2014/2018 免疫终点计划；仍非人体寿命试验。
+- **Mannick 等（2021）。** 口服 RTB101（mTOR 抑制剂）在 ≥65 岁成人冬季季节目的 2b/3 期项目。2b 期汇总分析中，一种每日一次 RTB101 方案相对汇总安慰剂减少实验室确认 RTI（34/176 vs 50/180；OR 0.60，90% CI 0.39–0.92；p=0.02）。3 期（n=1024）**未**降低临床症状性呼吸道疾病（26% vs 25%；OR 1.07，p=0.65）。IFN 诱导抗病毒基因相对安慰剂上调；耐受性描述良好。作者呼吁细化终点/人群。**不是寿命试验；不复述方案用量。**
 
 
 

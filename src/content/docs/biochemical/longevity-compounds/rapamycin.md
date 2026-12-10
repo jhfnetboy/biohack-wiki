@@ -76,6 +76,7 @@ Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppress
 | --- | --- | --- |
 | Extends mouse lifespan (ITP)? | Yes — even when started late (Harrison 2009). | Multi-site mouse RCT-like design |
 | Human aging outcome proven? | Not for lifespan; immune function signals in Mannick trials. | RCTs of immune endpoints |
+| RTB101 phase 3 symptomatic RTI? | Null (OR 1.07); phase 2b lab-confirmed RTI signal in one analysis. | Phase 2b/3 |
 | Approved indication? | Renal transplant rejection prophylaxis (label). | FDA label |
 | Boxed warning? | Immunosuppression, infection, malignancy risk. | Label |
 
@@ -88,7 +89,7 @@ Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppress
 
 - **Mannick et al. (2014).** RAD001 (everolimus) enhanced influenza vaccine response by about 20% in elderly volunteers and reduced PD-1–expressing T cells.
 - **Mannick et al. (2018).** Phase 2a RCT in 264 elderly subjects: low-dose TORC1 inhibition (BEZ235 + RAD001) for 6 weeks was associated with fewer reported infections over a year and improved vaccine responses in that treatment group.
-- **Mannick et al. (2021).** Phase 2b and phase 3 randomised trials of mTOR inhibition for immune function in older adults (Lancet Healthy Longevity) — extends the immune-endpoint programme beyond 2014/2018; still not a human lifespan trial.
+- **Mannick et al. (2021).** Phase 2b and phase 3 programme of oral RTB101 (mTOR inhibitor) in adults ≥65 over winter seasons. In a phase 2b pooled analysis, one once-daily RTB101 regimen reduced laboratory-confirmed RTIs vs pooled placebo (34/176 vs 50/180; OR 0.60, 90% CI 0.39–0.92; p=0.02). Phase 3 (n=1024) **did not** reduce clinically symptomatic respiratory illness (26% vs 25%; OR 1.07, p=0.65). IFN-induced antiviral genes were upregulated vs placebo; drug was described as well tolerated. Authors call for refined endpoints/populations. **Not a lifespan trial; no regimen amounts reproduced here.**
 
 On 10 December 2026, ClinicalTrials.gov listed 39 records for "rapamycin aging".
 
