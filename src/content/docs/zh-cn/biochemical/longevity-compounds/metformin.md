@@ -28,6 +28,14 @@ sources:
     title: "Barzilai N et al. (2016). Metformin as a tool to target aging. Cell Metab 23(6):1060-1065"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30151729/"
+    title: "Justice JN et al. (2018). TAME Biomarkers Workgroup: framework for blood-based biomarkers in geroscience trials. Geroscience 40(5-6):419-436"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35343051/"
+    title: "Kulkarni AS et al. (2022). Geroscience-guided repurposing of FDA-approved drugs to target aging. Aging Cell 21(4):e13596"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32333835/"
     title: "Kulkarni AS et al. (2020). Benefits of metformin in attenuating the hallmarks of aging. Cell Metab 32(1):15-30"
     accessed: "2026-12-10"
@@ -85,6 +93,8 @@ Metformin is a first-line drug for type 2 diabetes. Geroscience researchers prop
 ## 人体 / 概念证据
 
 - **Barzilai et al. (2016).** Argues metformin has protective effects against several age-related diseases in humans and "will be tested in the TAME trial" as a step toward next-generation aging drugs. This is a programmatic paper, not TAME results.
+- **Justice 等（2018）。** TAME 生物标志工作组报告：老年科学指导试验中血液生物标志选择框架——围绕 TAME 概念的基础设施，非二甲双胍衰老结局结果。
+- **Kulkarni 等（2022）。** 老年科学指导的 FDA 已批药物再定位优先排序；二甲双胍仍是再定位名单中常讨论候选——仍非衰老适应证。
 - **Kulkarni et al. (2020).** Reviews how metformin may attenuate hallmarks of aging — mechanistic synthesis.
 - **Kulkarni et al. (2022) and Kritchevsky et al. (2025).** Place metformin in broader geroscience drug-repurposing discussions.
 

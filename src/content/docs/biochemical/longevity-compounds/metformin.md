@@ -28,6 +28,14 @@ sources:
     title: "Barzilai N et al. (2016). Metformin as a tool to target aging. Cell Metab 23(6):1060-1065"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30151729/"
+    title: "Justice JN et al. (2018). TAME Biomarkers Workgroup: framework for blood-based biomarkers in geroscience trials. Geroscience 40(5-6):419-436"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35343051/"
+    title: "Kulkarni AS et al. (2022). Geroscience-guided repurposing of FDA-approved drugs to target aging. Aging Cell 21(4):e13596"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32333835/"
     title: "Kulkarni AS et al. (2020). Benefits of metformin in attenuating the hallmarks of aging. Cell Metab 32(1):15-30"
     accessed: "2026-12-10"
@@ -82,6 +90,8 @@ Labeled action centres on hepatic glucose production and insulin sensitivity in 
 ## Human / conceptual evidence
 
 - **Barzilai et al. (2016).** Argues metformin has protective effects against several age-related diseases in humans and "will be tested in the TAME trial" as a step toward next-generation aging drugs. This is a programmatic paper, not TAME results.
+- **Justice et al. (2018).** TAME Biomarkers Workgroup report: framework for selecting blood-based biomarkers for geroscience-guided trials — infrastructure around the TAME concept, not metformin aging-outcome results.
+- **Kulkarni et al. (2022).** Geroscience-guided prioritization of FDA-approved drugs for aging targets; metformin remains a frequently discussed candidate among repurposing lists — still not an aging indication.
 - **Kulkarni et al. (2020).** Reviews how metformin may attenuate hallmarks of aging — mechanistic synthesis.
 - **Kulkarni et al. (2022) and Kritchevsky et al. (2025).** Place metformin in broader geroscience drug-repurposing discussions.
 
