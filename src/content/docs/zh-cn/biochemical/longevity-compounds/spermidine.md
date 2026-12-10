@@ -74,6 +74,10 @@ sources:
     title: "Madeo F et al. (2018). Spermidine in health and disease. Science 359(6374):eaan2788"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27841876/"
+    title: "Eisenberg T et al. (2016). Cardioprotection and lifespan extension by the natural polyamine spermidine. Nat Med 22(12):1428-1438"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -103,6 +107,10 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 
 Wirth 等（2018）在有痴呆风险的老年人中报告记忆中等效应信号（Cohen's d 约 0.77）；需更大重复。Schwarz 等（2018）侧重安全性/耐受性。
 
+### 奠基性小鼠心脏保护 / 寿命（Eisenberg 2016）
+
+Eisenberg 等（2016）显示口服亚精胺延长小鼠寿命，并在老龄小鼠中减轻心脏肥厚、保存舒张功能，增强心脏自噬/线粒体自噬与线粒体呼吸；心脏保护依赖心肌细胞 Atg5。在高盐 Dahl 盐敏感大鼠中，亚精胺降低血压并延缓高血压相关心衰进展。人类食物问卷分析将较高膳食亚精胺与较低血压及 CVD 发病率关联——属**观察性膳食**，非补充剂 RCT（PMID: 27841876）。锚定 Madeo/Hofer 自噬叙事；SmartAge（Schwarz 2022）仍是认知补充主张的关键警示。
+
 ## 人体证据细节
 
 Wirth 2018 是高危老年人中的小样本阳性记忆信号。SmartAge（Schwarz 2022）更大（n=100，12 个月，主观认知下降）且**主要记忆辨别终点阴性**，不良事件平衡——对过度解读早期亚精胺认知热情是有用提醒。Schwarz 2018 主要谈安全/耐受。机制性禁食–自噬论文（Hofer 2024）不能覆盖这些人体认知结果。
@@ -116,6 +124,7 @@ Wirth 2018 是高危老年人中的小样本阳性记忆信号。SmartAge（Schw
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 亚精胺延长小鼠寿命；Atg5 依赖心脏保护 | D（动物） | Eisenberg 2016 |
 | 亚精胺诱导自噬/老年保护通路 | C/D（机制+模型） | Hofer 2022, 2024 |
 | 亚精胺改善疫苗体液应答（试点，无应答者） | A（试点） | Alsaleh 2026 |
 | Spermidine supplements extend human lifespan | 不支持 | — |

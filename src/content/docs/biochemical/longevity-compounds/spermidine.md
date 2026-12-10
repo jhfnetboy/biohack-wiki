@@ -74,6 +74,10 @@ sources:
     title: "Madeo F et al. (2018). Spermidine in health and disease. Science 359(6374):eaan2788"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27841876/"
+    title: "Eisenberg T et al. (2016). Cardioprotection and lifespan extension by the natural polyamine spermidine. Nat Med 22(12):1428-1438"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -104,6 +108,10 @@ Polyamine pathways intersect autophagy and translation control. Madeo et al. (20
 | Schwarz et al. 2018 | Safety/tolerability; older adults with subjective cognitive decline | Focused on safety/tolerability in mice and humans |
 | SmartAge protocol (Wirth 2019) | SCD RCT protocol paper | Larger follow-on design; check trial registries for outcomes |
 
+### Foundational mouse cardioprotection / lifespan (Eisenberg 2016)
+
+Eisenberg et al. (2016) showed oral spermidine extended mouse lifespan and reduced cardiac hypertrophy while preserving diastolic function in old mice, with enhanced cardiac autophagy/mitophagy and mitochondrial respiration; cardioprotection required cardiomyocyte Atg5. In Dahl salt-sensitive rats on high salt, spermidine lowered blood pressure and delayed hypertension-related heart-failure progression. Human food-questionnaire analyses associated higher dietary spermidine with lower blood pressure and CVD incidence — **observational diet**, not a supplement RCT (PMID: 27841876). Anchors the Madeo/Hofer autophagy narrative; SmartAge (Schwarz 2022) remains the key caution for cognition supplementation claims.
+
 ## Human evidence detail
 
 - **Zou et al. (2025).** Ageing Research Reviews narrative synthesis of spermidine’s proposed memory/cognition-facilitating effects in aging and aging-related disorders. Useful map of mechanisms and preclinical/human signals; does **not** overturn SmartAge’s null primary cognition endpoint (Schwarz 2022) for SCD supplementation claims.
@@ -121,6 +129,7 @@ Wirth 2018 was a small positive memory signal in at-risk older adults. SmartAge 
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Spermidine extends mouse lifespan; Atg5-dependent cardioprotection | D (animal) | Eisenberg 2016 |
 | Spermidine induces autophagy / geroprotection pathways | C/D (mech + models) | Hofer 2022, 2024 |
 | Spermidine supplements extend human lifespan | Not supported | — |
 
