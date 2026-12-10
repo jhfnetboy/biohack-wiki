@@ -21,7 +21,7 @@ lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
   - url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and"
-    title: "FDA. Use of International Standard ISO 10993-1, Biological evaluation of medical devices - Part 1 (guidance)"
+    title: "FDA (Sept 2023). Use of International Standard ISO 10993-1, Biological evaluation of medical devices - Part 1 (guidance; Docket FDA-2013-D-0350)"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and"
@@ -78,7 +78,7 @@ Putting hardware in the body raises materials, infection, imaging, and legal que
 
 ## Biocompatibility (ISO 10993)
 
-ISO 10993-1:2018 sets a framework for biological evaluation of medical devices based on nature and duration of body contact. FDA’s guidance explains how sponsors should use that standard in US submissions. Tests may include cytotoxicity, sensitisation, implantation effects, and others selected by risk analysis. **Passing a coating anecdote on a forum is not ISO 10993.**
+ISO 10993-1:2018 sets a framework for biological evaluation of medical devices based on nature and duration of body contact. FDA’s guidance *Use of International Standard ISO 10993-1…* (updated **September 2023**, Docket FDA-2013-D-0350) explains how sponsors should use that standard in US **PMA / HDE / IDE / 510(k) / De Novo** submissions for devices with direct or indirect body contact—aiming to judge whether materials pose an unacceptable adverse biological response. The 2023 update emphasises **risk-based** decisions on whether biocompatibility testing is needed, **chemical assessment** recommendations, test-article preparation for **submicron/nanotechnology** components and for **in situ polymerising / absorbable** materials, and recommendations when materials contact **intact skin** only. Tests may include cytotoxicity, sensitisation, implantation effects, and others selected by risk analysis. **Passing a coating anecdote on a forum is not ISO 10993.**
 
 ## Device regulation vs lifestyle chips
 
@@ -119,7 +119,7 @@ Clinicians quoted in ABC’s Grindfest coverage emphasise infection, inflammatio
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
-| Medical implants require structured biocompatibility evaluation | Regulatory standard | ISO 10993; FDA guidance |
+| Medical implants require structured biocompatibility evaluation | Regulatory standard | ISO 10993; FDA Sept 2023 guidance |
 | Some US states prohibit forced implants | Legal fact | Wisconsin 2006 |
 | Consent always legalises serious DIY surgery in England & Wales | False per R v BM commentaries | Case law summaries |
 

@@ -21,7 +21,7 @@ lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
   - url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and"
-    title: "FDA. Use of International Standard ISO 10993-1, Biological evaluation of medical devices - Part 1 (guidance)"
+    title: "FDA (Sept 2023). Use of International Standard ISO 10993-1, Biological evaluation of medical devices - Part 1 (guidance; Docket FDA-2013-D-0350)"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and"
@@ -76,7 +76,7 @@ sidebar:
 
 ## 生物相容性（ISO 10993）
 
-医疗器械制造商按接触类型与时长映射试验。消费级植入卖家未必发表同等数据包。
+ISO 10993-1:2018 按与身体接触的性质与时长建立医疗器械生物学评价框架。FDA 指导《Use of International Standard ISO 10993-1…》（**2023 年 9 月**更新，Docket FDA-2013-D-0350）说明申办方在美国 **PMA / HDE / IDE / 510(k) / De Novo** 申报中，对直接或间接接触人体的器械如何使用该标准——判断材料是否可能导致不可接受的不良生物学反应。2023 更新强调以**风险为基础**决定是否需要生物相容性测试、**化学评估**建议、**亚微米/纳米技术**组件与**原位聚合/可吸收**材料的试样制备，以及仅接触**完整皮肤**时的建议。测试可包括细胞毒性、致敏、植入效应等，由风险分析选定。**论坛上的涂层轶事不等于 ISO 10993。**
 
 ## 器械监管 vs 生活方式芯片
 

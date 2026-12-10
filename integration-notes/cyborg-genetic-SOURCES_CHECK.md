@@ -1525,3 +1525,9 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 - `genetic/editing-safety` (+zh): Tsai *Nat Biotechnol* 2015 PMID 25513782 — GUIDE-seq on 13 RGNs / 2 cell lines; most OT sites missed by then-computational/ChIP-seq; truncated gRNAs reduce OT DSBs (PubMed 203).
 - `genetic/epigenome-editing` (+zh): Nuñez *Cell* 2021 PMID 33838111 — single dCas9 fusion; DNA methylation + repressive histones; stem→neuron maintenance; silencing beyond CGIs (PubMed 203).
 - `cyborg/verichip-and-medical-id` (+zh): Vascellari *Vet Pathol* 2006 PMID 16846997 dog fibrosarcoma at microchip; Daly *J Feline Med Surg* 2008 PMID 18313963 cat adjacent fibrosarcoma (causation unclear) — framed as biocompatibility vigilance, not human cancer proof (PubMed 203).
+
+
+## Wave23 append — Warwick 2002 array + Circadia museum + ISO 10993 FDA 2023 (2026-12-10 ~20:45 +07)
+
+- `cyborg/cyborg-history` (+zh): Warwick *Arch Neurol* 2003 PMID 14568806 — median-nerve array Mar–Jun 2002; prosthetic force/slip feedback; NY↔Reading Internet control; wheelchair via hand open/close; explant for percutaneous fatigue (PubMed 203). Powerhouse Circadia 1.0 object 2019/27/1 — forearm temperature ~3 mo, LEDs, Essen Oct 2013 / Jan 2014 removal (HTTP 200).
+- `cyborg/implant-biocompatibility-regulation` (+zh): FDA Sept 2023 ISO 10993-1 guidance (Docket FDA-2013-D-0350) — risk-based testing decisions, chemical assessment, nanotech/absorbable, intact-skin (FDA page HTTP 200).
