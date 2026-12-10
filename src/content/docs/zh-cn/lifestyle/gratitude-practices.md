@@ -47,6 +47,14 @@ sources:
     title: "Tan TT et al. (2023). Mindful gratitude journaling: psychological distress, quality of life and suffering in advanced cancer: a randomised controlled trial. BMJ Support Palliat Care 13:e389-e396"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40710210/"
+    title: "You M et al. (2025). Effects of Gratitude Journaling on Patients with Breast Cancer: A Randomized Controlled Trial. Curr Oncol 32:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40561230/"
+    title: "Gold KJ et al. (2025). Focusing on Close Relationships Associated With Improved Outcomes in a Workplace Gratitude Randomized Controlled Trial. J Occup Environ Med 67:956-961"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 感恩练习——写下让自己感激的事情、记录感恩日记或写感恩信——在自助领域很流行，有时也会被健康类应用程序记录。它们属于积极心理学干预。本页将相关说法与荟萃分析和试验进行比较。本页不是心理健康治疗建议。
@@ -71,6 +79,8 @@ sources:
 | Jackowska 2016（*J Health Psychol*） | 随机对照实验，119 名年轻女性；2 周感恩练习对比积极对照（记录日常事件）对比不干预 | 幸福感、乐观和睡眠质量提高，舒张压下降；与皮质醇无关联。[^jac] | 仅年轻女性；时间短。 |
 | Tolcher 2024（*J Am Coll Health*） | 大学生中三种感恩干预与对照组的研究 | 三个感恩组的幸福感随时间改善，对照组没有；感恩日记的影响最大。[^tol] | 大学生。 |
 | Tan 2023（*BMJ Support Palliat Care*） | 平行组、盲法随机对照试验；92 名痛苦评分升高的晚期癌症成人；7 天正念感恩日记（49 人）与常规日记（43 人）相比 | 两组的总体痛苦评分均较基线下降；7 天后感恩组的医院焦虑抑郁量表总分和灵性健康评分显著改善，对照组没有。[^tan2] | 仅一周；单中心；主动对照为常规日记。 |
+| You 2025（*Curr Oncol*） | 随机对照试验；韩国一所大学医院的 60 名乳腺癌患者；感恩日记（3 周内至少 10 篇，每周电话随访）与不干预相比 | 项目结束后，日记组的感恩、心理韧性和生活质量高于对照组。[^you] | 小样本、单中心；对照为不干预；自填问卷。 |
+| Gold 2025（*J Occup Environ Med*） | 在一个大型学术基层医疗科室进行的基于短信的“三件好事”随机试验；468 名受邀员工中 223 人参加；对 4,600 多篇记录进行内容编码 | 关于亲密关系和生命中重要之人的记录与幸福感指标的最大改善相关；并非所有“好事”都能改善结局。[^gol2] | 试验内部的内容分析；约一半受邀员工参加。 |
 
 [^cho]: Choi H 等，Proc Natl Acad Sci U S A 2025;122:e2425193122。
 [^dav]: Davis DE 等，J Couns Psychol 2016;63:20–31。
@@ -79,6 +89,8 @@ sources:
 [^jac]: Jackowska M 等，J Health Psychol 2016;21:2207–2217。
 [^tol]: Tolcher K 等，J Am Coll Health 2024;72:1321–1325。
 [^tan2]: Tan TT 等，BMJ Support Palliat Care 2023;13:e389–e396。
+[^you]: You M 等，Curr Oncol 2025;32:400。
+[^gol2]: Gold KJ 等，J Occup Environ Med 2025;67:956–961。
 
 ## 争议与悬而未决的问题
 

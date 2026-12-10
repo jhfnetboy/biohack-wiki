@@ -49,6 +49,10 @@ sources:
     title: "Teece AR et al. (2023). Daytime naps improve afternoon power and perceptual measures in elite rugby union athletes-a randomized cross-over trial. Sleep 46:"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42008265/"
+    title: "Gao C et al. (2026). Objectively Measured Daytime Napping Patterns and All-Cause Mortality in Older Adults. JAMA Netw Open 9:e267938"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 白天小睡在许多国家很常见，可穿戴设备常把它计入总睡眠。队列研究将习惯性小睡与健康结局相关联，但结果取决于小睡时长，而且小睡可能是其他问题的征兆。本页概述队列研究的荟萃分析，不是医疗建议。
@@ -73,6 +77,7 @@ sources:
 | Li 2023（*J Gerontol A Biol Sci Med Sci*） | 系统综述，35 项关于老年人小睡与认知的研究（23 项观察性，12 项干预） | 观察性研究提示小睡时长与认知功能之间可能存在倒 U 形关联：与不小睡和长时间小睡相比，短时间和中等时间的小睡有利于老年人的认知健康；干预研究的结果部分不一致。[^lij] | 小睡测量方法异质；作者呼吁更严谨的研究。 |
 | Li P 2023（*Alzheimers Dement*） | 使用体动记录仪测量白天小睡的老年人纵向队列 | 老年人随年龄增长小睡更长、更频繁，而阿尔茨海默病性痴呆的进展使小睡时长和频率的年增长增加一倍以上；更长、更频繁的小睡与更高的阿尔茨海默病性痴呆风险相关；过度小睡与一年后认知较差之间呈双向相关。[^lip] | 观察性；不能证明小睡导致痴呆。 |
 | Teece 2023（*Sleep*） | 随机交叉试验；15 名职业橄榄球联盟运动员；训练课之间白天小睡（不到 1 小时）与不小睡相比 | 小睡组表现更好：功率自行车 6 秒峰值功率更高，主观疲劳和肌肉酸痛更轻，在固定强度训练中的主观用力程度更低。[^tee] | 精英运动员小样本；只涉及短期表现，不涉及长期健康。 |
+| Gao 2026（*JAMA Netw Open*） | 前瞻性队列，Rush 记忆与衰老项目；1,338 名 56 岁及以上社区居住成人，用最长 14 天的体动记录仪测量白天小睡（上午 9 点至晚上 7 点之间的睡眠）；平均随访 8.3 年，最长 19 年 | 小睡时间更长（每增加 1 小时校正 HR 1.13）和小睡频率更高（每天多一次小睡校正 HR 1.07）与较高的全因死亡率相关；上午小睡者的死亡风险高于午后早些时候小睡者（校正 HR 1.30）；小睡时长的日间变异与死亡率无关。[^gao] | 观察性；单一美国队列，多为女性；不能证明因果关系。 |
 
 [^zho]: Zhong G 等，Sleep Med 2015;16:811–819。
 [^pan]: Pan Z 等，Sleep Med 2020;74:165–172。
@@ -81,6 +86,7 @@ sources:
 [^lij]: Li J 等，J Gerontol A Biol Sci Med Sci 2023;78:1853–1860。
 [^lip]: Li P 等，Alzheimers Dement 2023;19:158–168。
 [^tee]: Teece AR 等，Sleep 2023;46:zsad133。
+[^gao]: Gao C 等，JAMA Netw Open 2026;9:e267938。
 
 ## 争议与悬而未决的问题
 

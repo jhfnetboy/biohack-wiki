@@ -47,6 +47,10 @@ sources:
     title: "Cacheda F et al. (2026). Early detection of infectious diseases using wearable sensor data through personalized baseline deviation modelling. Digit Health 12:20552076261477919"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39018555/"
+    title: "Esmaeilpour Z et al. (2024). Detection of Common Respiratory Infections, Including COVID-19, Using Consumer Wearable Devices in Health Care Workers: Prospective Model Validation Study. JMIR Form Res 8:e53716"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 一些智能手表和智能戒指根据静息心率、心率变异性、皮肤温度和活动量的变化提供"疾病"或"就绪度"警报。其思路是感染会在症状出现之前改变这些信号。本页概述关于利用可穿戴设备早期检测呼吸道感染的研究。本页不是医疗建议，可穿戴设备的警报也不是诊断。
@@ -71,6 +75,7 @@ sources:
 | Phipps 2024（*npj Digit Med*） | 基于 Oura 智能戒指数据的算法研究，8,000 多名参与者，130 多万小时 | 症状前 COVID-19 检测的 ROC AUC 为 0.725 到 0.777，取决于校正方法；自我报告发热的检测 AUC 为 0.919 到 0.994；呼吸急促为 0.574 到 0.635；早期检测从报告阳性检测前平均 3.5 天提高到 4.1 天。[^phi] | 自我报告标签；算法开发研究。 |
 | Zwiers 2025，COVID-RED（*PLoS One*） | 前瞻性、单盲、两阶段随机交叉试验；17,825 名参与者佩戴 Ava 手环并报告症状；实验阶段使用结合手环数据和症状数据的算法，对照阶段仅使用每日症状报告 | 实验算法比症状报告更早发出警报（摘要报告为阳性 SARS-CoV-2 检测前中位数 0 天与 7 天）。在特定时间段内，其灵敏度高（93.8–99.2%），但特异度极低（0.8–4.2%）；按天计算灵敏度为 45–52%，特异度为 38–50%。实验算法高估了感染。[^zwi] | 交叉设计；多名作者受雇于参与研究的公司；仅针对 COVID-19。 |
 | Cacheda 2026（*Digit Health*） | 使用 Evidation 2019–2020 年 Fitbit 数据的回顾性观察队列；435 名参与者；机器学习模型利用个体相对自身基线的短期偏差 | 个性化基线偏差特征优于基础可穿戴特征；最佳配置的发作级 F1 分数为 0.784，警报平均比诊断早约 5.5 天；结合步数和睡眠特征时，在提前程度与准确性之间取得折中。[^cac] | 回顾性；单一数据集；未作为实时警报系统进行前瞻性测试。 |
+| Esmaeilpour 2024（*JMIR Form Res*） | 在医护人员中对先前开发的基于智能手表的呼吸道感染检测算法进行前瞻性验证；577 人入组，470 人完成 16 周研究；警报后进行病毒检测 | 共 665 次阳性警报；在 512 次随后进行呼吸道病毒检测的警报中，63 次确认有呼吸道感染；估计假阳性率约为每天预测的 2%，该人群中的阳性预测值为 4–10%。[^esm] | 许多警报后未进行检测；单一医疗系统；发病率影响预测值。 |
 
 [^mis]: Mishra T 等，Nat Biomed Eng 2020;4:1208–1220。
 [^ala]: Alavi A 等，Nat Med 2022;28:175–184。
@@ -79,6 +84,7 @@ sources:
 [^phi]: Phipps J 等，npj Digit Med 2024;7:136。
 [^zwi]: Zwiers LC 等，PLoS One 2025;20:e0325116。
 [^cac]: Cacheda F 等，Digit Health 2026;12:20552076261477919。
+[^esm]: Esmaeilpour Z 等，JMIR Form Res 2024;8:e53716。
 
 ## 争议与悬而未决的问题
 
