@@ -76,7 +76,7 @@ sidebar:
 | Does young blood rejuvenate old animals? | Joining circulations rejuvenated several tissues in mice. | C (animal) |
 | Is it the young factors or just dilution? | One study rejuvenated old mice by diluting their own plasma with saline-albumin, no young blood needed. | C |
 | Have young-plasma infusions helped people? | A small Alzheimer's trial found no efficacy signal; it was mainly a safety study. | A (small) |
-| Was it sold commercially? | Yes (Ambrosia, ~$8,000/liter). The FDA warned against it in 2019. | Regulatory record |
+| Was it sold commercially? | Yes (Ambrosia). The FDA warned against it in 2019. | Regulatory record |
 | Does plasma exchange reverse aging? | Early trials move some biomarkers; no outcome benefit for aging is shown. | Early clinical |
 
 ## Parabiosis: the animal roots
@@ -97,7 +97,7 @@ On 10 December 2026 ClinicalTrials.gov listed 15 studies for "therapeutic plasma
 
 ## Regulation: the Ambrosia case
 
-A startup, Ambrosia, sold young-donor plasma infusions for around $8,000 per liter, marketed for aging. On 19 February 2019 the FDA issued a safety notice advising consumers to be cautious about for-profit young-plasma infusions, stating there is no proven clinical benefit for aging, memory loss or diseases such as dementia or Parkinson's, and that plasma infusion carries infectious, allergic, respiratory and cardiovascular risks. FDA Commissioner Scott Gottlieb and CBER director Peter Marks said they were "concerned that some patients are being preyed upon". Ambrosia paused operations after the warning (The Verge).
+A startup, Ambrosia, sold young-donor plasma infusions, marketed for aging. On 19 February 2019 the FDA issued a safety notice advising consumers to be cautious about for-profit young-plasma infusions, stating there is no proven clinical benefit for aging, memory loss or diseases such as dementia or Parkinson's, and that plasma infusion carries infectious, allergic, respiratory and cardiovascular risks. FDA Commissioner Scott Gottlieb and CBER director Peter Marks said they were "concerned that some patients are being preyed upon". Ambrosia paused operations after the warning (The Verge).
 
 Plasma itself is FDA-recognised for specific indications (such as clotting-factor replacement and plasma exchange for conditions like thrombotic thrombocytopenic purpura), not for aging.
 
