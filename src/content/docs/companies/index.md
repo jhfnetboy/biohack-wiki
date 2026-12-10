@@ -76,6 +76,7 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 - [Regeneron](/companies/regeneron/)
 - [Orchard Therapeutics](/companies/orchard-therapeutics/)
 - [PTC Therapeutics](/companies/ptc-therapeutics/)
+- [Caribou Biosciences](/companies/caribou-biosciences/)
 
 ## Neurotech stubs (pre-existing)
 

@@ -94,6 +94,11 @@ Wishnitzer (1981) is a medical case note, not an efficacy trial for a “new sen
 
 Reported and discussed risks include infection, encapsulation, magnet corrosion if coatings fail, reduced fingertip sensitivity, interference with magnetic media/credit cards, and MRI contraindications. Quantitative incidence in DIY cohorts is poorly captured in peer-reviewed registries opened for this page.
 
+
+## Clinical vs DIY framing
+
+Wishnitzer (1981) is a hand-surgery case note about gamblers’ fingertip magnets—not a trial of a “sixth sense” product. Later HCI papers treat magnets as engineering sensors. Marketing that blurs those genres into medical benefit claims is unsupported by the sources opened for this page.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |

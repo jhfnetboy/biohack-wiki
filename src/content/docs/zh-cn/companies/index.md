@@ -76,6 +76,7 @@ sidebar:
 - [Regeneron](/zh-cn/companies/regeneron/)
 - [Orchard Therapeutics](/zh-cn/companies/orchard-therapeutics/)
 - [PTC Therapeutics](/zh-cn/companies/ptc-therapeutics/)
+- [Caribou Biosciences](/zh-cn/companies/caribou-biosciences/)
 
 ## 神经技术 stubs（既有）
 

@@ -46,6 +46,7 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Novartis (Zolgensma) | Onasemnogene / SMA AAV | `companies/novartis-zolgensma.md` (**written**) |
 | Orchard Therapeutics | Libmeldy/Lenmeldy MLD | `companies/orchard-therapeutics.md` (**written**) |
 | PTC Therapeutics | Ataluren / Translarna | `companies/ptc-therapeutics.md` (**written**) |
+| Caribou Biosciences | Allogeneic CRISPR CAR-T (registry) | `companies/caribou-biosciences.md` (**written**) |
 | Regeneron | NTLA-2001 collaborator | `companies/regeneron.md` (**written**) |
 | uniQure | Hemgenix hemophilia B | `companies/uniqure.md` (**written**) |
 | Sangamo Therapeutics | Tebas CCR5 ZFN | `companies/sangamo-therapeutics.md` (**written**) |
