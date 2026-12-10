@@ -19,7 +19,15 @@ link('Responsive neurostimulation', '响应式神经刺激', 'การกระ
 link('Focused ultrasound', '聚焦超声', 'อัลตราซาวด์แบบโฟกัส', 'neurohacking/neuromodulation/focused-ultrasound'),
 link('tACS, tRNS and TI', 'tACS、tRNS 与时间干涉', 'tACS, tRNS และ TI', 'neurohacking/neuromodulation/tacs-trns'),
 link('Cranial electrotherapy (CES)', '颅电刺激', 'การกระตุ้นไฟฟ้าทางกะโหลก', 'neurohacking/neuromodulation/cranial-electrotherapy'),
+link('Closed-loop DBS for depression', '用于抑郁症的闭环脑深部刺激', 'DBS แบบวงปิดสำหรับภาวะซึมเศร้า', 'neurohacking/neuromodulation/closed-loop-dbs-depression'),
+link('Sleep closed-loop stimulation', '睡眠闭环刺激', 'การกระตุ้นแบบวงปิดระหว่างการนอนหลับ', 'neurohacking/neuromodulation/sleep-closed-loop-stimulation'),
 ```
+
+### Neurotech → Neuroethics (`neurohacking/neuroethics`) — group only proposed
+```js
+link('Neurorights and neural data', '神经权利与神经数据隐私', 'สิทธิทางประสาทและข้อมูลประสาท', 'neurohacking/neuroethics/neurorights-and-neural-data'),
+```
+Until a Neuroethics group exists, link this page from the Neurotech overview or from the Non-invasive group.
 
 ### Neurotech → Non-invasive (`neurohacking/noninvasive`)
 ```js
