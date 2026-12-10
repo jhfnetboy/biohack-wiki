@@ -131,6 +131,7 @@ export default defineConfig({
 				Head: './src/components/Head.astro',
 				Hero: './src/components/landing/HomeHero.astro',
 				PageFrame: './src/components/PageFrame.astro',
+				Search: './src/components/Search.astro',
 			},
 			plugins: [
 				starlightLinksValidator({

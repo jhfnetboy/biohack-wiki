@@ -108,4 +108,4 @@ Pinned in `package.json` and `package-lock.json`:
 - `@astrojs/sitemap` 3.7.6
 - `starlight-links-validator` 0.27.0
 
-Search is Pagefind, built into the static output. There is no application server and no analytics script in this repository.
+Search has two layers. The header search box calls `/api/search`, a Cloudflare Pages Function (`functions/api/search.js`) that scans a build-time keyword index (`dist/search-index.<locale>.json`, written by `scripts/build-search-index.mjs` after `astro build`). It is locale-aware (en, zh-cn, th), handles Chinese and Thai queries, and caches answers at the edge. If the API is unreachable the box falls back to the Pagefind index that Starlight builds into `/pagefind/`. There is no database, no secret and no analytics script. Try the full stack locally with `npm run preview:edge`.
