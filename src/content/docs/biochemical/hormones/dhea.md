@@ -65,6 +65,10 @@ sources:
     title: "ClinicalTrials.gov search: dehydroepiandrosterone (557 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25279571/"
+    title: "Elraiyah T et al. (2014). Systemic DHEA in postmenopausal women with normal adrenal function: SR/MA. J Clin Endocrinol Metab 99(10):3536-42"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -83,6 +87,7 @@ DHEA (dehydroepiandrosterone) is an adrenal steroid that the body converts into 
 - **Qin et al. (2020).** Systematic review/meta of 23 RCTs of DHEA supplementation on lipids: no significant pooled change in total cholesterol, LDL-C or triglycerides vs control; **HDL-C may decrease**. Authors call for longer RCTs with major adverse cardiac events — a cardiometabolic caution against wellness “hormone optimisation” framing. **No regimen amounts reproduced.**
 
 
+- **Elraiyah et al. (2014).** Systematic review/meta of 23 RCTs (1 188 postmenopausal women with normal adrenal function): systemic DHEA was **not** associated with significant improvement in libido/sexual function (SMD 0.35, 95% CI −0.02 to 0.73; p=0.06; I²=62%); no clear effects on lipids, glucose, weight/BMI or BMD; confidence rated low (imprecision, bias, inconsistency). Complements Nair 2006’s null functional findings — low-confidence nulls for wellness DHEA claims.
 - **Nair et al. (2006).** Elderly women took DHEA and elderly men took DHEA, low-dose testosterone or placebo for 2 years. DHEA raised DHEA-S levels but had no significant effect on body composition, peak oxygen uptake, muscle strength or insulin sensitivity, and no quality-of-life gain. Women on DHEA had a small rise in bone density at the ultradistal radius. The authors concluded neither hormone had "physiologically relevant beneficial effects".
 - **Maggio et al. (2015).** Review of observational human studies (1994–2013) on DHEA/S and cognitive domains in older adults: mixed cross-sectional/longitudinal signals; neurosteroid biology is discussed but DHEA is **not** established as a proven cognitive drug. Distinct from the Nair/Cochrane intervention lane.
 - **Cochrane (Scheffers et al. 2015).** 28 trials (1,273 menopausal women). DHEA did not improve quality of life (SMD 0.16, −0.03 to 0.34) and was associated with androgenic side effects, mainly acne (OR 3.77, 1.36 to 10.4). Effects on menopausal symptoms were inconsistent.
