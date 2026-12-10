@@ -39,6 +39,26 @@ sources:
     title: "Chu M et al. (2025). Advances in Functional Near-Infrared Spectroscopy: Physical Principles and Expanding Applications in Neuroscience. J Biophotonics 18(11):e202500147 doi:10.1002/jbio.202500147"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33442557/"
+    title: "Yücel MA et al. (2021). Best practices for fNIRS publications. Neurophotonics 8(1):012101 doi:10.1117/1.NPh.8.1.012101"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36578778/"
+    title: "Kinder KT et al. (2022). Systematic review of fNIRS studies reveals inconsistent chromophore data reporting practices. Neurophotonics 9(4):040601 doi:10.1117/1.NPh.9.4.040601"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37229429/"
+    title: "Kwasa J et al. (2023). Demographic reporting and phenotypic exclusion in fNIRS. Front Neurosci 17:1086208 doi:10.3389/fnins.2023.1086208"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40897802/"
+    title: "Yücel MA et al. (2025). Quantifying the impact of hair and skin characteristics on fNIRS signal quality for enhanced inclusivity. Nat Hum Behav 9(12):2651-2668 doi:10.1038/s41562-025-02274-7"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34577313/"
+    title: "Uchitel J et al. (2021). Wearable, Integrated EEG-fNIRS Technologies: A Review. Sensors 21(18):6106 doi:10.3390/s21186106"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -84,12 +104,16 @@ Kernel 作者 2022 年的论文把 Flow 描述为一种时域 fNIRS 系统，旨
 - **间接测量。** fNIRS 从血氧变化推断脑活动，这种变化较慢，并受头皮和全身生理的影响。
 - **研究用途标注。** "仅供研究使用"的标注意味着该设备不作为诊断或治疗用途销售。
 - **深度限制。** 只能到达外层皮层。
+- **包容性。** 头发和皮肤特征会影响到达大脑的近红外光量。2023 年的一篇综述发现，fNIRS 论文很少报告人口学和表型细节，并对皮肤较深或头发较长、较卷曲的人群被排除表示担忧（Kwasa 2023）。2025 年一项纳入 115 人的研究量化了头发特性和皮肤色素沉着对信号质量的影响，并提出了元数据和头发处理方面的建议（Yücel 2025）。
+- **报告不一致。** 一项对 660 篇 fNIRS 论文的系统综述发现，报告血红蛋白指标的做法有五种，其中仅报告氧合血红蛋白最为常见，并呼吁建立标准做法（Kinder 2022）。功能性近红外光谱学会发布了报告 fNIRS 方法的最佳实践指南和检查清单（Yücel 2021）。
 
 ## 开放问题
 
 - 可穿戴时域 fNIRS 能否在实验室之外提供可靠的测量？
 - 在日常使用中，fNIRS 与脑电在脑机接口控制方面相比如何？
 - 这些设备的大型开放数据集能否支持可推广的脑状态模型？
+- 能否让硬件和分析在不同发型和肤色人群中同样有效？
+- 多模态可穿戴脑电-fNIRS 系统（Uchitel 2021）能否比单独使用任一信号提高脑机接口性能？
 
 ## 本页未核实
 

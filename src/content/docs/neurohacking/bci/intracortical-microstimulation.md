@@ -132,6 +132,12 @@ ICMS studies use investigational implants under research protocols. The arrays a
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Can stimulation produce sensations that users experience as natural rather than tingling or electric?
+- How long do stimulating electrodes keep working, given that electrode function declines over years?
+- How should consent, identity and data questions about writing information into the brain be handled?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no current strengths, frequencies, electrode placements or session lengths.

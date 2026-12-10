@@ -47,6 +47,18 @@ sources:
     title: "Huang S et al. (2024). U.S. public perceptions of the sensitivity of brain data. J Law Biosci 11(1):lsad032 doi:10.1093/jlb/lsad032"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27014511/"
+    title: "Maskeliunas R et al. (2016). Consumer-grade EEG devices: are they usable for control tasks? PeerJ 4:e1746 doi:10.7717/peerj.1746"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41667762/"
+    title: "Lee Y et al. (2026). A comprehensive evaluation framework for consumer-grade EEG devices: signal quality, robustness, and usability. Sci Rep 16(1):8408 doi:10.1038/s41598-026-39056-8"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35126800/"
+    title: "Paek AY et al. (2021). Concerns in the Blurred Divisions between Medical and Consumer Neurotechnology. IEEE Syst J 15(2):3069-3080 doi:10.1109/jsyst.2020.3032609"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -82,6 +94,8 @@ EEG measures voltage changes on the scalp caused by synchronised activity of lar
 | Mikhaylov 2024, *Sensors* | Three consumer devices versus a research-grade amplifier, resting state | All devices showed higher low-frequency power, characteristic of dry electrodes; one consumer headband matched the research amplifier most closely; Muse showed the poorest alignment. |
 | Markov 2025, *npj Biomed Innov* | Meta-analysis of 43 validation studies of wearable EEG sleep monitors against polysomnography | Moderate to substantial agreement overall; the light-sleep N1 stage was hardest to classify; deep sleep (N3) was most reliably detected; more electrodes improved N3 classification. |
 | de Gans 2024, *Sleep Med Rev* | Systematic review, 60 papers, 34 unique EEG-based wearables for sleep | 42 validation studies across diverse populations showed consistently high accuracy in sleep staging; feasibility studies indicated good tolerance and compliance. |
+| Maskeliunas 2016, *PeerJ* | Emotiv EPOC and NeuroSky MindWave; 10 subjects; concentration/relaxation and blink recognition | High variability in attention and meditation data; blink recognition below 50% for NeuroSky and above 75% for Emotiv; Emotiv about 9% better on concentration/relaxation tasks. |
+| Lee 2026, *Sci Rep* | Four consumer devices versus research-grade DSI-24; 30 participants; artefact detection, brain-wave validation, noise robustness | All devices detected non-neural artefacts and brain-wave signals; consumer devices showed alpha rhythm and noise robustness comparable to the research device, and higher usability scores. The authors propose a structured evaluation protocol. |
 | Huang 2024, *J Law Biosci* | Nationwide US survey of public perceptions of brain data | Brain data may be perceived as less sensitive than social security numbers but more sensitive than media preferences; not all inferences about mental experiences are seen as equally sensitive. |
 
 ## Regulation
@@ -93,6 +107,8 @@ FDA's general-wellness guidance (January 2026) describes its compliance policy f
 - **Claims versus validation.** Marketing often implies measurement of attention, stress or sleep quality that independent validation may not support.
 - **Device-to-device differences.** Consumer devices differed from each other and from research amplifiers in the studies above.
 - **Data privacy.** Brain-signal data can be sensitive; the Neurorights Foundation's 2024 review of consumer neurotechnology companies' privacy practices is summarised on the [neurorights page](/neurohacking/neuroethics/neurorights-and-neural-data/).
+- **Mixed validation results.** Studies reach different conclusions: some find consumer devices more artefact-prone and variable (Ratti 2017, Maskeliunas 2016), while a 2026 comparison found consumer devices comparable to a research device for alpha rhythm and noise robustness (Lee 2026).
+- **Medical versus consumer boundary.** Consumer headsets can be repurposed for medical use, and similar claims across medical and consumer devices raise consumer-safety questions (Paek 2021).
 - **Conflicts of interest.** Some authors of the scoping review had fellowship funding co-funded by a consumer EEG company.
 
 ## Open questions

@@ -39,6 +39,26 @@ sources:
     title: "Chu M et al. (2025). Advances in Functional Near-Infrared Spectroscopy: Physical Principles and Expanding Applications in Neuroscience. J Biophotonics 18(11):e202500147 doi:10.1002/jbio.202500147"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33442557/"
+    title: "Yücel MA et al. (2021). Best practices for fNIRS publications. Neurophotonics 8(1):012101 doi:10.1117/1.NPh.8.1.012101"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36578778/"
+    title: "Kinder KT et al. (2022). Systematic review of fNIRS studies reveals inconsistent chromophore data reporting practices. Neurophotonics 9(4):040601 doi:10.1117/1.NPh.9.4.040601"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37229429/"
+    title: "Kwasa J et al. (2023). Demographic reporting and phenotypic exclusion in fNIRS. Front Neurosci 17:1086208 doi:10.3389/fnins.2023.1086208"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40897802/"
+    title: "Yücel MA et al. (2025). Quantifying the impact of hair and skin characteristics on fNIRS signal quality for enhanced inclusivity. Nat Hum Behav 9(12):2651-2668 doi:10.1038/s41562-025-02274-7"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34577313/"
+    title: "Uchitel J et al. (2021). Wearable, Integrated EEG-fNIRS Technologies: A Review. Sensors 21(18):6106 doi:10.3390/s21186106"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -84,12 +104,16 @@ The 2022 paper by Kernel authors describes Flow as a time-domain fNIRS system de
 - **Indirect measure.** fNIRS infers brain activity from blood-oxygen changes, which are slow and affected by scalp and systemic physiology.
 - **Research-use labelling.** A "research use only" label means the device is not marketed for diagnosis or treatment.
 - **Depth limits.** Only the outer cortex is accessible.
+- **Inclusivity.** Hair and skin characteristics affect how much near-infrared light reaches the brain. A 2023 review found that demographic and phenotypic details are rarely reported in fNIRS papers and raised concern about the exclusion of people with darker skin or longer, curlier hair (Kwasa 2023). A 2025 study in 115 individuals quantified effects of hair properties and skin pigmentation on signal quality and proposed metadata and hair-management recommendations (Yücel 2025).
+- **Inconsistent reporting.** A systematic review of 660 fNIRS papers found five different practices for reporting haemoglobin measures, with reporting only oxygenated haemoglobin the most common, and called for a standard practice (Kinder 2022). The Society for Functional Near-Infrared Spectroscopy published best-practice guidelines and a checklist for reporting fNIRS methods (Yücel 2021).
 
 ## Open questions
 
 - Can wearable time-domain fNIRS deliver reliable measurements outside the laboratory?
 - How does fNIRS compare with EEG for BCI control in daily use?
 - Will large open datasets from these devices support generalisable brain-state models?
+- Can hardware and analysis be made to work equally well across hair types and skin tones?
+- Will multimodal wearable EEG-fNIRS systems (Uchitel 2021) improve BCI performance over either signal alone?
 
 ## Not verified for this page
 

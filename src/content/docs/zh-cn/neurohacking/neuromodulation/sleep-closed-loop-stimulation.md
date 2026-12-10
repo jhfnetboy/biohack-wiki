@@ -54,6 +54,14 @@ sources:
     title: "Hausdorf T et al. (2025). Stimulating the Stimulated Cortex: Frontocortical Anodal Electric Stimulation Combined With Closed-Loop Acoustic Stimulation During Sleep Impairs Memory Consolidation. Eur J Neurosci doi:10.1111/ejn.70266"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41229102/"
+    title: "Baldassarri A et al. (2026). The Effect of Closed-Loop Auditory Stimulation on Memory Consolidation and Sleep Physiology in an Ecological Setting. J Sleep Res 35(3):e70247 doi:10.1111/jsr.70247"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41263010/"
+    title: "Kasties V et al. (2025). Optimizing automated phase-targeted auditory stimulation protocols for procedural memory consolidation during sleep in a home setting. Sleep Adv 6(4):zpaf073 doi:10.1093/sleepadvances/zpaf073"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -88,6 +96,8 @@ sidebar:
 | Wunderlin 2023，*Age Ageing* | 32 名健康老年人，三晚，假刺激对照 | 慢波耦合纺锤波增加 24%；记忆和血浆 β 淀粉样蛋白的组间差异不显著。生理反应幅度与最长 3 个月后的记忆相关（探索性）。 |
 | Van den Bulcke 2025，*Am J Geriatr Psychiatry* | 15 名阿尔茨海默病患者，居家 2 周，开放标签，随机刺激或假刺激夜晚 | 在组水平上刺激增强了慢波活动和慢波睡眠；个体反应差异很大。摘要中无记忆结局。 |
 | Hausdorf 2025，*Eur J Neurosci* | 20 名 18 至 30 岁成人 | 在 CLAS 上加用阳极 tDCS，总体上未改善记忆巩固；流体智力较高者的记忆保持下降。 |
+| Baldassarri 2026，*J Sleep Res* | 34 名参与者，组间设计，在家一晚，刺激组与对照组 | 刺激增加了慢振荡幅度，但对记忆或警觉性没有行为学影响；作者指出样本量可能太小。 |
+| Kasties 2025，*Sleep Adv* | 在家使用移动设备和基于应用的手指敲击任务，比较两种自动相位靶向听觉刺激方案 | 在家实施可行，依从性高；复现了实验室结果；刺激次数较少、间隔较长的方案比次数较多、间隔较短的方案更能改善手指敲击序列的隔夜巩固。 |
 
 ## 争议与风险
 

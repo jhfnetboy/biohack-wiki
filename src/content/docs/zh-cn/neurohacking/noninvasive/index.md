@@ -19,6 +19,14 @@ sources:
     title: "FDA guidance: General Wellness: Policy for Low Risk Devices (January 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K222101"
+    title: "FDA 510(k) K222101: Prism (GrayMatters Health), 21 CFR 882.5050 biofeedback device, product code HCC, decision 17 Mar 2023"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://api.fda.gov/device/classification.json?search=product_code:OLY"
+    title: "openFDA classification: Magnetoencephalograph (OLY), Class 2, 21 CFR 882.1400"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
@@ -38,13 +46,13 @@ sidebar:
 
 ## 本栏目的页面
 
-| 页面 | 内容 |
-| --- | --- |
-| [脑电控制范式](/zh-cn/neurohacking/noninvasive/eeg-paradigms/) | 脑电脑机接口的运动想象、P300 和 SSVEP |
-| [消费级脑电设备](/zh-cn/neurohacking/noninvasive/consumer-eeg/) | 面向健康、睡眠和研究销售的头戴设备；信号质量与监管 |
-| [fNIRS 与 Kernel](/zh-cn/neurohacking/noninvasive/fnirs-kernel/) | 皮层血氧的光学测量 |
-| [神经反馈](/zh-cn/neurohacking/noninvasive/neurofeedback/) | 利用实时反馈训练脑活动 |
-| [OPM-MEG](/zh-cn/neurohacking/noninvasive/opm-meg/) | 可穿戴脑磁图 |
+| 页面 | 内容 | 美国监管依据 |
+| --- | --- | --- |
+| [脑电控制范式](/zh-cn/neurohacking/noninvasive/eeg-paradigms/) | 脑电脑机接口的运动想象、P300 和 SSVEP | 取决于设备和宣称；见该页 |
+| [消费级脑电设备](/zh-cn/neurohacking/noninvasive/consumer-eeg/) | 面向健康、睡眠和研究销售的头戴设备；信号质量与监管 | 取决于宣称；FDA 一般健康指导文件（2026 年 1 月） |
+| [fNIRS 与 Kernel](/zh-cn/neurohacking/noninvasive/fnirs-kernel/) | 皮层血氧的光学测量 | Kernel Flow 2 标注"仅供研究使用" |
+| [神经反馈](/zh-cn/neurohacking/noninvasive/neurofeedback/) | 利用实时反馈训练脑活动 | 生物反馈设备，21 CFR 882.5050；K222101（Prism）于 2023 年 3 月 17 日获批 |
+| [OPM-MEG](/zh-cn/neurohacking/noninvasive/opm-meg/) | 可穿戴脑磁图 | 脑磁图仪为 II 类，21 CFR 882.1400（产品代码 OLY）；未识别出专门针对 OPM 的 510(k) |
 
 面向消费者销售的记录设备，如果没有诊断或治疗宣称，与医疗器械的对待方式不同；FDA 的一般健康指导文件见消费级脑电设备页。
 

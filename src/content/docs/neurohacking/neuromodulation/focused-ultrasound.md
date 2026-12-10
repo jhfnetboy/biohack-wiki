@@ -159,6 +159,12 @@ The FDA's 2016 announcement reported nearly a 50% improvement in a composite tre
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- How does irreversible ablation compare with adjustable DBS over many years of follow-up?
+- Can low-intensity transcranial ultrasound be tested in larger, standardised studies that allow results to be compared?
+- Which patients are most likely to have persistent gait or sensory side effects after ablation?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no sonication parameters, targets or session lengths.

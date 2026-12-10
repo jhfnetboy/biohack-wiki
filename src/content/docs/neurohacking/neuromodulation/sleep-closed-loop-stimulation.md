@@ -54,6 +54,14 @@ sources:
     title: "Hausdorf T et al. (2025). Stimulating the Stimulated Cortex: Frontocortical Anodal Electric Stimulation Combined With Closed-Loop Acoustic Stimulation During Sleep Impairs Memory Consolidation. Eur J Neurosci doi:10.1111/ejn.70266"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41229102/"
+    title: "Baldassarri A et al. (2026). The Effect of Closed-Loop Auditory Stimulation on Memory Consolidation and Sleep Physiology in an Ecological Setting. J Sleep Res 35(3):e70247 doi:10.1111/jsr.70247"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41263010/"
+    title: "Kasties V et al. (2025). Optimizing automated phase-targeted auditory stimulation protocols for procedural memory consolidation during sleep in a home setting. Sleep Adv 6(4):zpaf073 doi:10.1093/sleepadvances/zpaf073"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -88,6 +96,8 @@ Deep (slow-wave) sleep is marked by slow brain waves that are linked to memory c
 | Wunderlin 2023, *Age Ageing* | 32 healthy older adults, three nights, sham-controlled | A 24% increase in slow-wave-coupled spindles; no significant group difference in memory or plasma amyloid-beta. Physiological response size was associated with memory up to 3 months later (exploratory). |
 | Van den Bulcke 2025, *Am J Geriatr Psychiatry* | 15 people with Alzheimer's disease, 2 weeks at home, open label, random stimulation or sham nights | Stimulation enhanced slow-wave activity and slow-wave sleep at group level; individual responses varied widely. No memory outcome in the abstract. |
 | Hausdorf 2025, *Eur J Neurosci* | 20 adults aged 18 to 30 | Adding anodal tDCS to CLAS did not improve memory consolidation overall; in people with higher fluid intelligence, retention decreased. |
+| Baldassarri 2026, *J Sleep Res* | 34 participants, between-subjects, one night at home, stimulation versus control | Stimulation increased slow-oscillation amplitude, but there were no behavioural effects on memory or vigilance; the authors note the sample may have been too small. |
+| Kasties 2025, *Sleep Adv* | Automated phase-targeted auditory stimulation with a mobile device and app-based finger-tapping task at home; two protocols compared | Feasible at home with high adherence; lab findings replicated; fewer stimuli spaced further apart improved overnight consolidation of a finger-tapping sequence more than more stimuli spaced closer together. |
 
 ## Controversies and risks
 

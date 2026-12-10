@@ -130,6 +130,12 @@ Commercial hands generally do not give the user a natural sense of touch. Implan
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Can comfort and weight, the commonest user complaints in one cohort, be improved without losing function?
+- Do bench grasp-test results predict daily usefulness and reliability at home?
+- Can low-cost 3D-printed hands close the performance gap seen in bench tests?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no prices or fitting advice.

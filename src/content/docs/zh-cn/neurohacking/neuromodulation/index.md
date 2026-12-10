@@ -19,6 +19,30 @@ sources:
     title: "About Neuromodulation (International Neuromodulation Society)"
     accessed: "2026-11-20"
     type: "primary"
+  - url: "https://api.fda.gov/device/pma.json?search=pma_number:%22P960009%22+AND+supplement_number:%22%22"
+    title: "openFDA PMA P960009: Medtronic Activa Tremor Control System (DBS), original approval 31 Jul 1997"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://api.fda.gov/device/pma.json?search=pma_number:%22P100026%22+AND+supplement_number:%22%22"
+    title: "openFDA PMA P100026: NeuroPace RNS System, original approval 14 Nov 2013"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://api.fda.gov/device/pma.json?search=pma_number:%22P150038%22+AND+supplement_number:%22%22"
+    title: "openFDA PMA P150038: Exablate (MR-guided focused ultrasound), original approval 11 Jul 2016"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://api.fda.gov/device/510k.json?search=k_number:DEN070003"
+    title: "openFDA De Novo DEN070003: Neuronetics NeuroStar TMS System, decision 7 Oct 2008, product code OBP"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://api.fda.gov/device/pma.json?search=pma_number:P970003"
+    title: "openFDA PMA P970003: LivaNova VNS Therapy System (epilepsy, product code LYJ), original approval 16 Jul 1997; supplement S050 (depression, product code MUZ) approved 15 Jul 2005"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.federalregister.gov/documents/2019/12/20/2019-27295/neurological-devices-reclassification-of-cranial-electrotherapy-stimulator-devices-intended-to-treat"
+    title: "FDA final order, 84 FR 70003 (20 Dec 2019): reclassification of CES devices for anxiety and/or insomnia to Class II; PMA required for depression"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
@@ -39,16 +63,16 @@ sidebar:
 
 | 页面 | 内容 | 美国监管依据 |
 | --- | --- | --- |
-| [脑深部电刺激](/zh-cn/neurohacking/neuromodulation/deep-brain-stimulation/) | 用于运动障碍及其他疾病的植入式刺激 | 见该页 |
-| [响应式神经刺激](/zh-cn/neurohacking/neuromodulation/responsive-neurostimulation/) | 用于癫痫的闭环刺激 | 见该页 |
+| [脑深部电刺激](/zh-cn/neurohacking/neuromodulation/deep-brain-stimulation/) | 用于运动障碍及其他疾病的植入式刺激 | 原始 PMA P960009 于 1997 年 7 月 31 日获批（openFDA） |
+| [响应式神经刺激](/zh-cn/neurohacking/neuromodulation/responsive-neurostimulation/) | 用于癫痫的闭环刺激 | PMA P100026 于 2013 年 11 月 14 日获批（openFDA） |
 | [TMS 与 rTMS](/zh-cn/neurohacking/neuromodulation/tms/) | 经头皮的磁脉冲 | 抑郁症首个 De Novo，2008 年 10 月 7 日 |
 | [tDCS](/zh-cn/neurohacking/neuromodulation/tdcs/) | 经头皮的微弱直流电 | 未发现治疗许可 |
 | [颅电刺激](/zh-cn/neurohacking/neuromodulation/cranial-electrotherapy/) | 施加于头部的电流 | 2019 年对焦虑和失眠重新分类 |
 | [迷走神经刺激](/zh-cn/neurohacking/neuromodulation/vagus-nerve/) | 植入式和耳部迷走神经刺激 | 癫痫 1997 年，抑郁症 2005 年 |
 | [用于抑郁症的闭环脑深部刺激](/zh-cn/neurohacking/neuromodulation/closed-loop-dbs-depression/) | 治疗抵抗性抑郁症的生物标志物驱动刺激 | 研究性质 |
 | [睡眠闭环刺激](/zh-cn/neurohacking/neuromodulation/sleep-closed-loop-stimulation/) | 睡眠中与慢波同步的声音 | 研究用途 |
-| [聚焦超声](/zh-cn/neurohacking/neuromodulation/focused-ultrasound/) | 用于调控或损毁脑组织的超声 | 见该页 |
-| [tACS、tRNS 与 TI](/zh-cn/neurohacking/neuromodulation/tacs-trns/) | 交流、随机噪声和时间干涉电流 | 见该页 |
+| [聚焦超声](/zh-cn/neurohacking/neuromodulation/focused-ultrasound/) | 用于调控或损毁脑组织的超声 | PMA P150038 于 2016 年 7 月 11 日获批（openFDA） |
+| [tACS、tRNS 与 TI](/zh-cn/neurohacking/neuromodulation/tacs-trns/) | 交流、随机噪声和时间干涉电流 | 未发现用于脑部的美国许可 |
 
 
 本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。

@@ -140,6 +140,12 @@ Neurofeedback shows a person a live signal from their own brain, usually EEG and
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Can any neurofeedback protocol show a benefit over well-designed sham feedback in double-blind trials?
+- Is the time and cost of many training sessions justified if benefit over sham is unproven?
+- Which outcome measures best separate specific effects from expectation and practice?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no training protocols or session counts.

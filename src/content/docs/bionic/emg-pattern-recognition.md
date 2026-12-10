@@ -132,6 +132,12 @@ When a muscle contracts it produces small electrical signals that electrodes on 
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Can pattern-recognition control stay reliable when electrode shift, sweat, fatigue and limb position change the signals?
+- Can systems meet the criterion of minimal training outside the lab?
+- Will more robust control reduce the high rejection rates of prosthetic hands?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no algorithm code or calibration settings.

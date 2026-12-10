@@ -122,6 +122,12 @@ A cochlear implant (CI) bypasses damaged hair cells in the inner ear and stimula
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- How can outcomes in noisy environments be improved, given that average users still struggle in noise?
+- How should clinicians balance implantation with the concerns of Deaf communities about language and culture?
+- Can residual hearing be preserved more reliably, reducing a concern that deters some adults?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no mapping parameters or surgical steps.

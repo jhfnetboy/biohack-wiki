@@ -51,6 +51,14 @@ sources:
     title: "Kalagara R et al. (2025). Complications of Implanted Vagus Nerve Stimulation: A Systematic Review and Meta-Analysis. Cerebrovasc Dis 54(1):112-120 doi:10.1159/000536362"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38273617/"
+    title: "Genovese MC et al. (2020). Safety and efficacy of neurostimulation with a miniaturised vagus nerve stimulation device in patients with multidrug-refractory rheumatoid arthritis: a two-stage multicentre, randomised pilot study. Lancet Rheumatol 2(9):e527-e538 doi:10.1016/S2665-9913(20)30172-7"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36167034/"
+    title: "Ananda R et al. (2023). Efficacy and Safety of Vagus Nerve Stimulation in Stroke Rehabilitation: A Systematic Review and Meta-Analysis. Cerebrovasc Dis 52(3):239-250 doi:10.1159/000526470"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -89,6 +97,8 @@ regulatoryStatus: "美国：植入式迷走神经刺激获批用于癫痫（PMA 
 | Aaronson 2017，*Am J Psychiatry* | 795 名患者，5 年观察性登记，美国 61 个中心 | 辅助 VNS 组的 5 年累计应答率（67.6% 对 40.9%）和缓解率（43.3% 对 25.7%）高于常规治疗组。非随机。 |
 | Dawson 2021，*Lancet*（VNS-REHAB） | 108 名缺血性卒中后至少 9 个月的参与者；关键、三盲、假刺激对照 | 与康复配对的 VNS 使上肢损伤评分改善 5.0 分，假刺激为 2.4 分（差值 2.6）；90 天时有临床意义的应答为 47% 对 24%。 |
 | Conway 2025，*Brain Stimul* | 493 名严重治疗抵抗性抑郁症成人；12 个月随机、假刺激对照 | 主要结局（MADRS 应答时间百分比）未能区分主动与假刺激；多项次要指标有利于主动 VNS；主动 VNS 组呼吸困难更多。 |
+| Genovese 2020，*Lancet Rheumatol* | 14 名多药难治性类风湿关节炎患者；首次人体两阶段试点研究，部分随机、假刺激对照 | 无与器械或治疗相关的严重不良事件；各有 1 名患者出现与手术相关的霍纳综合征和声带麻痹，均已缓解，无临床显著后遗症；作者报告症状和体征减轻。由 SetPoint Medical 资助。 |
+| Ananda 2023，*Cerebrovasc Dis* | 系统综述与荟萃分析，7 项随机对照试验，236 名卒中患者 | 干预后第 1 天和第 90 天上肢感觉运动评分改善（第 90 天为中等确定性），第 30 天未改善；不良事件总体轻微且自限；长期疗效和安全性尚不清楚。 |
 | Tan 2023，*J Affect Disord* | 荟萃分析，12 项研究，838 名参与者，经皮耳部 VNS 治疗抑郁症 | 相比假刺激降低了抑郁评分；证据质量低至极低。 |
 | Touma 2022，*Epilepsia* | ILAE 系统综述和荟萃分析，30 项研究（6 项 RCT），药物难治性癫痫 | VNS：长期随访时合并平均癫痫发作频率下降 34.7%（五项观察性研究）；最常见的 VNS 并发症是声音嘶哑、咳嗽和咽喉痛。 |
 | Kalagara 2025，*Cerebrovasc Dis* | 荟萃分析，21 项 RCT，1474 名植入患者 | 最常见的不良事件：声音改变或嘶哑（45.5%）、感觉异常（15.8%）、咳嗽（15.0%）、呼吸困难（14.3%）、疼痛（11.5%）；并发症被描述为轻微和一过性。 |
@@ -99,6 +109,7 @@ regulatoryStatus: "美国：植入式迷走神经刺激获批用于癫痫（PMA 
 - **结局选择很重要。** 在 Conway 2025 中，主要量表为中性，而次要量表有利于 VNS。
 - **副作用。** 在一年期假刺激对照试验中，呼吸困难（VNS 的已知副作用）在主动 VNS 组更常见（Conway 2025）。
 - **非侵入式宣称。** 耳部刺激被广泛销售，但抑郁症荟萃分析中的证据质量较低。
+- **新适应证的手术风险。** 类风湿关节炎试点研究中，各有 1 名患者出现与手术相关的霍纳综合征和声带麻痹（Genovese 2020）。
 - **行业关联。** 抑郁症试验的作者声明与制造商有咨询或研究关系。
 
 ## 开放问题

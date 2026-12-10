@@ -51,6 +51,14 @@ sources:
     title: "Kalagara R et al. (2025). Complications of Implanted Vagus Nerve Stimulation: A Systematic Review and Meta-Analysis. Cerebrovasc Dis 54(1):112-120 doi:10.1159/000536362"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38273617/"
+    title: "Genovese MC et al. (2020). Safety and efficacy of neurostimulation with a miniaturised vagus nerve stimulation device in patients with multidrug-refractory rheumatoid arthritis: a two-stage multicentre, randomised pilot study. Lancet Rheumatol 2(9):e527-e538 doi:10.1016/S2665-9913(20)30172-7"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36167034/"
+    title: "Ananda R et al. (2023). Efficacy and Safety of Vagus Nerve Stimulation in Stroke Rehabilitation: A Systematic Review and Meta-Analysis. Cerebrovasc Dis 52(3):239-250 doi:10.1159/000526470"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -89,6 +97,8 @@ The vagus nerve carries signals between the brainstem and organs in the chest an
 | Aaronson 2017, *Am J Psychiatry* | 795 patients, 5-year observational registry, 61 US sites | Adjunctive VNS group had a higher 5-year cumulative response rate (67.6% vs 40.9%) and remission rate (43.3% vs 25.7%) than treatment as usual. Not randomised. |
 | Dawson 2021, *Lancet* (VNS-REHAB) | 108 participants at least 9 months after ischaemic stroke; pivotal, triple-blind, sham-controlled | Arm-impairment score improved by 5.0 points with VNS paired with rehabilitation versus 2.4 with sham (difference 2.6); clinically meaningful response at 90 days in 47% versus 24%. |
 | Conway 2025, *Brain Stimul* | 493 adults with marked treatment-resistant depression; 12-month randomised, sham-controlled | Primary outcome (percent time in response on the MADRS) did not distinguish active from sham; several secondary measures favoured active VNS; more shortness of breath with active VNS. |
+| Genovese 2020, *Lancet Rheumatol* | 14 patients with multidrug-refractory rheumatoid arthritis; first-in-human two-stage pilot, partly randomised and sham-controlled | No device- or treatment-related serious adverse events; surgery-related Horner's syndrome and vocal cord paralysis in one patient each, resolved without clinically significant sequelae; authors report reduced signs and symptoms. Funded by SetPoint Medical. |
+| Ananda 2023, *Cerebrovasc Dis* | Systematic review and meta-analysis, 7 RCTs, 236 stroke patients | Upper-limb sensorimotor scores improved at day 1 and day 90 after the intervention (moderate certainty at day 90), not at day 30; adverse events generally mild and self-limiting; long-term efficacy and safety unclear. |
 | Tan 2023, *J Affect Disord* | Meta-analysis, 12 studies, 838 participants, transcutaneous auricular VNS for depression | Reduced depression scores versus sham; evidence quality low to very low. |
 | Touma 2022, *Epilepsia* | ILAE systematic review and meta-analysis, 30 studies (6 RCTs), drug-resistant epilepsy | VNS: pooled mean seizure-frequency decrease 34.7% at long-term follow-up (five observational studies); most common VNS complications were hoarseness, cough and throat pain. |
 | Kalagara 2025, *Cerebrovasc Dis* | Meta-analysis, 21 RCTs, 1474 implanted patients | Most common adverse events: voice alteration or hoarseness (45.5%), paresthesia (15.8%), cough (15.0%), dyspnea (14.3%), pain (11.5%); complications described as mild and transient. |
@@ -99,7 +109,8 @@ The vagus nerve carries signals between the brainstem and organs in the chest an
 - **Outcome choice matters.** In Conway 2025 the primary scale was neutral while secondary scales favoured VNS.
 - **Side effects.** In the one-year sham-controlled trial, shortness of breath (dyspnea), a known side effect of VNS, was more frequent with active VNS (Conway 2025).
 - **Non-invasive claims.** Ear-based stimulation is marketed widely, but the evidence quality in the depression meta-analysis was low.
-- **Industry ties.** Authors of the depression trials declare consulting or research relationships with the manufacturer.
+- **Surgical risks in new indications.** The rheumatoid arthritis pilot reported surgery-related Horner's syndrome and vocal cord paralysis in one patient each (Genovese 2020).
+- **Industry ties.**- **Industry ties.** Authors of the depression trials declare consulting or research relationships with the manufacturer.
 
 ## Open questions
 

@@ -34,6 +34,26 @@ sources:
     title: "BioWorld (22 Jul 2026): Science Corp. launches its Prima retinal implant in Europe with CE mark under the MDR"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://www.federalregister.gov/documents/2021/05/20/2021-10622/implanted-brain-computer-interface-devices-for-patients-with-paralysis-or-amputation-non-clinical"
+    title: "Federal Register (20 May 2021): availability of FDA final guidance \"Implanted Brain-Computer Interface (BCI) Devices for Patients with Paralysis or Amputation—Non-Clinical Testing and Clinical Considerations\""
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://webstore.iec.ch/en/publication/83033"
+    title: "ISO/IEC 8663:2025, Information technology — Brain-computer interfaces — Vocabulary (edition 1.0, September 2025)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41328405/"
+    title: "Zhu R et al. (2025). Paradigm Shift in Global Governance of Medical Brain-Computer Interface: Addressing Practical Challenges Through Institutional Innovation. Risk Manag Healthc Policy 18:3755-3768 doi:10.2147/RMHP.S555754"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41364937/"
+    title: "Patrick-Krueger KM et al. (2025). The state of science convergence in implantable brain-computer interface clinical trials. J Neural Eng 22(6) doi:10.1088/1741-2552/ae2a6f"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42229507/"
+    title: "Swanson E et al. (2026). Recalibration of implantable brain-computer interfaces to enable long-term independent use—a systematic review. J Neural Eng 23(3) doi:10.1088/1741-2552/ae7694"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
@@ -67,6 +87,30 @@ sidebar:
 | 欧盟 | 2026 年的一篇会议论文把植入式脑机接口描述为欧盟医疗器械法规（MDR）附件八下的 III 类（高风险）有源植入式器械，需要公告机构进行合格评定，并称欧盟尚无针对脑机接口的专门指南或特殊认证途径。 | 2026 年格拉茨脑机接口会议论文集 |
 
 BioWorld 于 2026 年 7 月 22 日报道，Science Corp. 在依据 MDR 获得 CE 标志后在欧洲推出其 Prima 视网膜植入物；那是一种视觉假体，不是运动或沟通脑机接口。在所查阅的来源中未发现获得 CE 标志的运动或沟通脑机接口。
+
+### 指南与标准
+
+- **美国指南。** 2021 年 5 月，FDA 发布了最终指南《用于瘫痪或截肢患者的植入式脑机接口（BCI）器械——非临床测试和临床考虑》，对旨在恢复丧失的运动或感觉功能的植入式脑机接口的非临床测试和临床研究提出建议。FDA 指南文件是不具约束力的建议。
+- **国际标准。** ISO/IEC 发布了 ISO/IEC 8663:2025《信息技术——脑机接口——词汇》（第 1.0 版，2025 年 9 月），定义了脑机接口领域使用的术语和分类。
+- **三地比较。** 2025 年的一篇政策分析比较了中国、美国和欧盟，把中国的医用脑机接口治理描述为政府主导、安全优先，把美国描述为创新驱动、灵活，把欧盟描述为严格降低风险的模式；作者建议建立全生命周期监管、监管沙盒和神经权利（Zhu 2025）。
+
+## 本栏目页面
+
+| 页面 | 主题 |
+| --- | --- |
+| [犹他阵列](/zh-cn/neurohacking/bci/utah-array/) | BrainGate 等试验使用的穿透式微电极阵列 |
+| [ECoG](/zh-cn/neurohacking/bci/ecog/) | 置于大脑表面的电极 |
+| [皮层内微刺激](/zh-cn/neurohacking/bci/intracortical-microstimulation/) | 向皮层写入感觉信息 |
+| [语音解码](/zh-cn/neurohacking/bci/speech-decoding/) | 从脑信号解码试图说出的言语 |
+| [Neuralink N1](/zh-cn/neurohacking/bci/neuralink-n1/) 和 [Synchron Stentrode](/zh-cn/neurohacking/bci/synchron-stentrode/) | 两家公司的设备项目 |
+
+## 共同的开放问题
+
+以下问题在本栏目各设备页面中反复出现。
+
+- **重新校准。** 随着神经信号变化，解码性能会漂移。2026 年的一项系统综述发现，重新校准的做法差异很大，通常由研究方案而非临床需要决定；基于 ECoG 的植入物通常比微电极阵列需要更少的重新校准（Swanson 2026）。
+- **长期独立使用。** 参与者依赖研究团队的支持，尚未证明在人群层面带来益处。
+- **试验中的伦理与治理。** 2025 年一项对开展植入式脑机接口试验的 21 个研究团队（1998–2023 年 161 篇论文）的分析发现，学科整合不均衡，许多团队结合了工程和临床专长，却忽略了伦理、法律和社会维度（Patrick-Krueger 2025）。
 
 ## 本页未核实
 

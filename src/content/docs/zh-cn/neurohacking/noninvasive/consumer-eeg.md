@@ -47,6 +47,18 @@ sources:
     title: "Huang S et al. (2024). U.S. public perceptions of the sensitivity of brain data. J Law Biosci 11(1):lsad032 doi:10.1093/jlb/lsad032"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27014511/"
+    title: "Maskeliunas R et al. (2016). Consumer-grade EEG devices: are they usable for control tasks? PeerJ 4:e1746 doi:10.7717/peerj.1746"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41667762/"
+    title: "Lee Y et al. (2026). A comprehensive evaluation framework for consumer-grade EEG devices: signal quality, robustness, and usability. Sci Rep 16(1):8408 doi:10.1038/s41598-026-39056-8"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35126800/"
+    title: "Paek AY et al. (2021). Concerns in the Blurred Divisions between Medical and Consumer Neurotechnology. IEEE Syst J 15(2):3069-3080 doi:10.1109/jsyst.2020.3032609"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -82,6 +94,8 @@ regulatoryStatus: "取决于宣称：FDA 的一般健康指导文件（2026 年 
 | Mikhaylov 2024，*Sensors* | 三款消费级设备与研究级放大器对比，静息状态 | 所有设备的低频功率都更高，这是干电极的特点；一款消费级头环与研究级放大器最接近；Muse 的一致性最差。 |
 | Markov 2025，*npj Biomed Innov* | 43 项可穿戴脑电睡眠监测设备与多导睡眠图对比的验证研究荟萃分析 | 总体一致性为中等到较强；浅睡 N1 期最难分类；深睡（N3）最可靠；电极更多可改善 N3 分类。 |
 | de Gans 2024，*Sleep Med Rev* | 系统综述，60 篇论文，34 种用于睡眠的脑电可穿戴设备 | 覆盖不同人群的 42 项验证研究显示睡眠分期检测的准确度一直较高；可行性研究表明耐受性好、依从性高。 |
+| Maskeliunas 2016，*PeerJ* | Emotiv EPOC 和 NeuroSky MindWave；10 名受试者；专注/放松和眨眼识别 | 注意力和冥想数据变异性高；眨眼识别准确率 NeuroSky 低于 50%，Emotiv 高于 75%；在专注/放松任务中 Emotiv 约好 9%。 |
+| Lee 2026，*Sci Rep* | 四款消费级设备对比研究级 DSI-24；30 名参与者；伪迹检测、脑波验证、抗噪性 | 所有设备都能检测到非神经生理伪迹和脑波信号；消费级设备的 α 节律和抗噪性与研究级设备相当，可用性评分更高。作者提出了一套结构化评估方案。 |
 | Huang 2024，*J Law Biosci* | 美国全国性调查，公众对脑数据的看法 | 脑数据可能被认为不如社会安全号码敏感，但比媒体偏好等敏感；并非所有关于心理体验的推断都被视为同样敏感。 |
 
 ## 监管
@@ -93,6 +107,8 @@ FDA 的一般健康指导文件（2026 年 1 月）描述了其对促进健康�
 - **宣称与验证。** 营销常常暗示能测量注意力、压力或睡眠质量，而独立验证未必支持。
 - **设备间差异。** 在上述研究中，消费级设备之间以及与研究级放大器之间都存在差异。
 - **数据隐私。** 脑信号数据可能很敏感；神经权利基金会 2024 年对消费级神经技术公司隐私做法的审查，见[神经权利页](/zh-cn/neurohacking/neuroethics/neurorights-and-neural-data/)。
+- **验证结果不一。** 各项研究结论不同：有的发现消费级设备更易受伪迹影响、变异更大（Ratti 2017，Maskeliunas 2016），而 2026 年的一项对比发现，消费级设备在 α 节律和抗噪性方面与研究级设备相当（Lee 2026）。
+- **医疗与消费的界限。** 消费级头戴设备可能被改用于医疗用途，医疗设备与消费设备的宣称相似，引发消费者安全问题（Paek 2021）。
 - **利益冲突。** 范围综述的部分作者获得了由一家消费级脑电公司共同资助的奖学金。
 
 ## 开放问题
