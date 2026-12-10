@@ -38,6 +38,14 @@ sources:
     title: "Bull FC et al. (2020). World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med 54:1451-1462"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42070794/"
+    title: "Gale JT et al. (2026). The Acute Effects of Interrupting Prolonged Sitting With Regular Activity Breaks on Postprandial Glucose and Insulin in Adults: A Systematic Review and Meta-Analysis. Obes Rev 27:e70152"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39267013/"
+    title: "Chang Q et al. (2024). Replacement of sedentary behavior with various physical activities and the risk of all-cause and cause-specific mortality. BMC Med 22:385"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Sedentary behaviour means sitting or reclining while awake with very low energy use, such as desk work or watching television. Wearables now count sitting time and remind people to move. This page summarises what accelerometer-based cohort studies and trials of sitting breaks report. It is not medical advice.
@@ -59,6 +67,8 @@ Sedentary behaviour means sitting or reclining while awake with very low energy 
 | Loh 2020 (*Sports Med*) | Systematic review and meta-analysis of trials comparing activity breaks during sitting with continuous sitting; 37 studies in the meta-analysis | Standardised mean differences in favour of breaks: glucose −0.54, insulin −0.56, triglycerides −0.26; possible publication bias for triglycerides.[^loh] | Acute post-meal markers only. |
 | Wu 2023 (*Int J Nurs Stud*) | Systematic review and meta-analysis, 18 studies (11 prospective cohorts, 7 cross-sectional) | Prolonged sedentary time and usual sedentary bout duration showed nonlinear dose-response; only extremely high levels of prolonged patterns significantly increased risk of adverse outcomes independent of physical activity; independence from total sedentary time inconclusive.[^wu] | Few studies adjusted for total sedentary time. |
 | Bull 2020 (*Br J Sports Med*), WHO 2020 guidelines | Guideline summary | The guidelines recommend reducing sedentary behaviours across all age groups and abilities, although evidence was insufficient to quantify a sedentary-behaviour threshold.[^who] |
+| Gale 2026 (*Obes Rev*) | Systematic review and meta-analysis of activity breaks during prolonged sitting; 53 studies, 39 in meta-analysis | Activity breaks lowered post-meal glucose (SMD −0.30) and insulin (SMD −0.30) incremental area under the curve versus prolonged sitting; walking breaks had the greatest effect.[^gal] | Acute post-meal markers; break frequency details not repeated here. |
+| Chang 2024 (*BMC Med*) | Prospective cohorts (UK Biobank and NHANES) with isotemporal substitution modelling | Longer sitting was linked to higher all-cause and cause-specific mortality than sitting less than 5 h/day; replacing sedentary time with physical activity, even 30 minutes of walking for pleasure, reduced all-cause mortality risk by 3.5% (HR 0.965).[^cha] | Observational; modelled substitution. |
 
 [^eke]: Ekelund U et al., BMJ 2019;366:l4570.
 [^loh]: Loh R et al., Sports Med 2020;50:295–330.
@@ -88,3 +98,5 @@ Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
 - [Step counting](/quantified-self/step-counting/)
 
 [^who]: Bull FC et al., Br J Sports Med 2020;54:1451–1462.
+[^gal]: Gale JT et al., Obes Rev 2026;27:e70152.
+[^cha]: Chang Q et al., BMC Med 2024;22:385.

@@ -38,6 +38,14 @@ sources:
     title: "Bull FC et al. (2020). World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med 54:1451-1462"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42070794/"
+    title: "Gale JT et al. (2026). The Acute Effects of Interrupting Prolonged Sitting With Regular Activity Breaks on Postprandial Glucose and Insulin in Adults: A Systematic Review and Meta-Analysis. Obes Rev 27:e70152"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39267013/"
+    title: "Chang Q et al. (2024). Replacement of sedentary behavior with various physical activities and the risk of all-cause and cause-specific mortality. BMC Med 22:385"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 久坐行为是指清醒时坐着或躺着、能量消耗很低的状态，例如伏案工作或看电视。可穿戴设备现在会统计久坐时间并提醒人们活动。本页概述基于加速度计的队列研究和久坐间歇试验的报告，不是医疗建议。
@@ -59,6 +67,8 @@ sources:
 | Loh 2020（*Sports Med*） | 比较久坐中活动间歇与持续久坐的试验的系统综述和荟萃分析；荟萃分析纳入 37 项研究 | 有利于间歇的标准化均数差：血糖 −0.54，胰岛素 −0.56，甘油三酯 −0.26；甘油三酯可能存在发表偏倚。[^loh] | 仅急性餐后指标。 |
 | Wu 2023（*Int J Nurs Stud*） | 系统综述和荟萃分析，18 项研究（11 项前瞻性队列，7 项横断面） | 长时间久坐和通常久坐片段时长呈非线性剂量反应；只有极高水平的长时间久坐模式在独立于身体活动的情况下显著增加不良结局风险；是否独立于总久坐时间尚无定论。[^wu] | 调整总久坐时间的研究少。 |
 | Bull 2020（*Br J Sports Med*），WHO 2020 指南 | 指南概述 | 指南建议所有年龄组和能力水平的人都减少久坐行为，但证据不足以量化久坐行为的阈值。[^who] |
+| Gale 2026（*Obes Rev*） | 关于长时间久坐期间活动间歇的系统综述和荟萃分析；53 项研究，39 项纳入荟萃分析 | 与长时间久坐相比，活动间歇降低了餐后血糖（SMD −0.30）和胰岛素（SMD −0.30）的增量曲线下面积；步行间歇的效果最大。[^gal] | 急性餐后指标；此处不重复间歇频率细节。 |
+| Chang 2024（*BMC Med*） | 前瞻性队列（英国生物银行和 NHANES），等时替代模型 | 与每天久坐少于 5 小时相比，久坐时间更长与更高的全因和病因特异性死亡率相关；用体力活动替代久坐时间，即使是 30 分钟的休闲步行，也使全因死亡风险降低 3.5%（HR 0.965）。[^cha] | 观察性；模型化替代。 |
 
 [^eke]: Ekelund U 等，BMJ 2019;366:l4570。
 [^loh]: Loh R 等，Sports Med 2020;50:295–330。
@@ -88,3 +98,5 @@ sources:
 - [计步](/zh-cn/quantified-self/step-counting/)
 
 [^who]: Bull FC 等，Br J Sports Med 2020;54:1451–1462。
+[^gal]: Gale JT 等，Obes Rev 2026;27:e70152。
+[^cha]: Chang Q 等，BMC Med 2024;22:385。
