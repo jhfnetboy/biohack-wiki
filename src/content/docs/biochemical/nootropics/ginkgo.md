@@ -25,6 +25,10 @@ sources:
     title: "DeKosky ST et al. (2008). Ginkgo biloba for prevention of dementia: a randomized controlled trial (GEM). JAMA 300(19):2253-62"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32478963/"
+    title: "Tan CSS et al. (2021). Warfarin and food/herbal/dietary supplement interactions: systematic review. Br J Clin Pharmacol 87(2):352-374"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/41678913/"
     title: "Tiemtad P et al. (2026). Bacopa vs Ginkgo cognitive effects: NMA in healthy adults. Phytomedicine 153:157915"
     accessed: "2026-12-10"
@@ -100,7 +104,7 @@ Ginkgo biloba extracts entered Western dementia prevention research with large t
 ## Controversies
 
 - **Persistent consumer use** despite null prevention trials.
-- **Bleeding risk discussions** appear in clinical literature; not re-litigated with new primary sources here.
+- **Bleeding / anticoagulant interactions.** Tan et al. (2021) systematically review warfarin interactions with foods/herbs/supplements — ginkgo appears among products discussed in that interaction literature. Reinforces why dementia-prevention nulls (GEM/GuidAge) do not make ginkgo a “safe stack” with anticoagulants without clinician oversight.
 
 ## Evidence summary
 

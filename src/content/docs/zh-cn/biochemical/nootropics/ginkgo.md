@@ -26,6 +26,10 @@ sources:
     title: "DeKosky ST et al. (2008). Ginkgo biloba for prevention of dementia: a randomized controlled trial (GEM). JAMA 300(19):2253-62"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32478963/"
+    title: "Tan CSS et al. (2021). Warfarin and food/herbal/dietary supplement interactions: systematic review. Br J Clin Pharmacol 87(2):352-374"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/41678913/"
     title: "Tiemtad P et al. (2026). Bacopa vs Ginkgo cognitive effects: NMA in healthy adults. Phytomedicine 153:157915"
     accessed: "2026-12-10"
@@ -99,6 +103,7 @@ sidebar:
 - 真实世界补充剂与抗凝联用的出血风险
 
 ## 争议
+- **出血/抗凝交互。** Tan 等（2021）系统评价华法林与食物/草药/膳食补充剂交互——银杏出现在该交互文献讨论的产品中。强化为何痴呆预防阴性（GEM/GuidAge）并不使银杏成为无需临床医师监护即可与抗凝药“安全叠加”的产品。
 
 - **消费端持续使用** 与阴性预防试验并存。
 - **出血风险讨论** 见于临床文献；本页未用新的一手来源重审。

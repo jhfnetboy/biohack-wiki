@@ -300,3 +300,5 @@ Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, li
 - 2026-12-10 19:45 Asia/Bangkok: Rhodiola Wang 2025 endurance meta (PMID 41080184).
 
 - 2026-12-10 19:47 Asia/Bangkok: Mg Basit 2026 prediabetes meta (PMID 41641401); GlyNAC Sekhar 2021 narrative (PMID 34587244); metformin/rapamycin ZH rewrite earlier.
+
+- 2026-12-10 19:48 Asia/Bangkok: Ginkgo Tan 2021 warfarin–herb interaction SR (PMID 32478963); ALA Han; Bacopa Feng; Mg Basit; GlyNAC Sekhar.
