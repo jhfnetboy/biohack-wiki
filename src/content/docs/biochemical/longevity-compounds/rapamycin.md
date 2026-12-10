@@ -72,6 +72,10 @@ sources:
     title: "Bitto A et al. (2016). Transient rapamycin treatment can increase lifespan and healthspan in middle-aged mice. Elife 5:e16351"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37142830/"
+    title: "Mannick JB, Lamming DW. (2023). Targeting the biology of aging with mTOR inhibitors. Nat Aging 3(6):642-660"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -106,6 +110,8 @@ Rapamycin (sirolimus) inhibits mTOR and is an approved transplant immunosuppress
 
 On 10 December 2026, ClinicalTrials.gov listed 39 records for "rapamycin aging".
 
+- **Mannick & Lamming (2023).** *Nature Aging* review of targeting aging biology with mTOR inhibitors: summarises rapamycin lifespan/survival effects in wild-type mice and disease models, surveys clinical trials asking whether existing mTOR inhibitors can safely prevent/delay/treat aging-related conditions, and discusses routes to safer, more selective mTORC1 inhibition. Concludes substantial work remains before mTOR inhibitors could become standard of care for diseases of aging — a high-level frame for Mannick immune RCTs and PEARL on this page (PMID: 37142830). **No regimens.**
+
 ## Regulation
 
 Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13 years receiving renal transplants (DailyMed). The boxed warning covers immunosuppression, infection and malignancy risk, and advises against use in liver or lung transplant patients as labelled. Longevity is not an approved indication.
@@ -121,6 +127,7 @@ Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| mTOR inhibitors not yet SoC for diseases of aging | B (review) | Mannick 2023 |
 | Rapamycin extends lifespan in heterogeneous mice | C (animal) but multi-site ITP | Harrison 2009; Strong 2022 |
 | mTOR inhibition improves elderly vaccine/infection endpoints | A | Mannick 2014, 2018, 2021 |
 | PEARL: safe-ish 48-wk intermittent low-dose; visceral fat primary null | A (safety/exploratory) | Moel 2025 |

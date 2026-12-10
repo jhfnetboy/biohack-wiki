@@ -72,6 +72,10 @@ sources:
     title: "Bitto A et al. (2016). Transient rapamycin treatment can increase lifespan and healthspan in middle-aged mice. Elife 5:e16351"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37142830/"
+    title: "Mannick JB, Lamming DW. (2023). Targeting the biology of aging with mTOR inhibitors. Nat Aging 3(6):642-660"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -105,6 +109,8 @@ sidebar:
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “rapamycin aging” 列出 39 条记录。
 
+- **Mannick 与 Lamming（2023）。** *Nature Aging* 关于用 mTOR 抑制剂靶向衰老生物学的综述：总结雷帕霉素在野生型小鼠与疾病模型中的寿命/存活效应，梳理现有 mTOR 抑制剂能否安全预防/延缓/治疗衰老相关疾病的临床试验，并讨论更安全、更选择性抑制 mTORC1 的路径。结论是在成为衰老疾病标准治疗前仍有大量工作——为本页 Mannick 免疫 RCT 与 PEARL 提供高层框架（PMID: 37142830）。**无方案。**
+
 ## 监管
 
 西罗莫司适应证为 ≥13 岁接受肾移植患者的器官排斥预防（DailyMed）。黑框警告覆盖免疫抑制、感染与恶性肿瘤风险，并建议按标签不用于肝或肺移植患者。长寿不是获批适应证。
@@ -119,6 +125,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| mTOR 抑制剂尚未成为衰老疾病标准治疗 | B（综述） | Mannick 2023 |
 | 雷帕霉素延长异质性小鼠寿命 | C（动物）但是多站点 ITP | Harrison 2009；Strong 2022 |
 | mTOR 抑制改善老年疫苗/感染终点 | A | Mannick 2014、2018、2021 |
 | PEARL：48 周间歇低剂量相对安全；内脏脂肪主终点阴性 | A（安全/探索） | Moel 2025 |
