@@ -1,0 +1,126 @@
+---
+title: "VeriChip 与医用身份植入"
+titleZh: "VeriChip 与医用身份植入"
+description: "首个商用人体 RFID 医用身份产品：FDA II 类路径、克隆研究、伦理辩论，以及它对后来 grinders 的意义。"
+entityType: "topic"
+domain: "cyborg"
+domains:
+  - "cyborg"
+aliases:
+  - "VeriChip"
+  - "VeriMed"
+  - "implantable medical ID"
+evidenceLevel: "B"
+layer: "augment"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Implantable RF transponder systems for patient identification are Class II devices with special controls (21 CFR 880.6300; FDA guidance 10 Dec 2004). VeriChip-era products illustrated benefits and security limits."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-880/subpart-G/section-880.6300"
+    title: "21 CFR 880.6300"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/medical-devices/guidance-documents-medical-devices-and-radiation-emitting-products/implantable-radiofrequency-transponder-system-patient-identification-and-health-information-class-ii"
+    title: "FDA Class II Special Controls Guidance (10 Dec 2004)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/16929037/"
+    title: "Halamka J et al. (2006). Security implications of VeriChip cloning. JAMIA 13(6):601-7"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18802863/"
+    title: "Foster KR, Jaeger J (2008). Ethical implications of implantable RFID tags"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19042524/"
+    title: "Smith AD (2007). Evolution and acceptability of medical RFID implants among early users"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32164995/"
+    title: "Fram BR et al. (2020). Clinical primer when a patient has a hand microchip"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.networkworld.com/article/839113/network-security-wisconsin-law-bars-forced-rfid-implants.html"
+    title: "Network World (2006). Applied Digital / VeriChip chair comments on WI ban"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32426543/"
+    title: "Gangadharbatla H (2020). Biohacking: An exploratory study to understand the factors influencing the adoption of embedded technologies within the human body. Heliyon 6(5):e03931"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 11
+---
+VeriChip 是早期植入式医用身份产品，处于 FDA II 类射频应答器路径。安全研究显示克隆风险；伦理辩论预示了后来的职场芯片争议。
+
+## 一览
+
+| 问题 | 简答 | 证据 |
+| --- | --- | --- |
+| 监管框 | 植入式射频应答器患者识别系统：21 CFR 880.6300；2004 特殊控制指导。 | eCFR；FDA |
+| 克隆 | Halamka 等（2006）：可欺骗；用于识别而非认证。 | JAMIA |
+| 伦理 | Foster & Jaeger（2008）论植入 RFID 伦理。 | AJOB |
+| 与 grinder 连续性 | 同一物理形式因素；不同宣称用途。 | 领域笔记 |
+
+## 监管覆盖什么
+
+II 类框架设想用唯一电子 ID 在数据库中查找健康信息——急诊身份主张——而非支付或门禁令牌。
+
+## 安全发现
+
+Halamka 等证明空中欺骗，弱化“植入物认证用户”的想法。
+
+## 伦理与劳动外溢
+
+2000 年代中期伦理文献中的监控与同意主题，在 2017 年职场试点报道中再次出现。
+
+## 时间线
+
+| 年份 | 快照 | 来源 |
+| --- | --- | --- |
+| 2004 | FDA II 类植入式射频患者 ID 系统特殊控制指导 | FDA 指导 |
+| 2006 | Halamka 等演示 VeriChip 克隆/仿冒 | JAMIA |
+| 2006 | 威斯康星禁止强制微芯片植入 | Network World 报道 |
+| 2008 | Foster & Jaeger 植入 RFID 伦理文章 | AJOB |
+| 2017+ | 职场与支付芯片重启同意主题 | AP；BBC |
+
+## 与 grinders 的连续性
+
+爱好者 NFC 植入常复用类似玻璃胶囊形式，但销售渠道与宣称通常在医疗器械路径之外。
+
+
+## 识别 vs 认证
+
+Halamka 等（2006）区分**识别**（用静态 ID 查记录）与**认证**（证明持有者身份）。可克隆植入 ID 无法做认证。仍依赖静态 UID 的现代支付与门禁产品，除非供应商记录加密挑战–应答或网络侧代币化，否则继承该批评。
+
+
+## 认证 vs 识别
+
+Halamka 等（2006）表明植入式 RF 医用身份标签可被**空中克隆**。该发现把**识别**（查找记录）与**认证**（证明你有权行动）分开。仍以静态 UID 为键的现代 NFC 医用 ID 应用继承同一逻辑：作为指针有用，作为密钥则弱。当厂商混淆二者时，请对照[支付植入](/zh-cn/cyborg/payment-implants/)。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| 医用 ID 应答器曾作为 II 类概念受监管 | 监管事实 | 21 CFR 880.6300 |
+| VeriChip 风格 ID 可克隆 | B | Halamka 2006 |
+
+## 未决问题
+
+- 在 Halamka 伪造批评之后，是否仍有大型医疗系统保留 VeriChip 类流程？
+- 与 NFC 植入配对的现代医用身份应用应如何证明其并非用静态 UID 做认证？
+- 仍在市的 II 类植入式射频应答器存在何种上市后监测？
+
+
+## 边界
+
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
+
+## 另见
+
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
+- [职场微芯片](/zh-cn/cyborg/workplace-microchipping/)
+- [医疗免责声明](/zh-cn/disclaimer/)

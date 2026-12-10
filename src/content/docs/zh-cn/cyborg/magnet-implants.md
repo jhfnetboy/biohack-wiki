@@ -1,0 +1,130 @@
+---
+title: "磁体植入"
+titleZh: "磁体植入"
+description: "作为爱好者“第六感”的皮下磁体：实验室研究、grinder 文化与医学风险（不含操作说明）。"
+entityType: "topic"
+domain: "cyborg"
+domains:
+  - "cyborg"
+aliases:
+  - "subdermal magnet"
+  - "fingertip magnet"
+  - "magnetic implant"
+evidenceLevel: "C"
+layer: "augment"
+goals:
+  - enhance
+maturity: "highly-experimental"
+regulatoryStatus: "Not an FDA-approved sensory prosthesis category for consumer ‘grinder’ magnets. Body-modification practice sits outside cleared medical implant pathways; some jurisdictions restrict serious body modification by non-clinicians."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/7276478/"
+    title: "Wishnitzer R et al. (1981). Subcutaneous implantation of magnets in fingertips of professional gamblers. J Hand Surg Am 6(5):473-4"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://api.crossref.org/works/10.1109/UKRICIS.2010.5898141"
+    title: "Hameed J et al. (2010). A novel human-machine interface using subdermal magnetic implants. IEEE UKRICIS (Crossref metadata)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://api.crossref.org/works/10.1080/01969722.2018.1448223"
+    title: "Crossref metadata: Harrison I, Warwick K, Ruiz V (2018). Subdermal Magnetic Implants: An Experimental Study. Cybernetics and Systems 49:122-150. doi:10.1080/01969722.2018.1448223"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.wired.com/story/diy-biohacking/"
+    title: "Clark L / WIRED UK (4 Sep 2012). Magnet-implanting DIY biohackers…"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://abcnews.com/US/diy-biohacker-community-gathers-compare-implants-seek-cybernetic/story?id=119677409"
+    title: "ABC News (27 Mar 2025). Grindfest: DIY implants, MRI limitations"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36478943/"
+    title: "Heffernan KJ et al. (2022). Socio-technical context for insertable devices. Front Psychol 13:991345"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://collection.powerhouse.com.au/object/562714"
+    title: "Powerhouse Collection. Circadia 1.0 — Grindhouse context for magnet/grinder culture"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.bbc.co.uk/news/business-61008730"
+    title: "BBC (11 Apr 2022). Biohacker with finger magnets (payment chip story context)"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 4
+---
+磁体植入把小型永磁体放在指尖皮下，旨在把电磁场变成触觉。工程演示存在；对照健康获益证据几乎没有。**无植入手法。**
+
+## 一览
+
+| 问题 | 简答 | 证据 |
+| --- | --- | --- |
+| 早期病例笔记 | Wishnitzer 等（1981）描述指尖磁体。 | 病例文献 |
+| HCI 研究 | Hameed 2010；Harrison、Warwick、Ruiz 2018 等研究感觉/接口角度。 | 工程论文 |
+| 健康获益 RCT | 本页未找到。 | — |
+| 风险主题 | 感染、游走、涂层失效、MRI 不相容。 | 临床评论 |
+
+## 宣称功能
+
+使用者描述感觉电机、电线或磁场梯度。这是感觉增强主张，不是医疗适应证。
+
+## 历史快照
+
+| 年份 | 说明 | 来源 |
+| --- | --- | --- |
+| 1981 | Wishnitzer 等病例报告：职业赌徒指尖皮下磁体 | *J Hand Surg Am* PMID 7276478 |
+| 2010 | Hameed 等 IEEE UKRICIS 论文：皮下磁体作为人机接口 | Crossref 10.1109/UKRICIS.2010.5898141 |
+| 2012 | WIRED UK 记录 grinder 磁体文化 | WIRED |
+| 2018 | Harrison、Warwick 与 Ruiz 皮下磁体实验研究 | *Cybernetics and Systems* |
+| 2022–2025 | 新闻继续把磁体与支付芯片并列；临床医生警告 MRI | BBC；ABC Grindfest |
+
+Wishnitzer（1981）是医学病例笔记，不是“新感官”疗效试验。后来的人机接口论文把磁体当作工程传感器。两条文献线都不支持临床健康宣称。
+
+## 研究与演示
+
+人机交互论文测量辨别与任务绩效。样本小，终点为工程性而非临床。社区实践见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)。
+
+## 风险（非操作说明）
+
+感染与异物反应适用于任何植入。MRI 可造成力矩/产热风险——见 [MRI 与植入物](/zh-cn/cyborg/mri-and-implants/)。涂层失效可导致组织染色或毒性关切。
+
+
+## 临床 vs DIY 框架
+
+Wishnitzer（1981）是关于赌徒指尖磁体的手外科病例笔记——不是“第六感”产品试验。后来的 HCI 论文把磁体当作工程传感器。把这些体裁混成医疗获益主张的营销，不被本页打开的来源支持。
+
+
+## 风险分类（非操作指南）
+
+| 风险类别 | 来源讨论内容 | 证据等级 |
+| --- | --- | --- |
+| 感染 / 包膜 | 身体改造与手外科文献；新闻 | 病例 / 专家谨慎 |
+| 涂层失效 / 腐蚀 | 社群报告；工程提示 | E / 机制 |
+| 感觉权衡 | 指尖灵敏度下降的轶事讨论 | E |
+| 影像 | 铁磁性植入与 MRI 不相容 | 专家谨慎（ABC Grindfest） |
+| 干扰 | 磁介质/卡片；安检门 | 机制 / 新闻 |
+
+本页未找到量化 DIY 磁体并发症率的人群登记。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| 指尖磁体可产生新感觉质性 | E/B | 逸事；小样本 HCI |
+| 磁体植入改善医学结局 | 无证据 | — |
+
+## 未决问题
+
+- 能否在受控人体 MRI 研究中按场强安全地为玻璃涂层磁体设计分类？
+- 专业身体改造师与医疗机构之间的感染率是否有意义差别？
+
+## 边界
+
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
+
+## 另见
+
+- [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)
+- [MRI 与植入物](/zh-cn/cyborg/mri-and-implants/)
+- [医疗免责声明](/zh-cn/disclaimer/)
