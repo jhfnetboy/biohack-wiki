@@ -129,3 +129,18 @@ FTC and justice.gov, Fierce Pharma, Boehringer, the Federal Register request-acc
   - `lifestyle/hydration`: Kostelnik 2021 (r 0.40 to 0.93), Wittbrodt 2018 (33 studies), Majdi 2021 (116,816 participants; total water and CVD mortality ES 0.86) match.
 - en/zh number comparison: no new differences on these five pages.
 - No intake rules, session lengths or prices on these pages.
+
+## Rerun at `fd3f355` (adds oxytocin, afamelanotide, nature exposure, screen time/digital detox; deepens bremelanotide, CJC-1295, ipamorelin, napping, hydration, elamipretide, LL-37)
+
+- Scope now 78 pages, 826 source entries, 708 unique URLs.
+- PubMed: 564 unique PMIDs, all exist; the automated title/author/year match flagged the same 27 rows (abbreviation/accent differences).
+- DOI: 549 PMIDs carry a DOI; 485 resolved through Crossref, 64 got HTTP 429 and all 64 redirect on doi.org (HTTP 302).
+- Other URLs: 144; 107 returned 200. Non-200: 403 x19, 400 x6, 401 x5, 404 x4, 405 x2, 000 x1 (same bot-blocked or archived sites as before).
+- New pages, checked against abstracts/labels/registries:
+  - `peptides/oxytocin`: Sikich 2021 (290 enrolled; ABC-mSW change −3.7 vs −3.5; difference −0.2, p = 0.61), Bonnieux 2026 (42 trials, N = 1,922; g = 0.17, 95% CI −0.05 to 0.38), Leppanen 2017, Van IJzendoorn 2012, Cai 2018 (nasal discomfort 14.3%), Huang 2021 match. Drugs@FDA (openFDA): Syntocinon NDA 012285 nasal solution "Discontinued"; Pitocin NDA 018261 injection "Prescription". Scenesse/Pitocin label text (DailyMed): "Pitocin is not indicated for elective induction of labor". No doses given (the trial's daily target dose is omitted).
+  - `peptides/afamelanotide`: Langendonk 2015 NEJM (EU 74, US 94 patients; pain-free time 69.4 vs 40.8 h, p = 0.04; EU 6.0 vs 0.8 h, p = 0.005; phototoxic reactions 77 vs 146) and Wu 2021 match. Scenesse label (DailyMed) indication and skin-monitoring warning match; Drugs@FDA NDA 210797 original approval 20191008. Implant strength omitted.
+  - `lifestyle/nature-exposure`: Twohig-Bennett 2018, Gascon 2016 (1,645 to more than 43 million), Siah 2023 (36 articles, 3,554 participants), Ideno 2017 (20 trials, 732 participants), Antonelli 2019 and 2022 match.
+  - `lifestyle/screen-time-digital-detox`: Pieh 2025 (111 students; effects faded at follow-up), Ramadhan 2024 (10 studies; depression SMD −0.29), Zimmermann 2023 (no immediate effect on well-being), Schmidt-Persson 2024 match. The trial's daily screen-time target is not repeated.
+- Deepened pages: bremelanotide (Clayton 2022, Spielmans 2021 and 2024, Mintzes 2021, Kingsberg 2021 commentary), CJC-1295 (Sackmann-Sala 2009, Van Hout 2016, Villegas Meza 2026), ipamorelin (Villegas Meza 2026, Krug 2018), napping (Dutheil 2021, Li 2023), hydration (Goodman 2019, Katz 2021), elamipretide (Hornby 2022), LL-37 (Miranda 2023): the added figures match their abstracts.
+- **Fix:** `addsrc.sh` (build.py `--keep`) again dropped the existing frontmatter sources on `lifestyle/napping`, `lifestyle/hydration` and `peptides/ll-37` when adding new ones. Restored in `fd3f355` from the pre-edit versions; a diff against `c6af10b` shows no removed source entries.
+- en/zh number comparison: only format differences (43 million vs 4,300 万; "October 8" vs "10 月 8 日").

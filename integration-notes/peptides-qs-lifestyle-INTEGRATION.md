@@ -1,7 +1,7 @@
 # Integration notes — peptides, quantified-self, lifestyle
 
 Branch: `enrich/peptides-qs-lifestyle` (writer: peptides / quantified-self / lifestyle).
-Updated 2026-12-10 (UTC+7), at branch head `20747f4`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
+Updated 2026-12-10 (UTC+7), at branch head `fd3f355`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
 All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Thai pages were created. `npm run check` and `SITE_URL=https://biohack-wiki.pages.dev npm run build` both pass. Nothing was deployed.
 
 ---
@@ -31,8 +31,12 @@ All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Tha
 | Meditation and mindfulness | lifestyle | 4 | New: Goyal 2014 (anxiety/depression), Rusch 2019 (sleep, control-dependent), Shi 2017 (blood pressure), Goldberg 2022 (adverse effects survey) |
 | Social connection, loneliness and health | lifestyle | 4 | New: Holt-Lunstad 2010, Valtorta 2016, Nakou 2025 cohort meta-analyses; Hoang 2022 intervention trials |
 | Sedentary behaviour and sitting breaks | lifestyle | 4 | New: Ekelund 2019 accelerometer cohorts, Loh 2020 sitting-break trials, Wu 2023 patterns, WHO 2020 guidelines |
-| Daytime napping | lifestyle | 3 | New: Zhong 2015, Pan 2020, Yang 2024 cohort meta-analyses; nap-length dependent |
-| Hydration and water intake | lifestyle | 3 | New: Kostelnik 2021 urine colour, Wittbrodt 2018 dehydration and cognition, Majdi 2021 water intake and mortality |
+| Daytime napping | lifestyle | 5 | New: Zhong 2015, Pan 2020, Yang 2024 cohort meta-analyses; nap-length dependent; later: Dutheil 2021 and Li 2023 cognition/alertness |
+| Hydration and water intake | lifestyle | 5 | New: Kostelnik 2021 urine colour, Wittbrodt 2018 dehydration and cognition, Majdi 2021 water intake and mortality; later: Goodman 2019 and Katz 2021 conflicting cognition reviews (evidence grade B to C) |
+| Nature exposure, greenspace and forest bathing | lifestyle | 6 | New: Twohig-Bennett 2018 greenspace meta-analysis, Gascon 2016 residential greenness, Siah 2023 forest bathing, Ideno 2017 blood pressure, Antonelli 2019/2022 cortisol and umbrella review |
+| Screen time and digital detox | lifestyle | 4 | New: Pieh 2025 randomised trial, Ramadhan 2024 detox meta-analysis, Zimmermann 2023 field experiment (null), Schmidt-Persson 2024 family trial; no screen-time limits |
+| Oxytocin (intranasal) | peptides | 8 | New: approved obstetric injection (label, Drugs@FDA) vs intranasal behavioural trials: Sikich 2021 NEJM autism trial negative, Bonnieux 2026 42-trial meta-analysis; nasal Syntocinon discontinued |
+| Afamelanotide (melanotan I) | peptides | 4 | New: FDA-approved implant for EPP (NDA 210797, 2019), Langendonk 2015 NEJM trials, label hypersensitivity and skin-monitoring warnings; distinguished from melanotan II |
 
 Each has an en and a zh-cn version.
 
@@ -41,10 +45,10 @@ Each has an en and a zh-cn version.
 | Page | Sources (en) | What was added |
 | --- | --- | --- |
 | `peptides/tesamorelin` | 9 | Was a stub; now full page: EGRIFTA label (BLA022505), phase 3 and liver-fat trials, controversies |
-| `peptides/bremelanotide` | 5 | RECONNECT phase 3 trials, long-term extension, label warnings |
+| `peptides/bremelanotide` | 10 | RECONNECT phase 3 trials, long-term extension, label warnings; later: Clayton 2022 safety review, independent re-analyses Spielmans 2021/2024, Kingsberg 2021 commentary, Mintzes 2021 regulatory-precedent critique |
 | `peptides/melanotan-ii` | 8 | 1990s human studies, case reports of moles/melanoma and renal infarction, FDA note |
-| `peptides/cjc-1295` | 5 | 2006 hormone-level trials, FDA note, controversies |
-| `peptides/ipamorelin` | 6 | Animal selectivity, volunteer PK/PD, negative postoperative-ileus trial, FDA note |
+| `peptides/cjc-1295` | 8 | 2006 hormone-level trials, FDA note, controversies; later: Sackmann-Sala 2009 proteomics, Van Hout 2016 forum netnography, Villegas Meza 2026 sports-medicine review |
+| `peptides/ipamorelin` | 8 | Animal selectivity, volunteer PK/PD, negative postoperative-ileus trial, FDA note; later: Villegas Meza 2026 sports-medicine review, Krug 2018 black-market analogues |
 | `peptides/aod-9604` | 10 | Key-studies table, two 2026 reviews, rabbit osteoarthritis study |
 | `peptides/thymosin-alpha-1` | 11 | TESTS phase 3 sepsis trial (no mortality benefit) and 2025 meta-analysis |
 | `lifestyle/sauna` | 10 | Key-studies table (stroke, hypertension, CVD mortality, hot-water trial), controversies |
@@ -56,14 +60,16 @@ Each has an en and a zh-cn version.
 | `quantified-self/body-composition` | 12 | "More evidence on agreement" table (Bosy-Westphal 2008 bipolar vs tetrapolar limits of agreement, Dzator 2023 athletes meta-analysis, Ward 2019 perspective) and two controversies bullets |
 | `quantified-self/continuous-ketone-monitoring` | 12 | Dhatariya 2026 international expert recommendations row (thresholds not settled; industry ties) and a controversies bullet |
 | `quantified-self/vo2max-estimation` | 12 | Carrier 2025 Garmin fēnix 6 validation row (VO2max met criteria; blood-oxygen saturation did not) |
+| `peptides/elamipretide-ss-31` | 5 | Added Hornby 2022 retrospective natural-history comparison (favoured elamipretide; not randomised) |
+| `peptides/ll-37` | 10 | Added Miranda 2023 randomised trial of LL-37 cream in diabetic foot ulcers |
 | `regulation/pcac-2026-07-23`, `regulation/fda-503a-category-2` | — | Only a See-also link to emideltide (DSIP) added; vote tallies not touched |
 
 Other pages touched on this branch since round 1 (earlier sessions or other writers' merges): `peptides/bpc-157`, `cagrilintide`, `epitalon`, `ghk-cu`, `glp-1-agonists`, `mazdutide`, `mots-c`, `retatrutide`, `semaglutide`, `semax-selank`, `survodutide`, `tb-500`, `tirzepatide`, `index.mdx`; `lifestyle/resistance-training`, `time-restricted-eating`; `quantified-self/consumer-wearables`, `cuffless-blood-pressure`, `cycle-tracking`, `hrv`, `pulse-oximetry`, `sleep-tracking`, `step-counting`, `wearable-ecg-afib`, `wearable-health-data-privacy`.
 
 ### Pages below 10 sources (reason)
 
-- `peptides/bremelanotide` (5): label plus the three RECONNECT publications; no other trials found.
-- `peptides/cjc-1295` (5) and `peptides/ipamorelin` (6): only small or negative human studies exist in PubMed; padded nothing.
+- `peptides/bremelanotide` (5): label plus the three RECONNECT publications; later raised to 10 with safety and independent re-analysis papers.
+- `peptides/cjc-1295` (5, now 8) and `peptides/ipamorelin` (6, now 8): only small or negative human studies exist in PubMed; padded nothing.
 - `peptides/melanotan-ii` (8): mostly case reports and small 1990s studies.
 - `peptides/ll-37` (9), `peptides/tesamorelin` (9), `peptides/emideltide-dsip` (8), `peptides/sermorelin` (6), `peptides/larazotide` (8), `peptides/elamipretide-ss-31` (4): good sources exhausted for the claims made; for DSIP the older studies (Schneider-Helmert 1981, Backmund 1998, Pollard 2001) have no PubMed abstract, so only the 1981 title is cited and the FDA briefing's summary of the withdrawal literature is used.
 - Peptide stubs `api-cdmo`, `reading-a-coa`, `synthesis-spps-lpps`, `lyophilized-handling`: no sources added; handling/preparation instructions are out of scope.
@@ -115,6 +121,10 @@ Proposed new top-level groups: none required. Optional later split: "Environment
 | Elamipretide (SS-31) | Elamipretide（SS-31） | Mitochondria-targeted cardiolipin-binding peptide; FDA accelerated approval for Barth syndrome (2025). | see `peptides/elamipretide-ss-31` |
 | Sedentary behaviour | 久坐行为 | Sitting or reclining while awake with very low energy use. | see `lifestyle/sedentary-behaviour` |
 | Social isolation vs loneliness | 社会孤立与孤独 | Objective lack of social contact versus the subjective feeling of being alone. | see `lifestyle/social-connection` |
+| Oxytocin | 催产素 | Nine-amino-acid peptide hormone; approved as an obstetric injection; intranasal behavioural uses not approved. | see `peptides/oxytocin` |
+| Afamelanotide (melanotan I) | 阿法诺肽（melanotan I） | Alpha-MSH analogue, melanocortin 1 receptor agonist; approved implant for erythropoietic protoporphyria. | see `peptides/afamelanotide` |
+| Greenspace exposure | 绿地暴露 | Contact with parks, forests and other green areas, studied for stress and health outcomes. | see `lifestyle/nature-exposure` |
+| Digital detox | 数字排毒 | Deliberate reduction of smartphone or social media use. | see `lifestyle/screen-time-digital-detox` |
 
 Earlier glossary suggestions (pulse oximetry, occult hypoxemia, HRV, VO2max, zone 2, time-restricted eating, circadian rhythm, brown adipose tissue, peptide, SPPS, GLP-1 agonist, kisspeptin, 503A compounding, evidence level, maturity, CoA, De Novo) are unchanged.
 
