@@ -41,6 +41,18 @@ sources:
     title: "Juliano LM et al. (2004). A critical review of caffeine withdrawal: empirical validation of symptoms and signs, incidence, severity, and associated features. Psychopharmacology (Berl) 176:1-29"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24235903/"
+    title: "Drake C et al. (2013). Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. J Clin Sleep Med 9:1195-200"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39377163/"
+    title: "Gardiner CL et al. (2025). Dose and timing effects of caffeine on subsequent sleep: a randomized clinical crossover trial. Sleep 48:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42500255/"
+    title: "Zhu J et al. (2026). Acute caffeine ingestion and exercise performance in women: a systematic review and meta-analysis of menstrual-cycle phase and hormonal contraceptive status. Front Nutr 13:1876198"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 咖啡因是世界上消费最广的精神活性物质，存在于咖啡、茶、可乐、能量饮料和训练前补剂中。人们用它对抗困倦、提高运动表现，它也是睡眠受扰最常见的原因之一。本页概述系统综述和荟萃分析的报告，不是医疗建议。
@@ -61,7 +73,10 @@ sources:
 | --- | --- | --- | --- |
 | Gardiner 2023（*Sleep Med Rev*） | 系统综述和荟萃分析，24 项研究 | 咖啡因使总睡眠时间减少 45 分钟，睡眠效率降低 7%，入睡潜伏期增加 9 分钟，入睡后觉醒增加 12 分钟；浅睡眠增加，深睡眠减少。[^gar] | 研究异质；关于时间的结论取决于所假定的咖啡因量。 |
 | Clark 2017（*Sleep Med Rev*） | 对流行病学研究和随机试验的系统综述 | 咖啡因通常延长入睡潜伏期，减少总睡眠时间和睡眠效率，并使主观睡眠质量变差；慢波睡眠通常减少；老年人可能更敏感；遗传差异导致个体敏感性不同。[^cla] | 多数研究为西方国家的成年男性。 |
+| Drake 2013（*J Clin Sleep Med*） | 居家研究，在睡前、习惯就寝前 3 小时或 6 小时给予固定剂量咖啡因，对比安慰剂；自我报告睡眠和便携式睡眠监测仪 | 三个时间点给予咖啡因均比安慰剂显著干扰睡眠；就寝前 6 小时服用时总睡眠时间的减少被认为具有重要意义。[^dra] | 固定且相对较大的剂量；居家环境。 |
+| Gardiner 2025（*Sleep*） | 安慰剂对照、双盲、随机交叉试验，23 名习惯性咖啡因摄入中等的男性；睡前 12、8 或 4 小时服用 100 mg 或 400 mg；居家部分多导睡眠图 | 100 mg 与安慰剂相比无显著影响；就寝前 12 小时内服用 400 mg 会延迟入睡并改变睡眠结构，8 小时内服用会增加睡眠片段化；只有就寝前 4 小时服用 400 mg 时主观睡眠质量下降。客观与主观结果不一致，提示人们可能感觉不到咖啡因对睡眠的影响。[^gar25] | 样本小；仅男性。 |
 | Grgic 2020（*Br J Sports Med*） | 伞状综述，11 篇综述含 21 项荟萃分析 | 咖啡因对有氧耐力、肌肉力量、肌肉耐力、爆发力、跳跃和运动速度有促进作用；证据质量总体为中等；多数研究为年轻男性。[^grg] | 女性和老年人较少。 |
+| Zhu 2026（*Front Nutr*） | 系统综述与三水平荟萃分析，20 项女性随机试验，144 个效应量 | 急性摄入咖啡因总体上改善了女性的运动表现（Hedges' g = 0.37，95% CI 0.24 至 0.50）；未见月经周期阶段或激素避孕使用的明显调节作用；证据确定性为低到极低。[^zhu] | 亚组数据稀少；存在偏倚风险问题。 |
 | Ding 2014（*Circulation*） | 36 项前瞻性队列的荟萃分析，1,279,804 名参与者 | 与心血管疾病风险呈非线性关联；适量摄入呈负相关，每天 3 至 5 杯时风险最低；大量摄入与风险升高无关。[^din] | 观察性；研究对象是咖啡，不是单独的咖啡因。 |
 | Juliano 2004（*Psychopharmacology*） | 对 57 项实验研究和 9 项调查研究的批判性综述 | 十类症状符合有效性标准，包括头痛、疲劳、警觉性下降和易怒；实验研究中头痛发生率为 50%。[^jul] | 文献较旧。 |
 
@@ -70,10 +85,14 @@ sources:
 [^grg]: Grgic J 等，Br J Sports Med 2020;54:681–688。
 [^din]: Ding M 等，Circulation 2014;129:643–659。
 [^jul]: Juliano LM、Griffiths RR，Psychopharmacology 2004;176:1–29。
+[^dra]: Drake C 等，J Clin Sleep Med 2013;9:1195–1200。
+[^gar25]: Gardiner CL 等，Sleep 2025;48:zsae230。
+[^zhu]: Zhu J 等，Front Nutr 2026;13:1876198。
 
 ## 争议与悬而未决的问题
 
 - **个体差异。** 腺苷相关基因的遗传变异和年龄会改变咖啡因对睡眠的干扰程度，因此荟萃分析得出的平均界限并不适合所有人。
+- **剂量影响时间效应。** Gardiner 2025 发现 100 mg 剂量对睡眠无显著影响，而 400 mg 剂量即使在就寝前 12 小时服用也会干扰睡眠；常被引用的“睡前若干小时避免咖啡因”建议（Drake 2013）基于固定的较大剂量。
 - **咖啡与咖啡因。** 关于心血管风险的队列研究结果针对的是咖啡，咖啡还含有许多其他成分；它们并不能说明咖啡因本身有保护作用。
 - **表现与睡眠的权衡。** 咖啡因可以提高运动表现，但也可能减少睡眠，而睡眠本身影响恢复和表现。
 - **戒断。** 对规律使用者来说，早晨一杯的部分“益处”可能是缓解夜间的戒断。
