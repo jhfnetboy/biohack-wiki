@@ -1,0 +1,122 @@
+---
+title: "Melatonin"
+titleZh: "褪黑素"
+description: "The sleep hormone sold as a US supplement and an EU prescription drug: meta-analysis effect sizes, the AASM guideline, label-accuracy studies, and the rise in child poisonings."
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "N-acetyl-5-methoxytryptamine"
+  - "Circadin"
+  - "sleep hormone"
+compoundClass:
+  - "indoleamine hormone"
+approvedProducts:
+  - "Circadin (prolonged-release melatonin), EU prescription medicine for short-term primary insomnia in patients aged 55 or over"
+regulatory:
+  us: "Regulated as a dietary supplement (CDC MMWR 2022)."
+  eu: "Circadin is a prescription-only medicine (EMA)."
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "US: dietary supplement. EU: prolonged-release melatonin (Circadin) is a prescription medicine for short-term primary insomnia from age 55."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23691095/"
+    title: "Ferracioli-Oda E, Qawasmi A, Bloch MH (2013). Meta-analysis: melatonin for the treatment of primary sleep disorders. PLoS One 8(5):e63773"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27998379/"
+    title: "Sateia MJ et al. (2017). Clinical practice guideline for the pharmacologic treatment of chronic insomnia in adults: an AASM guideline. J Clin Sleep Med 13(2):307-349"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27855744/"
+    title: "Erland LA, Saxena PK (2017). Melatonin natural health products and supplements: presence of serotonin and significant variability of melatonin content. J Clin Sleep Med 13(2):275-281"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37097362/"
+    title: "Cohen PA et al. (2023). Quantity of melatonin and CBD in melatonin gummies sold in the US. JAMA 329(16):1401-1402"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.neurologyadvisor.com/news/most-melatonin-gummy-products-melatonin-cbd-labeled-quantity/"
+    title: "Neurology Advisor (18 May 2023). Most melatonin gummy products contain more melatonin, CBD than labeled quantity (report on Cohen 2023)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35653284/"
+    title: "Lelak K et al. (2022). Pediatric melatonin ingestions — United States, 2012–2021. MMWR 71(22):725-729"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.ema.europa.eu/en/medicines/human/EPAR/circadin"
+    title: "EMA. Circadin (melatonin) EPAR overview"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/search?term=melatonin%20insomnia"
+    title: "ClinicalTrials.gov search: melatonin insomnia (437 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+sidebar:
+  order: 15
+---
+
+Melatonin is a hormone made by the pineal gland at night that helps time the sleep–wake cycle. In the US it is one of the most common supplements; in the EU a prolonged-release form is a prescription drug. This page covers the size of its effect on sleep, a major guideline's view, how accurate product labels are, and child poisoning data. It gives no amounts or timing.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| Does it help people fall asleep? | Yes, modestly: about 7 minutes faster and 8 minutes more total sleep on average. | Meta-analysis of 19 RCTs |
+| Do sleep physicians recommend it for chronic insomnia? | AASM (2017) suggests not using it for sleep onset or maintenance insomnia (weak recommendation). | Guideline |
+| Are labels accurate? | Often not: content varied from −83% to +478% of label in one study; most US gummies tested were mislabelled. | Product testing |
+| Any safety signal? | US paediatric ingestions reported to poison centres rose 530% from 2012 to 2021. | CDC MMWR |
+
+## Human evidence
+
+- **Ferracioli-Oda, Qawasmi and Bloch (2013).** 19 RCTs, 1,683 people with primary sleep disorders: melatonin reduced sleep onset latency by 7.06 minutes (95% CI 4.37 to 9.75), increased total sleep time by 8.25 minutes (1.74 to 14.75) and improved sleep quality (SMD 0.22). The authors call the effects "modest" but say they did not fade with continued use, and that the absolute benefit is smaller than other insomnia drugs, with a relatively benign side-effect profile.
+- **AASM guideline (Sateia et al. 2017).** Recommendation 12: "We suggest that clinicians not use melatonin as a treatment for sleep onset or sleep maintenance insomnia (versus no treatment) in adults" (weak). The remarks note that it is based on trials of one low dose.
+
+On 10 December 2026, ClinicalTrials.gov returned 437 records for "melatonin insomnia".
+
+## Product quality
+
+- **Erland and Saxena (2017).** In tested supplements, melatonin content ranged from −83% to +478% of the label, lot-to-lot variation reached 465%, more than 71% missed label claim by over 10%, and 26% contained serotonin.
+- **United States (Cohen et al. 2023).** A JAMA research letter tested 25 melatonin gummy products bought in 2022. Neurology Advisor's report of the letter says most were inaccurately labelled, with melatonin content between 74% and 347% of the labelled quantity; some products also contained CBD. The original letter has no abstract and was not opened in full.
+
+## Safety
+
+Lelak et al. (2022, CDC MMWR) reported 260,435 paediatric melatonin ingestions to US poison centres from 2012 to 2021, an annual increase of 530%. In 2020 melatonin became the substance most often ingested by children reported to poison centres. MMWR notes that US over-the-counter sales rose from $285 million in 2016 to $821 million in 2020.
+
+## Regulation
+
+- **United States.** Regulated by FDA as a dietary supplement (MMWR 2022).
+- **European Union.** EMA's Circadin page states it is used "on its own for the short-term treatment of primary insomnia ... in patients aged 55 years or over" and "can only be obtained with a prescription".
+- Thai, Chinese and Australian status was not checked for this page.
+
+## Controversies and risks
+
+- **Small effect, big market.** Average gains are minutes, not hours.
+- **Dose uncertainty.** Label inaccuracy means users may take much more or less than stated.
+- **Children.** Gummy formats and household storage drive accidental ingestion (MMWR).
+- **Jet lag and circadian disorders** are different uses from insomnia and were not reviewed here.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Shortens sleep onset and slightly lengthens sleep in primary sleep disorders | A, modest | Ferracioli-Oda 2013 |
+| Recommended for chronic insomnia in adults | Guideline suggests against (weak) | AASM 2017 |
+| Supplement labels match content | Not supported | Erland 2017; Cohen 2023 |
+| Rising paediatric ingestions | B (surveillance) | MMWR 2022 |
+
+## Limits
+
+No amounts, timing, formulations or product advice.
+
+## See also
+
+- [Hormones overview](/biochemical/hormones/)
+- [Heart-rate variability](/quantified-self/hrv/)
+- [Medical disclaimer](/disclaimer/)

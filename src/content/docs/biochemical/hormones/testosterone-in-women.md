@@ -1,0 +1,104 @@
+---
+title: "Testosterone therapy in women"
+titleZh: "女性睾酮治疗"
+description: "Global consensus and meta-analysis on testosterone for postmenopausal HSDD: moderate sexual-function gains, no disease-prevention claim, and why compounded products are not recommended."
+entityType: "topic"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "female testosterone"
+  - "HSDD testosterone"
+  - "testosterone for women"
+  - "androgen therapy women"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - restore
+maturity: "clinical-partial"
+regulatoryStatus: "No female-specific testosterone product approved by a national regulator is named in the 2019 Global Consensus. Male formulations are sometimes used off-label at female physiologic ranges. Compounded 'bioidentical' testosterone is not recommended by that consensus."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31474158/"
+    title: "Davis SR et al. (2019). Global Consensus Position Statement on the Use of Testosterone Therapy for Women. Climacteric 22(5):429-434"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.tandfonline.com/doi/full/10.1080/13697137.2019.1637079"
+    title: "Davis SR et al. (2019). Global Consensus Position Statement (full text, Climacteric / Taylor & Francis)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31353194/"
+    title: "Islam RM et al. (2019). Safety and efficacy of testosterone for women: systematic review and meta-analysis of RCT data. Lancet Diabetes Endocrinol 7(10):754-766"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26886521/"
+    title: "Snyder PJ et al. (2016). Effects of testosterone treatment in older men (T Trials). N Engl J Med 374(7):611-24 (male context only; linked from TRT page)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37326322/"
+    title: "Lincoff AM et al. (2023). Cardiovascular safety of testosterone-replacement therapy (TRAVERSE). N Engl J Med 389(2):107-117 (male trial; not female evidence)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.dea.gov/drug-information/drug-scheduling"
+    title: "US DEA. Drug Scheduling (testosterone listed as Schedule III example)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/search?term=testosterone%20women%20hypoactive%20sexual%20desire"
+    title: "ClinicalTrials.gov search: testosterone women hypoactive sexual desire (31 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/testosterone-information"
+    title: "FDA. Testosterone Information (male product labeling context; content current as of 23 Jun 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+sidebar:
+  order: 19
+---
+
+Testosterone is sometimes prescribed to women for low sexual desire after menopause. Marketing and compounding pharmacies have also pushed "androgen" creams for energy, mood and body composition. The best-sourced guidance is the 2019 Global Consensus Position Statement (Davis et al.), endorsed by multiple endocrine and menopause societies. This page summarises that consensus and the Islam 2019 meta-analysis. It gives no doses.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| Only evidence-based indication? | Postmenopausal HSDD after formal biopsychosocial assessment. | Global Consensus 2019 |
+| Effect size on sexual function? | Satisfying sexual events MD +0.85; desire SMD +0.36 vs placebo/comparator. | Islam 2019 meta-analysis |
+| Disease prevention or other symptoms? | Insufficient data; not supported. | Global Consensus |
+| Compounded "bioidentical" testosterone? | Not recommended (lack of efficacy and safety evidence). | Global Consensus |
+
+## Human evidence
+
+- **Islam et al. (2019).** 36 RCTs, 8,480 participants. Versus placebo or comparator, testosterone increased satisfactory sexual event frequency (MD 0.85, 95% CI 0.52–1.18), sexual desire (SMD 0.36, 95% CI 0.22–0.50), pleasure, arousal, orgasm, responsiveness and self-image, and reduced sexual distress, in postmenopausal women. Oral testosterone changed lipids (higher LDL, lower total/HDL cholesterol and triglycerides); non-oral routes did not show those lipid shifts in the meta-analysis. Weight increased overall. No effects were reported for body composition, musculoskeletal or cognitive outcomes in the data summarised (abstract truncated mid-sentence in PubMed; lipid and sexual findings above are from the abstract text that was retrieved).
+- **Davis et al. Global Consensus (2019).** "The only evidence-based indication for the use of testosterone in women is for the treatment of postmenopausal women who have been diagnosed as having HSDD after formal biopsychosocial assessment" (Level I, Grade A). A blood total testosterone level should not be used to diagnose HSDD. Long-term safety is not established. There are insufficient data for any other symptom, clinical condition or disease prevention. Compounded "bioidentical" testosterone "cannot be recommended for the treatment of HSDD, due to the lack of evidence for efficacy and safety, unless an authorized equivalent preparation is not available." Injectables, pellets or any preparation that produces supraphysiologic concentrations are not recommended. Where no approved female product exists, off-label use of an approved male formulation at physiologic female concentrations may be considered (Expert Opinion).
+
+## Regulation
+
+- The Global Consensus stated that no female-specific testosterone product was approved by a national regulatory body at the time of publication (2019). Country-by-country product approvals after 2019 were not fully audited for this page.
+- In the US, testosterone products for men are prescription Schedule III controlled substances (DEA; FDA testosterone information page). Female use of male products is off-label when done.
+- On 10 December 2026, ClinicalTrials.gov listed 31 records for "testosterone women hypoactive sexual desire".
+
+## Controversies and risks
+
+- **Male-trial marketing.** TRAVERSE and the T Trials enrolled men; they are not evidence for women (see [Testosterone therapy](/biochemical/hormones/testosterone/)).
+- **Compounded creams and pellets** remain widely sold despite the consensus recommendation against them.
+- **Cardiometabolic exclusions.** Islam and the consensus note that women at high cardiometabolic risk were largely excluded from trials; long-term CV safety in women is unknown.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Testosterone improves sexual function in postmenopausal HSDD | A | Islam 2019; Global Consensus |
+| Testosterone treats fatigue, cognition or prevents disease in women | Not supported | Global Consensus |
+| Compounded bioidentical T is evidence-based for HSDD | Not supported | Global Consensus |
+
+## Limits
+
+No doses, pellet protocols, cream recipes or lab targets. Diagnosis of HSDD needs clinical assessment.
+
+## See also
+
+- [Testosterone therapy (men)](/biochemical/hormones/testosterone/)
+- [Menopausal hormone therapy](/biochemical/hormones/menopausal-hormone-therapy/)
+- [Hormones overview](/biochemical/hormones/)
+- [DHEA](/biochemical/hormones/dhea/)
