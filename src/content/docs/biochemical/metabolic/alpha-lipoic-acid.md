@@ -25,6 +25,10 @@ sources:
     title: "Hsieh RY et al. (2023). Oral alpha-lipoic acid for diabetic polyneuropathy: meta-analysis and systematic review. Nutrients 15(16)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22837391/"
+    title: "Han T et al. (2012). α-Lipoic acid for diabetic peripheral neuropathy: SR/MA (IV literature). Eur J Endocrinol 167(4):465-71"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/42643396/"
     title: "Shen J et al. (2026). Oral, IV, or sequential ALA for diabetic peripheral neuropathy: Bayesian NMA of RCTs. Front Neurol 17:1904967"
     accessed: "2026-12-10"
@@ -90,6 +94,7 @@ ALA entered neuropathy care as an antioxidant/microcirculation story; oral meta-
 ## Human evidence
 
 - **Hsieh et al. (2023).** 10 RCTs (1,242 patients) of oral ALA vs placebo in diabetic polyneuropathy. Favourable results for total symptoms score (with a dose-related trend reported by the authors), neurological disability score and global satisfaction. Results for visual analogue scale, vibration perception threshold, NIS-LL and nerve conduction studies were not favourable. The authors call for more research on preventing neurological symptoms.
+- **Han et al. (2012).** Older systematic review/meta focused on **intravenous** ALA programmes for diabetic peripheral neuropathy, reporting nerve-conduction velocity improvements vs control. That IV hospital literature should not be conflated with oral DSPN symptom metas (Hsieh 2023), where conduction endpoints were often unfavourable — **route matters**; no IV protocols here.
 - **Shen et al. (2026).** Bayesian network meta-analysis of oral vs intravenous vs sequential ALA routes for diabetic peripheral neuropathy (9 RCTs). After bias/sensitivity work, authors emphasise **route- and stage-dependent** signals (IV for acute symptom/impairment scores; oral for some distal impairment endpoints) and note that sequential-regimen superiority claims weakened under bias scrutiny. This wiki records the comparative-evidence debate — **not** a route or regimen prescription.
 - **SYDNEY / SYDNEY 2 (Ametov 2003; Ziegler 2006).** Landmark symptomatic diabetic polyneuropathy RCTs (IV then oral programmes) that underwrite modern oral metas; cited in sources. Symptom-score improvements do not equal ulcer/amputation prevention.
 - **Salinas et al. (2026).** Broader systematic review/meta-analysis on biochemical, clinical and inflammatory parameters in diabetic polyneuropathy — cited for newer pooled evidence (full numeric extraction limited on this pass).

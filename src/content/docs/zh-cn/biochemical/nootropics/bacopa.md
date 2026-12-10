@@ -26,6 +26,10 @@ sources:
     title: "Kongkeaw C et al. (2014). Meta-analysis of RCTs on cognitive effects of Bacopa monnieri extract. J Ethnopharmacol 151(1):528-35"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41640686/"
+    title: "Feng X et al. (2025). Plant active substances and cognition in healthy older adults: NMA of RCTs. Front Pharmacol 16:1672171"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/41678913/"
     title: "Tiemtad P et al. (2026). Bacopa vs Ginkgo cognitive effects: systematic review and network meta-analysis. Phytomedicine 153:157915"
     accessed: "2026-12-10"
@@ -86,6 +90,7 @@ sidebar:
 - **Calabrese 等（2008）。** 老年双盲安慰剂对照试验：AVLT 延迟词回忆与 Stroop 改善；抑郁与焦虑评分有利移动；数字任务与血压无变化。不良事件多为胃部不适。
 - **Brimson 等（2021）。** 更宽的临床数据分析（PRISMA 导向）：健康受试者在 AVLT、逆向数字广度、inspection time 与工作记忆上有些报告改善，但**没有两项研究在相同两项测验上同时达到统计显著**；记忆减退队列仅有少量神经心理测验显著；复方与一项西酞普兰增效研究不能单独归功于 Bacopa。作者认为证据仍有限，需与标准药物头对头。
 - **Tiemtad 等（2026）。** 健康成人中 Bacopa 与银杏认知效应的网络荟萃（29 项 RCT，n=2,107）。作者报告部分 Bacopa 制剂在选定工作记忆对比上排序高于银杏/安慰剂，但强调**缺乏直接头对头试验**限制把握度。本站**不**复述该 NMA 的剂量分层。
+- **Feng 等（2025）。** 健康老年人植物活性成分认知域网络荟萃（25 项 RCT，n=1,861）。含 Bacopa 的干预在若干注意/执行对比中排序靠前——仍是异质产品 NMA，非头对头痴呆药物试验。
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “bacopa” 列出 18 条记录。
 
