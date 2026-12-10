@@ -69,6 +69,10 @@ sources:
     title: "Elraiyah T et al. (2014). Systemic DHEA in postmenopausal women with normal adrenal function: SR/MA. J Clin Endocrinol Metab 99(10):3536-42"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25961114/"
+    title: "Genazzani AR, Pluchino N. (2015). DHEA replacement for postmenopausal women: have we been looking in the right direction? Climacteric 18(5):669-71"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -104,6 +108,8 @@ DHEA（脱氢表雄酮）是肾上腺甾体，体内可转化为雄激素与雌�
 - 非标签使用的长期肿瘤监测标准在消费场景仍未定。
 - 性别特异风险/获益比需要更清晰的现代 RCT。
 
+- **Genazzani 与 Pluchino（2015）。** 评论：尽管较低 DHEA 与女性心血管/认知/性功能损害有横断面关联，**口服 DHEA 替代试验未能显示获益**；证据仍过于不精确以致无法定论。强化 Nair/Elraiyah/Cochrane 对全身养生 DHEA 的阴性结论（PMID: 25961114）。
+
 ## 争议与风险
 
 - **低水平 ≠ 缺乏。** 上述试验未证明年龄相关 DHEA-S 下降是可治疗的缺乏。
@@ -115,6 +121,7 @@ DHEA（脱氢表雄酮）是肾上腺甾体，体内可转化为雄激素与雌�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 绝经后口服 DHEA 替代获益已证明 | 不支持（评论） | Genazzani 2015 |
 | 口服 DHEA 改善老年人体成分、肌力或生活质量 | A，不支持 | Nair 2006 |
 | 口服 DHEA 改善绝经生活质量 | A，不支持 | Scheffers 2015 |
 | 阴道内普拉斯特酮改善外阴阴道萎缩与性交痛 | A | Heo 2019 汇总的 III 期试验 |

@@ -77,6 +77,10 @@ sources:
     title: "ClinicalTrials.gov search: modafinil (228 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/10923755/"
+    title: "Caldwell JA et al. (2000). Modafinil for sustaining alertness/performance of aviators: helicopter simulator DBPC. Psychopharmacology (Berl) 150(3):272-82"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 11
 ---
@@ -119,6 +123,8 @@ Franke 等（2014）综述了健康人为增强认知用药的调查，患病率
 - **欧盟。** 2010 年 7 月 22 日，EMA 建议含莫达非尼药品只用于发作性睡病相关嗜睡，删除了特发性嗜睡症、OSA 和轮班工作睡眠障碍适应症，理由是精神和皮肤反应、“大量超说明书使用和滥用可能”。当时该药在 21 个欧洲国家获得许可。
 - **其他地区**（英国、澳大利亚、泰国、中国）本页未核查；个人携带进口数量的规定因国而异。
 
+- **Caldwell 等（2000）。** 六名飞行员约 40 小时持续清醒的双盲安慰剂对照直升机模拟器研究：莫达非尼相对安慰剂减弱若干飞行机动上的睡眠剥夺损害、降低慢波 EEG 活动、减轻自评情绪/警觉问题，最明显获益在夜间/清晨昼夜低谷；副作用包括眩晕、恶心与头晕（可能与运动/模拟器相关）。属**睡眠剥夺表现**路径——补充 Repantis/Battleday 健康清醒神经增强综合，非清醒“聪明药”证明（PMID: 10923755）。**无用量。**
+
 ## 争议与风险
 
 - **效应小，名气大。** 睡眠充足人群的最佳汇总估计很小。多数试验是单次给药的实验室研究。
@@ -130,6 +136,7 @@ Franke 等（2014）综述了健康人为增强认知用药的调查，患病率
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 莫达非尼减弱睡眠剥夺飞行损害（极小 n） | C | Caldwell 2000 |
 | 改善发作性睡病、OSA 和轮班工作障碍的觉醒 | A | 说明书汇总的获批试验 |
 | 改善睡眠充足健康成人的认知 | A，效应小 | Roberts 2020 荟萃分析（SMD 0.12） |
 | 通过阻断 DAT 升高脑内多巴胺 | B（人体 PET，样本小） | Volkow 2009 |

@@ -69,6 +69,10 @@ sources:
     title: "Elraiyah T et al. (2014). Systemic DHEA in postmenopausal women with normal adrenal function: SR/MA. J Clin Endocrinol Metab 99(10):3536-42"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25961114/"
+    title: "Genazzani AR, Pluchino N. (2015). DHEA replacement for postmenopausal women: have we been looking in the right direction? Climacteric 18(5):669-71"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -107,6 +111,8 @@ On 10 December 2026, ClinicalTrials.gov returned 557 records for "dehydroepiandr
 - Long-term oncologic surveillance standards for non-labeled use remain unsettled in consumer settings.
 - Sex-specific risk/benefit ratios need clearer modern RCTs.
 
+- **Genazzani & Pluchino (2015).** Commentary: despite cross-sectional links between lower DHEA and cardiovascular/cognitive/sexual impairment in women, **oral DHEA replacement trials have failed to show benefits**; evidence remains too imprecise for definite conclusions. Reinforces Nair/Elraiyah/Cochrane nulls for systemic wellness DHEA (PMID: 25961114).
+
 ## Controversies and risks
 
 - **Low level ≠ deficiency.** Age-related decline in DHEA-S has not been shown to be a treatable deficiency by the trials above.
@@ -118,6 +124,7 @@ On 10 December 2026, ClinicalTrials.gov returned 557 records for "dehydroepiandr
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Oral DHEA replacement benefits proven in postmenopausal women | Not supported (commentary) | Genazzani 2015 |
 | Oral DHEA improves body composition, strength or quality of life in older adults | A, not supported | Nair 2006 |
 | Oral DHEA improves menopausal quality of life | A, not supported | Scheffers 2015 |
 | Intravaginal prasterone improves vulvovaginal atrophy and dyspareunia | A | Phase III trials summarised by Heo 2019 |

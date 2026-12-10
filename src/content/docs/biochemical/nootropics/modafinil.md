@@ -77,6 +77,10 @@ sources:
     title: "ClinicalTrials.gov search: modafinil (228 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/10923755/"
+    title: "Caldwell JA et al. (2000). Modafinil for sustaining alertness/performance of aviators: helicopter simulator DBPC. Psychopharmacology (Berl) 150(3):272-82"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 11
 ---
@@ -125,6 +129,8 @@ Franke et al. (2014) reviewed surveys of drug use for cognitive enhancement in h
 - Long-term psychiatric and CV surveillance in off-label student/professional use
 - Armodafinil vs modafinil head-to-heads on cognition (not just wakefulness)
 
+- **Caldwell et al. (2000).** Double-blind placebo-controlled helicopter-simulator study in six pilots across ~40 h continuous wakefulness: modafinil attenuated sleep-deprivation decrements on several flight maneuvers, reduced slow-wave EEG activity, and lessened self-reported mood/alertness problems vs placebo, with clearest benefits during the overnight/morning circadian trough; side effects included vertigo, nausea and dizziness (possibly motion/simulator-related). **Sleep-deprivation performance** lane — complementary to Repantis/Battleday healthy-rested neuroenhancement syntheses, not a rested “smart drug” proof (PMID: 10923755). **No amounts.**
+
 ## Controversies and risks
 
 - **Small effect, big reputation.** The best pooled estimate in rested people is small. Most trials are single-dose lab studies.
@@ -136,6 +142,7 @@ Franke et al. (2014) reviewed surveys of drug use for cognitive enhancement in h
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Modafinil attenuates sleep-loss flight decrements (tiny n) | C | Caldwell 2000 |
 | Improves wakefulness in narcolepsy, OSA and shift work disorder | A | Approval trials summarised in label |
 | Improves cognition in rested healthy adults | A, small effect | Roberts 2020 meta-analysis (SMD 0.12) |
 | Increases brain dopamine via DAT blockade | B (human PET, n small) | Volkow 2009 |
