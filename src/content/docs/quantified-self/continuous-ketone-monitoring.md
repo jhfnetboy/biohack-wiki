@@ -64,6 +64,10 @@ sources:
     title: "Chow E et al. (2023). Euglycemic diabetic ketoacidosis in the era of SGLT-2 inhibitors. BMJ Open Diabetes Res Care 11:e003666"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41381175/"
+    title: "Dhatariya K et al. (2026). Continuous ketone monitoring for people with diabetes: international expert recommendations on the application of a new technology. Lancet Diabetes Endocrinol 14:82-92"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -85,6 +89,7 @@ On 25 Aug 2026 FDA granted De Novo DEN250049 to Abbott for the Libre Duo, "an in
 | Alva 2021 | First human feasibility study of a ketone sensor, 12 healthy people on low-carbohydrate diets, 14 days, against capillary ketone strips | With a single calibration, 82.4% of pairs fell within 0.225 mM or 20% and 91.4% within 0.3 mM or 30% of the reference. The authors say performance in ketosis and DKA still needed study. Authored by Abbott staff |
 | Lawton 2026 | Single case report, type 1 diabetes with an SGLT2 inhibitor, low-carbohydrate eating and exercise | A CKM showed ketones above 1.0 mmol/L for 14 hours (maximum 2.9 mmol/L) despite normal glucose on CGM |
 | Chow 2023 | Review of euglycemic DKA with SGLT2 inhibitors | Ketoacidosis can occur with near-normal glucose, which is why glucose alone can miss it |
+| Dhatariya 2026 | International expert recommendations (Personal View), endorsed by ISPAD | CKM could alert users when the risk of acute DKA is high on sick days, but there is no substantial evidence yet on which ketone thresholds should trigger action; the panel warns against avoidable anxiety and alarm fatigue. Many authors declare ties to device makers, including Abbott.[^dhat] |
 
 These support a medical use: catching ketosis that a glucose sensor cannot see in people with diabetes. They are small and mostly manufacturer-linked. This page found no peer-reviewed trial showing that wearing a CKM improves outcomes for healthy people on ketogenic diets.
 
@@ -103,6 +108,7 @@ These support a medical use: catching ketosis that a glucose sensor cannot see i
 - **Biohacker use versus the evidence.** Sensors show ketone level, not whether a diet is working. Higher ketones are not a goal in themselves, and the performance trials above are contradictory.
 - **Risk.** Targeting high ketones with supplements or restrictive diets has no demonstrated benefit for healthy people in the sources here. People with diabetes, especially those on SGLT2 inhibitors, can develop dangerous ketoacidosis with normal glucose; a sensor should not replace medical advice.
 - **Accuracy and calibration.** Early sensor data come from small studies, with company authors, against finger-prick ketone strips, not laboratory reference.
+- **Thresholds are not settled.** Expert recommendations (Dhatariya 2026) note that substantial evidence to set ketone thresholds for CKM users is lacking, so alert levels should not be read as validated cut-offs.
 - **Data privacy.** See [wearable health-data privacy](/quantified-self/wearable-health-data-privacy/).
 
 ## Open questions
@@ -114,3 +120,5 @@ These support a medical use: catching ketosis that a glucose sensor cannot see i
 ## Limits
 
 This page gives no diet, fasting, supplement or dosing protocols and is not medical advice. See also [CGM companies](/companies/dexcom/), [home blood tests](/quantified-self/home-blood-tests/) and [consumer wearables](/quantified-self/consumer-wearables/).
+
+[^dhat]: Dhatariya K et al., Lancet Diabetes Endocrinol 2026;14:82–92.

@@ -72,9 +72,9 @@ sidebar:
 | --- | --- | --- |
 | Clynes & Kline coin “cyborg” | 1960 | Astronautics essay on artificial adaptation for space |
 | Warwick RFID implant | 1998 | Building automation demo (CNN) |
-| Warwick median-nerve array | 2002–2003 | Published *Arch Neurol* 2003 — neural, cross-link neurotech |
+| Warwick median-nerve array | 2002–2003 | *Arch Neurol* 2003 PMID 14568806 — prosthetic feedback, NY↔Reading Internet control, wheelchair; neural cross-link |
 | Harbisson antenna | mid-2000s onward | Colour-to-sound; UK passport photo narrative (NatGeo 2017) |
-| Grindhouse Circadia | 2013 | Tim Cannon subdermal biosensor (museum/Guinness) |
+| Grindhouse Circadia | 2013–2014 | Tim Cannon forearm temperature biosensor; Powerhouse object 2019/27/1; ~3 mo then explant |
 | Grindfest culture | 2010s–2020s | Community meetup coverage (ABC 2025) |
 | North Sense / Cyborg Nest | 2017 | Body-anchored magnetic-north vibrator; Harbisson–Ribas ecosystem (New Atlas; WIRED) |
 
@@ -87,13 +87,13 @@ Clynes & Kline coined “cyborg” in 1960 for artificially enhanced humans adap
 
 Manfred Clynes and Nathan Kline introduced “cyborg” in 1960 in the astronautics literature as a human augmented for extraterrestrial environments. Later popular culture expanded the word far beyond that paper.
 
-**Kevin Warwick (University of Reading)** implanted an RFID-style transponder in August 1998 so doors and computers reacted to his presence (CNN). In 2002–2003 he trialled a median-nerve microelectrode array, reporting prosthetic-hand feedback and remote control experiments (*Archives of Neurology* 2003). Those nerve interfaces are cybernetic history but are classified under neurotech for filing on this site.
+**Kevin Warwick (University of Reading)** implanted an RFID-style transponder in August 1998 so doors and computers reacted to his presence (CNN). Warwick et al. (*Arch Neurol* 2003; PMID 14568806) then reported a **median-nerve microelectrode array** study (14 Mar–18 Jun **2002**, England/US) in a healthy volunteer: blindfolded force/slip feedback from an instrumented prosthetic hand; gripping an unseen object; **Internet-remote** control with the subject in New York and the hand in Reading; and electric-wheelchair direction control via decoded implant signals (hand open/close). No infection or perceivable loss of hand sensation/motion control; the implant was extracted for **mechanical fatigue of the percutaneous connection**, with no measurable long-term defects reported after extraction. Those nerve interfaces are cybernetic history but are classified under [neurotech](/neurohacking/) for filing on this site.
 
 **Neil Harbisson** implanted an antenna that transduces colour wavelengths into skull vibrations, describing himself as a cyborg; National Geographic (2017) recounts UK passport recognition of the antenna in his photo and his UV/infrared upgrades.
 
 ## Grinder era
 
-WIRED UK (2012) chronicled magnet implants and Grindhouse Wetware’s push for open-source bodyhacking. Powerhouse Museum holds Cannon’s **Circadia 1.0**, implanted October 2013 in Essen by body-modification artist Steve Haworth, removed January 2014; Guinness lists Cannon as first to implant a bio-monitoring computer (2013). ABC News (2025) describes Grindfest meetups and heavily implanted practitioners—still a niche culture.
+WIRED UK (2012) chronicled magnet implants and Grindhouse Wetware’s push for open-source bodyhacking. Powerhouse Museum holds Cannon’s **Circadia 1.0** (Object **2019/27/1**): implanted in the forearm **October 2013** in Essen by body-modification artist Steve Haworth, removed **January 2014** after measuring body temperature for about **three months**, sending readings to a phone/iPad app with under-skin LEDs indicating operation. The museum frames it as an open-source, cheap-component DIY biosensor milestone for the grinder movement (not a regulated medical CGM). Guinness lists Cannon as first to implant a bio-monitoring computer (2013). ABC News (2025) describes Grindfest meetups and heavily implanted practitioners—still a niche culture.
 
 ## Sensory augmentation branch
 

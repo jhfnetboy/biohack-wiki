@@ -60,6 +60,18 @@ sources:
     title: "ClinicalTrials.gov search: L-theanine (60 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21040626/"
+    title: "Giesbrecht T et al. (2010). L-theanine and caffeine improve cognitive performance and subjective alertness. Nutr Neurosci 13(6):283-90"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20182035/"
+    title: "Nehlig A. (2010). Is caffeine a cognitive enhancer? J Alzheimers Dis 20 Suppl 1:S85-94"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26677204/"
+    title: "Nehlig A. (2016). Effects of coffee/caffeine on brain health and disease: what should I tell my patients? Pract Neurol 16(2):89-95"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -85,10 +97,14 @@ Caffeine is the most widely used psychoactive substance in food, and L-theanine 
 - **Haskell et al. (2008)**, a randomised, placebo-controlled, double-blind crossover trial, tested L-theanine, caffeine and both. Caffeine alone sped digit vigilance and improved rapid visual information processing (RVIP) accuracy. The combination also gave faster simple reaction time, faster numeric working memory, better sentence verification accuracy, and lower "headache" and "tired" ratings. L-theanine alone *increased* headache ratings and reduced correct serial-seven subtractions.
 - **Owen et al. (2008)** (n = 27, crossover) found that the combination improved both speed and accuracy on an attention-switching task at 60 minutes and reduced distraction in a memory task, while caffeine alone improved subjective alertness and later accuracy.
 - **Kahathuduwa et al. (2018)** ran a 4-way crossover fMRI study in 9 healthy men. L-theanine and the combination gave faster responses to targets; the authors link this to reduced mind-wandering network activity. The sample is very small.
-- **Nawarathna et al. (2025)** tested the combination in 37 overnight sleep-deprived adults on a traffic-scene attention task, with reaction time and a P3b event-related potential. The title reports improved selective attention.
-- **Payne et al. (2025)**, a systematic review and meta-analysis of RCTs in healthy people, concludes that theanine plus caffeine, and theanine alone, "could be beneficial" for cognitive and mood outcomes, and calls for research with tea-equivalent amounts in free-living people.
+- **Nawarathna et al. (2025).** Double-blind placebo-controlled crossover in 37 overnight sleep-deprived healthy adults (ages 22–30): L-theanine–caffeine combination vs placebo on a traffic-scene selective-attention task with reaction time and P3b ERP. Authors report improved neurobehavioural and neurophysiological selective-attention measures under acute sleep deprivation — complementary acute rested-adult stack literature (Haskell/Owen/Payne). **No regimen amounts reproduced.**
+- **Payne et al. (2025).** Systematic review of 50 RCTs (15 in ≥1 meta-analysis) of tea / theanine / theanine+caffeine in healthy participants. Theanine+caffeine vs placebo showed small-to-moderate advantages on selected acute cognition/mood contrasts (e.g. choice reaction time, digit vigilance accuracy, attention-switching accuracy, overall mood) with **wide CIs** often spanning uncertainty about direction/magnitude; theanine alone favoured choice reaction time in one pooled contrast. Authors conclude possible cognitive/mood benefit and call for tea-equivalent free-living research — not a product stack guide.
 
 On 10 December 2026, ClinicalTrials.gov returned 60 records for "L-theanine".
+- **Giesbrecht et al. (2010).** Randomised controlled lab study: L-theanine + caffeine combination improved cognitive performance and increased subjective alertness vs control conditions as reported — classic combination trial often cited in consumer “smart coffee” framing. Small acute lab signal; does not establish chronic wellness benefit or replace sleep.
+
+
+- **Nehlig (2010; 2016).** Narrative syntheses of caffeine and cognition/brain health: caffeine does not usually change learning/memory overall — facilitation mainly with passively presented material or under suboptimal alertness; working-memory effects mixed; reaction time commonly improved; long-term memory largely unaffected. Low exposures can improve hedonic tone/reduce anxiety while higher exposures may increase anxiety in sensitive people. The 2016 practice-facing review notes food-regulator conclusions that typical coffee/caffeine consumption within guidance levels is not considered harmful, lists alertness/concentration/mood benefits, sleep disturbance and anxiety in sensitive subsets, and observational associations of lifelong coffee with lower cognitive-decline and Parkinson/Alzheimer risk — **observational**, not proof of dementia prevention. Complements Giesbrecht caffeine+L-theanine RCTs on this page (PMID: 20182035; 26677204). **No cup-counts or mg amounts reproduced.**
 
 ## Regulation
 
@@ -116,6 +132,7 @@ Caffeine reaches people mainly through coffee, tea, soft drinks and energy drink
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Caffeine reliably enhances learning/memory overall | Not supported (narrative) | Nehlig 2010 |
 | Caffeine improves alertness, vigilance and reaction time | A | Many RCTs, reviewed by McLellan 2016 |
 | Caffeine improves memory and complex decision making | A, inconsistent | Same review |
 | Caffeine + L-theanine improves attention-task accuracy more than placebo, acutely | A, small trials | Haskell 2008, Owen 2008, Payne 2025 meta-analysis |

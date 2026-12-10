@@ -194,6 +194,12 @@ Conventional DBS stimulates at fixed settings. Adaptive DBS senses brain activit
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Can adaptive (closed-loop) DBS reduce side effects such as speech, gait and cognitive changes compared with continuous stimulation?
+- Which patients with psychiatric conditions, if any, benefit, given mixed trial results such as BROADEN?
+- Can hardware complications such as infection and lead problems be reduced further?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no stimulation parameters or targets for self-use.

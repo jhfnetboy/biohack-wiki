@@ -89,10 +89,13 @@ ASOs bind transcripts to modulate splicing or promote degradation. siRNA (RNAi) 
 | --- | --- | --- | --- |
 | Nusinersen ENDEAR | Infantile-onset SMA vs sham | Final motor-milestone response **37/73 (51%)** vs **0/37**; death/permanent ventilation HR **0.53** (P=0.005); death HR **0.37** (P=0.004) | Finkel *NEJM* 2017 |
 | Patisiran APOLLO | hATTR polyneuropathy; n=225 (148/77) | 18-mo mNIS+7 LS-mean **−6.0** vs **+28.0** (diff **−34.0**; P&lt;0.001); Norfolk QOL-DN diff **−21.1** (P&lt;0.001) | Adams *NEJM* 2018 |
+| Patisiran global OLE | Ongoing open-label extension; 12-mo interim | APOLLO-patisiran mNIS+7 mean change from parent baseline **−4.0** (95% CI −7.7 to −0.3); infusion reactions common; deaths higher in prior-placebo subgroup with higher burden | Adams *Lancet Neurol* 2021 |
 | Inclisiran ORION-10 / 11 | Elevated LDL-C on max statin; n=1561 / 1617 | Day 510 LDL-C ↓ **52.3%** (95% CI 48.8–55.7) / **49.9%** (46.6–53.1) vs placebo | Ray *NEJM* 2020 |
 
 EMA EPARs for Spinraza, Onpattro and Leqvio document European marketing authorisations for these modalities (opened 10 Dec 2026).
 
+
+Adams et al. (*Lancet Neurol* 2021; PMID 33212063) reported a **12-month** interim of the global open-label extension: among patients continuing patisiran from APOLLO, mean mNIS+7 change from parent-study baseline was **−4.0** (95% CI −7.7 to −0.3); the former placebo arm also showed improvement after crossing to active drug in the OLE. **204/211 (97%)** reported AEs; **82 (39%)** serious AEs; **23 (11%)** deaths—with higher death frequency in the prior-placebo group that entered with greater disease burden. Mild/moderate infusion-related reactions were the most common treatment-related AE. The authors framed the interim as maintaining efficacy with an acceptable safety profile pending longer follow-up—not a DIY RNAi recipe.
 
 ## Modality comparison (high level)
 
@@ -121,6 +124,7 @@ Alnylam (RNAi), Ionis (ASO), and partners such as Novartis (inclisiran) dominate
 | --- | --- | --- |
 | Nusinersen improves motor milestones and survival vs sham in infantile SMA | A | Finkel 2017 |
 | Patisiran improves neuropathy scores vs placebo in hATTR | A | Adams 2018 |
+| Patisiran OLE interim sustains mNIS+7 improvement at 12 months | A | Adams 2021 |
 | Inclisiran lowers LDL-C ~50% vs placebo at day 510 | A | Ray 2020 |
 | Approved RNA drugs equal genome editors | False | Mechanism / labels |
 

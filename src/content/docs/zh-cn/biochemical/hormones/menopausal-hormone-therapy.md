@@ -24,6 +24,10 @@ sources:
     title: "Writing Group for the WHI Investigators; Rossouw JE et al. (2002). Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results from the WHI RCT. JAMA 288(3):321-33"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38691368/"
+    title: "Manson JE et al. (2024). The Women's Health Initiative randomized trials and clinical practice: a review. JAMA 331(20):1748-1760"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/24084921/"
     title: "Manson JE et al. (2013). Menopausal hormone therapy and health outcomes during the intervention and extended poststopping phases of the WHI randomized trials. JAMA 310(13):1353-68"
     accessed: "2026-12-10"
@@ -60,6 +64,18 @@ sources:
     title: "Hodis HN et al. (2016). Vascular effects of early vs late postmenopausal estradiol (ELITE). N Engl J Med 374(13):1221-31"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38653905/"
+    title: "Chlebowski RT et al. (2024). Randomized trials of estrogen-alone and breast cancer incidence: a meta-analysis. Breast Cancer Res Treat 206(1):177-184"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36727752/"
+    title: "Chlebowski RT et al. (2023). WHI randomised trials of menopausal hormone therapy and breast cancer: findings in context. Menopause 30(4):454-461"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32721007/"
+    title: "Chlebowski RT et al. (2020). MHT and breast cancer incidence/mortality: long-term WHI follow-up. JAMA 324(4):369-380"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -77,6 +93,9 @@ sidebar:
 | 美国说明书有何变化？ | 2025–2026 删除多数黑框风险表述（CVD、乳腺癌、痴呆）；保留单用雌激素的子宫内膜癌警告。 | FDA |
 
 ## 人体证据
+- **Chlebowski 等（2024）。** 10 项仅雌激素 vs 安慰剂随机试验荟萃（14,282 人；591 例乳腺癌）。总体 RR 0.77（95% CI 0.65–0.91；p=0.002），支持仅雌激素降低乳腺癌发病率——与 WHI CEE 单药方向一致，并与许多观察性队列相反。支持对 WHI 作制剂/方案敏感解读（子宫切除后仅雌激素 ≠ 雌+孕）。**不是**无症状女性的长寿或防癌适应症。
+- **Manson 等（2024）。** JAMA 对 WHI 随机试验的临床实践综述：口服 CEE+MPA（或子宫切除后单用 CEE）**不**支持用于预防 CVD、痴呆或其他慢性病；激素治疗对中重度血管舒缩及其他绝经症状**有效**。早期绝经获益加上相对晚期启动更低的不良事件率，支持无禁忌、有困扰症状者在 60 岁前启动。WHI 亦**不**支持常规向所有绝经后女性推荐钙+维生素 D 防骨折。当代实践框架——非长寿适应证。
+
 
 - **WHI 雌孕激素（2002）。** 平均 5.2 年后，因浸润性乳腺癌越过停止边界且总体指数显示风险超过获益而终止。风险比：CHD 1.29（1.02–1.63）、乳腺癌 1.26（1.00–1.59）、卒中 1.41（1.07–1.85）、肺栓塞 2.13（1.39–3.25）、结直肠癌 0.63（0.43–0.92）、髋部骨折 0.66（0.45–0.98）、总死亡率 0.98（0.82–1.18）。
 - **延长随访（Manson 2013）。** 多数风险与获益在停药后减弱，但雌孕激素组累计随访乳腺癌仍较高（HR 1.28，1.11–1.48）。单用雌激素（无子宫女性）更均衡；累计乳腺癌较低（HR 0.79，0.65–0.97）。两方案均未改变全因死亡率。50–59 岁女性单用雌激素结果更有利。
@@ -84,6 +103,10 @@ sidebar:
 - **NAMS 2022。** 立场声明称激素治疗是血管舒缩症状与绝经泌尿生殖综合征“最有效的治疗”，可预防骨质流失与骨折，风险因类型、剂量、疗程、途径、时机与是否用孕激素而异。对 60 岁前或绝经后 10 年内、无禁忌者，认为获益有利。Nappi（2022）概括为“没有新坏消息就是好消息”。
 
 2026 年 12 月 10 日，ClinicalTrials.gov 对“menopausal hormone therapy”返回 5,728 条记录。
+
+- **Chlebowski 等（2020；WHI 长期乳腺癌）。** 两项 WHI MHT 试验累计中位随访 >20 年（27,347 人）。既往随机 CEE 单药（子宫切除）相对安慰剂乳腺癌发病率**更低**（HR 0.78，0.65–0.93）且乳腺癌死亡率**更低**（HR 0.60，0.37–0.97）。既往随机 CEE+MPA（有子宫）发病率**更高**（HR 1.28，1.13–1.45），乳腺癌死亡率无显著差异（HR 1.35，0.94–1.95）。雌激素单药 vs 雌+孕激素差异的里程碑长期 RCT 确认——**非**长寿适应症。**无方案用量**（PMID: 32721007）。
+
+- **Chlebowski 等（2023）。** 将 WHI 随机 MHT 试验与观察性队列在乳腺癌上的结果置于语境：指出不一致——队列常将雌激素单用与雌+孕均与更高发病率联系，而 WHI 显示雌+孕增加发病率（其框架中可持续约二十年），子宫切除后雌激素单用则**降低**乳腺癌发病率与死亡。作者审阅约 30 篇质疑 WHI 的评论并逐点回应；结论是考虑雌+孕治疗血管舒缩症状的女性应理解乳腺癌风险（PMID: 36727752）。与本页 Chlebowski 2024 雌激素单用荟萃及 Manson WHI 总结互补——**非**长寿适应证。
 
 ## 监管
 
@@ -103,9 +126,12 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| WHI >20 年：CEE 单药 ↓ 乳腺癌发病/死亡；CEE+MPA ↑ 发病 | A | Chlebowski 2020 |
+| WHI vs 队列：雌激素单用↓乳腺癌；雌+孕↑（语境综述） | A/B | Chlebowski 2023 |
 | 血管舒缩症状最有效治疗 | A | NAMS 2022（RCT 证据） |
 | 雌孕激素升高乳腺癌风险 | A | WHI 2002；Manson 2013 |
 | 预防骨折 | A | WHI 2002；NAMS 2022 |
+| 仅雌激素降低乳腺癌发病率（RCT 荟萃） | A | Chlebowski 2024 |
 | 对长期全因死亡率总体无影响 | A | Manson 2017 |
 | 60 岁前或绝经后 10 年内开始更有利 | A，亚组分析 | Manson 2013、2017；NAMS 2022 |
 

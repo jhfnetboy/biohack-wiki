@@ -17,8 +17,8 @@ goals:
   - restore
 maturity: "early-clinical"
 regulatoryStatus: "未获 FDA 批准。自 2023 年 9 月 29 日起，kisspeptin-10 被列入 FDA 503A 二类清单（存在重大安全风险）。"
-riskNotes: "FDA cites immunogenicity, impurity and characterization concerns and limited safety information for kisspeptin-10. Repeated dosing desensitized the reproductive response in one trial."
-mechanism: "Agonist of the kisspeptin receptor (KISS1R, formerly GPR54) on GnRH neurons, which drives LH and FSH release."
+riskNotes: "FDA 提到免疫原性、杂质和表征方面的担忧，以及 kisspeptin-10 安全性信息有限。一项试验中重复给药使生殖反应脱敏。"
+mechanism: "GnRH 神经元上 kisspeptin 受体（KISS1R，原称 GPR54）的激动剂，驱动 LH 和 FSH 释放。"
 targets:
   - "KISS1R (GPR54)"
 lastReviewed: "2026-12-10"

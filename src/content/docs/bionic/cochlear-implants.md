@@ -65,6 +65,14 @@ sources:
     title: "openFDA PMA database: original cochlear implant approvals (product code MCM, Class 3)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42886997/"
+    title: "Joyce CA et al. (2026). Cochlear Implantation and Cognitive Function in Adults: A Systematic Review and Meta-analysis. Otol Neurotol 47(10):1270-1278 doi:10.1097/MAO.0000000000005085"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35230924/"
+    title: "Oh SJ et al. (2023). Cochlear Implantation in Adults With Single-Sided Deafness: A Systematic Review and Meta-analysis. Otolaryngol Head Neck Surg 168(2):131-142 doi:10.1177/01945998221083283"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 8
 ---
@@ -94,6 +102,8 @@ A cochlear implant (CI) bypasses damaged hair cells in the inner ear and stimula
 | Niparko 2010, *JAMA* | Prospective study, 188 implanted children under 5 years vs 97 hearing peers | Spoken language rose faster after implantation than predicted from the pre-implant baseline; younger age at implant was associated with steeper gains. Mean scores did not reach age norms after three years. |
 | Kral 2012, *Trends Neurosci* | Review of developmental plasticity | Congenital deafness reshapes cortex; implants can avoid some effects of deprivation, but sensitive periods constrain outcomes. |
 | Buchman 2020, *JAMA Otolaryngol* | Systematic review and Delphi consensus | Statements supporting unilateral implants for severe, profound or moderate-sloping-to-profound bilateral sensorineural hearing loss in adults when hearing aids give little benefit. |
+| Oh 2023, *Otolaryngol Head Neck Surg* | Systematic review and meta-analysis, 50 studies, 674 adults with single-sided deafness | Speech perception, tinnitus control, sound localisation and quality of life all improved significantly after implantation. |
+| Joyce 2026, *Otol Neurotol* | Systematic review and meta-analysis, 20 studies, 798 adult recipients, cognition tested before and at least 6 months after implantation | No significant change in MMSE; small improvement in MoCA (mean difference 1.38); across all tests a small improvement (SMD 0.32). Whether this reduces dementia risk is unknown. |
 
 ## Regulation and scale
 
@@ -121,6 +131,12 @@ A cochlear implant (CI) bypasses damaged hair cells in the inner ear and stimula
 | Earlier implantation in children supports better spoken language | A / B | Prospective cohort (Niparko 2010) |
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
+
+## Open questions
+
+- How can outcomes in noisy environments be improved, given that average users still struggle in noise?
+- How should clinicians balance implantation with the concerns of Deaf communities about language and culture?
+- Can residual hearing be preserved more reliably, reducing a concern that deters some adults?
 
 ## Limits
 

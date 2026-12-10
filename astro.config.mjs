@@ -190,6 +190,11 @@ export default defineConfig({
 					link('Cycle & fertility tracking', '经期与生育追踪', 'การติดตามรอบเดือนและการเจริญพันธุ์', 'quantified-self/cycle-tracking'),
 					link('Wearable data privacy', '可穿戴数据隐私', 'ความเป็นส่วนตัวของข้อมูลสวมใส่', 'quantified-self/wearable-health-data-privacy'),
 					link('Continuous ketone monitoring', '连续酮监测', 'การตรวจคีโตนต่อเนื่อง', 'quantified-self/continuous-ketone-monitoring'),
+					link('Sleep apnea & home testing', '睡眠呼吸暂停与家庭检测', 'ภาวะหยุดหายใจขณะหลับและการตรวจที่บ้าน', 'quantified-self/sleep-apnea-home-testing'),
+					link('Stress & cortisol tracking', '压力与皮质醇追踪', 'การติดตามความเครียดและคอร์ติซอล', 'quantified-self/stress-cortisol-tracking'),
+					link('Smart rings vs smartwatches', '智能戒指与智能手表', 'แหวนอัจฉริยะเทียบกับนาฬิกาอัจฉริยะ', 'quantified-self/smart-rings-vs-smartwatches'),
+					link('Wearable illness detection', '可穿戴设备疾病检测', 'อุปกรณ์สวมใส่ตรวจจับการเจ็บป่วย', 'quantified-self/wearable-illness-detection'),
+					link('Wearable activity-tracker interventions', '可穿戴活动追踪器干预', 'การแทรกแซงด้วยอุปกรณ์ติดตามกิจกรรมแบบสวมใส่', 'quantified-self/wearable-activity-interventions'),
 				]),
 				group('Environmental Signals', '环境信号', 'สัญญาณสิ่งแวดล้อม', 'lifestyle'),
 				section('Biochemical', '生化小分子', 'ชีวเคมีโมเลกุลเล็ก', [
@@ -271,6 +276,8 @@ export default defineConfig({
 						link('Focused ultrasound', '聚焦超声', 'อัลตราซาวด์แบบโฟกัส', 'neurohacking/neuromodulation/focused-ultrasound'),
 						link('tACS, tRNS and TI', 'tACS、tRNS 与时间干涉', 'tACS, tRNS และ TI', 'neurohacking/neuromodulation/tacs-trns'),
 						link('Cranial electrotherapy (CES)', '颅电刺激', 'การกระตุ้นไฟฟ้าทางกะโหลก', 'neurohacking/neuromodulation/cranial-electrotherapy'),
+						link('Closed-loop DBS for depression', '用于抑郁症的闭环脑深部刺激', 'DBS แบบวงปิดสำหรับภาวะซึมเศร้า', 'neurohacking/neuromodulation/closed-loop-dbs-depression'),
+						link('Sleep closed-loop stimulation', '睡眠闭环刺激', 'การกระตุ้นแบบวงปิดระหว่างการนอนหลับ', 'neurohacking/neuromodulation/sleep-closed-loop-stimulation'),
 					]),
 					section('Non-invasive', '非侵入式神经技术', 'เทคโนโลยีประสาทแบบไม่ผ่าตัด', [
 						link('Overview', '概览', 'ภาพรวม', 'neurohacking/noninvasive'),
@@ -295,6 +302,7 @@ export default defineConfig({
 					link('Cyborg ethics and consent', '赛博格伦理与同意', 'จริยธรรมไซบอร์ก', 'cyborg/cyborg-ethics'),
 					link('VeriChip and medical ID', 'VeriChip 与医用身份植入', 'VeriChip', 'cyborg/verichip-and-medical-id'),
 					link('Cochlear implants (boundary)', '人工耳蜗（边界）', 'ประสาทหูเทียม', 'cyborg/cochlear-implants'),
+					link('Sensory augmentation', '感官增强', 'เสริมประสาทสัมผัส', 'cyborg/sensory-augmentation'),
 				]),
 				section('Bionics', '仿生', 'ไบโอนิก', [
 					link('Overview', '概览', 'ภาพรวม', 'bionic'),

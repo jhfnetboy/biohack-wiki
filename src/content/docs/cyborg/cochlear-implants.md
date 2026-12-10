@@ -101,7 +101,7 @@ On **10 Dec 2026**, ClinicalTrials.gov listed **637** studies for the query “c
 
 ## CI vs lifestyle implants (boundary table)
 
-| Feature | Cochlear implant | Lifestyle RFID/NFC / magnet |
+| Feature | Cochlear implant | Lifestyle RFID/NFC / magnet / sensory-augmentation gadgets |
 | --- | --- | --- |
 | Regulatory class | Regulated medical device / prosthesis | Usually not a cleared sensory prosthesis |
 | Clinical pathway | Surgery + audiology mapping | Body-mod / consumer |
@@ -113,8 +113,8 @@ This table exists to stop category errors in “cyborg” discourse—not to ran
 ## Controversies and boundary issues
 
 - **Deaf-culture and identity debates.** Some communities contest paediatric implantation as cultural erasure; others emphasise language access. This page records that the debate exists; it does not adjudicate it.
-- **MRI safety.** FDA maintains a dedicated cochlear-implant MRI safety page—relevant also to the wiki’s [MRI and implants](/cyborg/mri-and-implants/) lifestyle-chip discussion, which must not be conflated with CI labelling.
-- **Not a grinder project.** CI systems require surgical teams, mapping audiology, and regulated hardware. Framing them next to RFID “chip parties” without that distinction misleads readers.
+- **MRI safety.** FDA’s cochlear-implant MRI safety page (HTTP 200 verified this wave) explains that strong static fields can **move or twist** metal/magnet-containing implants and that RF can cause heating. Patients receive an **implant card** stating MRI conditions. **MR Conditional** means imaging is allowed only under specified conditions. Some newer Conditional designs let the implant magnet **reorient in place** to reduce torque; others require **surgical magnet removal** before MRI and replacement afterward; still others use manufacturer **splint/bandaging kits** (only the FDA-approved kit for that model). FDA lists possible adverse effects including pain, magnet displacement, and skin issues over the magnet. Field strength must match labelling (examples cited: 0.2T, 1.5T, 3.0T). This labelled pathway is the contrast for unlabelled lifestyle chips on [MRI and implants](/cyborg/mri-and-implants/)—do not copy CI assumptions onto grinders.
+- **Not a grinder project.** CI systems require surgical teams, mapping audiology, and regulated hardware. Framing them next to RFID “chip parties” or North Sense–class sensory gadgets without that distinction misleads readers.
 - **Outcome heterogeneity.** FDA’s explicit “no benefit” tail is part of informed expectation-setting.
 
 ## Evidence summary
@@ -124,6 +124,7 @@ This table exists to stop category errors in “cyborg” discourse—not to ran
 | CIs can restore useful auditory perception for many profoundly deaf users | A | Decades of clinical use; FDA benefit framing |
 | Benefit is not guaranteed for every recipient | Regulatory fact | FDA benefits/risks |
 | CIs are regulated medical devices, not lifestyle NFC tags | Regulatory fact | FDA device pages |
+| CI MRI pathways include Conditional labelling, possible magnet removal/reorient, or bandaging kits | Regulatory | FDA CI MRI safety |
 | Research pipeline remains large | Descriptive | 637 CT.gov hits (10 Dec 2026) |
 
 ## Open questions
@@ -142,6 +143,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Cyborg history](/cyborg/cyborg-history/)
 - [MRI and implants](/cyborg/mri-and-implants/)
 - [Implantable sensors](/cyborg/implantable-sensors/)
+- [Sensory augmentation](/cyborg/sensory-augmentation/)
 - [Bionics overview](/bionic/)
 - [Cyborg overview](/cyborg/)
 - [Medical disclaimer](/disclaimer/)

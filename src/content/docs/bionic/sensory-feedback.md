@@ -153,6 +153,12 @@ The implanted systems above were used in research studies. Market approvals for 
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Do benefits seen in studies of one to four people hold up in larger, controlled trials?
+- Can evoked sensations be made to feel natural and intuitive?
+- Is the added surgery and hardware risk of implanted feedback worth the benefit for everyday use?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no stimulation settings or electrode placements.

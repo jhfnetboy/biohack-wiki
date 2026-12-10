@@ -49,3 +49,4 @@ documentUrl: "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug
 - [Ipamorelin](/zh-cn/peptides/ipamorelin/)
 - [MOTS-c](/zh-cn/peptides/mots-c/)
 - [Melanotan II](/zh-cn/peptides/melanotan-ii/)
+- [Emideltide（DSIP）](/zh-cn/peptides/emideltide-dsip/)

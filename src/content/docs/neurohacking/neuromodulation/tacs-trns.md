@@ -144,6 +144,12 @@ All human results come from groups with an interest in the method. Replication a
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Can skin sensations be controlled well enough for genuinely double-blind trials?
+- Do effects reported in small trials of healthy older adults persist beyond short follow-up?
+- What safety evidence exists for home and self-built devices, as opposed to controlled research settings?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no current strengths, frequencies, electrode placements or session lengths.

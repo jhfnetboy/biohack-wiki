@@ -16,7 +16,7 @@ layer: "observe"
 goals:
   - restore
 maturity: "early-clinical"
-regulatoryStatus: "No continuous cuffless device is FDA-cleared for diagnosis in the US. Some require regular cuff calibration. The 2023 ESH statement says they are not validated for clinical use."
+regulatoryStatus: "FDA cleared Aktiia's G0 wrist band (K250415, 2 Jul 2025; needs regular cuff calibration; not a diagnostic) and Apple's Hypertension Notification Feature (K250507, 11 Sep 2025; a notification only). No cuffless device was found cleared as a stand-alone diagnostic; the 2023 ESH statement says none is validated for clinical decisions."
 deviceClass: "II"
 lastReviewed: "2026-12-10"
 status: "reviewed"
@@ -45,6 +45,34 @@ sources:
     title: "Jubran A (2015). Pulse oximetry. Crit Care 19:272"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33675592/"
+    title: "Vybornova A et al. (2021). Blood pressure from the optical Aktiia Bracelet: a 1-month validation study using an extended ISO81060-2 protocol adapted for a cuffless wrist device. Blood Press Monit 26:305-311"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36713001/"
+    title: "Islam SMS et al. (2022). Wearable cuffless blood pressure monitoring devices: a systematic review and meta-analysis. Eur Heart J Digit Health 3:323-337"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41321467/"
+    title: "Lee I et al. (2025). Comparing the accuracy of continuous blood pressure monitoring using wearable cuffless devices with conventional 24-hour ambulatory blood pressure monitoring: A systematic review and meta-analysis. Am J Prev Cardiol 24:101342"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41602947/"
+    title: "Walzel S et al. (2026). Long-term accuracy and stability of blood pressure measurements from a smartwatch: Prospective validation study. Digit Health 12:20552076261415923"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250507.pdf"
+    title: "FDA 510(k) summary K250507: Apple Hypertension Notification Feature (decision 11 Sep 2025)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250415.pdf"
+    title: "FDA 510(k) K250415: Aktiia G0 Blood Pressure Monitoring System (decision 2 Jul 2025)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.medtechdive.com/news/aktiia-josep-sola-otc-blood-pressure/758162/"
+    title: "Reuter E. How Aktiia built the first over-the-counter cuffless blood pressure monitor. MedTech Dive 20 Aug 2025"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -58,7 +86,7 @@ High blood pressure is common, usually symptomless, and a leading cause of strok
 | How do they work? | Mostly optical (PPG) sensors and the timing of the pulse, turned into a BP estimate by an algorithm. | Established signal processing |
 | Are they accurate? | Not reliably. They tend to read high BPs too low and low BPs too high, and drift between calibrations. | B |
 | Do they need a cuff? | Many need regular cuff calibration, so they are not truly cuff-free. | Documented |
-| Are they cleared for diagnosis? | No continuous cuffless device is FDA-cleared for US diagnosis; the 2023 ESH statement says none is validated for clinical use. | Regulatory/expert |
+| Are they cleared for diagnosis? | Not for diagnosis. Two limited clearances exist: Aktiia's calibrated wrist band (2025) and Apple's hypertension notification (2025). The 2023 ESH statement says none is validated for clinical decisions. | Regulatory/expert |
 | Useful for anything? | Possibly for trends in research, not for diagnosing or managing hypertension. | B |
 
 ## How cuffless methods work
@@ -73,9 +101,27 @@ Most cuffless devices use photoplethysmography (PPG) — the same optical sensor
 
 The recurring finding is that cuffless estimates can look good on average while missing the extremes and the variability that matter for diagnosis.
 
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Vybornova 2021 | 86 adults aged 21–65; optical wrist bracelet (Aktiia) versus double-blinded auscultation, over one month, after calibration with two reference readings | Met ISO 81060-2 criteria 1 and 2 in the sitting position (mean difference 0.46 ± 7.75 mmHg systolic, 0.39 ± 6.86 diastolic).[^vyb] | Manufacturer-employed authors; sitting position only; adults to 65; a calibrated device. |
+| Islam 2022 | Systematic review and meta-analysis, 16 studies, 15 devices, 974 participants | Eight devices had mean biases under 5 mmHg; pooled differences from reference were not statistically significant but heterogeneity was very high (I² 95% for systolic); authors say validation standards varied too much to name the most accurate device.[^isl] | Bias alone does not capture precision; protocols differed. |
+| Falter 2022 | 40 patients; smartwatch versus 24-hour ambulatory monitoring | Proportional bias, under-reported variability, sensitivity 83% but specificity 41% for systolic hypertension.[^fal] | Single device and small sample. |
+| Stergiou 2023 (ESH) | Expert recommendations | Six proposed validation tests; no current device recommended for clinical decisions.[^erg] | A consensus statement, written before the 2025 clearances below. |
+| Lee 2025 | Systematic review and meta-analysis of wearable cuffless devices versus 24-hour ambulatory monitoring | Daytime accuracy was comparable to ambulatory monitoring, but nighttime readings differed significantly (about 4.5 mmHg systolic); authors conclude the devices are not yet reliable for night-time assessment.[^lee25] | Heterogeneous devices; subgroup findings exploratory. |
+| Walzel 2026 | 37 participants; 28-day protocol with a Samsung Galaxy Watch 5 against a validated reference | Met the ISO and IEEE accuracy criteria in all but one measure, with minimal drift, but accuracy declined as blood pressure moved away from the calibration point; the authors advise cuff confirmation when pressure changes or decisions are planned.[^wal] | Small, single-arm study; one device. |
+| Apple Hypertension Notification Feature, FDA K250507 (11 Sep 2025) | 2,229 adults without a hypertension diagnosis wore the watch for 30 days with a home cuff as reference; 1,863 had at least 15 days of usable data | FDA summary reports overall sensitivity 41.2% and specificity 92.3%; for stage 2 hypertension sensitivity was 53.7%.[^k250507] | A notification of possible hypertension, not a blood pressure reading; most people with hypertension are not flagged. |
+
+## Regulatory update: two clearances in 2025
+
+- **Aktiia G0 (Hilo band), FDA K250415, cleared 2 July 2025.** The FDA database lists it as a non-invasive blood-pressure measurement system. MedTech Dive reports that it is described as the first over-the-counter cuffless monitor, that the wrist device must be regularly calibrated against a blood-pressure cuff according to the 510(k) summary, and that the company says it is not a diagnostic device and plans a US launch in 2026.[^k250415][^mtd]
+- **Apple Hypertension Notification Feature, FDA K250507, cleared 11 September 2025.** An over-the-counter software feature for adults aged 22 and over not previously diagnosed with hypertension. Its indications say it is not intended to replace diagnosis, to monitor treatment, and it is not for use during pregnancy; the absence of a notification does not mean the absence of hypertension.[^k250507]
+- These clearances are for specific, limited uses; neither was found to be cleared as a stand-alone diagnostic of hypertension.
+
 ## Regulation
 
-- **United States.** No continuous cuffless blood-pressure device is FDA-cleared for diagnosing hypertension. Some watch BP features are not sold for medical use in the US at all.
+- **United States.** FDA cleared two cuffless-related products in 2025 (see the update above), neither as a stand-alone diagnostic of hypertension. Some watch BP features are not sold for medical use in the US at all.
 - **Calibration.** Where a device is available (for example in some markets), it typically requires regular calibration against a validated cuff.
 - **Expert guidance.** The 2023 ESH statement sets validation procedures but does not endorse current devices for clinical decisions.
 
@@ -114,3 +160,13 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Consumer wearables](/quantified-self/consumer-wearables/)
 - [Wearable ECG and AFib detection](/quantified-self/wearable-ecg-afib/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+
+[^vyb]: Vybornova A et al., Blood Press Monit 2021;26:305–311 (ClinicalTrials.gov NCT04027777).
+[^isl]: Islam SMS et al., Eur Heart J Digit Health 2022;3:323–337.
+[^fal]: Falter M et al., Front Cardiovasc Med 2022;9:958212.
+[^erg]: Stergiou GS et al., J Hypertens 2023;41:2074–2087.
+[^lee25]: Lee I et al., Am J Prev Cardiol 2025;24:101342.
+[^wal]: Walzel S et al., Digit Health 2026;12:20552076261415923 (NCT06098092).
+[^k250507]: FDA 510(k) K250507 summary, Apple Inc., Hypertension Notification Feature, decision 11 September 2025.
+[^k250415]: FDA 510(k) database record K250415, Aktiia SA, G0 Blood Pressure Monitoring System, decision 2 July 2025 (product code DXN).
+[^mtd]: Reuter E, MedTech Dive, 20 August 2025, "How Aktiia built the first over-the-counter cuffless blood pressure monitor".

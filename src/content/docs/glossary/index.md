@@ -1,7 +1,7 @@
 ---
 title: "Glossary"
 titleZh: "术语表"
-description: "224 plain-language terms for this wiki. The first 100 are provisional navigation aids; later terms carry a source line."
+description: "250 plain-language terms for this wiki. The first 100 are provisional navigation aids; later terms carry a source line."
 entityType: "glossary"
 domain: "cross-cutting"
 domains:
@@ -27,7 +27,7 @@ term: "glossary"
 Stub, needs sourcing. The glosses below are plain-language navigation aids. They are not quotations, and they are not reviewed definitions. Do not cite them as evidence.
 :::
 
-224 terms used in the twelve domains. The first hundred are provisional glosses; the 124 terms added in December 2026 each carry a source line. Where a gloss points at another page, that page holds the sourced sentence.
+250 terms used in the twelve domains. The first hundred are provisional glosses; the 150 terms added in December 2026 each carry a source line. Where a gloss points at another page, that page holds the sourced sentence.
 
 ## Active pharmaceutical ingredient
 
@@ -926,3 +926,109 @@ Zinc-finger–FokI gene editor. Source: Urnov 2005.
 ## Zone 2 training
 
 Sustained exercise at low-to-moderate intensity, near the first lactate threshold. Source: [/lifestyle/zone-2-training/](/lifestyle/zone-2-training/).
+
+<!-- integrated-round2 -->
+
+## Afamelanotide (melanotan I)
+
+Alpha-MSH analogue, melanocortin 1 receptor agonist; approved implant for erythropoietic protoporphyria. Source: [/peptides/afamelanotide/](/peptides/afamelanotide/).
+
+## Allogeneic CAR-T
+
+CAR-T cells made from a donor's T cells rather than the patient's own (autologous) cells. Source: [/companies/allogene-therapeutics/](/companies/allogene-therapeutics/); [/companies/caribou-biosciences/](/companies/caribou-biosciences/).
+
+## Chronotype
+
+An individual's preferred timing of sleep and activity (morning to evening types). Source: [/lifestyle/chronotype-circadian-misalignment/](/lifestyle/chronotype-circadian-misalignment/).
+
+## CRISPRoff
+
+A transient dCas9 fusion that writes DNA methylation and repressive histone marks to silence a gene without cutting DNA; in Nuñez et al. 2021 the silencing was maintained through cell division and stem-cell-to-neuron differentiation. Source: Nuñez 2021, <https://pubmed.ncbi.nlm.nih.gov/33838111/>; [/genetic/epigenome-editing/](/genetic/epigenome-editing/).
+
+## Digital detox
+
+Deliberate reduction of smartphone or social media use. Source: [/lifestyle/screen-time-digital-detox/](/lifestyle/screen-time-digital-detox/).
+
+## Elamipretide (SS-31)
+
+Mitochondria-targeted cardiolipin-binding peptide; FDA accelerated approval for Barth syndrome (2025). Source: [/peptides/elamipretide-ss-31/](/peptides/elamipretide-ss-31/).
+
+## Emideltide (DSIP)
+
+Nine-amino-acid peptide proposed as a sleep factor; FDA staff proposed not adding it to the 503A Bulks List. Source: [/peptides/emideltide-dsip/](/peptides/emideltide-dsip/).
+
+## Gratitude intervention
+
+Deliberate practice such as gratitude lists, journals or letters, studied for well-being. Source: [/lifestyle/gratitude-practices/](/lifestyle/gratitude-practices/).
+
+## Greenspace exposure
+
+Contact with parks, forests and other green areas, studied for stress and health outcomes. Source: [/lifestyle/nature-exposure/](/lifestyle/nature-exposure/).
+
+## Growth-hormone secretagogue
+
+Compound that makes the pituitary release growth hormone (e.g. ipamorelin, CJC-1295). Source: <https://pubmed.ncbi.nlm.nih.gov/28400207/>.
+
+## GUIDE-seq
+
+A lab method that captures short double-stranded DNA tags into nuclease-induced double-strand breaks and sequences them to map off-target cleavage sites genome-wide in living cells. Source: Tsai 2015, <https://pubmed.ncbi.nlm.nih.gov/25513782/>; [/genetic/editing-safety/](/genetic/editing-safety/).
+
+## Home sleep apnea test
+
+Unattended sleep-apnea test done at home, fewer channels than lab polysomnography. Source: [/quantified-self/sleep-apnea-home-testing/](/quantified-self/sleep-apnea-home-testing/).
+
+## ISSCR Category 3B
+
+In the ISSCR 2021 stem-cell research guidelines, research that is prohibited; transferring human stem-cell-based embryo models to a human or animal uterus falls in this category. Source: Clark 2021, <https://pubmed.ncbi.nlm.nih.gov/34048690/>; [/genetic/stem-cell-embryo-models/](/genetic/stem-cell-embryo-models/).
+
+## Larazotide
+
+Oral eight-amino-acid tight-junction regulator studied in celiac disease; phase 3 discontinued. Source: [/peptides/larazotide/](/peptides/larazotide/).
+
+## Melanopic EDI
+
+Light metric weighted to the melanopsin response of the eye, used in the 2022 indoor-light consensus. Source: [/lifestyle/light-circadian/](/lifestyle/light-circadian/).
+
+## Micro-dystrophin (AAVrh74)
+
+A shortened dystrophin (about 138 kDa versus about 427 kDa full-length) delivered by the AAVrh74 vector in the Duchenne gene therapy Elevidys; FDA reported fatal acute liver failure cases in 2025. Source: [/genetic/aav-gene-therapy/](/genetic/aav-gene-therapy/).
+
+## Oxytocin
+
+Nine-amino-acid peptide hormone; approved as an obstetric injection; intranasal behavioural uses not approved. Source: [/peptides/oxytocin/](/peptides/oxytocin/).
+
+## Sedentary behaviour
+
+Sitting or reclining while awake with very low energy use. Source: [/lifestyle/sedentary-behaviour/](/lifestyle/sedentary-behaviour/).
+
+## Sermorelin
+
+GHRH(1-29); formerly sold as Geref, discontinued 2008. Source: [/peptides/sermorelin/](/peptides/sermorelin/).
+
+## Social isolation vs loneliness
+
+Objective lack of social contact versus the subjective feeling of being alone. Source: [/lifestyle/social-connection/](/lifestyle/social-connection/).
+
+## Social prescribing
+
+Referral by a clinician or link worker to community activities (arts, exercise, social groups), studied for loneliness and quality of life. Source: [/lifestyle/social-connection/](/lifestyle/social-connection/).
+
+## Soft coercion
+
+Social or career pressure that makes a nominally voluntary implant offer feel mandatory. Source: [/cyborg/workplace-microchipping/](/cyborg/workplace-microchipping/); [/cyborg/cyborg-ethics/](/cyborg/cyborg-ethics/).
+
+## Tai chi
+
+Slow, flowing Chinese mind-body exercise; meta-analyses find fewer falls and better balance in older adults. Source: [/lifestyle/tai-chi/](/lifestyle/tai-chi/).
+
+## Wearable activity-tracker intervention
+
+Use of a fitness tracker or smartwatch as a tool intended to change physical-activity behaviour. Source: [/quantified-self/wearable-activity-interventions/](/quantified-self/wearable-activity-interventions/).
+
+## Wearable illness detection
+
+Use of wearable signals (heart rate, temperature, activity) to flag possible infection, sometimes before symptoms. Source: [/quantified-self/wearable-illness-detection/](/quantified-self/wearable-illness-detection/).
+
+## Yoga
+
+Mind-body practice combining postures, breathing and relaxation; moderate effect on perceived stress, small or control-dependent effects on depression. Source: [/lifestyle/yoga/](/lifestyle/yoga/).

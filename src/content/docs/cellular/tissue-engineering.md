@@ -107,6 +107,15 @@ On 10 December 2026 ClinicalTrials.gov listed 578 studies for "tissue engineerin
 - **Device risks.** Even an approved product (Symvess) carries graft rupture, clotting and infection risks.
 - **Organoid limits.** Organoids lack blood supply and full maturity, so results do not translate directly to patients.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Langer 1993 | Review | Defines tissue engineering: biology plus engineering to build functional substitutes | Review |
+| Atala 2006 | Case series, 7 patients aged 4-19 | Autologous engineered bladder tissue implanted for cystoplasty | Small; no control |
+| Macchiarini 2008 | Case report, tissue-engineered airway | Reported clinical transplantation | Retracted (2023) |
+| Sato 2009 | Mouse intestinal stem cells, in vitro | Single Lgr5+ stem cells build crypt-villus organoids | Mouse |
+| Lancaster 2013 | Human pluripotent stem cells, in vitro | Cerebral organoids model brain development and microcephaly | In vitro |
 ## Evidence summary
 
 | Claim | Grade | Basis |

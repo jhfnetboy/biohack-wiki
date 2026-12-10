@@ -70,6 +70,18 @@ sources:
     title: "Miao A et al. (2024). Brain clearance is reduced during sleep and anesthesia. Nat Neurosci 27:1046-50"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35129580/"
+    title: "Tasali E et al. (2022). Effect of Sleep Extension on Objectively Assessed Energy Intake Among Adults With Overweight in Real-life Settings: A Randomized Clinical Trial. JAMA Intern Med 182:365-374"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29632177/"
+    title: "Shokri-Kojori E et al. (2018). β-Amyloid accumulation in the human brain after one night of sleep deprivation. Proc Natl Acad Sci U S A 115:4483-4488"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40449065/"
+    title: "Ruan JY et al. (2025). Effects of sleep hygiene education for insomnia: A systematic review and meta-analysis. Sleep Med Rev 82:102109"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 1
 ---
@@ -111,6 +123,21 @@ The 2015 AASM–SRS joint consensus used a modified RAND appropriateness process
 
 These findings conflict, and the mouse studies used different methods. Claims that a product or routine "boosts brain detox during sleep" are not supported by settled evidence.
 
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Spiegel 1999 (*Lancet*) | 11 young men with sleep restricted for six nights, compared with recovery | Glucose tolerance and thyrotropin were lower, evening cortisol higher and sympathetic activity increased.[^spi] | Small; one week; young men. |
+| Van Dongen 2003 (*Sleep*) | 48 healthy adults randomised to different time in bed for 14 days | Restricted sleep produced cumulative, dose-dependent cognitive deficits while self-rated sleepiness rose only a little after the first days.[^van] | Laboratory setting; two weeks. |
+| Cappuccio 2010 (*Sleep*) | Meta-analysis of 16 prospective studies (27 cohorts, 1,382,999 participants, 112,566 deaths) | Higher mortality with short sleep (RR 1.12, 1.06–1.18) and long sleep (RR 1.30, 1.22–1.38).[^cap] | Self-reported sleep; long sleep may mark illness; see [the study page](/studies/sleep-duration-and-health/). |
+| Tasali 2022 (*JAMA Intern Med*) | Randomised trial, 80 adults with overweight who habitually slept short, sleep-extension counselling versus continuing habitual sleep, at home | Sleep rose by about 1.2 hours per night; energy intake fell by 270 kcal per day (95% CI −393 to −147) with no significant change in energy expenditure, so weight fell; no conflicts reported.[^tas] | Young adults (mean age about 30), short follow-up; sleep extension was achieved by counselling. |
+| Trauer 2015 (*Ann Intern Med*) | Meta-analysis of 20 randomised trials of CBT-I, 1,162 adults with chronic insomnia | Time to fall asleep fell by 19 minutes, wake after sleep onset by 26 minutes and sleep efficiency rose 9.9 percentage points; total sleep time rose only 7.6 minutes (not significant).[^tra] | Heterogeneous trials; many unblinded. |
+| Ruan 2025 (*Sleep Med Rev*) | Systematic review and meta-analysis of 42 randomised trials of sleep hygiene education (SHE) for insomnia, 4,245 adults | ISI score improved from before to after SHE (MD 3.4, 95% CI 2.08 to 4.64), but SHE was inferior to CBT-I (MD 3.8), partial CBT-I (MD 4.5), exercise (MD 2.9) and acupressure (MD 1.9) on the ISI; 85.71% of trials had high overall risk of bias.[^rua] | High risk of bias in most trials; SHE as a single therapy lacks sufficient evidence. |
+| So-Ngern 2019 (*J Clin Sleep Med*) | Crossover study, 21 chronically sleep-deprived participants (19 women); 2 weeks of sleep extension | No significant effect on any metabolic parameter overall; in a per-protocol subgroup of 8 who extended sleep beyond 6 h per night, insulin-resistance and insulin-secretion measures improved; authors suggest a critical amount of sleep is needed for metabolic benefit.[^son] | Small; subgroup analysis. |
+| Hartescu 2022 (*J Sleep Res*) | Randomised controlled trial, 18 overweight or obese men who were short sleepers; 6-week sleep-extension programme versus control | Actigraphic total sleep time increased by 79 min versus 6 min in controls; sleep-extension group had lower fasting insulin, blood pressure and glucose excursions, and improved insulin resistance.[^har] | Very small; men only. |
+| Shokri-Kojori 2018 (*PNAS*) | PET imaging in 20 healthy adults after a rested night and after one night of sleep deprivation | β-amyloid burden rose in the right hippocampus and thalamus after one night without sleep; the authors link it to mood worsening.[^sho] | Small; amyloid burden is not dementia; one author's employer supplied part of the radiotracer. |
+| Xie 2013 and Miao 2024 | Mouse studies of brain clearance during sleep | Xie reported 60% larger interstitial space and more β-amyloid clearance in sleep; Miao reported clearance "markedly reduced, not increased" during sleep and anaesthesia.[^xie] | Mouse work with different methods; conflicting. |
+
 ## Regulation
 
 Sleep itself is not regulated. Insomnia drugs, sleep-apnea devices and some sleep-tracking features are, by drug and device regulators; see [sleep tracking](/quantified-self/sleep-tracking/) for FDA-authorized sleep-apnea features.
@@ -125,6 +152,7 @@ Consumer "sleep tech" spans wearables, smart mattresses, apps, and digital CBT-I
 - **Why we sleep.** The glymphatic clearance hypothesis is contested (above).
 - **Tracking and anxiety.** Sleep trackers can feed "orthosomnia" (see [sleep tracking](/quantified-self/sleep-tracking/)).
 - **Supplements.** Evidence for most sleep supplements was not reviewed here; the European guideline does not recommend fast-release melatonin or phytotherapeutics for insomnia.
+- **Sleep hygiene alone.** Sleep hygiene education improved insomnia scores over time but was inferior to CBT-I and other active treatments, and most trials were at high risk of bias (Ruan 2025).
 
 ## Evidence summary
 
@@ -151,3 +179,23 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)
 - [Sleep duration, mortality and metabolism: meta-analyses and experiments](/studies/sleep-duration-and-health/)
+- [Alcohol](/lifestyle/alcohol/)
+- [Chronotype](/lifestyle/chronotype-circadian-misalignment/)
+- [Blue light and sleep](/lifestyle/blue-light/)
+- [Sleep apnea and home sleep testing](/quantified-self/sleep-apnea-home-testing/)
+- [Emideltide (DSIP)](/peptides/emideltide-dsip/)
+- [Mouth taping during sleep](/lifestyle/mouth-taping/)
+- [Caffeine: sleep, performance and health](/lifestyle/caffeine-and-sleep/)
+- [Daytime napping](/lifestyle/napping/)
+- [Screen time and digital detox](/lifestyle/screen-time-digital-detox/)
+
+[^spi]: Spiegel K et al., Lancet 1999;354:1435–1439.
+[^van]: Van Dongen HP et al., Sleep 2003;26:117–126.
+[^cap]: Cappuccio FP et al., Sleep 2010;33:585–592.
+[^tas]: Tasali E et al., JAMA Intern Med 2022;182:365–374.
+[^tra]: Trauer JM et al., Ann Intern Med 2015;163:191–204.
+[^sho]: Shokri-Kojori E et al., PNAS 2018;115:4483–4488.
+[^xie]: Xie L et al., Science 2013;342:373–377; Miao A et al., Nat Neurosci 2024;27:1046–1050.
+[^rua]: Ruan JY et al., Sleep Med Rev 2025;82:102109.
+[^son]: So-Ngern A et al., J Clin Sleep Med 2019;15:711–718.
+[^har]: Hartescu I et al., J Sleep Res 2022;31:e13469.

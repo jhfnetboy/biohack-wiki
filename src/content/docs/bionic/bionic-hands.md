@@ -62,6 +62,10 @@ sources:
     title: "21 CFR 890.3420: External limb prosthetic component (eCFR)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29062019/"
+    title: "Hargrove LJ et al. (2017). Myoelectric Pattern Recognition Outperforms Direct Control for Transhumeral Amputees with Targeted Muscle Reinnervation: A Randomized Clinical Trial. Sci Rep 7(1):13840 doi:10.1038/s41598-017-14386-w"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -98,6 +102,8 @@ Product specifications, prices and warranties change often and are not listed he
 
 - **Myoelectric control.** Electrodes in the socket read muscle signals. See [myoelectric control and pattern recognition](/bionic/emg-pattern-recognition/).
 - **TMR.** Kuiken et al. (2009) showed multi-motion control after TMR in higher-level amputations. Simon et al. (2023) found that in 8 transradial amputees using a multi-articulating hand with pattern recognition, three of five outcome measures improved 9 to 12 months after TMR. See [TMR and osseointegration](/bionic/tmr-osseointegration/).
+- **Randomised home trial.** Hargrove et al. (2017) compared pattern recognition with direct control in 8 transhumeral amputees with TMR in a randomised cross-over home trial (6–8 weeks per method): pattern recognition was better on two functional tests, and 7 of 8 participants preferred it.
+
 - **Implanted interfaces.** Bone-anchored arms with implanted electrodes have been used daily for years in small studies (Ortiz-Catalan 2020).
 
 ## Use and abandonment
@@ -129,6 +135,12 @@ Commercial hands generally do not give the user a natural sense of touch. Implan
 | Prosthesis abandonment remains common | B | Survey reviews and cohorts |
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
+
+## Open questions
+
+- Can comfort and weight, the commonest user complaints in one cohort, be improved without losing function?
+- Do bench grasp-test results predict daily usefulness and reliability at home?
+- Can low-cost 3D-printed hands close the performance gap seen in bench tests?
 
 ## Limits
 

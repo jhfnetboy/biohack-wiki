@@ -95,6 +95,17 @@ On 10 December 2026 ClinicalTrials.gov listed hundreds of PRP studies across ort
 - **Cosmetic risks.** "Vampire facial" procedures have transmitted infection when equipment was reused improperly (reported by US public-health authorities).
 - **Out-of-pocket cost.** PRP is often not covered by insurance. (This page lists no prices.)
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Kearney 2015 (Cochrane) | Review of randomized trials, Achilles tendinopathy injections | Evidence insufficient to support any particular injection, including PRP | Small trials; low certainty |
+| Belk 2021 | Meta-analysis of level-1 RCTs, knee OA, PRP vs hyaluronic acid | Compares efficacy and safety of PRP and HA | Pools heterogeneous trials |
+| Bennell 2021 (RESTORE) | Randomized, placebo-controlled, blinded, 288 patients, knee OA | No difference vs saline in knee pain or cartilage volume at 12 months | One preparation |
+| Gentile 2022 | Systematic review, female androgenetic alopecia | Evaluates PRP vs controls | Small studies |
+| Papakonstantinou 2023 | Systematic review and meta-analysis, androgenic alopecia | Evaluates outcomes of PRP for AGA | Varied protocols |
+| Jawanda 2024 | Network meta-analysis of RCTs, knee OA injections, 6+ months | Compares PRP, BMAC, HA and corticosteroids | Heterogeneous trials |
+| Rath 2025 | Review | Maps isolation, activation and application of platelet-rich products | Review |
 ## Evidence summary
 
 | Claim | Grade | Basis |

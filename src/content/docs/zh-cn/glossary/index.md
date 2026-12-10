@@ -1,7 +1,7 @@
 ---
 title: "术语表"
 titleZh: "术语表"
-description: "本维基的 224 个白话术语。前 100 个是临时导航释义，之后新增的术语附有来源。"
+description: "本维基的 250 个白话术语。前 100 个是临时导航释义，之后新增的术语附有来源。"
 entityType: "glossary"
 domain: "cross-cutting"
 domains:
@@ -27,7 +27,7 @@ term: "glossary"
 存根，需要来源。下面的释义是便于导航的白话，不是引文，也不是审阅过的定义。不要把它们当证据引用。
 :::
 
-十二个领域里用到的 224 个词。前一百个是临时释义；2026 年 12 月新增的 124 个词各附来源。如果释义指向另一页，有来源的句子在那一页。
+十二个领域里用到的 250 个词。前一百个是临时释义；2026 年 12 月新增的 150 个词各附来源。如果释义指向另一页，有来源的句子在那一页。
 
 ## Active pharmaceutical ingredient
 
@@ -926,3 +926,109 @@ valoctocogene / Roctavian：用于血友病 A 的 AAV 基因疗法。 来源：O
 ## Zone 2 training
 
 Zone 2 训练：在低至中等强度、接近第一乳酸阈的持续运动。 来源：[/lifestyle/zone-2-training/](/zh-cn/lifestyle/zone-2-training/)。
+
+<!-- integrated-round2 -->
+
+## Afamelanotide (melanotan I)
+
+阿法诺肽（melanotan I）：α-MSH 类似物、黑皮质素 1 受体激动剂；获批的植入剂用于红细胞生成性原卟啉病。 来源：[/peptides/afamelanotide/](/zh-cn/peptides/afamelanotide/)。
+
+## Allogeneic CAR-T
+
+异体 CAR-T：用供者的 T 细胞而非患者自身（自体）T 细胞制备的 CAR-T 细胞。 来源：[/companies/allogene-therapeutics/](/zh-cn/companies/allogene-therapeutics/); [/companies/caribou-biosciences/](/zh-cn/companies/caribou-biosciences/)。
+
+## Chronotype
+
+时型：个人偏好的睡眠与活动时间（从清晨型到夜晚型）。 来源：[/lifestyle/chronotype-circadian-misalignment/](/zh-cn/lifestyle/chronotype-circadian-misalignment/)。
+
+## CRISPRoff
+
+一种短暂表达的 dCas9 融合蛋白，写入 DNA 甲基化和抑制性组蛋白标记，在不切割 DNA 的情况下沉默基因；在 Nuñez 等 2021 年的研究中，沉默在细胞分裂及干细胞分化为神经元后仍得以维持。 来源：Nuñez 2021, <https://pubmed.ncbi.nlm.nih.gov/33838111/>; [/genetic/epigenome-editing/](/zh-cn/genetic/epigenome-editing/)。
+
+## Digital detox
+
+数字排毒：有意减少智能手机或社交媒体的使用。 来源：[/lifestyle/screen-time-digital-detox/](/zh-cn/lifestyle/screen-time-digital-detox/)。
+
+## Elamipretide (SS-31)
+
+Elamipretide（SS-31）：靶向线粒体、结合心磷脂的肽；2025 年获 FDA 加速批准用于 Barth 综合征。 来源：[/peptides/elamipretide-ss-31/](/zh-cn/peptides/elamipretide-ss-31/)。
+
+## Emideltide (DSIP)
+
+Emideltide（δ 睡眠诱导肽）：由九个氨基酸组成、被提出作为睡眠因子的肽；FDA 工作人员建议不将其列入 503A 原料清单。 来源：[/peptides/emideltide-dsip/](/zh-cn/peptides/emideltide-dsip/)。
+
+## Gratitude intervention
+
+感恩干预：刻意的练习，如感恩清单、日记或感谢信，研究其对幸福感的作用。 来源：[/lifestyle/gratitude-practices/](/zh-cn/lifestyle/gratitude-practices/)。
+
+## Greenspace exposure
+
+绿地暴露：接触公园、森林等绿地，研究其对压力和健康结局的影响。 来源：[/lifestyle/nature-exposure/](/zh-cn/lifestyle/nature-exposure/)。
+
+## Growth-hormone secretagogue
+
+生长激素促分泌素：促使垂体释放生长激素的化合物（例如 ipamorelin、CJC-1295）。 来源：<https://pubmed.ncbi.nlm.nih.gov/28400207/>。
+
+## GUIDE-seq
+
+一种实验方法：将短双链 DNA 标签捕获到核酸酶造成的双链断裂处并测序，从而在活细胞中全基因组绘制脱靶切割位点。 来源：Tsai 2015, <https://pubmed.ncbi.nlm.nih.gov/25513782/>; [/genetic/editing-safety/](/zh-cn/genetic/editing-safety/)。
+
+## Home sleep apnea test
+
+家庭睡眠呼吸暂停检测：在家中进行、无人值守的睡眠呼吸暂停检测，通道少于实验室多导睡眠图。 来源：[/quantified-self/sleep-apnea-home-testing/](/zh-cn/quantified-self/sleep-apnea-home-testing/)。
+
+## ISSCR Category 3B
+
+ISSCR 3B 类：在 ISSCR 2021 干细胞研究指南中属于禁止的研究；将人类干细胞胚胎模型移植入人或动物子宫属于此类。 来源：Clark 2021, <https://pubmed.ncbi.nlm.nih.gov/34048690/>; [/genetic/stem-cell-embryo-models/](/zh-cn/genetic/stem-cell-embryo-models/)。
+
+## Larazotide
+
+口服的八氨基酸紧密连接调节剂，在乳糜泻中研究；三期试验已终止。 来源：[/peptides/larazotide/](/zh-cn/peptides/larazotide/)。
+
+## Melanopic EDI
+
+黑视素等效日光照度：按眼睛黑视素反应加权的光照指标，用于 2022 年室内光照共识。 来源：[/lifestyle/light-circadian/](/zh-cn/lifestyle/light-circadian/)。
+
+## Micro-dystrophin (AAVrh74)
+
+微型抗肌萎缩蛋白（AAVrh74）：缩短版的抗肌萎缩蛋白（约 138 kDa，全长约 427 kDa），在杜氏肌营养不良基因疗法 Elevidys 中由 AAVrh74 载体递送；FDA 在 2025 年报告了致命急性肝衰竭病例。 来源：[/genetic/aav-gene-therapy/](/zh-cn/genetic/aav-gene-therapy/)。
+
+## Oxytocin
+
+催产素：由九个氨基酸组成的肽类激素；获批作为产科注射剂；鼻喷用于行为目的未获批准。 来源：[/peptides/oxytocin/](/zh-cn/peptides/oxytocin/)。
+
+## Sedentary behaviour
+
+久坐行为：清醒时坐着或躺着、能量消耗很低的行为。 来源：[/lifestyle/sedentary-behaviour/](/zh-cn/lifestyle/sedentary-behaviour/)。
+
+## Sermorelin
+
+舍莫瑞林：GHRH(1-29)；曾以 Geref 名称销售，2008 年停产。 来源：[/peptides/sermorelin/](/zh-cn/peptides/sermorelin/)。
+
+## Social isolation vs loneliness
+
+社会孤立与孤独：客观上缺乏社会接触，与主观上感到孤独的区别。 来源：[/lifestyle/social-connection/](/zh-cn/lifestyle/social-connection/)。
+
+## Social prescribing
+
+社会处方：由临床医生或联络员转介参加社区活动（艺术、运动、社交团体），研究其对孤独和生活质量的作用。 来源：[/lifestyle/social-connection/](/zh-cn/lifestyle/social-connection/)。
+
+## Soft coercion
+
+软胁迫：使名义上自愿的植入邀请让人感到不得不接受的社会或职业压力。 来源：[/cyborg/workplace-microchipping/](/zh-cn/cyborg/workplace-microchipping/); [/cyborg/cyborg-ethics/](/zh-cn/cyborg/cyborg-ethics/)。
+
+## Tai chi
+
+太极：缓慢流畅的中国身心运动；荟萃分析发现老年人跌倒更少、平衡更好。 来源：[/lifestyle/tai-chi/](/zh-cn/lifestyle/tai-chi/)。
+
+## Wearable activity-tracker intervention
+
+可穿戴活动追踪器干预：把健身追踪器或智能手表用作改变身体活动行为的工具。 来源：[/quantified-self/wearable-activity-interventions/](/zh-cn/quantified-self/wearable-activity-interventions/)。
+
+## Wearable illness detection
+
+可穿戴设备疾病检测：利用可穿戴设备信号（心率、体温、活动）提示可能的感染，有时早于症状出现。 来源：[/quantified-self/wearable-illness-detection/](/zh-cn/quantified-self/wearable-illness-detection/)。
+
+## Yoga
+
+瑜伽：结合体式、呼吸和放松的身心练习；对感知压力有中等效果，对抑郁的效果较小或取决于对照组。 来源：[/lifestyle/yoga/](/zh-cn/lifestyle/yoga/)。

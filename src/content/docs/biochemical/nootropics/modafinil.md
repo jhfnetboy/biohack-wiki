@@ -45,6 +45,14 @@ sources:
     title: "Battleday RM, Brem AK (2015). Modafinil for cognitive neuroenhancement in healthy non-sleep-deprived subjects: a systematic review. Eur Neuropsychopharmacol 25(11):1865-81"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32593791/"
+    title: "Caldwell JL et al. (2020). Differential modafinil effects on low- vs high-performers during total sleep deprivation. Pharmacol Biochem Behav 196:172968"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20416377/"
+    title: "Repantis D et al. (2010). Modafinil and methylphenidate for neuroenhancement in healthy individuals: systematic review. Pharmacol Res 62(3):187-206"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32709551/"
     title: "Roberts CA et al. (2020). How effective are pharmaceuticals for cognitive enhancement in healthy adults? Meta-analyses of modafinil, methylphenidate and d-amphetamine. Eur Neuropsychopharmacol 38:40-62"
     accessed: "2026-12-10"
@@ -67,6 +75,14 @@ sources:
     type: "primary"
   - url: "https://clinicaltrials.gov/search?term=modafinil"
     title: "ClinicalTrials.gov search: modafinil (228 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/10923755/"
+    title: "Caldwell JA et al. (2000). Modafinil for sustaining alertness/performance of aviators: helicopter simulator DBPC. Psychopharmacology (Berl) 150(3):272-82"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15460629/"
+    title: "Caldwell JA et al. (2004). Modafinil effects on F-117 simulator performance/mood during 37 h wakefulness. Aviat Space Environ Med 75(9):777-784"
     accessed: "2026-12-10"
     type: "primary"
 sidebar:
@@ -94,6 +110,7 @@ The current US Provigil label states: "indicated to improve wakefulness in adult
 
 ## Human evidence in healthy people
 
+- **Repantis et al. (2010).** Systematic review/meta of modafinil and methylphenidate for neuroenhancement in healthy people. Authors conclude public expectations outrun trial effects: methylphenidate showed memory improvement without consistent other enhancing effects; modafinil improved attention in well-rested people and better maintained wakefulness/memory/executive function vs placebo under sleep deprivation — but repeated dosing did not prevent cognitive deterioration across longer sleep deprivation and may foster overconfidence. Classic sober synthesis beside later Caldwell 2020 performer-split work.
 - **Battleday and Brem (2015)** reviewed primary studies from 1990 to 2014 in healthy, non-sleep-deprived people. With basic tests, most studies showed better executive function, but only half showed better attention or learning and memory, and a few reported worse divergent creative thinking. With more complex assessments, effects on attention, executive function and learning were more consistent.
 - **Roberts et al. (2020)** ran meta-analyses of acute, placebo-controlled studies in healthy, non-sleep-deprived adults: 14 modafinil studies (64 effect sizes). The overall modafinil effect was small (SMD = 0.12, p = .01), driven by memory updating (SMD = 0.28). The authors conclude that effects are small, come from experiments that do not reflect real-world use, and that the user perception of strong enhancement "is not supported by the evidence so far".
 - **Marraccini et al. (2016)** pooled prescription stimulant studies, including modafinil, on processing speed, decision making, planning and perseveration. Its title frames the question as "enhancement or impairment".
@@ -116,6 +133,10 @@ Franke et al. (2014) reviewed surveys of drug use for cognitive enhancement in h
 - Long-term psychiatric and CV surveillance in off-label student/professional use
 - Armodafinil vs modafinil head-to-heads on cognition (not just wakefulness)
 
+- **Caldwell et al. (2004).** Quasi-experimental single-blind counterbalanced study of modafinil in 10 Air Force F-117 pilots during 37 h continuous wakefulness. Modafinil attenuated decrements on six of eight simulator maneuvers (flight accuracy roughly within 15–30% of baseline vs up to 60–100% decline without drug); improved vigor/alertness/confidence ratings and lowered depression/anger self-ratings, with clearest benefits after ~24–32 h awake. Complements the 2000 helicopter-simulator Caldwell work — still sleep-deprivation performance evidence, not rested neuroenhancement. **No regimen amounts** (PMID: 15460629).
+
+- **Caldwell et al. (2000).** Double-blind placebo-controlled helicopter-simulator study in six pilots across ~40 h continuous wakefulness: modafinil attenuated sleep-deprivation decrements on several flight maneuvers, reduced slow-wave EEG activity, and lessened self-reported mood/alertness problems vs placebo, with clearest benefits during the overnight/morning circadian trough; side effects included vertigo, nausea and dizziness (possibly motion/simulator-related). **Sleep-deprivation performance** lane — complementary to Repantis/Battleday healthy-rested neuroenhancement syntheses, not a rested “smart drug” proof (PMID: 10923755). **No amounts.**
+
 ## Controversies and risks
 
 - **Small effect, big reputation.** The best pooled estimate in rested people is small. Most trials are single-dose lab studies.
@@ -127,6 +148,8 @@ Franke et al. (2014) reviewed surveys of drug use for cognitive enhancement in h
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Modafinil attenuates F-117 simulator decrements over 37 h wake | B/C | Caldwell 2004 |
+| Modafinil attenuates sleep-loss flight decrements (tiny n) | C | Caldwell 2000 |
 | Improves wakefulness in narcolepsy, OSA and shift work disorder | A | Approval trials summarised in label |
 | Improves cognition in rested healthy adults | A, small effect | Roberts 2020 meta-analysis (SMD 0.12) |
 | Increases brain dopamine via DAT blockade | B (human PET, n small) | Volkow 2009 |

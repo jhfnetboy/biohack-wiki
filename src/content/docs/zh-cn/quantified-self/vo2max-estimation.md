@@ -66,6 +66,10 @@ sources:
     title: "Shcherbina A et al. (2017). Accuracy in Wrist-Worn, Sensor-Based Measurements of Heart Rate and Energy Expenditure in a Diverse Cohort. J Pers Med 7(2):3"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39797066/"
+    title: "Carrier B et al. (2025). Validation of Aerobic Capacity (VO2max) and Pulse Oximetry in Wearable Technology. Sensors (Basel) 25:"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 6
 ---
@@ -113,6 +117,7 @@ VO2max 作为健康标志的依据来自队列研究。2016 年美国心脏协�
 | Molina-Garcia 等 2022，《Sports Med》 | 14 项验证研究的荟萃分析，加 INTERLIVE 专家建议 | 基于静息的算法高估 VO2max（偏差 2.17 ml/kg/min；一致性界限 −13.07 至 17.41）。基于运动的算法偏差接近零（−0.09），但一致性界限为 −9.92 至 9.74。作者认为基于运动的估算适用于人群层面，但个体误差很大。 |
 | Passler 等 2019 | 24 名健康成人，五款腕戴设备，以间接测热法为参照 | 除一项外，所有 VO2max 估算的平均绝对百分比误差都超过 10%。Garmin Forerunner 920XT 最好，为 7.3%，但存在低估。作者认为这些设备不适合运动或临床用途。 |
 | Caserman 等 2024，《JMIR Biomed Eng》 | 19 名成人，Apple Watch Series 7 对照实验室功率车 CPET | 手表低估（41.4 对 45.9 ml/kg/min）。平均绝对百分比误差 15.8%；ICC 0.47，作者评为信度差。体能较差者倾向被高估，体能很好者倾向被低估。 |
+| Carrier 等 2025，*Sensors* | 19 名健康成人的 VO2max（分级运动测试和户外跑步），Garmin fēnix 6 对照代谢系统参考值 | VO2max 估算达到作者的验证标准（对照 30 秒平均实验室数据，MAPE 7.05%，Lin 一致性相关系数 0.73），但同一块手表在任何条件下的血氧饱和度都未达到标准（一致性 0.10）。[^carr] |
 
 作为参照：约 ±10 ml/kg/min 的一致性界限，大致相当于 FRIEND 报告的两到三个十年衰老带来的下降。因此单次手表读数可能把一个人错放好几个体能等级，而同一个人在同一设备上的趋势可能更稳定。
 
@@ -157,3 +162,5 @@ VO2max 估算是跑步手表和智能手表的标准功能，也用于训练负�
 - [心率变异性](/zh-cn/quantified-self/hrv/)
 - [消费级可穿戴设备：Oura、WHOOP、Apple Watch](/zh-cn/quantified-self/consumer-wearables/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+
+[^carr]: Carrier B 等，Sensors 2025;25:275。

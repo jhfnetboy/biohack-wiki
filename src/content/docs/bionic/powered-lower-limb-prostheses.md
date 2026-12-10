@@ -123,6 +123,12 @@ Most leg prostheses are passive: springs and dampers store and release energy bu
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Do short-term lab walking results, often from 1 to 7 participants, translate into everyday benefit?
+- Can powered devices become lighter with longer battery life, closer to passive prostheses?
+- Which users benefit enough to justify the added weight and charging needs?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no fitting or tuning settings.

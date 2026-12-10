@@ -58,6 +58,14 @@ sources:
     title: "openFDA classification: external limb prosthetic components under 21 CFR 890.3420 (Class 1, 510(k)-exempt)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40686456/"
+    title: "Wurdeman SR et al. (2026). ASsessing Clinical outcomes with microprocEssor kNee uTilization in a K2 population (ASCENT K2): randomized controlled trial results for above-knee prosthesis users over age 65. Disabil Rehabil 48(5):1476-1493 doi:10.1080/09638288.2025.2530172"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31469023/"
+    title: "Mileusnic MP et al. (2021). Benefits of the Genium microprocessor controlled prosthetic knee on ambulation, mobility, activities of daily living and quality of life: a systematic review. Disabil Rehabil Assist Technol 16(5):453-464 doi:10.1080/17483107.2019.1648570"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -83,6 +91,8 @@ A microprocessor knee (MPK) uses sensors and a small computer to adjust the knee
 | Highsmith 2010, *Prosthet Orthot Int* | Review of 18 C-Leg studies | Low methodological quality for safety and energy outcomes, but sufficient evidence to suggest gains in safety, energy efficiency and cost. |
 | Sawers 2013, *J Rehabil Res Dev* | Systematic review, 27 studies | Moderate evidence of differences between MPKs and non-MPKs in five of nine outcome categories. |
 | Kannenberg 2014, *J Rehabil Res Dev* | Systematic review, 6 studies, 57 lower-mobility users | MPKs may reduce uncontrolled falls by up to 80%; level walking 14% to 25% faster. |
+| Mileusnic 2021, *Disabil Rehabil Assist Technol* | Systematic review, 12 articles, mostly active users switching from C-Leg to Genium | More physiological, symmetric gait on level ground, stairs and ramps; improvements in mobility and daily activities; quality-of-life evidence needed more studies. |
+| Wurdeman 2026, *Disabil Rehabil* (ASCENT K2) | 12-month RCT, 107 above-knee prosthesis users over 65 classified as Medicare K2 (MPK 54, non-MPK 53) | MPK group had significantly fewer falls (p = 0.015) and near-falls (p = 0.001), less activity avoidance from fear of falling, and better mobility and quality of life. |
 
 ## Regulation
 
@@ -109,6 +119,12 @@ A microprocessor knee (MPK) uses sensors and a small computer to adjust the knee
 | MPKs improve stair and slope descent | B | Within-subject studies |
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
+
+## Open questions
+
+- Do the fall reductions seen in older, lower-mobility users (Wurdeman 2026) extend to younger users?
+- How much of the benefit comes from the knee itself versus training and fitting?
+- Are advanced knees worth the extra cost compared with standard MPKs?
 
 ## Limits
 

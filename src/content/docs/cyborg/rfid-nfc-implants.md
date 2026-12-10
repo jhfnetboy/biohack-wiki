@@ -68,6 +68,10 @@ sources:
     title: "Baker MA et al. (2011). Evaluation of magnetic resonance safety of veterinary RFID devices at 1 T. Vet Radiol Ultrasound 52(2):161-7"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://docs.legis.wisconsin.gov/2005/related/acts/482.pdf"
+    title: "2005 Wisconsin Act 482 — Wis. Stat. §146.25 forced microchip ban; ≤$10,000/day"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
 ---
@@ -87,7 +91,7 @@ RFID and NFC implants are rice-grain passive transponders placed under the skin�
 
 ## What they are
 
-Passive implants harvest power from a nearby reader. RFID and NFC differ mainly by frequency and protocol; consumer “chip in hand” products often use NFC so phones and access readers can interrogate them. Fram et al. (2020) note common placement in the dorsal first web space and list FDA-stated potential risks from the 2004-era approval framing: tissue reaction, migration, information-security compromise, electrical hazards, and MRI incompatibility.
+Passive implants harvest power from a nearby reader. RFID and NFC differ mainly by frequency and protocol; consumer “chip in hand” products often use NFC so phones and access readers can interrogate them. Fram et al. (*J Hand Surg Am* 2020; PMID 32164995) write for hand surgeons seeing these devices in clinic: rice-sized implants are most commonly placed in the **subcutaneous dorsal first web space**, and the authors present radiographic/clinical images from a patient who arrived with acute metacarpal and phalangeal fractures plus an RFID chip. They list FDA-era (2004 approval framing) potential risks: adverse tissue reaction, migration, information-security compromise, electrical hazards, and **MRI incompatibility**. That is a surgical-clinic primer—not an endorsement of DIY implantation.
 
 ## History and industry snapshots
 
@@ -101,7 +105,7 @@ Gangadharbatla (2020, N=1063 survey) modelled acceptance with perceived usefulne
 
 ## Regulation and coercion
 
-21 CFR 880.6300 defines a Class II implantable RF transponder system that stores a unique electronic ID used to look up health information in a database. Wisconsin’s 2006 law (Network World) banned forcing microchip implantation, with **$10,000 per day** fines until removal—illustrating early US concern about coercion even when voluntary workplace chips later appeared.
+21 CFR 880.6300 defines a Class II implantable RF transponder system that stores a unique electronic ID used to look up health information in a database. **2005 Wisconsin Act 482** created Wis. Stat. **§146.25**: no person may require a microchip implant; forfeiture not more than **$10,000**, each day a separate offense (Act PDF; Network World contemporaneous coverage)—illustrating early US concern about coercion even when voluntary workplace chips later appeared.
 
 
 ## Security snapshot (Halamka 2006)
@@ -121,7 +125,7 @@ Halamka et al. (*JAMIA* 2006) argued VeriChip-style implantable identifiers are 
 | --- | --- | --- |
 | Passive RFID/NFC implants can function as access tokens in humans | B/E | Case series, journalism, device regulation |
 | VeriChip-style IDs are cloneable over the air | B | Halamka 2006 |
-| Forced workplace implants are restricted in some US states | Legal fact | Wisconsin 2006 reporting |
+| Forced workplace implants banned in Wisconsin (≤$10,000/day) | Legal fact | Wis. Act 482 / §146.25 |
 | Large controlled trials of hobbyist implants for health outcomes | No evidence found | — |
 
 ## Open questions

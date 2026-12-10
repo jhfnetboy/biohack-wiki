@@ -23,6 +23,14 @@ regulatoryStatus: "Consumer sensory anchors (e.g. North Sense titanium piercings
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/5818337/"
+    title: "Bach-y-Rita P et al. (1969). Vision substitution by tactile image projection. Nature 221:963-964"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://doi.org/10.1016/j.tics.2003.10.013"
+    title: "Bach-y-Rita P, Kercel SW (2003). Sensory substitution and the human–machine interface. Trends Cogn Sci 7(12):541-546"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://newatlas.com/cyborg-nest-north-sense/47282/"
     title: "New Atlas (11 Jan 2017). Cyborg Nest North Sense — magnetic north vibration"
     accessed: "2026-12-10"
@@ -65,19 +73,28 @@ sidebar:
 
 | Project | Claimed sense | Source type |
 | --- | --- | --- |
-| North Sense (Cyborg Nest, ~2017) | Matchbox-sized silicone module vibrates when facing magnetic north; anchored via **titanium bar piercings** below the collarbone; USB charge; no GPS/network by design | New Atlas; WIRED |
+| North Sense (Cyborg Nest, Jan 2017) | Matchbox-sized waterproof module vibrates for magnetic north; **bar piercings** below collarbone; USB; **no GPS/network**; Haworth press claim ~**6 mo** adaptation | New Atlas; WIRED |
 | Neil Harbisson / Eyeborg | Antenna converts colour frequencies to sound; self-described cyborg artist; Cyborg Arts site | cyborgarts.com; Alfaro 2015 |
 | Moon Ribas | Online seismic sensor vibrating at the arm; performance art | WIRED 2017 |
 | Alfaro et al. 2015 | fMRI/DTI/MRS case study of a colour-blind Eyeborg user after ~8 years continuous use — plasticity signals discussed | *Front Syst Neurosci* |
+| Bach-y-Rita TVSS (1969) | Tactile vision substitution — camera→skin array; foundational sensory-substitution paper | *Nature* PMID 5818337 |
 | Fingertip magnets | Related DIY magnetoreception lineage | Wishnitzer 1981; Harrison 2018 |
 
 ## North Sense (Cyborg Nest)
 
-New Atlas (Jan 2017) and WIRED (Mar 2017) describe North Sense as Cyborg Nest’s first product: a waterproof, roughly matchbox-sized compass module that vibrates when the wearer faces north. Attachment uses **two titanium piercing bars**; the module itself is removable but founders argued continuous wear is required for perceptual adaptation (“you can’t turn hearing off”). Co-founders Liviu Babitz and Scott Cohen were early wearers; artists **Neil Harbisson** and **Moon Ribas** were linked to the Nest/Cyborg Foundation ecosystem in that coverage. Design intentionally omitted GPS and network connectivity—orientation as a *sense*, not a tracked gadget. Contemporary press quoted launch pricing; **this wiki does not list prices or vendors as shopping guidance**.
+New Atlas (11 Jan 2017) and WIRED (Mar 2017) describe North Sense as Cyborg Nest’s first product: a **waterproof**, roughly **matchbox-sized** compass module charged via **USB** that vibrates when the wearer faces north. Preferred attachment is just below the collarbone via **two bar piercings** (body piercer), treating the device as a sensory organ rather than an occasional gadget—founders argued continuous wear matters for adaptation (“you don’t remove your tongue”). New Atlas quotes body-mod co-founder **Steve Haworth** claiming roughly **six months** for the brain to build networks that understand the signal—that is **press-quoted speculation**, not an RCT of magnetoreception training. CEO **Liviu Babitz** had been testing for about three weeks at publication; artists **Neil Harbisson** and **Moon Ribas** appear in the Nest/Cyborg Foundation ecosystem in that coverage, alongside music exec Scott Cohen. Design intentionally **omitted GPS and network connectivity**—orientation as a *sense*, not a tracked gadget. Contemporary press quoted launch pricing; **this wiki does not list prices or vendors as shopping guidance**.
 
 ## Harbisson, Ribas, and the Cyborg Foundation / Arts line
 
 Harbisson’s antenna (Eyeborg) maps colour to audible frequencies; Ribas’s practice centres on feeling earthquakes via a vibrating implant/sensor. Their public sites and interviews frame cyborg identity and the push to extend senses legally and culturally. Alfaro et al. (2015) evaluated a colour-blind subject using Eyeborg with multimodal neuroimaging after about **eight years** of continuous use, discussing possible adaptive brain changes. That is an **n≈1 plasticity case study**, not proof of clinical benefit or safety for consumers.
+
+Alfaro et al. compared the long-term Eyeborg user with controls using **fMRI**, **DTI**, and **¹H-MRS**. They reported changes in functional neural patterns, structural connectivity, and cortical topography in visual and auditory cortex relative to controls, while explicitly noting they **cannot claim** continuous Eyeborg use is the sole cause. That caveat matters for readers who treat a single-subject imaging paper as proof of a consumer “sixth sense” product.
+
+
+
+## Sensory substitution lineage (Bach-y-Rita)
+
+Long before North Sense marketing, **Paul Bach-y-Rita** and colleagues framed **sensory substitution**: one sensory channel carrying another’s information. Bach-y-Rita et al. (*Nature* 1969; PMID 5818337) described **vision substitution by tactile image projection**—a tactile array mapping camera images onto skin so blind users could interpret spatial structure. Bach-y-Rita & Kercel (*Trends in Cognitive Sciences* 2003; DOI 10.1016/j.tics.2003.10.013) later reviewed sensory substitution as a **human–machine interface** problem (brain plasticity + instrumentation). That lineage is **lab / assistive-technology research**, not clearance for consumer “sixth sense” implants. North Sense / Eyeborg projects borrow the plasticity narrative; they do **not** inherit Bach-y-Rita’s experimental controls or medical-device pathways.
 
 ## Relation to magnet implants and grinders
 
@@ -91,6 +108,7 @@ Subdermal fingertip magnets ([Magnet implants](/cyborg/magnet-implants/)) are a 
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Bach-y-Rita tactile vision substitution is a foundational sensory-substitution demo | B (classic methods) | *Nature* 1969 |
 | North Sense vibrates for magnetic north via pierced anchors | Documented (press) | New Atlas; WIRED |
 | Continuous Eyeborg use associated with imaging signs of plasticity in one subject | C | Alfaro 2015 |
 | Sensory augmentation improves health outcomes in RCTs | No evidence found | — |

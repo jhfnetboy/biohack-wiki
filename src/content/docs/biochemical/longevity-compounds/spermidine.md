@@ -22,6 +22,14 @@ sources:
     title: "Madeo F et al. (2019). Spermidine: a physiological autophagy inducer acting as an anti-aging vitamin in humans? Autophagy 15(1):165-168"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40447058/"
+    title: "Zou M et al. (2025). Memory- and cognition-facilitating effects of spermidine in aging: review. Ageing Res Rev 109:102787"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42169618/"
+    title: "Alsaleh G et al. (2026). Spermidine pilot RCT: immune senescence and vaccine responses in healthy older adults. Aging Cell 25(6):e70545"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/37118547/"
     title: "Hofer SJ et al. (2022). Mechanisms of spermidine-induced autophagy and geroprotection. Nat Aging 2(12):1112-1129"
     accessed: "2026-12-10"
@@ -62,6 +70,14 @@ sources:
     title: "Schwarz C et al. (2022). Spermidine supplementation on cognition and biomarkers in SCD: RCT (SmartAge). JAMA Netw Open 5(5):e2213875"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29371440/"
+    title: "Madeo F et al. (2018). Spermidine in health and disease. Science 359(6374):eaan2788"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27841876/"
+    title: "Eisenberg T et al. (2016). Cardioprotection and lifespan extension by the natural polyamine spermidine. Nat Med 22(12):1428-1438"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -81,6 +97,12 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 
 Polyamine pathways intersect autophagy and translation control. Madeo et al. (2019) popularised the "physiological autophagy inducer" framing for humans. Hofer et al. (2022, 2024) expand mechanistic geroprotection and argue spermidine is required for fasting-mediated autophagy/longevity in experimental systems — relevant to [intermittent fasting](/biochemical/metabolic/intermittent-fasting/) biology, not a license to stack products.
 
+- **Madeo et al. (2018).** *Science* review framing spermidine as a caloric-restriction mimetic: autophagy-dependent cardioprotective and neuroprotective effects in rodent models; dietary polyamine uptake correlates with lower cardiovascular and cancer-related mortality in human epidemiology. Positions clinical uptake trials as feasible because spermidine is already in daily nutrition — does **not** by itself prove supplement longevity outcomes (see SmartAge null primary endpoint).
+
+### Foundational mouse cardioprotection / lifespan (Eisenberg 2016)
+
+Eisenberg et al. (2016) showed oral spermidine extended mouse lifespan and reduced cardiac hypertrophy while preserving diastolic function in old mice, with enhanced cardiac autophagy/mitophagy and mitochondrial respiration; cardioprotection required cardiomyocyte Atg5. In Dahl salt-sensitive rats on high salt, spermidine lowered blood pressure and delayed hypertension-related heart-failure progression. Human food-questionnaire analyses associated higher dietary spermidine with lower blood pressure and CVD incidence — **observational diet**, not a supplement RCT (PMID: 27841876). Anchors the Madeo/Hofer autophagy narrative; SmartAge (Schwarz 2022) remains the key caution for cognition supplementation claims.
+
 ## Human trials (cognition)
 
 | Study | Population | Result (as reported) |
@@ -89,6 +111,13 @@ Polyamine pathways intersect autophagy and translation control. Madeo et al. (20
 | Schwarz et al. 2022 (SmartAge) | SCD, n=100, 12 months | **No** significant change in mnemonic discrimination (between-group −0.03, 95% CI −0.11 to 0.05); secondary outcomes null; exploratory inflammation/verbal memory signals; AEs balanced |
 | Schwarz et al. 2018 | Safety/tolerability; older adults with subjective cognitive decline | Focused on safety/tolerability in mice and humans |
 | SmartAge protocol (Wirth 2019) | SCD RCT protocol paper | Larger follow-on design; check trial registries for outcomes |
+
+
+## Human evidence detail
+
+- **Zou et al. (2025).** Ageing Research Reviews narrative synthesis of spermidine’s proposed memory/cognition-facilitating effects in aging and aging-related disorders. Useful map of mechanisms and preclinical/human signals; does **not** overturn SmartAge’s null primary cognition endpoint (Schwarz 2022) for SCD supplementation claims.
+
+Wirth 2018 was a small positive memory signal in at-risk older adults. SmartAge (Schwarz 2022) was larger (n=100, 12 months, SCD) and **null on the primary mnemonic discrimination endpoint**, with balanced adverse events — a useful caution against over-reading early spermidine cognition enthusiasm. Schwarz 2018 primarily addressed safety/tolerability. Mechanistic fasting–autophagy papers (Hofer 2024) do not override these human cognition results.
 
 ## Controversies
 
@@ -101,6 +130,7 @@ Polyamine pathways intersect autophagy and translation control. Madeo et al. (20
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Spermidine extends mouse lifespan; Atg5-dependent cardioprotection | D (animal) | Eisenberg 2016 |
 | Spermidine induces autophagy / geroprotection pathways | C/D (mech + models) | Hofer 2022, 2024 |
 | Spermidine supplements extend human lifespan | Not supported | — |
 

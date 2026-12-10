@@ -61,6 +61,14 @@ sources:
     title: "WHO (12 Jul 2021). Human genome editing: recommendations (ISBN 9789240030381)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.who.int/news/item/26-07-2019-statement-on-governance-and-oversight-of-human-genome-editing"
+    title: "WHO (26 Jul 2019). Statement on governance and oversight of human genome editing — DG accepts interim germline clinical-application pause"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.who.int/health-topics/human-genome-editing/"
+    title: "WHO. Human genome editing health topic — somatic vs germline vs heritable definitions; cites DG 2019 statement"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://www.who.int/publications/i/item/9789240030404"
     title: "WHO (12 Jul 2021). Human genome editing: position paper (ISBN 9789240030404)"
     accessed: "2026-12-10"
@@ -92,6 +100,7 @@ sidebar:
 
 - **2018-11.** 贺建奎宣称 CRISPR 编辑婴儿，引发国际哗然（Cyranoski & Ledford，*Nature*）。
 - **2019-03.** Lander、Baylis、Zhang、Charpentier 等作者敦促对可遗传基因组编辑暂停。
+- **2019-07-26.** WHO 总干事声明接受委员会临时建议：此时推进生殖系基因组编辑临床应用**不负责任**；监管机构暂不应批准此类申请。
 - **2019-12 / 2020-01 报道.** 中国法院以非法行医判处贺建奎**三年**有期徒刑。
 - **2021-07-12.** WHO 发布人类基因组编辑治理框架。
 - [Casgevy](/zh-cn/genetic/casgevy/) 等体细胞（不可遗传）疗法走另一条受监管路径。
@@ -108,6 +117,8 @@ sidebar:
 2. ***Human genome editing: recommendations***（ISBN **9789240030381**）——面向成员国及其他行动者的政策建议。
 
 **Lander 等**（*Nature* 2019；PMID 30867611）评论——Baylis、Zhang、Charpentier 等共同署名——敦促在安全、疗效与广泛社会共识标准满足之前，对**临床可遗传基因组编辑暂停**。该声明不同于 WHO 后来的机构框架，但同属贺建奎事件后的治理转向。
+
+在 **2019-03-18–19** 会议后，WHO 专家咨询委员会提出临时建议：**“此时任何人推进人类生殖系基因组编辑的临床应用都是不负责任的。”** **2019-07-26** WHO 发布总干事声明，接受该临时建议，并要求监管/伦理当局在影响被妥善考虑之前**不要批准**人类生殖系基因组编辑临床应用申请（WHO 新闻稿；健康主题页重述）。该总干事声明**早于** 2021 年 7 月的框架/建议/立场文件三件套。
 
 WHO 出版登陆页对治理框架的公开介绍在涵盖体细胞与生殖系/可遗传用途的 stewardship 主题之外，强调**问责（accountability）**。配套《建议》（ISBN 9789240030381）面向会员国及其他行动者。本维基仅概括标题与高层主题，不能替代全文 PDF。
 
@@ -131,15 +142,17 @@ WHO 建议文件着陆页（ISBN **9789240030381**）写明：专家咨询委员
 8. 供 WHO 使用的伦理价值与原则  
 9. 对建议的审议  
 
-配套**立场文件**概括治理框架与上述建议。框架文件（ISBN **9789240030060**，WHO 列出 87 页）被描述为借鉴新兴技术治理良好实践，识别价值/原则，审阅工具/机构/流程，并提出**七个情景**说明各组件如何落地。本维基引用 WHO 出版页概览——不是对每个情景的全文转写。
+配套**立场文件**（ISBN **9789240030404**，WHO 列出 **6 页**）概括治理框架与上述建议——WHO 出版页明确将其定位为两份长文的短概览。框架文件（ISBN **9789240030060**，WHO 列出 87 页）被描述为借鉴新兴技术治理良好实践，识别价值/原则，审阅工具/机构/流程，并提出**七个情景**说明各组件如何落地。本维基引用 WHO 出版页概览——不是对每个情景的全文转写。
 
 ## 关键文件表
 
 | 文件 | 日期 | 角色 |
 | --- | --- | --- |
 | Lander 等暂停评论 | 2019-03 | 科学界主导的暂停临床可遗传编辑呼吁 |
+| WHO 总干事生殖系声明 | 2019-07-26 | 接受“此时不负责任”临时建议；暂不批准临床应用 |
 | WHO 治理框架 | 2021-07-12 | 机构治理框架（ISBN 9789240030060） |
 | WHO 建议 | 2021-07-12 | 配套建议（ISBN 9789240030381） |
+| WHO 立场文件 | 2021-07-12 | 框架+建议摘要（ISBN 9789240030404；6 页） |
 | ISSCR 指南更新 | 2021 | 科学学会干细胞/临床转化规范（Lovell-Badge 等） |
 | Casgevy 批准 | 2023–2024 | 体细胞 CRISPR 药物路径——不是生殖系 |
 

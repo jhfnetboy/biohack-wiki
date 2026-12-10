@@ -58,6 +58,14 @@ sources:
     title: "openFDA classification: external limb prosthetic components under 21 CFR 890.3420 (Class 1, 510(k)-exempt)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40686456/"
+    title: "Wurdeman SR et al. (2026). ASsessing Clinical outcomes with microprocEssor kNee uTilization in a K2 population (ASCENT K2): randomized controlled trial results for above-knee prosthesis users over age 65. Disabil Rehabil 48(5):1476-1493 doi:10.1080/09638288.2025.2530172"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31469023/"
+    title: "Mileusnic MP et al. (2021). Benefits of the Genium microprocessor controlled prosthetic knee on ambulation, mobility, activities of daily living and quality of life: a systematic review. Disabil Rehabil Assist Technol 16(5):453-464 doi:10.1080/17483107.2019.1648570"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -83,6 +91,8 @@ sidebar:
 | Highsmith 2010，*Prosthet Orthot Int* | 18 项 C-Leg 研究综述 | 安全和能耗研究的方法学质量低，但有足够证据提示在安全、能效和成本上有优势。 |
 | Sawers 2013，*J Rehabil Res Dev* | 系统综述，27 项研究 | 九类结局中有五类存在 MPK 与非 MPK 差异的中等证据。 |
 | Kannenberg 2014，*J Rehabil Res Dev* | 系统综述，6 项研究，57 名低活动能力使用者 | MPK 可能使失控跌倒最多减少 80%；平地步速快 14% 至 25%。 |
+| Mileusnic 2021，*Disabil Rehabil Assist Technol* | 系统综述，12 篇文章，多为从 C-Leg 换用 Genium 的活跃使用者 | 平地、楼梯和斜坡上步态更符合生理、更对称；活动能力和日常生活活动改善；生活质量方面需要更多研究。 |
+| Wurdeman 2026，*Disabil Rehabil*（ASCENT K2） | 12 个月 RCT，107 名 65 岁以上、被归为 Medicare K2 的膝上假肢使用者（MPK 54，非 MPK 53） | MPK 组跌倒（p = 0.015）和险些跌倒（p = 0.001）显著更少，因害怕跌倒而回避活动更少，活动能力和生活质量更好。 |
 
 ## 监管
 
@@ -109,6 +119,12 @@ sidebar:
 | MPK 改善下楼梯和下坡 | B | 自身对照研究 |
 
 等级依据本站的[证据分级](/zh-cn/overview/evidence-and-safety/)。
+
+## 开放问题
+
+- 在年龄较大、活动能力较低的使用者中看到的跌倒减少（Wurdeman 2026）是否也适用于较年轻的使用者？
+- 获益中有多少来自膝关节本身，多少来自训练和适配？
+- 与标准 MPK 相比，先进的膝关节是否值得额外成本？
 
 ## 边界
 

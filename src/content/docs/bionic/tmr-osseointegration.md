@@ -143,6 +143,12 @@ Two surgical advances changed how some amputees connect to their prostheses. **T
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Can infection and mechanical complications of skin-penetrating implants be reduced, especially in more active users?
+- Will larger trials confirm the TMR pain benefit, given that the primary outcome of the 28-patient RCT narrowly missed significance?
+- Do results from specialist centres generalise to wider clinical practice?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no surgical steps or rehabilitation schedules.

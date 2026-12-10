@@ -23,6 +23,14 @@ sources:
     title: "Tsai SQ et al. (2015). GUIDE-seq enables genome-wide profiling of off-target cleavage… Nat Biotechnol 33(2):187-197"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28459458/"
+    title: "Tsai SQ et al. (2017). CIRCLE-seq: a highly sensitive in vitro screen for genome-wide CRISPR-Cas9 nuclease off-targets. Nat Methods"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32541958/"
+    title: "Lazzarotto CR et al. (2020). CHANGE-seq reveals genetic and epigenetic effects on CRISPR-Cas9 genome-wide activity. Nat Biotechnol"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/30010673/"
     title: "Kosicki M et al. (2018). Repair of DSBs induced by CRISPR-Cas9 leads to large deletions and complex rearrangements. Nat Biotechnol 36(8):765-771"
     accessed: "2026-12-10"
@@ -77,9 +85,20 @@ sidebar:
 | 递送风险 | LNP 肝毒性、AAV 剂量限制毒性、清髓（体外）。 | 产品标签 / 试验 |
 | DIY | 无 IND 的自我编辑缺乏这些控制——见 [DIY 基因治疗](/zh-cn/genetic/diy-gene-therapy/)。 | FDA |
 
+
+
+## 生化全基因组筛查（CIRCLE-seq / CHANGE-seq）
+
+除活细胞中的 GUIDE-seq 外，**体外**生化筛查可扩展脱靶发现：
+
+- **CIRCLE-seq**（Tsai 等，《Nat Methods》2017；PMID 28459458）使基因组 DNA 环化并以测序报告 Cas9 切割位点——该报告称相对此前基于细胞或生化的方法更灵敏且测序高效。
+- **CHANGE-seq**（Lazzarotto 等，《Nat Biotechnol》2020；PMID 32541958）是可扩展/可自动化的标签化体外方法。对人类原代 T 细胞中 **13** 个治疗相关位点的 **110** 条 sgRNA 靶点应用，鉴定 **201,934** 个脱靶位点，并支持脱靶活性的机器学习预测器。
+
+这些测定服务 IND 级脱靶包装；它们**不能**替代临床监测——DIY 试剂盒也不会做这些。
+
 ## 脱靶检测
 
-正交测序方法绘制核酸酶或编辑器活性的计划外位点。临床项目在 IND 下结合生化与细胞检测；敏感度与基准基因组选择影响“干净”判定。
+Tsai 等（《Nat Biotechnol》2015；PMID 25513782）提出 **GUIDE-seq**（依靠测序的全基因组、无偏 DSB 鉴定）：双链寡聚脱氧核苷酸被捕获进核酸酶诱导的 DSB，再测序以在活细胞中定位切割位点。对两个真人细胞系中的 **13** 种 RNA 引导核酸酶应用后，GUIDE-seq 显示脱靶活性变异很大，且当时计算提名与 ChIP-seq 大多漏检——多数 GUIDE-seq 位点**未被**既有电脑方法预测。截短向导 RNA 在其实验中显著降低 RGN 诱导的脱靶 DSB。现代项目仍组合 GUIDE-seq 类细胞测定、电脑提名与正交生化筛查。敏感度与基准基因组选择影响“干净”判定；DIY 试剂盒不会跑这些包装。
 
 ## 靶上混乱
 

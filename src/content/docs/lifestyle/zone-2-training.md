@@ -160,3 +160,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Resistance training](/lifestyle/resistance-training/)
 - [Heart-rate variability](/quantified-self/hrv/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Sedentary behaviour and sitting breaks](/lifestyle/sedentary-behaviour/)

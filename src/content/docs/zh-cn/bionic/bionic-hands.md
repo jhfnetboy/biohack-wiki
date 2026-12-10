@@ -62,6 +62,10 @@ sources:
     title: "21 CFR 890.3420: External limb prosthetic component (eCFR)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29062019/"
+    title: "Hargrove LJ et al. (2017). Myoelectric Pattern Recognition Outperforms Direct Control for Transhumeral Amputees with Targeted Muscle Reinnervation: A Randomized Clinical Trial. Sci Rep 7(1):13840 doi:10.1038/s41598-017-14386-w"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -98,6 +102,8 @@ Belter 等人（2013）分析了多款商用假手的手指设计、运动学、
 
 - **肌电控制。** 接受腔中的电极读取肌肉信号。见[肌电控制与模式识别](/zh-cn/bionic/emg-pattern-recognition/)。
 - **TMR。** Kuiken 等人（2009）展示了高位截肢者 TMR 后的多动作控制。Simon 等人（2023）发现，8 名用模式识别控制多关节假手的经桡骨截肢者，在 TMR 后 9 至 12 个月，五项结局指标中有三项改善。见[TMR 与骨整合](/zh-cn/bionic/tmr-osseointegration/)。
+- **随机家庭试验。** Hargrove 等人（2017）在 8 名接受 TMR 的经肱骨截肢者中，以随机交叉家庭试验比较了模式识别与直接控制（每种方式 6–8 周）：模式识别在两项功能测试上更好，8 名参与者中有 7 人偏好模式识别。
+
 - **植入接口。** 小型研究中，带植入电极的骨锚定手臂已被日常使用多年（Ortiz-Catalan 2020）。
 
 ## 使用与弃用
@@ -129,6 +135,12 @@ Belter 等人（2013）分析了多款商用假手的手指设计、运动学、
 | 假肢弃用依然常见 | B | 调查综述和队列 |
 
 等级依据本站的[证据分级](/zh-cn/overview/evidence-and-safety/)。
+
+## 开放问题
+
+- 能否在不损失功能的情况下改善舒适度和重量——某队列中用户最常见的抱怨？
+- 台式抓握测试结果能否预测在家中的日常实用性和可靠性？
+- 低成本 3D 打印假手能否缩小在台式测试中看到的性能差距？
 
 ## 边界
 

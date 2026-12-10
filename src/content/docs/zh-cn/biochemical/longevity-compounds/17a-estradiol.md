@@ -26,6 +26,14 @@ sources:
     title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26809497/"
+    title: "Stout MB et al. (2017). 17α-Estradiol alleviates age-related metabolic and inflammatory dysfunction in male mice without feminization. J Gerontol A 72(1):3-15"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31353414/"
+    title: "Mau T et al. (2020). ITP lifespan drugs and adipose tissue inflammation in aging (rapamycin, acarbose, 17α-estradiol). J Gerontol A 75(1):89-98"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/27312235/"
     title: "Strong R et al. (2016). Longer lifespan in male mice treated with a weakly estrogenic agonist, antioxidant, α-glucosidase inhibitor or Nrf2-inducer. Aging Cell 15(5):872-84"
     accessed: "2026-12-10"
@@ -54,11 +62,19 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging: an expanding universe. Cell 186(2):243-278"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33788371/"
+    title: "Harrison DE et al. (2021). Late-life 17α-estradiol extends lifespan in aging UM-HET3 males; NR and three others do not. Aging Cell 20(5):e13337"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 30
 ---
 
 17α-雌二醇（17α-E2）是经典雌激素 17β-雌二醇的 C17 差向异构体。在 NIA 干预测试计划（ITP）中，它**优先延长雄性**遗传异质小鼠寿命，雌性寿命获益很少或没有，相对 17β-E2 仅轻度雌性化。它是研究工具，不是人体抗衰老处方。本页汇总 ITP 及相关小鼠工作。不给人体方案。
+
+## 简史
+
+17α-E2 作为弱雌激素候选进入 ITP 组合，有别于绝经 17β-雌二醇产品。雄性偏倚寿命延长成为与阿卡波糖及后来卡格列净共享的反复 ITP 主题。
 
 ## 一览
 
@@ -79,8 +95,15 @@ Santín-Márquez 等（2026）综述 17α-E2 为轻度雌性化雌激素，对�
 | --- | --- | --- |
 | Harrison 等 2014 | 异质小鼠，三站点；EST 为四种受试物之一 | 雄性中位寿命 +12%（P=0.002）；最大寿命未显著增加；**无**雌性寿命变化 |
 | Strong 等 2016 | 相对既往 ITP 的更高与更低 EST 剂量 | 三倍更高剂量：稳健的雄性中位**与**最大寿命延长；仍仅雄性 |
+| Harrison 等 2021 | UM-HET3 晚起（16 或 20 月） | 雄性中位 +19% / +11%；NR 与另三种两性均阴性 |
 
 2014 年站点间异质性明显（一站获益更强）。体重变化不能完全解释性别差异。
+
+## 脂肪/炎症备注（ITP 化合物）
+
+- **Harrison 等（2021；晚起 ITP）。** UM-HET3 小鼠中，16 或 20 月龄起喂 17α-E2 分别延长**雄性**中位寿命 19% 与 11%；16 月起 90 百分位寿命 +7%（显著）（20 月起 +5% 不显著）。起喂后体重约降 20%。烟酰胺核苷、坎地沙坦酯、香叶基香叶基丙酮与 MIF098 在所测浓度下**未**延长任一性别寿命。确认即使晚起仍有雄性偏倚获益——仍属**动物 ITP**，非人体使用。**无人体方案用量**（PMID: 33788371）。
+
+- **Mau 等（2020）。** 比较 ITP 延寿药物对 HET3 小鼠性腺白色脂肪炎症的影响。雷帕霉素显著增加脂肪组织巨噬细胞（含 M1 偏向 ATM）；**阿卡波糖与 17α-雌二醇未强烈改变**所测肥胖/ATM/衰老/ER 应激表型——作者提示后两者可能并非主要通过脂肪炎症通路延寿（与雷帕霉素对照）。
 
 ## 争议与未决问题
 
@@ -93,6 +116,7 @@ Santín-Márquez 等（2026）综述 17α-E2 为轻度雌性化雌激素，对�
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 晚起 17α-E2 仍延长雄性中位寿命；NR 等阴性 | D（动物） | Harrison 2021 |
 | 延长雄性 HET3 小鼠寿命（ITP） | D（动物多中心） | Harrison 2014；Strong 2016 |
 | 延长雌鼠寿命 | 上述 ITP 报告不支持 | Harrison 2014 |
 | 已证实的人体长寿药物 | 不支持 | — |

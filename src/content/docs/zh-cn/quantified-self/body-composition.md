@@ -59,6 +59,18 @@ sources:
     title: "openFDA device classification API: body composition analyzers (21 CFR 870.2770)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20054195/"
+    title: "Bosy-Westphal A et al. (2008). Accuracy of bioelectrical impedance consumer devices for measurement of body composition in comparison to whole body magnetic resonance imaging and dual X-ray absorptiometry. Obes Facts 1:319-24"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36853902/"
+    title: "Dzator S et al. (2023). Agreement Between Dual-Energy X-ray Absorptiometry and Bioelectric Impedance Analysis for Assessing Body Composition in Athletes: A Systematic Review and Meta-Analysis. Clin J Sport Med 33:557-568"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30297760/"
+    title: "Ward LC (2019). Bioelectrical impedance analysis for body composition assessment: reflections on accuracy, clinical utility, and standardisation. Eur J Clin Nutr 73:194-199"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 8
 ---
@@ -104,6 +116,14 @@ Borga 等（2018）在 4,753 名英国生物银行参与者中比较了脂肪参
 
 这些研究的共同模式是：高度相关，但存在系统性的、因设备而异的偏差。两项研究都没有测试消费级体重秤。本页没有打开针对任何具体消费级体重秤的独立验证。
 
+## 更多一致性证据
+
+| 研究 | 设计 | 报告的结果 | 主要局限 |
+| --- | --- | --- | --- |
+| Bosy-Westphal 2008（*Obes Facts*） | 106 名健康成人（正常体重到肥胖）；三种足对足和一种四电极消费级 BIA 设备，与全身 MRI 和 DXA 比较 | 两种双极和一种四电极设备与参照方法一致性良好（r² 0.92–0.96；平均偏差低于 1.5% 体脂和 1 kg 肌肉或瘦体重）；另一种双极设备一致性较差（r² 0.82–0.84；平均偏差约 3% 体脂）。95% 一致性界限四电极设备最窄（−6.59 至 4.61% 体脂），双极设备最宽（最大 −14.54 至 8.58% 体脂）。所有足对足设备对体脂百分比都有系统性偏差，四电极设备没有。[^bw] | 单一实验室；设备为 2008 年产品。 |
+| Dzator 2023（*Clin J Sport Med*） | 运动员中 BIA 与 DXA 比较的系统综述和荟萃分析：8 项运动员研究（n = 461），其中 5 项纳入荟萃分析 | BIA 比 DXA 高估去脂体重 2.78 kg（1.38–4.18）；相关性高，但一致性界限宽；综述者不建议在运动员中把 BIA 与 DXA 互换使用，指出 DXA 会使人暴露于低剂量电离辐射，应有医学上的合理性，并认为长期使用 BIA 对运动员是可行的。[^dz] | 仅运动员；合并研究数量少。 |
+| Ward 2019（*Eur J Clin Nutr*） | 观点性综述 | 对 BIA 的批评集中在绝对准确性和不同分析仪或方程测量结果不一致上；作者认为其误差与所谓“金标准”方法的误差相差不大，统计上显著但很小的差异可能掩盖实际等效；呼吁统一方案，并对方法间最小临床重要差异达成共识。[^wa] | 观点文章，不是系统综述。 |
+
 ## 为什么重要：肥胖和肌少症的定义
 
 - **肥胖。** 2025 年《柳叶刀》委员会（58 名专家）写道，基于 BMI 的指标"既可能低估也可能高估脂肪量"。委员会建议 BMI 只用作人群层面的替代指标，用于流行病学或筛查；脂肪过多应在可行时用直接体脂测量确认，或至少用一项人体测量指标确认，如腰围、腰臀比或腰高比。BMI 超过 40 时，可以直接认定脂肪过多。委员会以器官功能障碍而不只是体型来定义"临床肥胖"。
@@ -125,6 +145,8 @@ BIA 内置于家用秤、部分智能手表和诊所分析仪中。DXA 身体成
 - **水合状态。** BIA 依赖体内水分。Kyle 等把其有效性限定在没有明显体液异常的人。
 - **设备之间比较。** 不同 BIA 设备、不同厂商 DXA 扫描仪得到的数值不能互换。
 - **内脏脂肪数字。** 家用设备报告的内脏脂肪指数没有查到验证。即使 MRI 和 DXA 在内脏脂肪上也有很大分歧（Borga 2018）。
+- **电极布局。** 在一项消费级设备比较中，足对足秤显示出系统性偏差，一致性界限比四电极设备宽，因此设备类型很重要（Bosy-Westphal 2008）。
+- **分歧有多大？** 综述者意见不一：一项运动员荟萃分析不建议把 BIA 与 DXA 互换使用（Dzator 2023），而一篇观点性综述认为 BIA 的误差与参照方法相差不大，并呼吁就临床上有意义的差异达成共识（Ward 2019）。
 
 ## 证据小结
 
@@ -148,3 +170,7 @@ BIA 内置于家用秤、部分智能手表和诊所分析仪中。DXA 身体成
 - [居家血液检测与生物标志物套餐](/zh-cn/quantified-self/home-blood-tests/)
 - [GLP-1 受体激动剂](/zh-cn/peptides/glp-1-agonists/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+
+[^bw]: Bosy-Westphal A 等，Obes Facts 2008;1:319–324。
+[^dz]: Dzator S 等，Clin J Sport Med 2023;33:557–568。
+[^wa]: Ward LC，Eur J Clin Nutr 2019;73:194–199。

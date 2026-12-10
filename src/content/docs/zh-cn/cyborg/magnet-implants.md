@@ -83,7 +83,12 @@ Wishnitzer（1981）是医学病例笔记，不是“新感官”疗效试验。
 
 ## 研究与演示
 
-人机交互论文测量辨别与任务绩效。样本小，终点为工程性而非临床。社区实践见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)。
+- Wishnitzer 等（1981）是《手外科杂志》关于职业赌徒指尖皮下磁体的短篇**病例报告**——不是感官疗效试验。
+- Hameed、Harrison、Gasson 与 Warwick（2010）IEEE UKRICIS 论文将皮下磁体框为**人机接口**（工程演示谱系；Crossref 10.1109/UKRICIS.2010.5898141）。
+- Harrison、Warwick 与 Ruiz（2018）《Cybernetics and Systems》实验研究（doi:10.1080/01969722.2018.1448223）——HCI 方法，不是医疗放行卷宗。
+- 文化报道（WIRED 2012；BBC 2022；ABC Grindfest 2025）描述社区实践与临床对感染、瘢痕与影像的警示。
+
+人机交互论文测量辨别与任务绩效。样本小，终点为工程性而非临床。社区实践见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)。上述来源支持「植入磁体可让人感受部分电磁场」作为**工程/文化**主张——不是受监管感官假体适应证。
 
 ## 风险（非操作说明）
 

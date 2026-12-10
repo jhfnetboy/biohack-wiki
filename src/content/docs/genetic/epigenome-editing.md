@@ -22,6 +22,14 @@ regulatoryStatus: "No FDA-approved human epigenome-editing medicine was identifi
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23452860/"
+    title: "Qi LS et al. (2013). Repurposing CRISPR as an RNA-guided platform for sequence-specific control of gene expression. Cell 152(5):1173-1183"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23849981/"
+    title: "Gilbert LA et al. (2013). CRISPR-mediated modular RNA-guided regulation of transcription in eukaryotes. Cell 154(2):442-451"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/25849900/"
     title: "Hilton IB et al. (2015). Epigenome editing by a CRISPR-Cas9-based acetyltransferase… Nat Biotechnol 33(5):510-517"
     accessed: "2026-12-10"
@@ -32,6 +40,10 @@ sources:
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/33838111/"
     title: "Nuñez JK et al. (2021). Genome-wide programmable transcriptional memory by CRISPR-based epigenome editing. Cell 184(9):2503-2519.e17"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36652535/"
+    title: "Qian J et al. (2023). Multiplex epigenome editing of MECP2 to rescue Rett syndrome neurons. Sci Transl Med"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31273115/"
@@ -58,12 +70,13 @@ sidebar:
   order: 18
 ---
 
-Epigenome editing uses programmable DNA-binding proteins (usually nuclease-dead Cas9, **dCas9**) fused to chromatin-modifying domains to turn genes up or down **without cutting the DNA double helix**. Landmark tool papers include Hilton et al. (2015) dCas9-p300 activation and Nuñez et al. (2021) CRISPRoff heritable silencing. **This is research technology—not a consumer kit category.**
+Epigenome editing uses programmable DNA-binding proteins (usually nuclease-dead Cas9, **dCas9**) fused to chromatin-modifying domains to turn genes up or down **without cutting the DNA double helix**. Foundational **CRISPRi** papers (Qi et al. 2013; Gilbert et al. 2013) showed catalytically dead Cas9 can repress or activate transcription without cutting DNA; Hilton et al. (2015) added dCas9-p300 histone acetylation, and Nuñez et al. (2021) CRISPRoff heritable silencing. **This is research technology—not a consumer kit category.**
 
 ## At a glance
 
 | Tool / paper | What it does | Source |
 | --- | --- | --- |
+| CRISPRi foundation (Qi / Gilbert 2013) | Catalytically dead Cas9 + gRNA blocks transcription (bacterial then eukaryotic); fusions recruit repressors/activators without DSBs; RNA-seq showed high CRISPRi specificity in Gilbert | *Cell* |
 | dCas9-p300 (Hilton 2015) | dCas9 fused to p300 acetyltransferase core; deposits H3K27ac; activates from promoters and proximal/distal enhancers; works with a single gRNA | *Nat Biotechnol* |
 | CRISPRoff (Nuñez 2021) | Transient dCas9 fusion writer establishes DNA methylation + repressive histone marks; silencing maintained through cell division and stem-cell→neuron differentiation | *Cell* |
 | Vs nuclease CRISPR | No intentional DSB; different off-target and durability profile than Cas9 cutting medicines | Tool papers |
@@ -75,10 +88,17 @@ Epigenome editing uses programmable DNA-binding proteins (usually nuclease-dead 
 
 Classical CRISPR-Cas9 medicines (for example [Casgevy](/genetic/casgevy/)) create targeted DNA breaks or rely on editing outcomes at the sequence level. Epigenome editors instead recruit writers or erasers of chromatin marks:
 
+- **CRISPRi foundation:** Qi et al. (*Cell* 2013) showed that catalytically dead Cas9 (dCas9) coexpressed with a guide RNA can specifically interfere with transcriptional elongation or factor binding—**CRISPR interference**—efficiently repressing targets in *E. coli* without detectable off-targets in their assays, with reversible multiplex repression and early mammalian evidence. Gilbert et al. (*Cell* 2013) extended the platform in human and yeast cells: fusing dCas9 to effector domains enabled stable repression or activation with locus choice set solely by the sgRNA; coupling to a repressor domain silenced multiple endogenous genes, and RNA-seq indicated **highly specific** CRISPRi repression.
 - **Activation (CRISPRa-class):** Hilton’s dCas9-p300 catalyses acetylation of histone H3 lysine 27 at target sites, producing robust transcriptional activation from promoters and enhancers, with high genome-wide specificity in the reported assays. Unlike earlier activator fusions, the acetyltransferase activated from enhancer regions with an individual guide RNA.
-- **Repression / memory (CRISPRi / CRISPRoff-class):** Nuñez et al. describe CRISPRoff as a programmable epigenetic memory writer. Transient expression initiated highly specific DNA methylation and gene repression that persisted through mitosis and neuronal differentiation. Screens showed silencing was possible for a large majority of genes, including many lacking canonical CpG islands, expanding the classical CGI-centric silencing model.
+- **Repression / memory (CRISPRi / CRISPRoff-class):** Nuñez et al. (*Cell* 2021; PMID 33838111) present **CRISPRoff** as a programmable epigenetic memory writer built from a **single dead Cas9 fusion** that lays down **DNA methylation** and **repressive histone marks**. Transient CRISPRoff expression initiated highly specific methylation and gene repression maintained through cell division and **stem-cell → neuron** differentiation. Genome-wide screens plus chromatin-mark analysis established rules for heritable silencing; sgRNAs could silence the **large majority** of genes, including many **lacking canonical CpG islands (CGIs)**, with a targeting window extending beyond annotated CGIs—expanding the classical CGI-centric silencing model. Authors flag applications including genome-wide screens, multiplexed cell engineering, enhancer silencing, and mechanistic study of epigenetic inheritance. CRISPRoff is an *epigenetic memory* layer on top of reversible CRISPRi (2013)—still a **cell-tool paper**, not a consumer kit.
 
 Neither paper is a clinical trial. They establish **capability in cells**, not approved therapies.
+
+
+
+## Preclinical disease model (not a medicine)
+
+Qian et al. (*Sci Transl Med* 2023; PMID 36652535) applied **multiplex epigenome editing** to reactivate the silent wild-type *MECP2* allele from the inactive X chromosome in Rett syndrome (RTT) human embryonic stem cells and derived neurons—using dCas9-Tet1 promoter demethylation among other edits. That is an important **disease-model demonstration** that epigenetic reactivation can restore MECP2 expression in vitro. It is **not** an FDA-approved therapy and does not license DIY epigenome kits.
 
 ## Why it matters for biohack readers
 
@@ -92,8 +112,10 @@ Marketing sometimes blurs “CRISPR” into a single DIY promise. Epigenome edit
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| dCas9 + gRNA can repress transcription without cutting DNA (CRISPRi) | B (tool) | Qi 2013; Gilbert 2013 |
 | dCas9-p300 can activate genes from promoters/enhancers via H3K27ac | B (tool) | Hilton 2015 |
-| CRISPRoff can initiate heritable gene silencing maintained through differentiation | B (tool) | Nuñez 2021 |
+| CRISPRoff (single dCas9 fusion) can initiate heritable silencing maintained through stem→neuron differentiation, including many non-CGI genes | B (tool) | Nuñez 2021 |
+| Multiplex epigenome editing can reactivate Xi *MECP2* in RTT cell models | B (preclinical) | Qian 2023 |
 | Epigenome editing is an FDA-approved human therapy class | No evidence found | — |
 | DIY gene-therapy kit sales for self-administration are illegal in the US framing cited | Regulatory | FDA page |
 

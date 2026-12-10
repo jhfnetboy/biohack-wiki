@@ -65,6 +65,14 @@ sources:
     title: "openFDA PMA database: original cochlear implant approvals (product code MCM, Class 3)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42886997/"
+    title: "Joyce CA et al. (2026). Cochlear Implantation and Cognitive Function in Adults: A Systematic Review and Meta-analysis. Otol Neurotol 47(10):1270-1278 doi:10.1097/MAO.0000000000005085"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35230924/"
+    title: "Oh SJ et al. (2023). Cochlear Implantation in Adults With Single-Sided Deafness: A Systematic Review and Meta-analysis. Otolaryngol Head Neck Surg 168(2):131-142 doi:10.1177/01945998221083283"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 8
 ---
@@ -94,6 +102,8 @@ sidebar:
 | Niparko 2010，*JAMA* | 前瞻性研究，188 名 5 岁前植入的儿童对比 97 名听力正常同伴 | 植入后口语语言进步快于按植入前基线的预测；植入年龄越小，进步斜率越陡。三年后平均分数仍未达到年龄常模。 |
 | Kral 2012，*Trends Neurosci* | 发育可塑性综述 | 先天性耳聋重塑皮层；植入可避免部分感觉剥夺的影响，但敏感期限制结局。 |
 | Buchman 2020，*JAMA Otolaryngol* | 系统综述与 Delphi 共识 | 支持在助听器获益很小的情况下，对重度、极重度或中度至极重度双侧感音神经性听力损失成人使用单侧人工耳蜗。 |
+| Oh 2023，*Otolaryngol Head Neck Surg* | 系统综述与荟萃分析，50 项研究，674 名单侧耳聋成人 | 植入后言语感知、耳鸣控制、声源定位和生活质量均显著改善。 |
+| Joyce 2026，*Otol Neurotol* | 系统综述与荟萃分析，20 项研究，798 名成人植入者，植入前及植入后至少 6 个月测试认知 | MMSE 无显著变化；MoCA 有小幅改善（平均差 1.38）；综合所有测试为小幅改善（SMD 0.32）。这是否降低痴呆风险尚不清楚。 |
 
 ## 监管与规模
 
@@ -121,6 +131,12 @@ sidebar:
 | 儿童更早植入有利于口语语言 | A / B | 前瞻性队列（Niparko 2010） |
 
 等级依据本站的[证据分级](/zh-cn/overview/evidence-and-safety/)。
+
+## 开放问题
+
+- 鉴于普通使用者在噪声中仍然吃力，如何改善噪声环境下的效果？
+- 临床医生应如何在植入与聋人社群对语言和文化的关切之间取得平衡？
+- 能否更可靠地保留残余听力，从而减少阻碍部分成年人接受植入的一个顾虑？
 
 ## 边界
 

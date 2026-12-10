@@ -26,6 +26,10 @@ sources:
     title: "Ilieva IP, Hook CJ, Farah MJ (2015). Prescription stimulants' effects on healthy inhibitory control, working memory, and episodic memory: a meta-analysis. J Cogn Neurosci 27(6):1069-89"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40203844/"
+    title: "Farhat LC et al. (2025). Comparative cardiovascular safety of ADHD medications: network meta-analysis of RCTs. Lancet Psychiatry 12(5):355-365"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32709551/"
     title: "Roberts CA et al. (2020). How effective are pharmaceuticals for cognitive enhancement in healthy adults? Meta-analyses of modafinil, methylphenidate and d-amphetamine. Eur Neuropsychopharmacol 38:40-62"
     accessed: "2026-12-10"
@@ -58,6 +62,14 @@ sources:
     title: "US DEA. Drug Scheduling (examples by schedule)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30097390/"
+    title: "Cortese S et al. (2018). Comparative efficacy/tolerability of ADHD medications: SR and network meta-analysis. Lancet Psychiatry 5(9):727-738"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37166701/"
+    title: "Radonjić NV et al. (2023). Nonstimulant medications for ADHD in adults: SR/MA. CNS Drugs 37(5):381-397"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -97,6 +109,12 @@ Methylphenidate (Ritalin, Concerta) and amphetamines (Adderall, Dexedrine) are a
 - Whether any cognitive domain shows clinically meaningful gain in non-ADHD adults after expectation control
 - Cardiovascular absolute risk in young adults without ADHD using stimulants intermittently
 
+- **Farhat et al. (2025).** Network meta-analysis of 102 short-term RCTs (median ~7 weeks) of ADHD medications in children/adolescents (n=13 315) and adults (n=9387). Amphetamines, atomoxetine, lisdexamfetamine, methylphenidate and viloxazine raised SBP, DBP and/or pulse vs placebo in one or both age bands (mean increments typically ~1–6 units depending on drug/parameter; CINeMA confidence mixed). Authors conclude clinicians should monitor BP and pulse with **any** ADHD pharmacological intervention, not stimulants alone; longer-term causal CV evidence still lacking. Labelling/safety lane — not a consumer enhancement guide. **No regimen amounts reproduced.**
+
+- **Cortese et al. (2018).** Network meta-analysis of ADHD medications across ages (133 double-blind RCTs; ~10k children/adolescents and ~8k adults in efficacy analyses near 12 weeks). All included drugs beat placebo on clinician-rated ADHD core symptoms in youth near 12 weeks; taking efficacy and tolerability together, authors favour **methylphenidate** as preferred short-term first choice in children/adolescents and **amphetamines** in adults, while urging long-term outcome research. **Labelled ADHD treatment evidence** — not a healthy-adult neuroenhancement endorsement (PMID: 30097390).
+
+- **Radonjić et al. (2023).** Systematic review/meta of nonstimulant ADHD medications in **adults** (update of Cortese 2018 NMA search to March 2022; 18 studies in meta, n=4,308). Atomoxetine (15 RCTs), guanfacine (2) and viloxazine ER (1) were more efficacious than placebo on ADHD symptoms; atomoxetine was less well tolerated than placebo. Authors conclude investigated nonstimulants beat placebo on efficacy while placebo had better acceptability/tolerability overall. Complements Cortese labelled-ADHD stimulant preferences — **not** healthy-adult enhancement (PMID: 37166701).
+
 ## Controversies and risks
 
 - **Perception gap.** Users feel more focused and motivated; measured gains are small.
@@ -108,6 +126,8 @@ Methylphenidate (Ritalin, Concerta) and amphetamines (Adderall, Dexedrine) are a
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Adult ADHD nonstimulants > placebo (atomoxetine etc.) | A | Radonjić 2023 |
+| ADHD meds: MPH preferred short-term in youth; amphetamines in adults | A | Cortese 2018 NMA |
 | Methylphenidate gives small gains in recall, sustained attention and inhibitory control in rested healthy adults | A, small effects | Roberts 2020; Ilieva 2015 |
 | d-Amphetamine improves cognition in rested healthy adults | A, not supported in Roberts 2020 | Roberts 2020 |
 | Non-medical use improves grades | B, little evidence | Faraone 2020 |

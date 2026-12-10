@@ -23,6 +23,14 @@ sources:
     title: "Szigeti B et al. (2021). Self-blinding citizen science to explore psychedelic microdosing. eLife 10:e62878"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38387698/"
+    title: "Szigeti B, Heifets BD (2024). Expectancy effects in psychedelic trials. Biol Psychiatry Cogn Neurosci Neuroimaging 9(5):512-521"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42593636/"
+    title: "Meshkat S et al. (2026). Psychedelic microdosing psychological outcomes in healthy adults: systematic review and meta-analysis. CNS Drugs 40(10):1369-1393"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/33648630/"
     title: "Cameron LP (2021). Asking questions of psychedelic microdosing. eLife 10:e66920 (commentary)"
     accessed: "2026-12-10"
@@ -59,6 +67,10 @@ sources:
     title: "ClinicalTrials.gov search: microdosing (68 records on 10 Dec 2026, not all psychedelic)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35918311/"
+    title: "Cavanna F et al. (2022). Microdosing with psilocybin mushrooms: double-blind placebo-controlled study. Transl Psychiatry 12(1):307"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -70,12 +82,16 @@ Microdosing means taking repeated doses of a psychedelic, usually LSD or psilocy
 | Question | Short answer | Evidence |
 | --- | --- | --- |
 | Does microdosing beat placebo on well-being or cognition? | In the largest placebo-controlled study, no significant difference between groups. | Self-blinding RCT (n = 191) |
+| 2026 healthy-adult meta? | No clear RCT benefit for depression/anxiety/stress vs control. | Meta-analysis |
 | Do lab RCTs show cognitive gains? | Not in a 2022 dose-response study; some perceptual and sleep effects were measured. | Small RCTs |
 | Why are positive reports doubted? | Users often guess whether they took the drug, which breaks blinding. | Szigeti 2023 |
 | Legal? | LSD is Schedule I in the US; Australian access is limited to psychiatrist-prescribed psilocybin for one indication. | DEA, TGA |
 
 ## Human evidence
+- **Szigeti & Heifets (2024).** Narrative review of expectancy effects across micro- and macrodose psychedelic trials: as psychoactive intensity rises, classic double-blinding becomes harder; public enthusiasm may inflate measured benefits via positive expectancy. Frames expectancy as a measurable physiological/psychological process that can interact with drug effects — reinforces why citizen-science microdosing “improvements” that match placebo (Szigeti 2021/2023) are methodologically central, not side notes.
 
+
+- **Meshkat et al. (2026).** Systematic review/meta-analysis of psychedelic microdosing psychological outcomes in healthy/non-clinical adults (24 studies, 3 681 participants; 6 in meta-analyses). RCTs of psilocybin and LSD microdosing showed subjective/neurophysiological effects but **minimal impact on cognition, creativity or sustained mood**. Pooled RCT estimates for depressive symptoms, anxiety and stress did not clearly favour microdosing over control (e.g. depression SMD −0.19, −0.56 to 0.19). Observational studies looked more positive — authors attribute much of that to expectancy/lifestyle. Adverse-event risks similar between arms. Conclusion: no consistent immediate benefit for depression/anxiety/stress in healthy adults; larger RCTs needed.
 - **Szigeti et al. (2021)**, a "self-blinding" citizen-science trial, gave participants online instructions to add placebo control to their own microdosing. Completed by 191 people, it was described as the largest placebo-controlled psychedelic trial to date. All psychological outcomes improved over 4 weeks in the microdose group, but the placebo group improved too, with no significant between-group differences. Small acute differences (mood, energy, creativity) could be explained by participants breaking blind. The authors concluded that anecdotal benefits "can be explained by the placebo effect".
 - **Szigeti et al. (2023)** modelled "activated expectancy bias": weak blinding plus positive expectations can inflate treatment effects and create false positives. Re-analysing the 2021 data, they argue microdosing "can be understood as active placebo".
 - **de Wit et al. (2022)** randomised 56 healthy adults to placebo or one of two low LSD doses, four times at 3–4-day intervals. The higher dose produced modest subjective drug effects but did not improve mood or psychomotor or most emotional-task performance, with no residual effects.
@@ -96,6 +112,8 @@ Microdosing means taking repeated doses of a psychedelic, usually LSD or psilocy
 - Long-term psychiatric risk of repeated sub-perceptual dosing outside clinical care
 - Regulatory divergence (e.g. TGA authorised psychiatrist pathways) vs DIY microdosing culture
 
+- **Cavanna et al. (2022).** Double-blind placebo-controlled study in people beginning psilocybin-mushroom microdosing (n=34) assessing acute/short-term subjective effects, creativity, cognition, perception and EEG. Acute effects were stronger than placebo mainly among participants who correctly identified their condition; EEG showed reduced theta power with preserved Lempel-Ziv complexity. Otherwise **no** evidence for enhanced well-being, creativity or cognition (few small shifts toward impairment). Authors conclude expectation underlies at least some anecdotal microdosing benefits (PMID: 35918311). **No amounts or protocols.**
+
 ## Controversies and risks
 
 - **Blinding.** Expectation and unblinding can explain most reported benefit (Szigeti 2021, 2023).
@@ -106,7 +124,8 @@ Microdosing means taking repeated doses of a psychedelic, usually LSD or psilocy
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
-| Microdosing improves well-being or cognition more than placebo | A, not supported | Szigeti 2021; de Wit 2022 |
+| Psilocybin microdose enhances creativity/cognition vs placebo | Not supported | Cavanna 2022 |
+| Microdosing improves well-being or cognition more than placebo | A, not supported | Szigeti 2021; de Wit 2022; Meshkat 2026 |
 | Microdose LSD changes time perception and sleep duration | A, small single trials | Yanakieva 2019; Allen 2024 |
 | Long-term safety of repeated microdosing | No evidence found | — |
 

@@ -50,6 +50,14 @@ sources:
     title: "FDA. Cochlear Implants and MRI Safety (regulated contrast case)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19789253/"
+    title: "Shellock FG, Woods TO, Crues JV 3rd (2009). MR labeling information for implants and devices: explanation of terminology. Radiology 253(1):26-30"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/media/74201/download"
+    title: "FDA (updated 10 Oct 2023). Testing and Labeling Medical Devices for Safety in the MR Environment — guidance; ASTM F2503 terminology"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 9
 ---
@@ -71,7 +79,9 @@ Baker 等在 1 T 评估兽医 RFID 装置的偏移/产热相关终点。这是�
 
 ## 标签用语（医疗器械）
 
-受监管植入物常按 ASTM 类测试框架标注 **MR Safe**、**MR Conditional** 或 **MR Unsafe**。**MR Conditional** 仅表示在声明的场强、线圈与 SAR 条件下安全——不是对所有扫描仪的空白许可。爱好者 NFC/RFID 玻璃标签与钕磁体几乎从不附带此类报告。FDA 人工耳蜗 MRI 安全页是有用的**受监管对照**：即便获批神经假体也需要特定磁体/扫描方案。
+Shellock、Woods 与 Crues（《Radiology》2009；PMID 19789253）解释 ASTM **F2503** 为何用 **MR Safe**、**MR Conditional**、**MR Unsafe** 三词（及图标）取代含糊的 “MRI compatible”。FDA 2023 指南《Testing and Labeling Medical Devices for Safety in the MR Environment》（media/74201）同样建议提交材料使用这些 ASTM F2503 用语，并澄清 **MR Conditional** 仅表示在**限定**静磁场、梯度与 RF/SAR 条件下已证明安全。
+
+受监管植入物常按该框架标注。**MR Conditional** 不是对所有扫描仪的空白许可。爱好者 NFC/RFID 玻璃标签与钕磁体几乎从不附带此类报告。Fram 等（2020）指出常见背侧第一虎口区放置，并列 FDA 时代风险含 **MRI 不相容**。FDA 人工耳蜗 MRI 安全页是有用的**受监管对照**：即便获批神经假体也需要特定磁体/扫描方案。
 
 ## Baker 2011 数字（1 T 兽用芯片）
 
@@ -92,6 +102,7 @@ Fram 等（2020）列出微芯片患者的 MRI 不相容为临床关切。受控
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
 | 某些 RFID 装置在特定 MRI 条件下显示可测效应 | C/B | Baker 2011 |
+| ASTM F2503 / FDA 指南定义 MR Safe / Conditional / Unsafe | 监管 | Shellock 2009; FDA 74201 |
 | 所有爱好者芯片 MRI 安全 | 无证据 | — |
 
 
