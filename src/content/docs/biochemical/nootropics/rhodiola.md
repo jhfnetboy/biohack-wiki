@@ -27,6 +27,10 @@ sources:
     title: "Ishaque S et al. (2012). Rhodiola rosea for physical and mental fatigue: systematic review. BMC Complement Altern Med 12:70"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41080184/"
+    title: "Wang X et al. (2025). Rhodiola rosea supplementation, endurance performance and biomarkers: SR/MA. Front Nutr 12:1645346"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/19016404/"
     title: "Olsson EM et al. (2009). Standardised SHR-5 Rhodiola for stress-related fatigue: RCT. Planta Med 75(2):105-12"
     accessed: "2026-12-10"
@@ -75,6 +79,7 @@ sidebar:
 | --- | --- | --- |
 | Does it reliably cut fatigue? | Unclear. Ishaque 2012: mixed RCTs, high/unclear bias. | Systematic review |
 | Nursing students on shift work? | Punja 2014: Rhodiola **worsened** vitality and fatigue scores vs placebo at day 42. | RCT |
+| Endurance performance (pooled)? | Small-moderate VO₂max/TTE/TTP signals; heterogeneous. | Meta-analysis |
 | Mental performance claims? | Some positive older trials exist; methods often weak (Ishaque). | Mixed |
 | SHR-5 stress-fatigue RCT (Olsson 2009)? | Burnout scale and some attention indices favoured extract vs placebo (N=60). | RCT |
 | Regulator-authorised cognitive claim (EU-style)? | Not established in sources opened here. | — |
@@ -112,6 +117,7 @@ Punja et al. (2014) randomised 48 nursing students on shift work to *R. rosea* (
 | Anti-fatigue adaptogen in general use | C / not established | Ishaque 2012 |
 | SHR-5 helps stress-related fatigue (single RCT) | C | Olsson 2009 |
 | Helps shift-work nursing fatigue | Not supported (signal harmful) | Punja 2014 |
+| Improves endurance metrics (pooled athletic RCTs) | A, heterogeneous | Wang 2025 |
 | Safe enough for casual self-experiment | Unknown long-term; AEs similar to placebo in Punja short trial | Limited |
 
 ## Limits
