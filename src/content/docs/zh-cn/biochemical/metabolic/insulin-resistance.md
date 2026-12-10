@@ -69,6 +69,10 @@ sources:
     title: "Deng M et al. (2023). Treatment regimens for NAFLD with T2DM: Bayesian network meta-analysis of RCTs. BMC Med 21(1):447"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34407851/"
+    title: "Zhao H et al. (2021). Oral insulin sensitizers in PCOS: network meta-analysis (metformin, TZDs, inositol, berberine). Reprod Health 18(1):171"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -105,6 +109,8 @@ Matthews 等（1985）提出稳态模型评估（HOMA）：空腹血糖与胰岛
 - 非专科随访的实用标记（HOMA-IR、OGTT、CGM 模式）何者更合适
 - SGLT2/GLP-1 硬结局获益与胰岛素抵抗构念、体重与血糖本身的关系
 
+- **Zhao 等（2021）。** PCOS 口服胰岛素增敏剂网络荟萃（22 项 RCT；n=1,079），比较二甲双胍、噻唑烷二酮、肌醇与小檗碱等类别。主要信号：肌醇（myo + D-chiro）与二甲双胍+TZD 联合在 HOMA-IR 与总睾酮上似优于单用二甲双胍；肌醇联合尤其有利于月经恢复；TZD（±二甲双胍）在血脂上优于单用二甲双胍。属**PCOS 特异 NMA**——非一般人群胰岛素抵抗治疗算法，亦非单用小檗碱背书；另见[小檗碱](/zh-cn/biochemical/metabolic/berberine/)（PMID: 34407851）。
+
 ## 争议
 
 - **不是诊断。** 胰岛素抵抗综合征与糖尿病需要临床标准；HOMA-IR 是研究/临床辅助。
@@ -115,6 +121,7 @@ Matthews 等（1985）提出稳态模型评估（HOMA）：空腹血糖与胰岛
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| PCOS 口服胰岛素增敏剂 NMA（含小檗碱类） | B | Zhao 2021 |
 | 更高 HOMA-IR 预测 T2DM、HTN、非致命 MACE | B | González-González 2022 |
 | HOMA 与钳夹 IR 相关（但不精确） | B | Matthews 1985；Wallace 2004 |
 | HOMA-IR 是可用补充剂“优化”以改善生存的治疗目标 | 不支持 | — |

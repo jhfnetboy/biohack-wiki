@@ -68,6 +68,10 @@ sources:
     title: "Deng M et al. (2023). Treatment regimens for NAFLD with T2DM: Bayesian network meta-analysis of RCTs. BMC Med 21(1):447"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34407851/"
+    title: "Zhao H et al. (2021). Oral insulin sensitizers in PCOS: network meta-analysis (metformin, TZDs, inositol, berberine). Reprod Health 18(1):171"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -106,6 +110,8 @@ Insulin resistance is tissue-level hyporesponsiveness that raises compensatory i
 - Best pragmatic markers (HOMA-IR, OGTT, CGM patterns) for non-specialist tracking
 - How SGLT2/GLP-1 outcome benefits relate to insulin-resistance constructs vs weight and glucose per se
 
+- **Zhao et al. (2021).** Network meta-analysis of oral insulin-sensitizing agents in PCOS (22 RCTs; n=1,079) comparing metformin, thiazolidinediones, inositols and berberine classes. Headline signals: myo-inositol + D-chiro-inositol and metformin + TZD combinations appeared superior to metformin alone for HOMA-IR and total testosterone; myo-inositol + DCI particularly favoured menstrual recovery; TZDs (± metformin) favoured lipids vs metformin alone. **PCOS-specific NMA** — not a general-population insulin-resistance treatment algorithm, and not a berberine-alone endorsement; see also [berberine](/biochemical/metabolic/berberine/) (PMID: 34407851).
+
 ## Controversies
 
 - **Not a diagnosis.** Insulin resistance syndromes and diabetes need clinical criteria; HOMA-IR is a research/clinical adjunct.
@@ -116,6 +122,7 @@ Insulin resistance is tissue-level hyporesponsiveness that raises compensatory i
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| PCOS oral insulin-sensitizer NMA (incl. berberine class) | B | Zhao 2021 |
 | Higher HOMA-IR predicts T2DM, HTN, non-fatal MACE | B | González-González 2022 |
 | HOMA correlates with clamp IR (imprecise) | B | Matthews 1985; Wallace 2004 |
 | HOMA-IR is a treatment target that improves survival when "optimised" with supplements | Not supported | — |
