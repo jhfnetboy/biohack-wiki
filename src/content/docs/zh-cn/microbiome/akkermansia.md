@@ -43,6 +43,18 @@ sources:
     title: "ClinicalTrials.gov 检索：Akkermansia"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15388697/"
+    title: "Derrien M et al. (2004). Akkermansia muciniphila gen. nov., sp. nov., a human intestinal mucin-degrading bacterium. Int J Syst Evol Microbiol 54:1469-1476"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26100928/"
+    title: "Dao MC et al. (2016). Akkermansia muciniphila and improved metabolic health during a dietary intervention in obesity: relationship with gut microbiome richness and ecology. Gut 65:426-436"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29097494/"
+    title: "Routy B et al. (2018). Gut microbiome influences efficacy of PD-1-based immunotherapy against epithelial tumors. Science 359:91-97"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 6
 ---
@@ -70,7 +82,11 @@ sidebar:
 
 ## 人体证据
 
-Depommier 等（2019）开展了一项随机、双盲、安慰剂对照的探索性试验：超重/肥胖且有胰岛素抵抗的志愿者服用活菌与巴氏灭活菌三个月。这是该菌的首个人体研究。补充是安全且耐受良好的；相较安慰剂，巴氏灭活的阿克曼氏菌与某些代谢指标（如胰岛素敏感性以及肝脏和炎症标志物）的改善相关。作者强调这是一项需要验证的小型探索性概念验证研究。
+**观察与饮食研究。** 在一项针对 49 名超重和肥胖成人的饮食研究中（Dao 等，2016，*Gut*），基线 *A. muciniphila* 和基因丰富度较高者的空腹血糖、甘油三酯和脂肪分布更健康，基线水平较高者在 6 周热量限制后胰岛素敏感性指标改善更多。这显示的是关联，并不表明该菌导致了获益。
+
+**癌症免疫治疗相关性。** Routy 等（2018，*Science*）发现患者粪便中 *A. muciniphila* 的相对丰度与 PD-1 免疫治疗的反应相关，并且在小鼠中，把无应答者的粪菌移植后再补充该菌可恢复反应。这是小鼠研究和癌症患者中的观察性发现，不能证明补充剂可改善癌症治疗。
+
+**随机试点。** Depommier 等（2019）开展了一项随机、双盲、安慰剂对照的探索性试验：超重/肥胖且有胰岛素抵抗的志愿者服用活菌与巴氏灭活菌三个月。这是该菌的首个人体研究。补充是安全且耐受良好的；相较安慰剂，巴氏灭活的阿克曼氏菌与某些代谢指标（如胰岛素敏感性以及肝脏和炎症标志物）的改善相关。作者强调这是一项需要验证的小型探索性概念验证研究。数位作者披露自己是相关专利申请的发明人。
 
 2026 年 12 月 10 日，ClinicalTrials.gov 列出 97 项提及「Akkermansia」的研究。
 
@@ -78,6 +94,18 @@ Depommier 等（2019）开展了一项随机、双盲、安慰剂对照的探索
 
 - **补充剂 vs. 药物。** 巴氏灭活的阿克曼氏菌在部分地区作为食品补充剂上市。EFSA（2021）将其评估为新型食品，认为成人目标人群（不含孕妇和哺乳期女性）每日摄入不超过 3.4×10¹⁰ 个细胞是安全的；欧盟委员会于 2022 年批准其作为新型食品。它不是任何疾病的获批药物。
 - 本页未查到针对阿克曼氏菌的泰国 FDA、TGA 或 FDA 药物批准。
+
+## 关键研究
+
+| 研究 | 设计 | 发现 | 局限 |
+| --- | --- | --- | --- |
+| Derrien 2004 | 分离与物种描述 | 将 *A. muciniphila* 确定为降解黏蛋白的肠道细菌 | 描述性微生物学 |
+| Everard 2013 | 高脂饮食小鼠 | 肥胖时丰度下降；补充该菌改善肠道屏障和代谢 | 小鼠模型 |
+| Dao 2016 | 49 名超重/肥胖成人，6 周热量限制后稳定期 | 基线丰度较高与更好的代谢状态及更大改善相关 | 观察性关联，女性为主 |
+| Plovier 2017 | 肥胖与糖尿病小鼠 | 巴氏灭活菌及 Amuc_1100 蛋白改善代谢 | 小鼠模型 |
+| Routy 2018 | 癌症患者与小鼠 | 丰度与 PD-1 治疗反应相关；补充在小鼠中有帮助 | 不是人体补充剂试验 |
+| Depommier 2019 | 随机、双盲、安慰剂对照试点，入组 40 人，完成 32 人 | 安全；巴氏灭活形式与更好的胰岛素敏感性、更低的胰岛素和总胆固醇相关；体重无明确变化 | 单中心、小样本、探索性 |
+| EFSA 2021 | 监管安全评估 | 巴氏灭活形式作为新型食品的安全性 | 是安全性而非疗效 |
 
 ## 争议与风险
 
@@ -105,5 +133,6 @@ Depommier 等（2019）开展了一项随机、双盲、安慰剂对照的探索
 
 - [微生物组总览](/zh-cn/microbiome/)
 - [益生菌：证据](/zh-cn/microbiome/probiotics/)
+- [The Akkermansia Company](/zh-cn/companies/akkermansia-company/)
 - [益生元、膳食纤维与短链脂肪酸](/zh-cn/microbiome/prebiotics-fiber/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)

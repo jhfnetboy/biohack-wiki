@@ -44,6 +44,26 @@ sources:
     title: "Turnbaugh PJ et al. (2006). An obesity-associated gut microbiome with increased capacity for energy harvest. Nature 444:1027-31"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24009397/"
+    title: "Ridaura VK et al. (2013). Gut microbiota from twins discordant for obesity modulate metabolism in mice. Science 341:1241214"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22728514/"
+    title: "Vrieze A et al. (2012). Transfer of intestinal microbiota from lean donors increases insulin sensitivity in individuals with metabolic syndrome. Gastroenterology 143:913-916"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28978426/"
+    title: "Kootte RS et al. (2017). Improvement of insulin sensitivity after lean donor feces in metabolic syndrome is driven by baseline intestinal microbiota composition. Cell Metab 26:611-619"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29302014/"
+    title: "Matson V et al. (2018). The commensal microbiome is associated with anti-PD-1 efficacy in metastatic melanoma patients. Science 359:104-108"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33542131/"
+    title: "Davar D et al. (2021). Fecal microbiota transplant overcomes resistance to anti-PD-1 therapy in melanoma patients. Science 371:595-602"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -69,15 +89,27 @@ Lloyd-Price 等（2019，整合 HMP 的一部分）随时间追踪 IBD 的肠道
 
 ## 肥胖与代谢
 
-Turnbaugh 等（2006）显示肥胖相关的肠道微生物组有更强的能量摄取能力，把它移植给无菌小鼠也转移了脂肪增加——这是小鼠中的强因果证据。人体结果更为不一，没有任何微生物组操纵是获批的肥胖疗法。
+Turnbaugh 等（2006）显示肥胖相关的肠道微生物组有更强的能量摄取能力，把它移植给无菌小鼠也转移了脂肪增加——这是小鼠中的强因果证据。Ridaura 等（2013）用肥胖不一致的双胞胎进一步研究：把肥胖一方的粪便移植到无菌小鼠，会传递更多脂肪量和代谢改变，而与携带瘦一方微生物组的小鼠同笼饲养则可防止这种情况。人体结果更为不一。Vrieze 等（2012）在一项随机小型试验中，给代谢综合征男性经小肠输注瘦供体或自身的粪便微生物，供体输注六周后胰岛素敏感性改善。Kootte 等（2017）报告，瘦供体 FMT 在代谢综合征中的代谢获益与微生物群及代谢物变化相关，并可由基线粪便组成预测。这些都是针对替代指标的小型研究，没有任何微生物组操纵是获批的肥胖疗法。
 
 ## 癌症免疫治疗
 
-Gopalakrishnan 等（2018）发现黑色素瘤患者的肠道微生物组与其是否对抗 PD-1 免疫治疗应答相关，且「应答者」微生物组能把有利免疫转移给小鼠。Baruch 等（2021）随后在一项小型人体试验中显示，来自应答者的 FMT 能在部分免疫治疗难治患者中恢复应答——这是早期但令人瞩目的人体因果证据。这是一个活跃的临床领域，仍处于研究阶段。
+Gopalakrishnan 等（2018）发现黑色素瘤患者的肠道微生物组与其是否对抗 PD-1 免疫治疗应答相关，且「应答者」微生物组能把有利免疫转移给小鼠。Baruch 等（2021）随后在一项小型人体试验中显示，来自应答者的 FMT 能在部分免疫治疗难治患者中恢复应答——这是早期但令人瞩目的人体因果证据。Matson 等（2018）独立发现，转移性黑色素瘤患者的基线粪便组成与抗 PD-1 治疗反应相关，应答者中富集的物种与 Gopalakrishnan 队列并不相同；应答者的粪便也改善了无菌小鼠的肿瘤控制。Davar 等（2021）开展了应答者来源 FMT 联合抗 PD-1 治疗 PD-1 难治性黑色素瘤的试验：耐受良好，15 名患者中有 6 人获得临床获益。这些都是小型、非对照研究。这是一个活跃的临床领域，仍处于研究阶段。
 
 ## 最明确的因果案例
 
 复发性*艰难梭菌（Clostridioides difficile）*感染是唯一一个微生物组紊乱明确为因、且微生物组恢复（FMT 及 FDA 批准产品）明确有效的情境——见[粪菌移植](/zh-cn/microbiome/fmt/)。
+
+## 关键研究
+
+| 研究 | 设计 | 发现 | 局限 |
+| --- | --- | --- | --- |
+| Turnbaugh 2006 | 小鼠 | 肥胖型微生物组获取能量更多并传递肥胖 | 小鼠模型 |
+| Ridaura 2013 | 肥胖不一致的双胞胎，无菌小鼠 | 肥胖双胞胎的微生物组传递肥胖相关特征；同笼可防止 | 小鼠 |
+| Vrieze 2012 | 随机小型试验，代谢综合征男性 | 输注瘦供体微生物后六周胰岛素敏感性提高 | 样本小，替代指标 |
+| Kootte 2017 | 代谢综合征中瘦供体 FMT 的随机试验 | 获益与基线微生物组成相关 | 样本小；替代指标 |
+| Gopalakrishnan 2018；Matson 2018 | 黑色素瘤队列加小鼠移植 | 基线微生物组与抗 PD-1 反应相关；不同队列的菌群不同 | 关联；无公认特征 |
+| Baruch 2021；Davar 2021 | FMT 联合抗 PD-1 的小型 1 期试验 | 部分难治患者出现反应（Davar 中 15 人有 6 人） | 非对照 |
+| Lloyd-Price 2019 | 炎症性肠病纵向队列 | 疾病活动期出现失调 | 关联 |
 
 ## 争议与未决问题
 

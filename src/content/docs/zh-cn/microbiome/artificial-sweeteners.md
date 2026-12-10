@@ -45,6 +45,18 @@ sources:
     title: "Gilbert JA et al. (2018). Current understanding of the human microbiome. Nat Med 24:392-400"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30721958/"
+    title: "Ruiz-Ojeda FJ et al. (2019). Effects of sweeteners on the gut microbiota: a review of experimental studies and clinical trials. Adv Nutr 10:S31-S48"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26272781/"
+    title: "Frankenfeld CL et al. (2015). High-intensity sweetener consumption and gut microbiome content and predicted gene function in a cross-sectional study of adults in the United States. Ann Epidemiol 25:736-742"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline"
+    title: "WHO (15 May 2023). WHO advises not to use non-sugar sweeteners for weight control in newly released guideline"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 9
 ---
@@ -66,13 +78,24 @@ Suez 等（2014）报告非营养性甜味剂（尤其是糖精）通过改变�
 
 ## 人体试验（2022）
 
-Suez 等（2022）在平时不使用甜味剂的健康成人中开展了一项随机对照试验，给予糖精、三氯蔗糖、阿斯巴甜或甜菊糖的袋装剂量，持续两周。糖精与三氯蔗糖改变了整组的肠道微生物组并损害了血糖耐量，但反应高度个性化——有人变化显著，有人毫无变化。把应答者的微生物组移植给无菌小鼠可复现血糖效应，支持因果关系。这是最强的人体证据，但为短期、针对甜味剂初次接触者、在设定剂量下，且测量的是血糖而非疾病。
+Suez 等（2022）在平时不使用甜味剂的健康成人中开展了一项随机对照试验，给予糖精、三氯蔗糖、阿斯巴甜或甜菊糖的袋装剂量，持续两周，剂量低于每日允许摄入量，对照组为含葡萄糖的空白袋装物或不补充。120 名参与者中，每种甜味剂都使粪便和口腔微生物组及血液代谢组发生各自不同的改变，而只有糖精和三氯蔗糖显著损害了血糖反应。反应高度个性化——有人变化显著，有人毫无变化。用反应最强和最弱者的微生物组定植的小鼠，其血糖反应在很大程度上与人类供者一致，支持微生物组依赖的机制。这是最强的人体证据，但为短期、针对健康人，且测量的是血糖而非疾病。
 
 ## 监管
 
 - **获批添加剂。** 三氯蔗糖、阿斯巴甜、糖精与甜菊糖在每日允许摄入量内是获批食品添加剂（美国 FDA；其他地区类似）。
 - **阿斯巴甜 2023。** WHO 的 IARC 于 2023 年将阿斯巴甜列为「可能对人类致癌」（2B 组），而 JECFA 委员会审阅证据后维持每日允许摄入量不变——这是危害提示，而非对允许用途的改变。
+- **WHO 2023 指南。** WHO 发布了有条件的建议，不建议用非糖甜味剂控制体重或降低非传染性疾病风险。依据是一项系统综述：未发现对成人或儿童体脂的长期益处，并提示长期使用可能有不良影响；WHO 还指出观察性关联可能受混杂因素影响。该建议不适用于已患糖尿病者。
 - 本页未审阅针对此主题的泰国 FDA 行动。
+
+## 关键研究
+
+| 研究 | 设计 | 发现 | 局限 |
+| --- | --- | --- | --- |
+| Suez 2014（*Nature*） | 小鼠，加一个小型人体分支 | 糖精诱发的血糖不耐受可随菌群转移 | 主要是小鼠数据；人体分支很小 |
+| Frankenfeld 2015（*Ann Epidemiol*） | 横断面，31 名成人，4 天饮食记录 | 阿斯巴甜或乙酰磺胺酸钾使用者与非使用者的细菌丰度无差异；总体多样性有差异 | 样本很小、观察性、每人一份粪便样本 |
+| Ruiz-Ojeda 2019（*Adv Nutr*） | 对实验和人体研究的综述 | 在所综述的研究中，只有糖精、三氯蔗糖和甜菊糖明确改变了人体肠道菌群组成 | 对照的人体研究很少；综述呼吁更多研究 |
+| Suez 2022（*Cell*） | 随机对照试验，120 名健康成人，2 周 | 四种甜味剂都改变了微生物组；糖精和三氯蔗糖损害血糖反应；效应因人而异 | 时间短，为健康志愿者，测的是血糖而非疾病 |
+| WHO 2023 指南 | 系统综述与指南小组 | 有条件地不建议用甜味剂控制体重 | 观察性关联可能受混杂影响 |
 
 ## 争议与未决问题
 
@@ -86,7 +109,8 @@ Suez 等（2022）在平时不使用甜味剂的健康成人中开展了一项�
 | 论断 | 等级 | 依据 |
 | --- | --- | --- |
 | 甜味剂通过菌群在小鼠中损害血糖耐量 | C（小鼠因果） | Suez 2014 |
-| 某些甜味剂改变人体微生物组与血糖，且因人而异 | B | Suez 2022 |
+| 某些甜味剂改变人体微生物组与血糖，且因人而异 | B | Suez 2022；Ruiz-Ojeda 2019 |
+| 甜味剂有助于长期体重控制 | 不被支持（WHO 2023 有条件指南） | WHO 系统综述 |
 | 该效应普遍且在临床上有害 | 未确立 | — |
 | 甜味剂在摄入限度内获批 | 监管 | FDA；WHO 2023 |
 

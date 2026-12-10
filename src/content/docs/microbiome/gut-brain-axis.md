@@ -47,6 +47,14 @@ sources:
     title: "ClinicalTrials.gov search: gut-brain axis"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30804820/"
+    title: "Cheung SG et al. (2019). Systematic review of gut microbiota and major depression. Front Psychiatry 10:34"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28122648/"
+    title: "Kang DW et al. (2017). Microbiota Transfer Therapy alters gut ecosystem and improves gastrointestinal and autism symptoms: an open-label study. Microbiome 5:10"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -77,7 +85,19 @@ Sampson et al. (2016) showed that in a mouse model of Parkinson's disease, gut m
 - **Depression associations.** Valles-Colomer et al. (2019) analysed a large population cohort and linked the gut microbiome's "neuroactive potential" (its capacity to make or degrade neuroactive compounds) to quality of life and depression, with specific genera depleted in depression.
 - **Transfer studies.** Kelly et al. (2016) transferred stool from depressed patients into microbiota-depleted rats and reported some depression-like behavioural changes, suggesting a causal contribution in rodents.
 
-A small human pilot RCT (Pinto-Sanchez et al., 2017) reported that a *Bifidobacterium longum* strain reduced depression scores and altered brain activity in patients with irritable bowel syndrome, but it was small and in an IBS population. Overall, human interventional proof, that changing the microbiome treats a mental-health condition, is not established.
+A small human pilot RCT (Pinto-Sanchez et al., 2017) reported that a *Bifidobacterium longum* strain reduced depression scores and altered brain activity in patients with irritable bowel syndrome, but it was small and in an IBS population. A 2019 systematic review of case-control studies (Cheung et al.) found only six eligible studies with divergent results and no consensus on which bacteria differ in major depression, and suggested that studying microbial function may be more productive than taxonomy. In autism, Kang et al. (2017, NCT02504554) ran a small open-label trial of an extended microbiota-transfer regimen in children, with reported improvements in gastrointestinal and behavioral symptoms that persisted for eight weeks after treatment; being open-label and uncontrolled, it cannot separate treatment from expectation, and it is investigational. Overall, human interventional proof, that changing the microbiome treats a mental-health condition, is not established.
+
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Bravo 2011 | Mice | Lactobacillus strain changed behavior and GABA receptors; vagotomy abolished it | Mouse |
+| Sampson 2016 | Mouse model of Parkinson's disease | Microbes needed for motor deficits; patient stool worsened symptoms | Model |
+| Kelly 2016 | Rats | Depressed-patient microbiota induced depression-like behavior | Rodent |
+| Pinto-Sanchez 2017 | Pilot RCT, IBS patients | B. longum strain lowered depression scores | Small, IBS only |
+| Valles-Colomer 2019 | Population cohorts | Neuroactive potential linked to quality of life and depression | Association |
+| Cheung 2019 | Systematic review, 6 studies | No consensus on depression-associated taxa | Heterogeneous studies |
+| Kang 2017 | Open-label trial, children with autism | Reported GI and behavioral improvement | Uncontrolled, small |
 
 ## Regulation
 

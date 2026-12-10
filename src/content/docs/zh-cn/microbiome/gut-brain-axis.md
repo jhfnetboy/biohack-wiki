@@ -47,6 +47,14 @@ sources:
     title: "ClinicalTrials.gov 检索：gut-brain axis"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30804820/"
+    title: "Cheung SG et al. (2019). Systematic review of gut microbiota and major depression. Front Psychiatry 10:34"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28122648/"
+    title: "Kang DW et al. (2017). Microbiota Transfer Therapy alters gut ecosystem and improves gastrointestinal and autism symptoms: an open-label study. Microbiome 5:10"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -77,7 +85,19 @@ Sampson 等（2016）显示，在帕金森病小鼠模型中，肠道微生物�
 - **抑郁关联。** Valles-Colomer 等（2019）分析了一个大型人群队列，把肠道微生物组的「神经活性潜能」（其生成或降解神经活性化合物的能力）与生活质量和抑郁联系起来，某些属在抑郁中减少。
 - **移植研究。** Kelly 等（2016）把抑郁患者的粪便移植到菌群耗竭的大鼠体内，报告了一些类抑郁行为改变，提示在啮齿类中有因果贡献。
 
-一项小型人体试点 RCT（Pinto-Sanchez 等，2017）报告一种*长双歧杆菌*菌株降低了肠易激综合征患者的抑郁评分并改变了脑活动，但样本小且限于 IBS 人群。总体而言，改变微生物组能治疗心理健康疾病的人体干预证据并未确立。
+一项小型人体试点 RCT（Pinto-Sanchez 等，2017）报告一种*长双歧杆菌*菌株降低了肠易激综合征患者的抑郁评分并改变了脑活动，但样本小且限于 IBS 人群。2019 年一项病例对照研究的系统综述（Cheung 等）仅找到六项符合条件的研究，结果各异，对重度抑郁中哪些细菌不同没有共识，并建议研究微生物功能可能比分类学更有成效。在孤独症方面，Kang 等（2017，NCT02504554）对儿童开展了一项延长疗程微生物群移植方案的小型开放标签试验，报告胃肠道和行为症状改善，并在治疗结束后持续八周；但开放标签、无对照，无法区分治疗与预期效应，仍属研究性质。总体而言，改变微生物组能治疗心理健康疾病的人体干预证据并未确立。
+
+## 关键研究
+
+| 研究 | 设计 | 发现 | 局限 |
+| --- | --- | --- | --- |
+| Bravo 2011 | 小鼠 | 乳杆菌菌株改变行为和 GABA 受体；切断迷走神经后效应消失 | 小鼠 |
+| Sampson 2016 | 帕金森病小鼠模型 | 运动缺陷需要微生物；患者粪便使症状加重 | 模型 |
+| Kelly 2016 | 大鼠 | 抑郁患者微生物组诱发类抑郁行为 | 啮齿类 |
+| Pinto-Sanchez 2017 | 试点 RCT，肠易激综合征患者 | 长双歧杆菌菌株降低抑郁评分 | 样本小，仅限 IBS |
+| Valles-Colomer 2019 | 人群队列 | 神经活性潜能与生活质量和抑郁相关 | 关联 |
+| Cheung 2019 | 系统综述，6 项研究 | 对抑郁相关菌群没有共识 | 研究异质 |
+| Kang 2017 | 孤独症儿童开放标签试验 | 报告胃肠道和行为改善 | 无对照，样本小 |
 
 ## 监管
 

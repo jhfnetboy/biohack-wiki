@@ -44,6 +44,18 @@ sources:
     title: "Gilbert JA et al. (2018). Current understanding of the human microbiome. Nat Med 24:392-400. doi:10.1038/nm.4517"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32528151/"
+    title: "Berry SE et al. (2020). Human postprandial responses to food and potential for precision nutrition. Nat Med 26:964-973"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28591632/"
+    title: "Korem T et al. (2017). Bread affects clinical parameters and induces gut microbiome-associated personal glycemic responses. Cell Metab 25:1243-1253"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34301736/"
+    title: "Ben-Yacov O et al. (2021). Personalized postprandial glucose response-targeting diet versus Mediterranean diet for glycemic control in prediabetes. Diabetes Care 44:1980-1991"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 8
 ---
@@ -69,9 +81,26 @@ Zeevi et al. (2015) continuously monitored blood glucose in 800 people eating st
 - Mendes-Soares et al. (2019, AJCN) tested whether the *Israeli* algorithm transferred directly to Midwestern Americans; it predicted reasonably but less well than a locally trained model, showing algorithms may not port across populations.
 - Gacesa et al. (2022) is a reminder that measured factors explain only a minority of microbiome variation, limiting how much any single readout can personalize.
 
+## Large cohorts and randomized trials
+
+- **PREDICT 1 (Berry et al., 2020, *Nature Medicine*).** In 1,002 twins and unrelated adults in the UK, identical meals produced very different responses: population coefficients of variation were 103% for blood triglyceride, 68% for glucose and 59% for insulin. The gut microbiome explained a larger share of variance in post-meal blood fat (7.1%) than meal macronutrients did (3.6%), but for glucose the macronutrients mattered more (15.4% versus 6.0%); genetic variants had a modest effect. The findings were validated in a US cohort. Several authors are consultants to or employees of Zoe Global Ltd, which sells personalized nutrition products.
+- **Bread crossover trial (Korem et al., 2017, *Cell Metabolism*).** In a randomized crossover trial of two one-week diets, sourdough whole-grain bread versus industrial white bread, there was no significant average difference in clinical measures, but each person's glycemic response varied, and which bread gave the lower response could be predicted from the baseline microbiome. The microbiome itself stayed largely person-specific and resilient.
+- **Randomized diet trial in prediabetes (Ben-Yacov et al., 2021, *Diabetes Care*).** In 225 randomized adults with prediabetes, a diet tailored to predicted post-meal glucose responses reduced daily time above 140 mg/dL by 1.3 hours versus 0.3 hours with a Mediterranean diet over six months, and lowered HbA1c slightly more (-0.16% versus -0.08%). The differences persisted at 12 months. Effects were modest and in a prediabetes group, with glucose control, not diabetes prevention, as the outcome.
+
 ## Diet-intervention evidence
 
 Wastyk et al. (2021) ran a randomized diet trial (high-fiber vs high-fermented-food) and found a fermented-food diet increased microbiome diversity and reduced inflammatory markers, while high-fiber effects depended on each person's starting microbiome — direct evidence that diet responses are personalized, though this was a short mechanistic study, not an outcome trial.
+
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Zeevi 2015 | 800 adults with continuous glucose monitoring; small diet follow-up | Large person-to-person glucose differences; model with microbiome features predicted them | Israeli cohort; follow-up small |
+| Korem 2017 | Randomized crossover, two one-week bread diets | No average difference; personal responses predicted by baseline microbiome | Short, small |
+| Mendes-Soares 2019 (two papers) | US cohorts | Variation replicated; Israeli model transferred less well than a local model | Surrogate outcome |
+| Berry 2020 | PREDICT 1, 1,002 UK adults | Large variability; microbiome mattered more for blood fat than glucose | Company ties |
+| Wastyk 2021 | Randomized, 17-week study, 18 adults per arm, fiber versus fermented-food diets | Fermented foods raised diversity and lowered inflammation markers | Small, mechanistic |
+| Ben-Yacov 2021 | Randomized, 225 adults with prediabetes, 6 months | Personalized diet lowered time above 140 mg/dL and HbA1c more than Mediterranean diet | Modest effect, surrogate outcomes |
 
 ## Controversies and open questions
 
@@ -85,7 +114,8 @@ Wastyk et al. (2021) ran a randomized diet trial (high-fiber vs high-fermented-f
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | People vary widely in glycemic response to the same meal | B | Zeevi 2015; Mendes-Soares 2019 |
-| Microbiome features help predict individual responses | B | Zeevi 2015 |
+| Microbiome features help predict individual responses | B | Zeevi 2015; Korem 2017; Berry 2020 (more for blood fat than glucose) |
+| A personalized diet improves glucose control in prediabetes more than a Mediterranean diet | A, modest surrogate effect | Ben-Yacov 2021 |
 | Diet effects on the microbiome are personalized | B | Wastyk 2021 |
 | Personalized-nutrition apps prevent disease long-term | Unproven | — |
 

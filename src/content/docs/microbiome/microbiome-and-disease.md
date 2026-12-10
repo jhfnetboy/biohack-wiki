@@ -44,6 +44,26 @@ sources:
     title: "Turnbaugh PJ et al. (2006). An obesity-associated gut microbiome with increased capacity for energy harvest. Nature 444:1027-31. doi:10.1038/nature05414"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24009397/"
+    title: "Ridaura VK et al. (2013). Gut microbiota from twins discordant for obesity modulate metabolism in mice. Science 341:1241214"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22728514/"
+    title: "Vrieze A et al. (2012). Transfer of intestinal microbiota from lean donors increases insulin sensitivity in individuals with metabolic syndrome. Gastroenterology 143:913-916"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28978426/"
+    title: "Kootte RS et al. (2017). Improvement of insulin sensitivity after lean donor feces in metabolic syndrome is driven by baseline intestinal microbiota composition. Cell Metab 26:611-619"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29302014/"
+    title: "Matson V et al. (2018). The commensal microbiome is associated with anti-PD-1 efficacy in metastatic melanoma patients. Science 359:104-108"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33542131/"
+    title: "Davar D et al. (2021). Fecal microbiota transplant overcomes resistance to anti-PD-1 therapy in melanoma patients. Science 371:595-602"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -69,15 +89,27 @@ Lloyd-Price et al. (2019), part of the Integrative HMP, tracked the gut ecosyste
 
 ## Obesity and metabolism
 
-Turnbaugh et al. (2006) showed obesity-associated gut microbiomes had greater capacity to harvest energy, and transferring them to germ-free mice transferred increased fat — strong causal evidence in mice. Human results are more mixed, and no microbiome manipulation is an approved obesity treatment.
+Turnbaugh et al. (2006) showed obesity-associated gut microbiomes had greater capacity to harvest energy, and transferring them to germ-free mice transferred increased fat — strong causal evidence in mice. Ridaura et al. (2013) extended this with twins discordant for obesity: transplanting stool from the obese twin into germ-free mice transmitted greater fat mass and metabolic changes, and co-housing with mice carrying the lean twin's microbiota prevented this. Human results are more mixed. In a randomized pilot, Vrieze et al. (2012) gave men with metabolic syndrome small-intestinal infusions of stool microbiota from lean donors or their own, and insulin sensitivity improved six weeks after donor infusion. Kootte et al. (2017) reported that the metabolic benefit of lean-donor FMT in metabolic syndrome was associated with microbiota and metabolite changes and could be predicted from baseline stool composition. These are small studies on surrogate measures, and no microbiome manipulation is an approved obesity treatment.
 
 ## Cancer immunotherapy
 
-Gopalakrishnan et al. (2018) found that melanoma patients' gut microbiomes were associated with whether they responded to anti-PD-1 immunotherapy, and that "responder" microbiomes transferred favourable immunity to mice. Baruch et al. (2021) then showed in a small human trial that FMT from responders could restore response in some immunotherapy-refractory patients — early but striking causal human evidence. This is an active clinical field, still investigational.
+Gopalakrishnan et al. (2018) found that melanoma patients' gut microbiomes were associated with whether they responded to anti-PD-1 immunotherapy, and that "responder" microbiomes transferred favourable immunity to mice. Baruch et al. (2021) then showed in a small human trial that FMT from responders could restore response in some immunotherapy-refractory patients — early but striking causal human evidence. Matson et al. (2018) independently found that baseline stool composition in metastatic melanoma patients was associated with response to anti-PD-1 therapy, with different species enriched in responders than in the Gopalakrishnan cohort, and that stool from responders improved tumor control in germ-free mice. Davar et al. (2021) ran a trial of responder-derived FMT plus anti-PD-1 in patients with PD-1-refractory melanoma: it was well tolerated and gave clinical benefit in 6 of 15 patients. These are small, uncontrolled studies. This is an active clinical field, still investigational.
 
 ## The clearest causal case
 
 Recurrent *Clostridioides difficile* infection is the one setting where microbiome disruption is clearly causal and microbiome restoration (FMT, and FDA-approved products) clearly works — see [Fecal microbiota transplant](/microbiome/fmt/).
+
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Turnbaugh 2006 | Mice | Obese-type microbiome harvested more energy and transferred adiposity | Mouse model |
+| Ridaura 2013 | Twins discordant for obesity, germ-free mice | Obese-twin microbiota transmitted obesity-related traits; co-housing prevented it | Mice |
+| Vrieze 2012 | Randomized small trial, men with metabolic syndrome | Lean-donor microbiota infusion raised insulin sensitivity at six weeks | Small, surrogate outcome |
+| Kootte 2017 | Randomized trial of lean-donor FMT in metabolic syndrome | Benefit linked to baseline microbiota composition | Small; surrogate outcome |
+| Gopalakrishnan 2018; Matson 2018 | Melanoma cohorts plus mouse transfer | Baseline microbiome associated with anti-PD-1 response; taxa differed between cohorts | Association; no agreed signature |
+| Baruch 2021; Davar 2021 | Small phase 1 trials of FMT plus anti-PD-1 | Some refractory patients responded (6 of 15 in Davar) | Uncontrolled |
+| Lloyd-Price 2019 | Longitudinal IBD cohort | Dysbiosis during disease activity | Association |
 
 ## Controversies and open questions
 
