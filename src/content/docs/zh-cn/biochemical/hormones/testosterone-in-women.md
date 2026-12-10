@@ -59,6 +59,10 @@ sources:
     title: "Parish SJ et al. (2021). ISSWSH clinical practice guideline: systemic testosterone for HSDD in women. J Sex Med 18(5):849-867"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40810327/"
+    title: "Sultana F et al. (2026). Declining testosterone and cognitive performance in older Australian women: ASPREE cohort. Climacteric 29(1):46-52"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 19
 ---
@@ -75,6 +79,8 @@ sidebar:
 
 ## 人体证据
 
+- **Islam 等（2022）— ASPREE SHOW。** 健康老年澳大利亚女性（≥70；分析 n=5535）前瞻队列亚研究：校正后基线较高睾酮（及 DHEA）与约 4.4 年内**较低**首次 MACE 相关；雌酮关联非单调。已健康老年女性的观察性性激素流行病学——**不是**开具睾酮预防 CVD 的证据，也非消费雄激素方案。
+- **Sultana 等（2026）。** ASPREE 亚组（n=395 女性；中位年龄约 78）：约 3 年内血睾酮下降与 MMSE、HVLT-R、COWAT 或 SDMT 下降**无**关联（相对稳定/升高）。认知观察性阴性——不支持用睾酮做女性认知保护。
 - **Islam 等（2019）。** 36 项 RCT，8,480 人。相对安慰剂或对照，睾酮增加满意性事件频率（MD 0.85）、性欲（SMD 0.36）、愉悦、唤起、高潮、反应性与自我形象，并降低性困扰（绝经后女性）。口服睾酮改变血脂（升高 LDL，降低总/HDL 胆固醇与甘油三酯）；非口服途径在该荟萃中未显示那些血脂移动。体重总体增加。摘要汇总中体成分、肌肉骨骼或认知结局无效应报告。
 - **Parish 等 ISSWSH 指南（2021）。** 聚焦女性 HSDD 全身睾酮的临床实践指南——以学会级实践细节补充 2019 全球共识。
 - **Davis 等全球共识（2019）。** “女性使用睾酮的唯一循证适应症是治疗经正式生物心理社会评估诊断为 HSDD 的绝经后女性”（I 级，A 级）。不应用水总睾酮水平诊断 HSDD。长期安全性未确立。对任何其他症状、临床状况或疾病预防数据不足。复配“生物同质”睾酮“因缺效力与安全性证据不能推荐用于治疗 HSDD，除非没有已授权的等效制剂。”注射剂、植入丸或任何产生超生理浓度的制剂不推荐。若无批准的女性产品，可考虑超适应症使用批准的男性制剂并维持生理女性浓度（专家意见）。
