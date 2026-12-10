@@ -120,6 +120,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. Neither peptide is approved in the US or EU.
 
+## Open questions
+
+- **Does the evidence hold outside Russia?** Nearly all clinical data come from Russian studies, often small and not blinded; Western regulators have not reviewed either peptide.
+- **Is the proposed BDNF mechanism real in humans?** The nootropic and anxiolytic claims rest largely on animal and mechanistic work; human confirmation is thin.
+- **What is the safety profile with ongoing use?** Long-term human safety data are limited in the sources here.
+
 ## See also
 
 - [FDA Category 2 and withdrawn nominations](/regulation/fda-503a-category-2/)

@@ -107,6 +107,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. Epitalon is not an approved medicine.
 
+## Open questions
+
+- **Is there any modern human evidence?** The longevity and telomerase claims rest on in-vitro work, fruit-fly studies, and older Russian cohorts; no modern randomised human trial was found.
+- **Are the telomerase effects replicable?** The headline claim has not been independently reproduced in the sources here.
+- **What does it actually do in people?** With essentially no controlled human outcome data, its real effect in humans is unknown.
+
 ## See also
 
 - [FDA Category 2 and withdrawn nominations](/regulation/fda-503a-category-2/)

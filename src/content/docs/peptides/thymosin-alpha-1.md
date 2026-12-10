@@ -126,6 +126,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. Thymosin alpha-1 is a prescription medicine where it is approved; it is not approved in the US.
 
+## Open questions
+
+- **Why do the COVID-19 results conflict?** Observational cohorts and small trials reached opposite conclusions; no large, well-controlled trial resolves whether it helps.
+- **Why approved in some countries but not the US?** It is marketed for hepatitis and as an adjuvant elsewhere, yet FDA places it among compounded substances with characterization concerns. The regulatory gap is unexplained by the evidence alone.
+- **What is the mechanism and the right setting?** Its immunomodulatory action is described broadly; which patients (if any) benefit, and under what conditions, remains unsettled.
+
 ## See also
 
 - [FDA Category 2 and withdrawn nominations](/regulation/fda-503a-category-2/)

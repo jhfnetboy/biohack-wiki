@@ -91,6 +91,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no chamber pressures or session lengths. HBOT should be done under medical supervision; oxygen under pressure is a fire and health hazard.
 
+## Open questions
+
+- **Do the anti-ageing signals replicate?** The telomere and senescent-cell findings came from a small uncontrolled study; independent, controlled replication is lacking.
+- **Where is the benefit beyond approved indications?** HBOT is established for a defined list of conditions; for healthy ageing or general wellness the outcome evidence is thin.
+- **How are risks and cost weighed?** Oxygen toxicity, barotrauma, time and expense are real; who, if anyone, should undertake non-approved use is unsettled.
+
 ## See also
 
 - [Environmental Signals overview](/lifestyle/)

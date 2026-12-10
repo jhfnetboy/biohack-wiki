@@ -142,6 +142,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. Trial amounts are described only as dose groups. Kisspeptin is not an approved medicine in the sources here; the human studies were done under medical supervision.
 
+## Open questions
+
+- **Does any effect survive repeated use?** The desire and reproductive signals shown in single-session or short studies faded with repeated dosing in at least one trial; no regimen is known to sustain a benefit safely.
+- **Is there evidence outside one group?** Much of the human work comes from a single London team in small, often uncontrolled samples. Independent replication is largely missing.
+- **What are the long-term effects on the HPG axis?** No long-term human safety or hormonal-feedback data were found in the sources here.
+
 ## See also
 
 - [FDA Category 2 and withdrawn nominations](/regulation/fda-503a-category-2/)

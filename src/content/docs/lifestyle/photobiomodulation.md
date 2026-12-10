@@ -104,6 +104,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no light wavelengths, power levels or session times. Protect the eyes from bright near-infrared light.
 
+## Open questions
+
+- **What dose actually works?** Responses appear biphasic (too little or too much does less), and devices vary widely in wavelength and power, so results are hard to compare across studies.
+- **Which outcomes are real beyond the lab?** Wound-healing and some skin and muscle signals have support; cognitive and systemic claims rest on smaller or preliminary work.
+- **How much reaches the target tissue?** Penetration of red and near-infrared light through skin and bone, and what that means for deep organs, is still debated.
+
 ## See also
 
 - [Environmental Signals overview](/lifestyle/)

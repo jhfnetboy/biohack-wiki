@@ -97,6 +97,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no altitudes, oxygen fractions or session lengths. Do not breathe low-oxygen air without medical or expert supervision; stop and seek help for severe breathlessness, confusion or fainting.
 
+## Open questions
+
+- **Which protocol, for whom?** Intermittent-hypoxia schedules vary enormously across studies, and most human data are small; no consensus protocol or target population exists.
+- **Benefit versus harm.** The same low-oxygen stress linked to possible conditioning effects is also the mechanism of harm in sleep apnoea; the dividing line is unclear.
+- **Is it safe outside supervision?** Safety in people with cardiovascular or lung disease is not established in the sources here.
+
 ## See also
 
 - [Environmental Signals overview](/lifestyle/)
