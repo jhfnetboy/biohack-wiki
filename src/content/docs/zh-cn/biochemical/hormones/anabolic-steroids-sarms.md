@@ -66,6 +66,10 @@ sources:
     title: "Khan S et al. (2022). Selective androgen receptor modulator induced hepatotoxicity. Cureus 14(2):e22239"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37688400/"
+    title: "Warrier AA et al. (2024). Performance-enhancing drugs in healthy athletes: umbrella review of SRs/MAs. Sports Health 16(5):695-705"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -93,6 +97,8 @@ sidebar:
 
 Van Wagoner 等（2017）购买 44 种网上标榜为 SARM 的产品。仅 23 种（52%）含 SARM（ostarine、LGD-4033 或 andarine）。另 17 种（39%）含其他未获批药物，包括 ibutamoren、GW501516 与 SR9009。4 种（9%）未检出活性成分，11 种（25%）含未列成分，仅 18 种（41%）含量与标签相符。
 
+- **Warrier 等（2024）。** 运动表现增强药物的系统综述/荟萃伞形综述（27 篇，覆盖 AAS、GH、肌酸、rHuEPO、大麻；**无**合格的 SARM 或 ACE 抑制剂 SR/MA）。报告 AAS 力量增益（约 5–52%）与瘦组织增加并伴血脂紊乱；GH 改变身体组成但**无**明确力量/表现获益，并有水肿/疲劳/关节痛/腕管风险；抗阻训练期间肌酸可增加质量/力量/高强度表现且其合成中安全性较好；rHuEPO 提高 VO2max/功率但有严重心血管风险且表现获益证据有限；大麻可能损害而非增强表现。与本页伤害/产品成分焦点互补——**非**周期或剂量指南（PMID: 37688400）。
+
 ## 监管
 
 - **Khan 等（2022）。** SARM 相关肝毒性病例报告——与 Leciejewska/Nash 系列一致的单例信号。强化研究化学“SARM 堆叠”在任何批准适应症之外的已记录肝损伤风险。
@@ -110,6 +116,7 @@ Van Wagoner 等（2017）购买 44 种网上标榜为 SARM 的产品。仅 23 �
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| AAS 增力量/瘦组织伴血脂伤害；伞形综述无 SARM SR | B | Warrier 2024 |
 | 非医疗 AAS 使用在全球常见 | B | Sagoe 2014 |
 | 长期 AAS 使用与心功能异常及冠脉斑块相关 | B | Baggish 2017 |
 | SARM 导致肝损伤 | E/B（病例报告与系列） | Vignali 2023；Leciejewska 2024；Nash 2024 |
