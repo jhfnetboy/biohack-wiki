@@ -17,7 +17,7 @@ sidebar:
 หน้านี้แปลจากฉบับภาษาอังกฤษ หากมีข้อความที่ต่างกัน ให้ถือฉบับภาษาอังกฤษเป็นหลัก
 :::
 
-หน้านี้แสดง **โปรไฟล์บริษัททั้งหมด 72 รายการ** จัดกลุ่มตามโดเมน แต่ละโปรไฟล์แยกสิ่งที่บริษัทกล่าวถึงตนเองออกจากบันทึกด้านกฎระเบียบและงานตีพิมพ์ที่ผ่านการทบทวนโดยผู้ทรงคุณวุฒิอย่างเป็นอิสระ รายการที่ระบุว่า 'draft' ยังไม่ผ่านการทบทวนอย่างสมบูรณ์
+หน้านี้แสดง **โปรไฟล์บริษัททั้งหมด 78 รายการ** จัดกลุ่มตามโดเมน แต่ละโปรไฟล์แยกสิ่งที่บริษัทกล่าวถึงตนเองออกจากบันทึกด้านกฎระเบียบและงานตีพิมพ์ที่ผ่านการทบทวนโดยผู้ทรงคุณวุฒิอย่างเป็นอิสระ รายการที่ระบุว่า 'draft' ยังไม่ผ่านการทบทวนอย่างสมบูรณ์
 
 ## การวัดตนเองและอุปกรณ์สวมใส่
 
@@ -37,6 +37,15 @@ sidebar:
 - [Paradromics](/th/companies/paradromics/)
 - [Precision Neuroscience](/th/companies/precision-neuroscience/) (draft)
 - [Synchron](/th/companies/synchron/)
+
+## ไบโอนิกและอวัยวะเทียม
+
+- [Cochlear Limited](/th/companies/cochlear-ltd/)
+- [Ekso Bionics](/th/companies/ekso-bionics/)
+- [Lifeward (ReWalk)](/th/companies/lifeward-rewalk/)
+- [ONWARD Medical](/th/companies/onward-medical/)
+- [Ottobock](/th/companies/ottobock/)
+- [Össur / Embla Medical](/th/companies/ossur-embla-medical/)
 
 ## สิ่งฝังและเทคโนโลยีไซบอร์ก
 
