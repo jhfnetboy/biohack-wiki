@@ -62,6 +62,10 @@ sources:
     title: "ClinicalTrials.gov search: testosterone hypogonadism (395 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37589949/"
+    title: "Pencina KM et al. (2024). TRT on sexual function and hypogonadal symptoms (TRAVERSE Sexual Function Study). J Clin Endocrinol Metab 109(2):569-580"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -73,6 +77,7 @@ Testosterone therapy treats male hypogonadism, low testosterone with an associat
 | Question | Short answer | Evidence |
 | --- | --- | --- |
 | Does it raise heart-attack or stroke risk in hypogonadal men? | TRAVERSE found it noninferior to placebo for major cardiac events (7.0% vs 7.3%). | Large RCT |
+| Sexual activity / desire (low-libido subset)? | Improved vs placebo through 24 months; erectile function not. | Nested RCT |
 | What does it improve in older men with low T? | Sexual function moderately; walking distance and mood slightly; not vitality. | T Trials (RCTs) |
 | Does it prevent fractures? | No. Fractures were numerically more common on testosterone. | TRAVERSE substudy |
 | What changed in US labels? | 2025: cardiovascular boxed-warning language removed, blood-pressure warnings added. June 2026: FDA requested removal of the age-related hypogonadism limitation. | FDA |
@@ -82,6 +87,7 @@ Testosterone therapy treats male hypogonadism, low testosterone with an associat
 
 - **T Trials (Snyder et al. 2016).** In symptomatic men aged 65 or older with low testosterone, one year of treatment raised levels to the mid-normal range for young men. It improved sexual activity, desire and erectile function; did not improve vitality (fatigue scale); slightly improved mood and depressive symptoms; and improved 6-minute walk distance only when all three trials were pooled (20.5% vs 12.6% walked at least 50 m further). Adverse events were similar.
 - **TRAVERSE (Lincoff et al. 2023).** In men with hypogonadism and existing or high risk of cardiovascular disease, followed a mean 33 months, a major adverse cardiac event occurred in 182 (7.0%) on testosterone vs 190 (7.3%) on placebo (HR 0.96, 95% CI 0.78 to 1.17; noninferior). Atrial fibrillation, acute kidney injury and pulmonary embolism were more frequent with testosterone. The trial was funded by AbbVie and others.
+- **Pencina et al. (2024) — TRAVERSE Sexual Function Study.** Nested among TRAVERSE men with low libido (n=1161 randomised to testosterone gel vs placebo). TRT improved sexual activity vs placebo at 6 and 12 months (effect maintained at 24 months), and improved hypogonadal symptoms and sexual desire, but **not** erectile function. Symptom-efficacy companion to Lincoff CV noninferiority — still labelled hypogonadism care, not a “low T” lifestyle protocol. **No regimen amounts reproduced.**
 - **Fractures (Snyder et al. 2024).** In 5,204 TRAVERSE participants followed a median 3.19 years, clinical fractures occurred in 3.50% on testosterone vs 2.46% on placebo (HR 1.43, 95% CI 1.04 to 1.97).
 - **Depression (Bhasin et al. 2024)** reported TRAVERSE results on depressive syndromes; it was opened at title level only.
 - **Older trial.** Nair et al. (2006) found that low-dose testosterone in elderly men gave a slight gain in fat-free mass and femoral-neck bone density but no physiologically relevant benefit for physical performance, insulin sensitivity or quality of life.
@@ -114,6 +120,7 @@ Telehealth men's-health companies and "low T" clinics sell diagnosis and prescri
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | No increase in major adverse cardiac events vs placebo in hypogonadal men at CV risk | A | TRAVERSE 2023 |
+| TRT improves sexual activity/desire (not EF) in hypogonadal low-libido men | A | Pencina 2024 |
 | Improves sexual function in older hypogonadal men | A, moderate effect | T Trials 2016 |
 | Improves vitality or physical performance | A, not supported or small | T Trials 2016; Nair 2006 |
 | Prevents fractures | A, not supported (numerically more fractures) | Snyder 2024 |
