@@ -142,6 +142,7 @@ This page does not give lighting prescriptions for medical conditions or product
 - [Sleep](/lifestyle/sleep/)
 - [Photobiomodulation (red light)](/lifestyle/photobiomodulation/)
 - [Lifestyle overview](/lifestyle/)
+- [Screen time and digital detox](/lifestyle/screen-time-digital-detox/)
 
 [^ch]: Chang AM et al., Proc Natl Acad Sci U S A 2015;112:1232–1237.
 [^br]: Brown TM et al., PLoS Biol 2022;20:e3001571.

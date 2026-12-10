@@ -89,3 +89,4 @@ Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
 - [Stress and cortisol tracking](/quantified-self/stress-cortisol-tracking/)
 - [Oxytocin (intranasal)](/peptides/oxytocin/)
 - [Nature exposure, greenspace and forest bathing](/lifestyle/nature-exposure/)
+- [Screen time and digital detox](/lifestyle/screen-time-digital-detox/)

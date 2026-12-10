@@ -142,6 +142,7 @@ sources:
 - [睡眠](/zh-cn/lifestyle/sleep/)
 - [光生物调节（红光）](/zh-cn/lifestyle/photobiomodulation/)
 - [生活方式概览](/zh-cn/lifestyle/)
+- [屏幕时间与数字排毒](/zh-cn/lifestyle/screen-time-digital-detox/)
 
 [^ch]: Chang AM 等，Proc Natl Acad Sci U S A 2015;112:1232–1237。
 [^br]: Brown TM 等，PLoS Biol 2022;20:e3001571。

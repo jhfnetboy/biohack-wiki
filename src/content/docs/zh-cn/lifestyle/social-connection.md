@@ -89,3 +89,4 @@ sources:
 - [压力与皮质醇追踪](/zh-cn/quantified-self/stress-cortisol-tracking/)
 - [催产素（鼻喷）](/zh-cn/peptides/oxytocin/)
 - [接触自然、绿地与森林浴](/zh-cn/lifestyle/nature-exposure/)
+- [屏幕时间与数字排毒](/zh-cn/lifestyle/screen-time-digital-detox/)
