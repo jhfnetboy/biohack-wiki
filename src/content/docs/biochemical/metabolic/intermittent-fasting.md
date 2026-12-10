@@ -64,6 +64,10 @@ sources:
     title: "Petersen MC et al. (2022). Complex physiology and clinical implications of time-restricted eating. Physiol Rev 102(4):1991-2034"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28459931/"
+    title: "Trepanowski JF et al. (2017). Alternate-day fasting vs daily calorie restriction for weight loss and cardioprotection: RCT. JAMA Intern Med 177(7):930-938"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -79,6 +83,8 @@ Intermittent fasting (IF) and time-restricted eating (TRE) limit *when* food is 
 | Umbrella review of IF metas? | Some benefits, but most associations low-quality evidence. | Umbrella review |
 
 ## Human evidence
+- **Trepanowski et al. (2017).** Single-centre RCT in metabolically healthy adults with obesity (n=100; 1 year: 6-month loss + 6-month maintenance) comparing alternate-day fasting (ADF), daily calorie restriction, and no-intervention control. Mean weight loss was **similar** for ADF and daily CR at 6 and 12 months versus control. Dropout was highest with ADF (38% vs 29% CR, 26% control). Participants often missed prescribed ADF energy targets (over-ate on fast days, under-ate on feast days). No significant between-intervention differences on most cardiometabolic markers; LDL-C was higher at month 12 with ADF vs daily CR. Authors conclude ADF was **not superior** for adherence, weight loss/maintenance or cardioprotection versus daily CR (PMID: 28459931). Complements Liu D 2022’s TRE-add-on-to-CR null — **no fasting schedule reproduced here**.
+
 - **Petersen et al. (2022).** *Physiological Reviews* synthesis of TRE physiology and clinical implications: strong rodent therapeutic signals and circadian–metabolic interactions, but **heterogeneous human results, regimens and populations** preclude firm clinical conclusions. Pairs with Chaix 2019’s mechanistic TRE framing and Liu 2022’s null TRE-add-on-to-CR weight result — research paradigm, not a personalised fasting prescription.
 - **Chaix et al. (2019).** Annual Review synthesis integrating circadian biology with nutrition science into time-restricted eating (TRE) as a research/practice paradigm: align daily caloric intake to a consistent feeding window to orchestrate metabolism via clocks and nutrient-sensing pathways. Frames mechanistic rationale for human TRE trials (including later Liu D 2022 null add-on-to-CR results) — **not** a personalised fasting protocol.
 
@@ -106,6 +112,7 @@ On 10 December 2026, ClinicalTrials.gov listed 1,064 records for "time-restricte
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| ADF superior to daily CR for weight/cardioprotection | A, not supported | Trepanowski 2017 |
 | TRE beats unrestricted timing for weight (TREAT) | A, not supported | Lowe 2020 |
 | Adding TRE beats calorie restriction alone | A, not supported | Liu D 2022 |
 | IF associated with weight/metabolic changes in metas | A/B, often low-quality evidence | Patikorn 2021 |

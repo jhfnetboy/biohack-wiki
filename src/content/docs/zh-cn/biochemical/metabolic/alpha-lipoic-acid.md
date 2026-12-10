@@ -78,6 +78,10 @@ sources:
     title: "Baicus C et al. (2024). Alpha-lipoic acid for diabetic peripheral neuropathy. Cochrane Database Syst Rev 1(1):CD012967"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38245327/"
+    title: "Ziegler D. (2023). Pathogenetic treatments for diabetic peripheral neuropathy. Diabetes Res Clin Pract 206 Suppl 1:110764"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 17
 ---
@@ -119,6 +123,8 @@ ALA 被表述为抗氧化/氧化还原辅因子，影响糖尿病神经损伤相
 - 神经病变终点 vs 消费端“抗衰老抗氧化”声称——证据门槛不同
 - 静脉 vs 口服生物利用度，哪些试验适用于补充剂
 
+- **Ziegler（2023）。** 糖尿病周围神经病变病因导向治疗的叙事综述，提出三大支柱（病因性血糖/生活方式/心血管风险管理；病因导向药物；症状性镇痛），并指出仅镇痛而不针对神经病变本身的不足。将 ALA 置于病因导向讨论中，与本页 SYDNEY/SYDNEY 2 及 Baicus Cochrane 互补——**非剂量或产品指南**（PMID: 38245327）。
+
 ## 争议
 
 - **短荟萃 vs Cochrane 疗程过滤。** Hsieh 类口服荟萃常含更短试验；Baicus 2024 的 ≥6 个月过滤显示六个月 TSS 几乎无效应——疗程与失访偏倚会改变叙事。
@@ -130,6 +136,7 @@ ALA 被表述为抗氧化/氧化还原辅因子，影响糖尿病神经损伤相
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| DPN 病因导向治疗框架（含 ALA 路径） | B（综述） | Ziegler 2023 |
 | 口服 ALA 降低 DSPN 感觉症状评分 | A | Hsieh 2023；SYDNEY 2 |
 | 途径排序（口服 vs 静脉 vs 序贯）已定论 | A，未定——偏倚敏感 NMA | Shen 2026 |
 | 口服 ALA 一致改善神经传导 | A，该荟萃不支持 | Hsieh 2023 |

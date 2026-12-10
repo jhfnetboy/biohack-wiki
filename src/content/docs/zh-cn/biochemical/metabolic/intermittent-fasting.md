@@ -64,6 +64,10 @@ sources:
     title: "Petersen MC et al. (2022). Complex physiology and clinical implications of time-restricted eating. Physiol Rev 102(4):1991-2034"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28459931/"
+    title: "Trepanowski JF et al. (2017). Alternate-day fasting vs daily calorie restriction for weight loss and cardioprotection: RCT. JAMA Intern Med 177(7):930-938"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -78,6 +82,8 @@ sidebar:
 | IF 荟萃的伞状评价？ | 有些获益，但多数关联证据质量低。 | 伞状评价 |
 
 ## 人体证据
+- **Trepanowski 等（2017）。** 单中心 RCT，代谢健康的肥胖成人（n=100；1 年：6 个月减重 + 6 个月维持），比较隔日禁食（ADF）、每日热量限制与无干预对照。相对对照，ADF 与每日 CR 在 6 与 12 个月的平均减重**相似**。ADF 脱落最高（38% vs CR 29%、对照 26%）。参与者常未达到规定的 ADF 能量目标（禁食日吃多、盛宴日吃少）。多数心血管代谢指标组间无显著差异；12 个月时 ADF 相对每日 CR LDL-C 更高。作者结论：ADF 在依从性、减重/维持或心脏保护上**不优于**每日 CR（PMID: 28459931）。与 Liu D 2022 的 TRE 叠加 CR 阴性结果互补——**此处不复述禁食时间表**。
+
 - **Petersen 等（2022）。** *Physiological Reviews* 综述 TRE 生理与临床含义：啮齿治疗信号与昼夜–代谢交互强，但**人体结果、方案与人群异质**，难以下坚实临床结论。与 Chaix 2019 机制框架及 Liu 2022 TRE 叠加热量限制体重阴性并列——研究范式，非个性化禁食处方。
 - **Chaix 等（2019）。** 《Annual Review》综合：将昼夜生物学与营养科学整合为限时进食（TRE）研究/实践范式——把每日热量摄入对齐到一致进食窗口，经时钟与营养感应路径编排代谢。为人 TRE 试验（含后来 Liu D 2022 相对 CR 附加阴性）提供机制框架——**不是**个性化禁食方案。
 
@@ -105,6 +111,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| ADF 优于每日 CR 的减重/心脏保护 | A，不支持 | Trepanowski 2017 |
 | TRE 在体重上优于无限制时间（TREAT） | A，不支持 | Lowe 2020 |
 | 加入 TRE 优于单独热量限制 | A，不支持 | Liu D 2022 |
 | IF 在荟萃中与体重/代谢变化相关 | A/B，常为低质量证据 | Patikorn 2021 |

@@ -77,6 +77,10 @@ sources:
     title: "Baicus C et al. (2024). Alpha-lipoic acid for diabetic peripheral neuropathy. Cochrane Database Syst Rev 1(1):CD012967"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38245327/"
+    title: "Ziegler D. (2023). Pathogenetic treatments for diabetic peripheral neuropathy. Diabetes Res Clin Pract 206 Suppl 1:110764"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 17
 ---
@@ -114,6 +118,8 @@ ALA is framed as an antioxidant / redox cofactor affecting microcirculation and 
 - Neuropathy endpoints vs consumer "anti-aging antioxidant" claims — different evidence bars
 - IV vs oral bioavailability and which trials apply to supplements
 
+- **Ziegler (2023).** Narrative review of pathogenetic treatments for diabetic peripheral neuropathy frames three cornerstones (causal glycaemic/lifestyle/CV-risk care; pathogenesis-oriented pharmacotherapy; symptomatic analgesia) and notes the unmet need for approaches that target neuropathy biology rather than pain alone. Places ALA within that pathogenesis-oriented discussion alongside other experimental avenues — complementary context for SYDNEY/SYDNEY 2 and Baicus Cochrane on this page, **not** a dosing or product guide (PMID: 38245327).
+
 ## Controversies
 
 - **Short metas vs Cochrane duration filter.** Hsieh-style oral metas often include shorter trials; Baicus 2024’s ≥6-month filter finds little/no TSS effect at six months — duration and attrition bias change the story.
@@ -125,6 +131,7 @@ ALA is framed as an antioxidant / redox cofactor affecting microcirculation and 
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Pathogenetic-therapy framing for DPN (incl. ALA lane) | B (review) | Ziegler 2023 |
 | Oral ALA reduces sensory symptom scores in DSPN | A | Hsieh 2023 |
 | Oral ALA improves nerve conduction consistently | A, not supported in that meta | Hsieh 2023 |
 | ≥6-month ALA course: little/no TSS effect | A (moderate certainty per Cochrane) | Baicus 2024 |
