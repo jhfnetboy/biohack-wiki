@@ -74,6 +74,14 @@ sources:
     title: "Cunningham GR et al. (2016). Testosterone treatment and sexual function in older men with low testosterone (TTrials). J Clin Endocrinol Metab 101(8):3096-104"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28241355/"
+    title: "Budoff MJ et al. (2017). Testosterone and coronary artery plaque volume in older men (TTrials). JAMA 317(7):708-716"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28241356/"
+    title: "Resnick SM et al. (2017). Testosterone treatment and cognitive function in older men with AAMI (TTrials). JAMA 317(7):717-727"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -131,6 +139,8 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| T 相对安慰剂增加非钙化冠脉斑块体积（TTrials CCTA） | B | Budoff 2017 |
+| T 不改善伴 AAMI 老年男性记忆/认知（TTrials） | A | Resnick 2017 |
 | T 改善老年低 T 男性性活动/性欲/EF（TTrials） | A | Cunningham 2016 |
 | 仅对确诊有症状性腺减退诊断/治疗（ES 指南） | A（指南） | Bhasin 2018 |
 | 心血管风险男性中相对安慰剂不增加主要不良心脏事件 | A | TRAVERSE 2023 |

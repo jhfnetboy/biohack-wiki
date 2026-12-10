@@ -69,6 +69,10 @@ sources:
     title: "Habous M et al. (2018). Clomiphene citrate and hCG both restore testosterone in hypogonadism: short-course RCT. BJU Int 122(5):889-897"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30522888/"
+    title: "Wheeler KM et al. (2019). Clomiphene citrate for the treatment of hypogonadism: review. Sex Med Rev 7(2):272-276"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -99,6 +103,8 @@ sidebar:
 - **Hohl 等（2025）。** 克罗米芬或恩氯米芬对照的 RCT 荟萃分析。SERM 相对安慰剂改善总睾酮（MD 273.76 ng/dL，95% CI 191.87–355.66），并升高 LH、FSH。与睾酮凝胶相比 TT 无显著差异；SERM 比凝胶更能升高 LH/FSH。
 - **Kim 等（2016）、Wiehle 等（2014）、Kaminetsky 等（2013）。** 口服恩氯米芬与外用睾酮在继发性/肥胖性腺功能减退中的随机比较。二者均升高 TT；恩氯米芬升高 LH/FSH 并维持精子浓度，凝胶则降低精子生成。
 
+- **Wheeler 等（2019）。** 截至 2018 年 9 月男性性腺功能减退中氯米芬（CC）的叙事综述。汇总结果不一但常有利的症状反应；文献中有勃起功能、骨密度与 BMI 信号；生育率 RCT 有限，一项荟萃偏向生育结局，多项研究改善精液参数。不良事件报告含头痛、头晕、男性乳房发育与精神疾病加重；作者仍将 CC 框定为总体耐受良好，并在需保留生育相对外源 T 时有用。与 Habous 2018 RCT 互补——**男性超适应症语境**，非周期指南。**无方案用量**（PMID: 30522888）。
+
 - **Habous 等（2018）。** 希望保留生育力的性腺功能减退男性短程 RCT（n=282），比较枸橼酸氯米芬、hCG 或联合。三个臂在 3 个月时总睾酮升幅相似（基线约 2.3 nmol/L 至总体约 5.2 nmol/L）；各臂 qADAM 症状评分均改善，联合臂在 3 个月组间分析中高于任一单药。作者结论：当需保留生育力时，单用氯米芬可恢复睾酮，睾酮终点效力与 hCG（±联合）相似——属**男性超说明书语境**；非周期或剂量指南（PMID: 29772111）。
 
 ## 监管
@@ -118,6 +124,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| CC 文献综述：相对 TRT 的保留生育选项 | B（叙事） | Wheeler 2019 |
 | 保留生育力的性腺减退中氯米芬恢复 TT 似 hCG | B | Habous 2018 |
 | 克罗米芬升高性腺功能减退男性 TT | A/B | Huijben 2022；Hohl 2025 |
 | 恩氯米芬升高 TT 并相对凝胶保留精子 | A | Kim 2016；Wiehle 2014；Kaminetsky 2013 |

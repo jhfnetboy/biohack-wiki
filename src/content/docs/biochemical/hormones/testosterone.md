@@ -74,6 +74,14 @@ sources:
     title: "Cunningham GR et al. (2016). Testosterone treatment and sexual function in older men with low testosterone (TTrials). J Clin Endocrinol Metab 101(8):3096-104"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28241355/"
+    title: "Budoff MJ et al. (2017). Testosterone and coronary artery plaque volume in older men (TTrials). JAMA 317(7):708-716"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28241356/"
+    title: "Resnick SM et al. (2017). Testosterone treatment and cognitive function in older men with AAMI (TTrials). JAMA 317(7):717-727"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -131,6 +139,8 @@ Telehealth men's-health companies and "low T" clinics sell diagnosis and prescri
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| T increases noncalcified coronary plaque volume vs placebo (TTrials CCTA) | B | Budoff 2017 |
+| T does not improve memory/cognition in older men with AAMI (TTrials) | A | Resnick 2017 |
 | T improves sexual activity/desire/EF in older low-T men (TTrials) | A | Cunningham 2016 |
 | Diagnose/treat only confirmed symptomatic hypogonadism (ES CPG) | A (guideline) | Bhasin 2018 |
 | No increase in major adverse cardiac events vs placebo in hypogonadal men at CV risk | A | TRAVERSE 2023 |

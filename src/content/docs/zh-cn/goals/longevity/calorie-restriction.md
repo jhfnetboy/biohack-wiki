@@ -66,6 +66,14 @@ sources:
     title: "Mattison JA et al. (2012). Impact of caloric restriction on health and survival in rhesus monkeys (NIA). Nature 489(7415):318-321"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27544442/"
+    title: "Most J et al. (2017). Calorie restriction in humans: An update. Ageing Res Rev 39:36-45"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29351490/"
+    title: "Most J et al. (2018). Cardiometabolic health during CR weight loss and maintenance (CALERIE ancillary). Am J Physiol Endocrinol Metab 314(4):E396-E405"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -87,6 +95,9 @@ CALERIE 的人体价值在于无营养不良的受控能量限制，以心脏代
 ## 人体证据
 - **威斯康星恒河猴 CR（Colman 等 2009）。** WNPRC 成年起病中度 CR vs 对照喂养的 20 年纵向研究：报告时点对照饲喂存活 50% vs CR 80%；CR 推迟年龄相关病理，包括糖尿病、癌症、心血管疾病与脑萎缩。里程碑灵长类 CR 生存报告——与下文 NIA 群体结果形成对照；**非**人体寿命试验（PMID: 19590001）。
 - **NIA 恒河猴 CR（Mattison 等 2012）。** NIA 恒河猴群体中青年与老年起病 CR **未**改善相对对照的生存结局，与同期威斯康星（WNPRC）报告形成对照。作者讨论饮食组成、起病年龄与饲养差异等候选解释。灵长类 CR 主张的必要对冲——仍**非**人体死亡证据（PMID: 22932268）。
+
+- **Most 等（2017）。** 人体 CR 叙事更新：汇总观察性与 RCT 证据，表明无营养不良的中度 CR 可改善与 T2DM、CVD 与癌症相关的代谢与激素风险因素——把动物长寿文献桥接到人体中间结局。为本页 CALERIE 时代阅读提供语境（PMID: 27544442）。
+- **Most 等（2018；CALERIE 附属）。** 健康非肥胖 CALERIE-2 参与者的心血管代谢附属分析：达到的限制在 12 与 24 个月产生有意义的 CR，减重期 CVD 风险因素与胰岛素抵抗标志改善，并在体重维持期大体持续——补充 Ravussin 可行性主文。**无方案用量**（PMID: 29351490）。
 
 - **Ravussin 等（2015；CALERIE 2 期主文）。** 218 名非肥胖成人（BMI 约 21.9–28.0）随机进入为期 2 年、目标约 25% 热量限制相对随意饮食。实际达到约 11.7% CR，体重下降约 10.4% 并维持。完成率高（CR 82%，AL 95%）。校正体重变化后的静息代谢残差在 12 个月时 CR 下降更多（24 个月未持续）；T3 在 12 与 24 个月下降更多；TNF-α 在 24 个月下降更多；心血管代谢危险因素与校正后的日能量消耗改善，且未见生活质量不良信号。作者结论：非肥胖人群可持续 CR **可行**，达到的限制可改变生存/疾病风险相关指标——后续 Kraus 2019、Huffman 2022 等心血管代谢论文以此可行性为骨干（PMID: 26187233）。
 
@@ -121,6 +132,8 @@ CALERIE 的人体价值在于无营养不良的受控能量限制，以心脏代
 | --- | --- | --- |
 | 威斯康星恒河猴 CR 推迟病理并改善报告时点生存 | B (nonhuman primate) | Colman 2009 |
 | NIA 恒河猴 CR 未改善生存（与 WNPRC 对照） | B (nonhuman primate) | Mattison 2012 |
+| 人体 CR 改善心血管代谢风险标志（更新综述） | B | Most 2017 |
+| CALERIE 附属：减重与维持期 CVD/IR 标志改善 | B | Most 2018 |
 | 非肥胖成人可持续约 12% CR（2 年）可行 | A | Ravussin 2015 |
 | 持续 CR 改善人类心脏代谢风险标记 | A | Kraus 2019 |
 | CALERIE 证明更长人类寿命 | 不支持 | — |

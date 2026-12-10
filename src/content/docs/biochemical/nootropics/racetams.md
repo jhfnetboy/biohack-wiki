@@ -72,6 +72,10 @@ sources:
     title: "Malykh AG, Sadaie MR (2010). Piracetam and piracetam-like drugs: basic science to clinical CNS applications. Drugs 70(3):287-312"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27236454/"
+    title: "Zhang J et al. (2016). Piracetam for aphasia in post-stroke patients: systematic review and meta-analysis. CNS Drugs 30(7):575-587"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -96,6 +100,8 @@ Giurgea's 1972 paper, *Pharmacology of integrative activity of the brain: attemp
 
 - **Cochrane review (Flicker and Grimley Evans 2001).** Many trials were crossovers with unusable data. Only "global impression of change" had enough pooled data: odds ratio for improvement 3.55 (95% CI 2.45 to 5.16) with fixed effects, or 3.47 (1.29 to 9.30) with random effects, with heterogeneity. Effects on cognition and other measures were inconclusive. The reviewers concluded the published evidence "does not support the use of piracetam" in dementia or cognitive impairment. The manufacturer supplied lists of unpublished studies.
 - **Malykh and Sadaie (2010).** Broad survey of piracetam-like compounds across cognition, epilepsy, neurodegeneration, stroke and anxiety literature. Notes limited long-term benefit signals for mild cognitive impairment for piracetam in the period reviewed, with other niche clinical contexts discussed. Historical landscape paper — superseded for cognition pooling by Gouhie 2024 / Waegemans 2002 metas; still useful for class chemistry subgroups.
+- **Zhang et al. (2016).** Systematic review/meta-analysis of 7 RCTs (n=261) of piracetam for post-stroke aphasia (excluding pre-existing dementia/mood disorders). Overall aphasia severity at end of trials was not significantly improved (SMD 0.23, −0.03 to 0.49); written language showed a modest benefit (SMD 0.35, 0.04–0.66). Subgroup patterns suggested early effects that may wane with longer assessment. Complements Cochrane dementia/cognition nulls with a narrow stroke-language niche — **not** a general nootropic endorsement. **No regimen amounts** (PMID: 27236454).
+
 - **Waegemans et al. (2002)**, a meta-analysis of 19 double-blind trials in older people with cognitive impairment, reported a significant global-impression benefit. Its first author worked at UCB, the main piracetam marketer.
 - **Gouhie et al. (2024)** pooled 18 studies (886 patients) on memory in adults with impairment and found no significant difference (SMD 0.75, 95% CI −0.19 to 1.69, I² = 96%).
 - **Healthy users.** No randomised trial of a racetam for cognition in healthy adults was opened for this page.
@@ -127,6 +133,7 @@ On 10 December 2026, ClinicalTrials.gov returned 20 records for "piracetam".
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Piracetam: limited overall aphasia benefit; modest written-language signal | B | Zhang 2016 |
 | Piracetam improves global impression in dementia/cognitive impairment | A, low quality, heterogeneous | Cochrane 2001 |
 | Piracetam improves specific cognitive or memory measures in impairment | A, not supported | Cochrane 2001; Gouhie 2024 |
 | Racetams enhance cognition in healthy adults | No RCT evidence found | — |

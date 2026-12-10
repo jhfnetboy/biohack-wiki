@@ -66,6 +66,14 @@ sources:
     title: "Mattison JA et al. (2012). Impact of caloric restriction on health and survival in rhesus monkeys (NIA). Nature 489(7415):318-321"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27544442/"
+    title: "Most J et al. (2017). Calorie restriction in humans: An update. Ageing Res Rev 39:36-45"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29351490/"
+    title: "Most J et al. (2018). Cardiometabolic health during CR weight loss and maintenance (CALERIE ancillary). Am J Physiol Endocrinol Metab 314(4):E396-E405"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -88,6 +96,9 @@ CALERIE's human value is controlled energy restriction without malnutrition, wit
 ## Human evidence
 - **Wisconsin rhesus CR (Colman et al. 2009).** 20-year adult-onset moderate CR vs control feeding at WNPRC: at the reported time point, 50% of control-fed animals had survived vs 80% of CR animals; CR delayed age-associated pathologies including diabetes, cancer, cardiovascular disease, and brain atrophy. Landmark primate CR survival report — contrasts with the later NIA colony result below; **not** a human lifespan trial (PMID: 19590001).
 - **NIA rhesus CR (Mattison et al. 2012).** Young- and older-onset CR in the NIA rhesus colony did **not** improve survival outcomes vs controls, contrasting with the contemporaneous Wisconsin (WNPRC) report. Authors discuss diet composition, age at onset, and husbandry differences as candidate explanations. Essential counterweight for primate CR claims — still **not** human mortality evidence (PMID: 22932268).
+
+- **Most et al. (2017).** Narrative update on human CR: summarises observational and RCT evidence that moderate CR without malnutrition can improve metabolic and hormonal risk factors implicated in T2DM, CVD, and cancer — bridging animal longevity literature to human intermediate outcomes. Context paper for CALERIE-era reading on this page (PMID: 27544442).
+- **Most et al. (2018; CALERIE ancillary).** Ancillary cardiometabolic analysis in healthy non-obese CALERIE-2 participants: achieved restriction produced meaningful CR at 12 and 24 months with improvements in CVD risk factors and insulin-resistance markers during weight loss that largely persisted in weight maintenance — complements Ravussin feasibility primary. **No regimen amounts** (PMID: 29351490).
 
 - **Ravussin et al. (2015; CALERIE phase 2 primary).** 218 non-obese adults (BMI ~21.9–28.0) randomised to a 2-year intervention targeting ~25% CR vs ad libitum. Achieved CR averaged ~11.7%; weight loss ~10.4% maintained. Completion was high (82% CR, 95% AL). RMR residual fell more with CR at 12 months (not sustained at 24); T3 fell more at 12 and 24 months; TNF-α more at 24 months; cardiometabolic risk factors and weight-adjusted daily energy expenditure improved without adverse QoL signals. Authors conclude sustained CR is **feasible** in non-obese humans and that achieved restriction shifts survival/disease-risk correlates — the feasibility backbone later cardiometabolic papers (Kraus 2019; Huffman 2022) build on (PMID: 26187233).
 
@@ -121,6 +132,8 @@ Animal CR lifespan effects date to early twentieth-century rodent work; modern g
 | --- | --- | --- |
 | Wisconsin rhesus CR delays pathology; better reported survival | B (nonhuman primate) | Colman 2009 |
 | NIA rhesus CR did not improve survival (vs WNPRC) | B (nonhuman primate) | Mattison 2012 |
+| Human CR improves cardiometabolic risk markers (update synthesis) | B | Most 2017 |
+| CALERIE ancillary: CVD/IR markers improve in loss and maintenance | B | Most 2018 |
 | Sustained ~12% CR feasible in non-obese adults (2y) | A | Ravussin 2015 |
 | Sustained CR improves cardiometabolic risk markers in humans | A | Kraus 2019 |
 | CALERIE proves longer human lifespan | Not supported | — |
