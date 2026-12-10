@@ -618,6 +618,8 @@ Section page: [Implants and cyborg technology](/cyborg/).
 
 Section page: [Genetic engineering and gene therapy](/genetic/).
 
+Deep dives: [Jinek 2012 and the start of CRISPR editing](/studies/jinek-2012-crispr/); [Exa-cel (Casgevy) and the CLIMB trials](/trials/casgevy-climb/); [NTLA-2001: in vivo CRISPR editing for ATTR amyloidosis](/trials/ntla-2001-attr/)
+
 - **Jinek M et al. (2012).** A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity. *Science* 337:816–21.  
   [PMID 22745249](https://pubmed.ncbi.nlm.nih.gov/22745249/) · [DOI](https://doi.org/10.1126/science.1225829) · Evidence D (in vitro)
 
@@ -730,6 +732,8 @@ Section page: [Genetic engineering and gene therapy](/genetic/).
 
 Section page: [Cellular and regenerative medicine](/cellular/).
 
+Deep dives: [Takahashi and Yamanaka 2006: induced pluripotency](/studies/yamanaka-2006/)
+
 - **Thomson JA et al. (1998).** Embryonic stem cell lines derived from human blastocysts. *Science* 282:1145–7.  
   [PMID 9804556](https://pubmed.ncbi.nlm.nih.gov/9804556/) · [DOI](https://doi.org/10.1126/science.282.5391.1145) · Evidence D (in vitro)
 
@@ -823,6 +827,8 @@ Section page: [Cellular and regenerative medicine](/cellular/).
 ## Microbiome
 
 Section page: [Microbiome](/microbiome/).
+
+Deep dives: [Human Microbiome Project 2012](/studies/human-microbiome-project-2012/); [van Nood 2013: fecal microbiota transplantation trial](/studies/van-nood-2013-fmt/)
 
 - **Human Microbiome Project Consortium (2012).** Structure, function and diversity of the healthy human microbiome. *Nature* 486:207–14.  
   [PMID 22699609](https://pubmed.ncbi.nlm.nih.gov/22699609/) · [DOI](https://doi.org/10.1038/nature11234) · Evidence B (human observational or uncontrolled)
@@ -918,6 +924,8 @@ Section page: [Microbiome](/microbiome/).
 
 Section page: [Biochemical: hormones, nootropics and metabolic](/biochemical/).
 
+Deep dives: [TRAVERSE: testosterone therapy and cardiovascular safety](/trials/traverse/)
+
 - **Rossouw JE et al. (2002).** Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial. *JAMA* 288:321–33.  
   [PMID 12117397](https://pubmed.ncbi.nlm.nih.gov/12117397/) · [DOI](https://doi.org/10.1001/jama.288.3.321) · Evidence A (human randomised trial)
 
@@ -976,6 +984,8 @@ Section page: [Biochemical: hormones, nootropics and metabolic](/biochemical/).
 
 Section page: [Peptides and incretin drugs](/peptides/).
 
+Deep dives: [STEP, SURMOUNT and SELECT: incretin obesity trials](/trials/step-surmount/)
+
 - **Wilding JPH et al. (2021).** Once-Weekly Semaglutide in Adults with Overweight or Obesity. *N Engl J Med* 384:989–1002.  
   [PMID 33567185](https://pubmed.ncbi.nlm.nih.gov/33567185/) · [DOI](https://doi.org/10.1056/NEJMoa2032183) · Evidence A (human randomised trial)
 
@@ -1015,6 +1025,8 @@ Section page: [Peptides and incretin drugs](/peptides/).
 ## Longevity science
 
 Section page: [Longevity science](/goals/longevity/).
+
+Deep dives: [Harrison 2009: rapamycin and the Interventions Testing Program](/studies/itp-rapamycin-2009/); [Horvath 2013 and epigenetic clocks](/studies/horvath-2013-epigenetic-clock/); [CALERIE: calorie restriction in humans](/trials/calerie/); [TAME: Targeting Aging with Metformin](/trials/tame/)
 
 - **López-Otín C et al. (2013).** The hallmarks of aging. *Cell* 153:1194–217.  
   [PMID 23746838](https://pubmed.ncbi.nlm.nih.gov/23746838/) · [DOI](https://doi.org/10.1016/j.cell.2013.05.039) · Evidence not graded (review or consensus)
@@ -1164,6 +1176,8 @@ Section page: [Longevity science](/goals/longevity/).
 
 Section page: [Quantified self and wearables](/quantified-self/).
 
+Deep dives: [Apple Heart Study and wearable atrial fibrillation screening](/trials/apple-heart-study/)
+
 - **Perez MV et al. (2019).** Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation. *N Engl J Med* 381:1909–1917.  
   [PMID 31722151](https://pubmed.ncbi.nlm.nih.gov/31722151/) · [DOI](https://doi.org/10.1056/NEJMoa1901183) · Evidence B (human observational or uncontrolled)
 
@@ -1230,6 +1244,8 @@ Section page: [Quantified self and wearables](/quantified-self/).
 ## Lifestyle: exercise, sleep, heat, fasting and diet
 
 Section page: [Lifestyle: exercise, sleep, heat, fasting and diet](/lifestyle/).
+
+Deep dives: [Laukkanen 2015: sauna bathing and mortality](/studies/laukkanen-2015-sauna/); [FINGER and U.S. POINTER: multidomain lifestyle trials](/trials/finger-us-pointer/)
 
 - **Laukkanen T et al. (2015).** Association between sauna bathing and fatal cardiovascular and all-cause mortality events. *JAMA Intern Med* 175:542–8.  
   [PMID 25705824](https://pubmed.ncbi.nlm.nih.gov/25705824/) · [DOI](https://doi.org/10.1001/jamainternmed.2014.8187) · Evidence B (human observational or uncontrolled)

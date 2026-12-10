@@ -618,6 +618,8 @@ sidebar:
 
 领域页：[基因编辑与基因疗法](/zh-cn/genetic/)。
 
+深度页面：[Jinek 2012 与 CRISPR 编辑的开端](/zh-cn/studies/jinek-2012-crispr/)；[Exa-cel（Casgevy）与 CLIMB 试验](/zh-cn/trials/casgevy-climb/)；[NTLA-2001：用于 ATTR 淀粉样变的体内 CRISPR 编辑](/zh-cn/trials/ntla-2001-attr/)
+
 - **Jinek M et al. (2012).** A programmable dual-RNA-guided DNA endonuclease in adaptive bacterial immunity. *Science* 337:816–21.  
   [PMID 22745249](https://pubmed.ncbi.nlm.nih.gov/22745249/) · [DOI](https://doi.org/10.1126/science.1225829) · 证据等级 D（体外）
 
@@ -730,6 +732,8 @@ sidebar:
 
 领域页：[细胞与再生医学](/zh-cn/cellular/)。
 
+深度页面：[Takahashi 与 Yamanaka 2006：诱导多能性](/zh-cn/studies/yamanaka-2006/)
+
 - **Thomson JA et al. (1998).** Embryonic stem cell lines derived from human blastocysts. *Science* 282:1145–7.  
   [PMID 9804556](https://pubmed.ncbi.nlm.nih.gov/9804556/) · [DOI](https://doi.org/10.1126/science.282.5391.1145) · 证据等级 D（体外）
 
@@ -823,6 +827,8 @@ sidebar:
 ## 微生物组
 
 领域页：[微生物组](/zh-cn/microbiome/)。
+
+深度页面：[人类微生物组计划 2012](/zh-cn/studies/human-microbiome-project-2012/)；[van Nood 2013：粪菌移植试验](/zh-cn/studies/van-nood-2013-fmt/)
 
 - **Human Microbiome Project Consortium (2012).** Structure, function and diversity of the healthy human microbiome. *Nature* 486:207–14.  
   [PMID 22699609](https://pubmed.ncbi.nlm.nih.gov/22699609/) · [DOI](https://doi.org/10.1038/nature11234) · 证据等级 B（人体观察性或无对照）
@@ -918,6 +924,8 @@ sidebar:
 
 领域页：[生化：激素、促智与代谢](/zh-cn/biochemical/)。
 
+深度页面：[TRAVERSE：睾酮治疗与心血管安全性](/zh-cn/trials/traverse/)
+
 - **Rossouw JE et al. (2002).** Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial. *JAMA* 288:321–33.  
   [PMID 12117397](https://pubmed.ncbi.nlm.nih.gov/12117397/) · [DOI](https://doi.org/10.1001/jama.288.3.321) · 证据等级 A（人体随机试验）
 
@@ -976,6 +984,8 @@ sidebar:
 
 领域页：[多肽与肠促胰素类药物](/zh-cn/peptides/)。
 
+深度页面：[STEP、SURMOUNT 与 SELECT：肠促胰素类药物肥胖试验](/zh-cn/trials/step-surmount/)
+
 - **Wilding JPH et al. (2021).** Once-Weekly Semaglutide in Adults with Overweight or Obesity. *N Engl J Med* 384:989–1002.  
   [PMID 33567185](https://pubmed.ncbi.nlm.nih.gov/33567185/) · [DOI](https://doi.org/10.1056/NEJMoa2032183) · 证据等级 A（人体随机试验）
 
@@ -1015,6 +1025,8 @@ sidebar:
 ## 长寿科学
 
 领域页：[长寿科学](/zh-cn/goals/longevity/)。
+
+深度页面：[Harrison 2009：雷帕霉素与干预测试计划](/zh-cn/studies/itp-rapamycin-2009/)；[Horvath 2013 与表观遗传时钟](/zh-cn/studies/horvath-2013-epigenetic-clock/)；[CALERIE：人类热量限制试验](/zh-cn/trials/calerie/)；[TAME：用二甲双胍干预衰老](/zh-cn/trials/tame/)
 
 - **López-Otín C et al. (2013).** The hallmarks of aging. *Cell* 153:1194–217.  
   [PMID 23746838](https://pubmed.ncbi.nlm.nih.gov/23746838/) · [DOI](https://doi.org/10.1016/j.cell.2013.05.039) · 证据等级 未分级（综述或共识）
@@ -1164,6 +1176,8 @@ sidebar:
 
 领域页：[量化自我与可穿戴设备](/zh-cn/quantified-self/)。
 
+深度页面：[Apple Heart Study 与可穿戴设备房颤筛查](/zh-cn/trials/apple-heart-study/)
+
 - **Perez MV et al. (2019).** Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation. *N Engl J Med* 381:1909–1917.  
   [PMID 31722151](https://pubmed.ncbi.nlm.nih.gov/31722151/) · [DOI](https://doi.org/10.1056/NEJMoa1901183) · 证据等级 B（人体观察性或无对照）
 
@@ -1230,6 +1244,8 @@ sidebar:
 ## 生活方式：运动、睡眠、热、断食与饮食
 
 领域页：[生活方式：运动、睡眠、热、断食与饮食](/zh-cn/lifestyle/)。
+
+深度页面：[Laukkanen 2015：桑拿与死亡率](/zh-cn/studies/laukkanen-2015-sauna/)；[FINGER 与 U.S. POINTER：多领域生活方式试验](/zh-cn/trials/finger-us-pointer/)
 
 - **Laukkanen T et al. (2015).** Association between sauna bathing and fatal cardiovascular and all-cause mortality events. *JAMA Intern Med* 175:542–8.  
   [PMID 25705824](https://pubmed.ncbi.nlm.nih.gov/25705824/) · [DOI](https://doi.org/10.1001/jamainternmed.2014.8187) · 证据等级 B（人体观察性或无对照）

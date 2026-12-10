@@ -258,13 +258,15 @@ This page lists **52 key clinical trials**. Each NCT ID, sponsor, phase, status,
 
 ## Genetic engineering and gene therapy
 
+Deep dives: [Exa-cel (Casgevy) and the CLIMB trials](/trials/casgevy-climb/); [NTLA-2001: in vivo CRISPR editing for ATTR amyloidosis](/trials/ntla-2001-attr/)
+
 | Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
 | --- | --- | --- | --- | --- | --- |
 | CLIMB SCD-121 (exa-cel in severe sickle cell disease) ([NCT03745287](https://clinicaltrials.gov/study/NCT03745287)) | Vertex Pharmaceuticals Incorporated | Phase 2/3; n = 63 | Completed; 2018-11-27 to 2025-07-07 | Freedom from severe vaso-occlusive crises for ≥12 consecutive months; engraftment | Frangoul 2024: 29 of 30 evaluable patients (97%) free of vaso-occlusive crises for ≥12 months. Papers: [Frangoul 2024](https://pubmed.ncbi.nlm.nih.gov/38661449/) |
 | CLIMB THAL-111 (exa-cel in transfusion-dependent β-thalassemia) ([NCT03655678](https://clinicaltrials.gov/study/NCT03655678)) | Vertex Pharmaceuticals Incorporated | Phase 2/3; n = 59 | Completed; 2018-09-14 to 2025-11-13 | Transfusion independence for ≥12 consecutive months (TI12); engraftment | Locatelli 2024: 32 of 35 evaluable patients (91%) reached transfusion independence. Papers: [Locatelli 2024](https://pubmed.ncbi.nlm.nih.gov/38657265/) |
 | Exa-cel in children with transfusion-dependent β-thalassemia ([NCT05356195](https://clinicaltrials.gov/study/NCT05356195)) | Vertex Pharmaceuticals Incorporated | Phase 3; n = 16 | Active, not recruiting; 2022-05-03 to 2027-11-14 | Transfusion independence for ≥12 consecutive months (TI12) | No results posted on the registry; no peer-reviewed results opened. |
-| NTLA-2001 phase 1 in hereditary ATTR amyloidosis ([NCT04601051](https://clinicaltrials.gov/study/NCT04601051)) | Intellia Therapeutics | Phase 1; n = 72 | Completed; 2020-11-05 to 2025-09-12 | Treatment-emergent adverse events (13 primary measures on the registry) | Gillmore 2021 (first cohort): mean serum TTR fell by 52% and 87% at day 28 in two dose groups; few, mild adverse events. Papers: [Gillmore 2021](https://pubmed.ncbi.nlm.nih.gov/34215024/) |
-| MAGNITUDE: NTLA-2001 phase 3 in ATTR cardiomyopathy ([NCT06128629](https://clinicaltrials.gov/study/NCT06128629)) | Intellia Therapeutics | Phase 3; n = 1,200 (est.) | Recruiting; 2023-12-13 to 2028-04 | Composite of cardiovascular mortality and cardiovascular events | Ongoing; no results. |
+| NTLA-2001 phase 1 in hereditary ATTR amyloidosis ([NCT04601051](https://clinicaltrials.gov/study/NCT04601051)) | Intellia Therapeutics | Phase 1; n = 72 | Completed; 2020-11-05 to 2025-09-12 | Treatment-emergent adverse events (13 primary measures on the registry) | Gillmore 2021 (first cohort): mean serum TTR fell by 52% and 87% at day 28 in two dose groups; few, mild adverse events. Fontana 2024 (ATTR-CM, 36 patients): serum TTR −90% at 12 months. Papers: [Gillmore 2021](https://pubmed.ncbi.nlm.nih.gov/34215024/), [Fontana 2024](https://pubmed.ncbi.nlm.nih.gov/39555828/) |
+| MAGNITUDE: NTLA-2001 phase 3 in ATTR cardiomyopathy ([NCT06128629](https://clinicaltrials.gov/study/NCT06128629)) | Intellia Therapeutics | Phase 3; n = 1,200 (est.) | Recruiting; 2023-12-13 to 2028-04 | Composite of cardiovascular mortality and cardiovascular events | No results. FDA clinical hold imposed 29 Oct 2025 after a grade 4 liver event in a participant; lifted 2 Mar 2026 (company release). See the NTLA-2001 page. |
 | VERVE-101 in heterozygous familial hypercholesterolemia ([NCT05398029](https://clinicaltrials.gov/study/NCT05398029)) | Eli Lilly and Company | Phase 1; n = 13 | Completed; 2022-07-05 to 2025-02-14 | Treatment-emergent, serious and special-interest adverse events up to day 365 | No results posted on the registry; no peer-reviewed results opened. |
 | BEACON: BEAM-101 base-edited cells in sickle cell disease ([NCT05456880](https://clinicaltrials.gov/study/NCT05456880)) | Beam Therapeutics Inc. | Phase 1/2; n = 15 (est.) | Active, not recruiting; 2022-08-30 to 2028-02 | Change in annualised severe vaso-occlusive crises; neutrophil engraftment | No results posted on the registry; no peer-reviewed results opened. |
 | Gene transfer trial for spinal muscular atrophy type 1 (phase 1) ([NCT02122952](https://clinicaltrials.gov/study/NCT02122952)) | Novartis Gene Therapies | Phase 1; n = 15 | Completed; 2014-05-05 to 2017-12-15 | Participants with a grade III or higher unanticipated treatment-related toxicity | Mendell 2017: all 15 patients alive and event-free at 20 months (historical cohort 8%). Papers: [Mendell 2017](https://pubmed.ncbi.nlm.nih.gov/29091557/) |
@@ -276,7 +278,7 @@ This page lists **52 key clinical trials**. Each NCT ID, sponsor, phase, status,
 | --- | --- | --- | --- | --- | --- |
 | VX-880 (zimislecel) in type 1 diabetes ([NCT04786262](https://clinicaltrials.gov/study/NCT04786262)) | Vertex Pharmaceuticals Incorporated | Phase 3; n = 57 (est.) | Recruiting; 2021-03-29 to 2031-12-31 | Part A: safety and tolerability (adverse events); further primary measures for later parts | Reichman 2025: 10 of 12 participants in parts B and C (83%) insulin-independent at day 365; two deaths among 14 participants. Papers: [Reichman 2025](https://pubmed.ncbi.nlm.nih.gov/40544428/) |
 | MSK-DA01 (bemdaneprocel) phase 1 in Parkinson's disease ([NCT04802733](https://clinicaltrials.gov/study/NCT04802733)) | BlueRock Therapeutics | Phase 1; n = 12 | Completed; 2021-05-03 to 2024-06-10 | Safety and tolerability | Tabar 2025: no adverse events related to the cell product; 18F-DOPA PET uptake rose at 18 months; MDS-UPDRS III OFF improved by an average of 23 points in the high-dose cohort. Papers: [Tabar 2025](https://pubmed.ncbi.nlm.nih.gov/40240592/) |
-| Bemdaneprocel phase 3 in Parkinson's disease ([NCT06944522](https://clinicaltrials.gov/study/NCT06944522)) | BlueRock Therapeutics | Phase 3; n = 102 (est.) | Recruiting; 2025-06-17 to 2034-08 | Change in PD-diary ON-time without troublesome dyskinesia | Ongoing; no results. |
+| Bemdaneprocel phase 3 in Parkinson's disease ([NCT06944522](https://clinicaltrials.gov/study/NCT06944522)) | BlueRock Therapeutics | Phase 3; n = 102 (est.) | Recruiting; 2025-06-17 to 2034-08 | Change in PD-diary ON-time without troublesome dyskinesia | No results. FDA clinical hold imposed 29 Oct 2025 after a grade 4 liver event in a participant; lifted 2 Mar 2026 (company release). See the NTLA-2001 page. |
 
 ## Microbiome
 
@@ -289,6 +291,8 @@ This page lists **52 key clinical trials**. Each NCT ID, sponsor, phase, status,
 
 ## Biochemical: hormones, nootropics and metabolic
 
+Deep dives: [TRAVERSE: testosterone therapy and cardiovascular safety](/trials/traverse/)
+
 | Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
 | --- | --- | --- | --- | --- | --- |
 | TRAVERSE (testosterone replacement and cardiovascular safety) ([NCT03518034](https://clinicaltrials.gov/study/NCT03518034)) | AbbVie | Phase 4; n = 5,246 | Completed; 2018-05-03 to 2023-01-19 | Time to first major adverse cardiac event | Lincoff 2023: 7.0% (testosterone) vs 7.3% (placebo), HR 0.96 (95% CI 0.78–1.17), noninferior; more atrial fibrillation, acute kidney injury and pulmonary embolism with testosterone. Papers: [Lincoff 2023](https://pubmed.ncbi.nlm.nih.gov/37326322/) |
@@ -297,6 +301,8 @@ This page lists **52 key clinical trials**. Each NCT ID, sponsor, phase, status,
 | VITAL (vitamin D and omega-3) ([NCT01169259](https://clinicaltrials.gov/study/NCT01169259)) | Brigham and Women's Hospital | Phase 3; n = 25,871 | Active, not recruiting; 2010-07 to 2031-03 | Invasive cancer of any type; major cardiovascular event (5 years) | Registry lists results; no VITAL paper was opened for this page. |
 
 ## Peptides and incretin drugs
+
+Deep dives: [STEP, SURMOUNT and SELECT: incretin obesity trials](/trials/step-surmount/)
 
 | Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
 | --- | --- | --- | --- | --- | --- |
@@ -308,10 +314,12 @@ This page lists **52 key clinical trials**. Each NCT ID, sponsor, phase, status,
 
 ## Longevity science
 
+Deep dives: [CALERIE: calorie restriction in humans](/trials/calerie/); [TAME: Targeting Aging with Metformin](/trials/tame/)
+
 | Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
 | --- | --- | --- | --- | --- | --- |
 | CALERIE phase 2 (calorie restriction in non-obese adults) ([NCT00427193](https://clinicaltrials.gov/study/NCT00427193)) | Duke University | N/A; n = 238 | Completed; 2007-05 to 2012-11 | Core body temperature and resting metabolic rate changes (four primary measures) | Kraus 2019: mean calorie intake fell 11.9% in the restriction group (target 25%); LDL cholesterol, blood pressure, CRP and insulin sensitivity improved. Waziry 2023: DunedinPACE slowed, other clocks not significantly changed. Papers: [Kraus 2019](https://pubmed.ncbi.nlm.nih.gov/31303390/), [Redman 2018](https://pubmed.ncbi.nlm.nih.gov/29576535/), [Waziry 2023](https://pubmed.ncbi.nlm.nih.gov/37118425/) |
-| CALERIE Legacy Study (follow-up) ([NCT05651620](https://clinicaltrials.gov/study/NCT05651620)) | Tufts University | —; n = 216 (est.) | Active, not recruiting; 2023-04-06 to 2028-01-31 | Biological age (Klemera-Doubal method) and a second primary measure | Ongoing; no results. |
+| CALERIE Legacy Study (follow-up) ([NCT05651620](https://clinicaltrials.gov/study/NCT05651620)) | Tufts University | —; n = 216 (est.) | Active, not recruiting; 2023-04-06 to 2028-01-31 | Biological age (Klemera-Doubal method) and a second primary measure | No results. FDA clinical hold imposed 29 Oct 2025 after a grade 4 liver event in a participant; lifted 2 Mar 2026 (company release). See the NTLA-2001 page. |
 | PEARL (rapamycin in healthy older adults) ([NCT04488601](https://clinicaltrials.gov/study/NCT04488601)) | AgelessRx | Phase 2; n = 129 | Completed; 2020-01-01 to 2023-12-30 | Change in visceral fat (DXA) | Registry status is completed with no results posted; no peer-reviewed results opened. The mouse basis is Harrison 2009. Papers: [Harrison 2009](https://pubmed.ncbi.nlm.nih.gov/19587680/) |
 | SToMP-AD (dasatinib + quercetin senolytic pilot in Alzheimer's disease) ([NCT04063124](https://clinicaltrials.gov/study/NCT04063124)) | The University of Texas Health Science Center at San Antonio | Phase 1/2; n = 5 | Completed; 2020-02-14 to 2023-01-30 | Brain penetrance of dasatinib and a second primary measure | Registry lists results (5 participants). The mouse basis is Xu 2018. Papers: [Xu 2018](https://pubmed.ncbi.nlm.nih.gov/29988130/) |
 | TRIIM-X (thymus regeneration protocol extension) ([NCT04375657](https://clinicaltrials.gov/study/NCT04375657)) | Intervene Immune, Inc. | Phase 2; n = 85 (est.) | Recruiting; 2020-11-23 to 2025-12 | Epigenetic age and two other primary measures | Recruiting; no results. The earlier pilot is Fahy 2019. Papers: [Fahy 2019](https://pubmed.ncbi.nlm.nih.gov/31496122/) |
@@ -322,13 +330,17 @@ This page lists **52 key clinical trials**. Each NCT ID, sponsor, phase, status,
 
 ## Quantified self and wearables
 
+Deep dives: [Apple Heart Study and wearable atrial fibrillation screening](/trials/apple-heart-study/)
+
 | Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
 | --- | --- | --- | --- | --- | --- |
 | Apple Heart Study ([NCT03335800](https://clinicaltrials.gov/study/NCT03335800)) | Apple Inc. | N/A; n = 419,927 | Completed; 2017-11-29 to 2019-02-21 | Atrial fibrillation >30 seconds on ECG patch; notification concordance | Perez 2019: 0.52% received notifications; 34% of those with analysable patches had atrial fibrillation; positive predictive value 0.84 (95% CI 0.76–0.92). Papers: [Perez 2019](https://pubmed.ncbi.nlm.nih.gov/31722151/) |
-| Fitbit atrial fibrillation software validation (Fitbit Heart Study) ([NCT04380415](https://clinicaltrials.gov/study/NCT04380415)) | Fitbit LLC | N/A; n = 450,000 | Completed; 2020-05-06 to 2021-03-08 | Simultaneous measurement of atrial fibrillation ≥30 seconds with detection | No results posted on the registry; the Lubitz 2022 paper was not located in PubMed for this page. |
+| Fitbit atrial fibrillation software validation (Fitbit Heart Study) ([NCT04380415](https://clinicaltrials.gov/study/NCT04380415)) | Fitbit LLC | N/A; n = 450,000 | Completed; 2020-05-06 to 2021-03-08 | Simultaneous measurement of atrial fibrillation ≥30 seconds with detection | No results posted on the registry. Lubitz 2022: 455,699 enrolled; irregular heart rhythm notifications for 1% of participants; among 225 with another notification during ECG patch monitoring, positive predictive value 98.2% (95% CI 95.5–99.5%). Papers: [Lubitz 2022](https://pubmed.ncbi.nlm.nih.gov/36148649/) |
 | DIAMOND (CGM with multiple daily injections) ([NCT02282397](https://clinicaltrials.gov/study/NCT02282397)) | DexCom, Inc. | N/A; n = 316 | Completed; 2014-09 to 2016-11 | Phase 1 (type 1 diabetes): HbA1c | Beck 2017 (158 adults with type 1 diabetes): adjusted HbA1c difference −0.6% (95% CI −0.8 to −0.3). The registry record lists 316 participants. Papers: [Beck 2017](https://pubmed.ncbi.nlm.nih.gov/28118453/) |
 
 ## Lifestyle: exercise, sleep, heat, fasting and diet
+
+Deep dives: [FINGER and U.S. POINTER: multidomain lifestyle trials](/trials/finger-us-pointer/)
 
 | Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
 | --- | --- | --- | --- | --- | --- |

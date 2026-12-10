@@ -258,13 +258,15 @@ sidebar:
 
 ## 基因编辑与基因疗法
 
+深度页面：[Exa-cel（Casgevy）与 CLIMB 试验](/zh-cn/trials/casgevy-climb/)；[NTLA-2001：用于 ATTR 淀粉样变的体内 CRISPR 编辑](/zh-cn/trials/ntla-2001-attr/)
+
 | 试验 | 申办方 | 分期与入组 | 状态 | 主要终点 | 已发表结果 |
 | --- | --- | --- | --- | --- | --- |
 | CLIMB SCD-121（exa-cel 治疗重型镰状细胞病） ([NCT03745287](https://clinicaltrials.gov/study/NCT03745287)) | Vertex Pharmaceuticals Incorporated | 2/3 期； n = 63 | 已完成；2018-11-27 至 2025-07-07 | 连续 ≥12 个月无严重血管阻塞危象；植入情况 | Frangoul 2024：30 名可评估患者中 29 人（97%）连续 ≥12 个月无血管阻塞危象。 论文：[Frangoul 2024](https://pubmed.ncbi.nlm.nih.gov/38661449/) |
 | CLIMB THAL-111（exa-cel 治疗输血依赖型 β 地中海贫血） ([NCT03655678](https://clinicaltrials.gov/study/NCT03655678)) | Vertex Pharmaceuticals Incorporated | 2/3 期； n = 59 | 已完成；2018-09-14 至 2025-11-13 | 连续 ≥12 个月脱离输血（TI12）；植入情况 | Locatelli 2024：35 名可评估患者中 32 人（91%）实现脱离输血。 论文：[Locatelli 2024](https://pubmed.ncbi.nlm.nih.gov/38657265/) |
 | exa-cel 用于输血依赖型 β 地中海贫血儿童 ([NCT05356195](https://clinicaltrials.gov/study/NCT05356195)) | Vertex Pharmaceuticals Incorporated | 3 期； n = 16 | 进行中（不再招募）；2022-05-03 至 2027-11-14 | 连续 ≥12 个月脱离输血（TI12） | 注册库未发布结果，也未打开同行评议结果。 |
-| NTLA-2001 遗传性 ATTR 淀粉样变 1 期试验 ([NCT04601051](https://clinicaltrials.gov/study/NCT04601051)) | Intellia Therapeutics | 1 期； n = 72 | 已完成；2020-11-05 至 2025-09-12 | 治疗中出现的不良事件（注册库列有 13 项主要指标） | Gillmore 2021（首批队列）：两个剂量组第 28 天血清 TTR 平均分别下降 52% 和 87%；不良事件少且轻。 论文：[Gillmore 2021](https://pubmed.ncbi.nlm.nih.gov/34215024/) |
-| MAGNITUDE：NTLA-2001 治疗 ATTR 心肌病 3 期试验 ([NCT06128629](https://clinicaltrials.gov/study/NCT06128629)) | Intellia Therapeutics | 3 期； n = 1,200（估计） | 招募中；2023-12-13 至 2028-04 | 心血管死亡与心血管事件的复合终点 | 进行中；尚无结果。 |
+| NTLA-2001 遗传性 ATTR 淀粉样变 1 期试验 ([NCT04601051](https://clinicaltrials.gov/study/NCT04601051)) | Intellia Therapeutics | 1 期； n = 72 | 已完成；2020-11-05 至 2025-09-12 | 治疗中出现的不良事件（注册库列有 13 项主要指标） | Gillmore 2021（首批队列）：两个剂量组第 28 天血清 TTR 平均分别下降 52% 和 87%；不良事件少且轻。Fontana 2024（ATTR-CM，36 人）：12 个月血清 TTR 下降 90%。 论文：[Gillmore 2021](https://pubmed.ncbi.nlm.nih.gov/34215024/)、[Fontana 2024](https://pubmed.ncbi.nlm.nih.gov/39555828/) |
+| MAGNITUDE：NTLA-2001 治疗 ATTR 心肌病 3 期试验 ([NCT06128629](https://clinicaltrials.gov/study/NCT06128629)) | Intellia Therapeutics | 3 期； n = 1,200（估计） | 招募中；2023-12-13 至 2028-04 | 心血管死亡与心血管事件的复合终点 | 暂无结果。2025-10-29 因一名受试者出现 4 级肝脏事件，FDA 实施临床暂停；2026-03-02 解除（公司公告）。见 NTLA-2001 页面。 |
 | VERVE-101 治疗杂合子家族性高胆固醇血症 ([NCT05398029](https://clinicaltrials.gov/study/NCT05398029)) | Eli Lilly and Company | 1 期； n = 13 | 已完成；2022-07-05 至 2025-02-14 | 治疗中出现的、严重的及特别关注的不良事件（至第 365 天） | 注册库未发布结果，也未打开同行评议结果。 |
 | BEACON：BEAM-101 碱基编辑细胞治疗镰状细胞病 ([NCT05456880](https://clinicaltrials.gov/study/NCT05456880)) | Beam Therapeutics Inc. | 1/2 期； n = 15（估计） | 进行中（不再招募）；2022-08-30 至 2028-02 | 严重血管阻塞危象年发生次数的变化；中性粒细胞植入 | 注册库未发布结果，也未打开同行评议结果。 |
 | 1 型脊髓性肌萎缩基因转移试验（1 期） ([NCT02122952](https://clinicaltrials.gov/study/NCT02122952)) | Novartis Gene Therapies | 1 期； n = 15 | 已完成；2014-05-05 至 2017-12-15 | 出现 III 级及以上非预期治疗相关毒性的参与者数 | Mendell 2017：15 名患者在 20 月龄时均存活且无事件（历史队列为 8%）。 论文：[Mendell 2017](https://pubmed.ncbi.nlm.nih.gov/29091557/) |
@@ -276,7 +278,7 @@ sidebar:
 | --- | --- | --- | --- | --- | --- |
 | VX-880（zimislecel）治疗 1 型糖尿病 ([NCT04786262](https://clinicaltrials.gov/study/NCT04786262)) | Vertex Pharmaceuticals Incorporated | 3 期； n = 57（估计） | 招募中；2021-03-29 至 2031-12-31 | A 部分：安全性与耐受性（不良事件）；后续部分另有主要指标 | Reichman 2025：B、C 部分 12 人中 10 人（83%）在第 365 天不需胰岛素；14 名参与者中有 2 例死亡。 论文：[Reichman 2025](https://pubmed.ncbi.nlm.nih.gov/40544428/) |
 | MSK-DA01（bemdaneprocel）帕金森病 1 期试验 ([NCT04802733](https://clinicaltrials.gov/study/NCT04802733)) | BlueRock Therapeutics | 1 期； n = 12 | 已完成；2021-05-03 至 2024-06-10 | 安全性与耐受性 | Tabar 2025：没有与细胞产品相关的不良事件；18 个月时 18F-DOPA PET 摄取升高；高剂量队列 MDS-UPDRS III 停药评分平均改善 23 分。 论文：[Tabar 2025](https://pubmed.ncbi.nlm.nih.gov/40240592/) |
-| Bemdaneprocel 帕金森病 3 期试验 ([NCT06944522](https://clinicaltrials.gov/study/NCT06944522)) | BlueRock Therapeutics | 3 期； n = 102（估计） | 招募中；2025-06-17 至 2034-08 | PD 日记中无烦扰性异动症“开”期时间的变化 | 进行中；尚无结果。 |
+| Bemdaneprocel 帕金森病 3 期试验 ([NCT06944522](https://clinicaltrials.gov/study/NCT06944522)) | BlueRock Therapeutics | 3 期； n = 102（估计） | 招募中；2025-06-17 至 2034-08 | PD 日记中无烦扰性异动症“开”期时间的变化 | 暂无结果。2025-10-29 因一名受试者出现 4 级肝脏事件，FDA 实施临床暂停；2026-03-02 解除（公司公告）。见 NTLA-2001 页面。 |
 
 ## 微生物组
 
@@ -289,6 +291,8 @@ sidebar:
 
 ## 生化：激素、促智与代谢
 
+深度页面：[TRAVERSE：睾酮治疗与心血管安全性](/zh-cn/trials/traverse/)
+
 | 试验 | 申办方 | 分期与入组 | 状态 | 主要终点 | 已发表结果 |
 | --- | --- | --- | --- | --- | --- |
 | TRAVERSE（睾酮替代治疗与心血管安全性） ([NCT03518034](https://clinicaltrials.gov/study/NCT03518034)) | AbbVie | 4 期； n = 5,246 | 已完成；2018-05-03 至 2023-01-19 | 首次主要不良心脏事件的时间 | Lincoff 2023：睾酮组 7.0%，安慰剂组 7.3%，HR 0.96（95% CI 0.78–1.17），非劣效；睾酮组心房颤动、急性肾损伤和肺栓塞更多。 论文：[Lincoff 2023](https://pubmed.ncbi.nlm.nih.gov/37326322/) |
@@ -297,6 +301,8 @@ sidebar:
 | VITAL（维生素 D 与 ω-3） ([NCT01169259](https://clinicaltrials.gov/study/NCT01169259)) | Brigham and Women's Hospital | 3 期； n = 25,871 | 进行中（不再招募）；2010-07 至 2031-03 | 任何类型浸润性癌；主要心血管事件（5 年） | 注册库列有结果；本页没有打开 VITAL 论文。 |
 
 ## 多肽与肠促胰素类药物
+
+深度页面：[STEP、SURMOUNT 与 SELECT：肠促胰素类药物肥胖试验](/zh-cn/trials/step-surmount/)
 
 | 试验 | 申办方 | 分期与入组 | 状态 | 主要终点 | 已发表结果 |
 | --- | --- | --- | --- | --- | --- |
@@ -308,10 +314,12 @@ sidebar:
 
 ## 长寿科学
 
+深度页面：[CALERIE：人类热量限制试验](/zh-cn/trials/calerie/)；[TAME：用二甲双胍干预衰老](/zh-cn/trials/tame/)
+
 | 试验 | 申办方 | 分期与入组 | 状态 | 主要终点 | 已发表结果 |
 | --- | --- | --- | --- | --- | --- |
 | CALERIE 2 期（非肥胖成人热量限制） ([NCT00427193](https://clinicaltrials.gov/study/NCT00427193)) | Duke University | 不适用； n = 238 | 已完成；2007-05 至 2012-11 | 核心体温和静息代谢率变化（4 项主要指标） | Kraus 2019：热量限制组平均热量摄入下降 11.9%（目标 25%）；LDL 胆固醇、血压、CRP 和胰岛素敏感性改善。Waziry 2023：DunedinPACE 减缓，其他时钟无显著变化。 论文：[Kraus 2019](https://pubmed.ncbi.nlm.nih.gov/31303390/)、[Redman 2018](https://pubmed.ncbi.nlm.nih.gov/29576535/)、[Waziry 2023](https://pubmed.ncbi.nlm.nih.gov/37118425/) |
-| CALERIE Legacy 研究（长期随访） ([NCT05651620](https://clinicaltrials.gov/study/NCT05651620)) | Tufts University | —； n = 216（估计） | 进行中（不再招募）；2023-04-06 至 2028-01-31 | 生物学年龄（Klemera-Doubal 法）及另一项主要指标 | 进行中；尚无结果。 |
+| CALERIE Legacy 研究（长期随访） ([NCT05651620](https://clinicaltrials.gov/study/NCT05651620)) | Tufts University | —； n = 216（估计） | 进行中（不再招募）；2023-04-06 至 2028-01-31 | 生物学年龄（Klemera-Doubal 法）及另一项主要指标 | 暂无结果。2025-10-29 因一名受试者出现 4 级肝脏事件，FDA 实施临床暂停；2026-03-02 解除（公司公告）。见 NTLA-2001 页面。 |
 | PEARL（健康老年人雷帕霉素） ([NCT04488601](https://clinicaltrials.gov/study/NCT04488601)) | AgelessRx | 2 期； n = 129 | 已完成；2020-01-01 至 2023-12-30 | 内脏脂肪变化（DXA） | 注册库状态为已完成，未发布结果；未打开同行评议结果。小鼠依据为 Harrison 2009。 论文：[Harrison 2009](https://pubmed.ncbi.nlm.nih.gov/19587680/) |
 | SToMP-AD（达沙替尼加槲皮素衰老细胞清除剂治疗阿尔茨海默病先导试验） ([NCT04063124](https://clinicaltrials.gov/study/NCT04063124)) | The University of Texas Health Science Center at San Antonio | 1/2 期； n = 5 | 已完成；2020-02-14 至 2023-01-30 | 达沙替尼的脑内渗透及另一项主要指标 | 注册库列有结果（5 名参与者）。小鼠依据为 Xu 2018。 论文：[Xu 2018](https://pubmed.ncbi.nlm.nih.gov/29988130/) |
 | TRIIM-X（胸腺再生方案扩展试验） ([NCT04375657](https://clinicaltrials.gov/study/NCT04375657)) | Intervene Immune, Inc. | 2 期； n = 85（估计） | 招募中；2020-11-23 至 2025-12 | 表观遗传年龄及另外两项主要指标 | 招募中；尚无结果。此前的先导研究为 Fahy 2019。 论文：[Fahy 2019](https://pubmed.ncbi.nlm.nih.gov/31496122/) |
@@ -322,13 +330,17 @@ sidebar:
 
 ## 量化自我与可穿戴设备
 
+深度页面：[Apple Heart Study 与可穿戴设备房颤筛查](/zh-cn/trials/apple-heart-study/)
+
 | 试验 | 申办方 | 分期与入组 | 状态 | 主要终点 | 已发表结果 |
 | --- | --- | --- | --- | --- | --- |
 | Apple Heart Study ([NCT03335800](https://clinicaltrials.gov/study/NCT03335800)) | Apple Inc. | 不适用； n = 419,927 | 已完成；2017-11-29 至 2019-02-21 | 心电贴上 >30 秒的心房颤动；通知与心电的一致性 | Perez 2019：0.52% 收到通知；有可分析心电贴者中 34% 确有心房颤动；阳性预测值 0.84（95% CI 0.76–0.92）。 论文：[Perez 2019](https://pubmed.ncbi.nlm.nih.gov/31722151/) |
-| Fitbit 心房颤动软件验证（Fitbit Heart Study） ([NCT04380415](https://clinicaltrials.gov/study/NCT04380415)) | Fitbit LLC | 不适用； n = 450,000 | 已完成；2020-05-06 至 2021-03-08 | ≥30 秒心房颤动的同步测量与检出 | 注册库未发布结果；本页未在 PubMed 中找到 Lubitz 2022 论文。 |
+| Fitbit 心房颤动软件验证（Fitbit Heart Study） ([NCT04380415](https://clinicaltrials.gov/study/NCT04380415)) | Fitbit LLC | 不适用； n = 450,000 | 已完成；2020-05-06 至 2021-03-08 | ≥30 秒心房颤动的同步测量与检出 | 注册库未发布结果。Lubitz 2022：入组 455,699 人；1% 参与者收到不规则心律通知；在 ECG 贴片监测期间再次收到通知的 225 人中，阳性预测值 98.2%（95% CI 95.5–99.5%）。 论文：[Lubitz 2022](https://pubmed.ncbi.nlm.nih.gov/36148649/) |
 | DIAMOND（每日多次注射联合 CGM） ([NCT02282397](https://clinicaltrials.gov/study/NCT02282397)) | DexCom, Inc. | 不适用； n = 316 | 已完成；2014-09 至 2016-11 | 1 期（1 型糖尿病）：糖化血红蛋白 | Beck 2017（158 名 1 型糖尿病成人）：糖化血红蛋白校正差值 −0.6%（95% CI −0.8 至 −0.3）。注册记录列有 316 名参与者。 论文：[Beck 2017](https://pubmed.ncbi.nlm.nih.gov/28118453/) |
 
 ## 生活方式：运动、睡眠、热、断食与饮食
+
+深度页面：[FINGER 与 U.S. POINTER：多领域生活方式试验](/zh-cn/trials/finger-us-pointer/)
 
 | 试验 | 申办方 | 分期与入组 | 状态 | 主要终点 | 已发表结果 |
 | --- | --- | --- | --- | --- | --- |
