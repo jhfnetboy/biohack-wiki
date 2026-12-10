@@ -1,19 +1,20 @@
 ---
 title: "Caribou Biosciences"
 titleZh: "Caribou Biosciences"
-description: "异体 CRISPR CAR-T 公司：CB-010 类项目登记锚点（如 NCT05722418）；无超出登记的疗效主张；不含价格。"
+description: "异体 CRISPR CAR-T 公司：CB-011 类项目登记锚点（如 NCT05722418）；无超出登记的疗效主张；不含价格。"
 entityType: "company"
 domain: "genetic"
 domains:
   - "genetic"
 aliases:
   - "Caribou"
+  - "CB-011"
   - "CB-010"
 hq: "Berkeley, California (public identity)"
 founded: ""
 ticker: "CRBU"
 products:
-  - "CB-010-class allogeneic CRISPR CAR-T (investigational)"
+  - "CB-011-class allogeneic CRISPR CAR-T (investigational)"
 irUrl: "https://clinicaltrials.gov/study/NCT05722418"
 evidenceLevel: "C"
 layer: "intervene"

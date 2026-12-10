@@ -1,19 +1,20 @@
 ---
 title: "Caribou Biosciences"
 titleZh: "Caribou Biosciences"
-description: "Allogeneic CRISPR CAR-T company: registry anchors for CB-010-class programmes (e.g. NCT05722418); no efficacy claims beyond registry; no prices."
+description: "Allogeneic CRISPR CAR-T company: registry anchors for CB-011-class programmes (e.g. NCT05722418); no efficacy claims beyond registry; no prices."
 entityType: "company"
 domain: "genetic"
 domains:
   - "genetic"
 aliases:
   - "Caribou"
+  - "CB-011"
   - "CB-010"
 hq: "Berkeley, California (public identity)"
 founded: ""
 ticker: "CRBU"
 products:
-  - "CB-010-class allogeneic CRISPR CAR-T (investigational)"
+  - "CB-011-class allogeneic CRISPR CAR-T (investigational)"
 irUrl: "https://clinicaltrials.gov/study/NCT05722418"
 evidenceLevel: "C"
 layer: "intervene"
