@@ -1,7 +1,7 @@
 ---
 title: "Acarbose (ITP and metabolic aging)"
 titleZh: "阿卡波糖（ITP 与代谢衰老）"
-description: "α-Glucosidase inhibitor that extends mouse lifespan in the NIA ITP (larger male effect), with follow-up dose and healthspan papers — plus its separate approved role in type 2 diabetes. No off-label longevity regimens."
+description: "α-Glucosidase inhibitor that extends mouse lifespan in the NIA ITP (larger male effect), plus its separate approved role in type 2 diabetes. No off-label longevity regimens."
 entityType: "compound"
 domain: "biochemical"
 domains:
@@ -17,7 +17,7 @@ layer: "intervene"
 goals:
   - extend
   - restore
-maturity: "clinical"
+maturity: "clinical-partial"
 regulatoryStatus: "FDA-approved oral antidiabetic (type 2 diabetes) as labeled. Mouse lifespan findings do not create an approved aging indication."
 lastReviewed: "2026-12-10"
 status: "reviewed"

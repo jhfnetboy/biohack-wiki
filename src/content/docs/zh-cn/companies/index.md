@@ -1,7 +1,7 @@
 ---
 title: "Companies"
 titleZh: "公司"
-description: "公司档案：把监管与同行评审记录同企业宣传分开。不含价格、购买渠道或投资建议。"
+description: "全部公司档案索引：把监管记录和同行评审证据同企业自我宣传分开。不含价格、购买渠道或任何投资建议。"
 entityType: "navigation"
 domain: "cross-cutting"
 domains:
