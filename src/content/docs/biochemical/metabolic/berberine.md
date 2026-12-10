@@ -69,6 +69,10 @@ sources:
     title: "Dong H et al. (2012). Berberine in the treatment of type 2 diabetes mellitus: a systemic review and meta-analysis. Evid Based Complement Alternat Med 2012:591654"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25498346/"
+    title: "Lan J et al. (2015). Meta-analysis of berberine for T2DM, hyperlipemia and hypertension. J Ethnopharmacol 161:69-81"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -99,6 +103,8 @@ On 10 December 2026, ClinicalTrials.gov listed 136 records for "berberine".
 
 Dong et al. synthesised 14 randomised trials (n=1,068) of berberine in type 2 diabetes. Methodological quality was generally low. Versus lifestyle ± placebo, berberine plus lifestyle showed hypoglycaemic and antidyslipidemic signals; versus oral hypoglycaemics alone, glycaemic control was not significantly better though a mild antidyslipidemic effect appeared; cointervention with the same oral agents favoured berberine for glycaemia. No serious adverse effects were reported in the included trials. Authors stressed careful interpretation given quality, sample size, trial count and unidentified bias risks (PMID: 23118793). Later metas (Liang, Xie, Zhao, Nazari and others on this page) refine the same adjunct framing — still not a licensed diabetes drug.
 
+- **Lan et al. (2015).** Meta-analysis of 27 RCTs (n=2,569) of berberine for T2DM, hyperlipidemia and/or hypertension across lifestyle, OHA and lipid/BP-drug combination subgroups. Authors report glycaemic and lipid/BP signals favouring berberine or combinations in several contrasts, with no serious side effects highlighted in their synthesis, but conclude therapeutic benefit can be substantiated only to a **limited degree** given overall limited trial quality — call for better methods and standardised preparations. Complements Dong 2012 and later metas on this page; still **not** a licensed antidiabetic (PMID: 25498346).
+
 ## Regulation
 
 In the United States berberine is marketed as a dietary supplement, not as an FDA-approved drug to treat diabetes. Supplement claims are not the same as drug approval. Other countries' traditional-medicine listings were not fully audited.
@@ -119,6 +125,7 @@ In the United States berberine is marketed as a dietary supplement, not as an FD
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Berberine T2DM/lipid/BP metas (limited quality) | C | Lan 2015 |
 | Early T2DM RCT meta (low quality) adjunct signals | C | Dong 2012 |
 | Lowers FPG and HbA1c in T2DM vs control | A (pooled RCTs; quality variable) | Liang 2019; Zhao 2023; related metas |
 | Sex-specific glycemic effect sizes settled | A, uncertain (few sex-stratified trials) | Zhao 2023 |
