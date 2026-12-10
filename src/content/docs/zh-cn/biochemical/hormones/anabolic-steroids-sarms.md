@@ -62,6 +62,10 @@ sources:
     title: "US DEA. Drug Scheduling (anabolic steroids listed as Schedule III examples)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35340496/"
+    title: "Khan S et al. (2022). Selective androgen receptor modulator induced hepatotoxicity. Cureus 14(2):e22239"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -91,6 +95,7 @@ Van Wagoner 等（2017）购买 44 种网上标榜为 SARM 的产品。仅 23 �
 
 ## 监管
 
+- **Khan 等（2022）。** SARM 相关肝毒性病例报告——与 Leciejewska/Nash 系列一致的单例信号。强化研究化学“SARM 堆叠”在任何批准适应症之外的已记录肝损伤风险。
 - **美国。** DEA 将合成代谢类固醇与睾酮列为附表 III 示例。FDA 称 SARM“未获 FDA 批准”，“目前不能合法作为膳食补充剂或药物在美国销售”，并常标为补充剂或“仅供研究”。FDA 列出的风险包括心梗或卒中、精神病、肝损伤与急性肝衰竭、不育与睾丸萎缩。2025 年 12 月致一网络卖家的警告信称，标榜为 SARM 的产品（含 LGD-4033、RAD-140、MK-677 与 S-23）虽有“不可供人食用”标签，仍属未批准新药。
 - **体育。** 本页未打开反兴奋剂清单。
 - 其他国家未核查。

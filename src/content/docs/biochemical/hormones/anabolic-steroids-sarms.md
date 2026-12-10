@@ -62,6 +62,10 @@ sources:
     title: "US DEA. Drug Scheduling (anabolic steroids listed as Schedule III examples)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35340496/"
+    title: "Khan S et al. (2022). Selective androgen receptor modulator induced hepatotoxicity. Cureus 14(2):e22239"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -91,6 +95,7 @@ Van Wagoner et al. (2017) bought 44 products sold online as SARMs. Only 23 (52%)
 
 ## Regulation
 
+- **Khan et al. (2022).** Case report of SARM-associated hepatotoxicity — illustrative single-patient signal consistent with Leciejewska/Nash series. Reinforces that research-chemical “SARM stacks” carry documented liver-injury risk outside any approved indication.
 - **United States.** DEA lists anabolic steroids and testosterone as Schedule III examples. FDA says SARMs "are not FDA approved", "cannot be legally marketed in the U.S. as a dietary supplement or drug at this time", and are often sold as supplements or "for research use only". FDA lists risks including heart attack or stroke, psychosis, liver injury and acute liver failure, infertility and testicular shrinkage. Its December 2025 warning letter to an online seller calls products marketed as SARMs (including LGD-4033, RAD-140, MK-677 and S-23) unapproved new drugs despite "not for human consumption" labels.
 - **Sport.** Anti-doping lists were not opened for this page.
 - Other countries were not checked.
