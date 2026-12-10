@@ -45,6 +45,10 @@ sources:
     title: "Li P et al. (2023). Daytime napping and Alzheimer's dementia: A potential bidirectional relationship. Alzheimers Dement 19:158-168"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37155971/"
+    title: "Teece AR et al. (2023). Daytime naps improve afternoon power and perceptual measures in elite rugby union athletes-a randomized cross-over trial. Sleep 46:"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Daytime napping is common in many countries and is often tracked by wearables as part of total sleep. Cohort studies link habitual napping with health outcomes, but the results depend on how long the naps are, and napping can be a sign of other problems. This page summarises meta-analyses of cohort studies. It is not medical advice.
@@ -68,6 +72,7 @@ Daytime napping is common in many countries and is often tracked by wearables as
 | Dutheil 2021 (*Int J Environ Res Public Health*) | Systematic review and meta-analysis of short daytime naps, 11 studies (almost all laboratory), 381 participants | Cognitive performance improved in the nap group after the nap (effect size 0.18, 95% CI 0.09–0.27), especially alertness; results during the sleep-inertia period were conflicting.[^dut] | Laboratory studies; not about long-term health. |
 | Li 2023 (*J Gerontol A Biol Sci Med Sci*) | Systematic review, 35 studies (23 observational, 12 intervention) on napping and cognition in older adults | Observational studies suggest a possible inverted U-shaped association: short and moderate naps benefited cognitive health compared with both no napping and long napping; intervention findings were partly inconsistent.[^lij] | Heterogeneous nap measures; authors call for more rigorous studies. |
 | Li P 2023 (*Alzheimers Dement*) | Longitudinal cohort of older adults with actigraphy-measured daytime napping | Older adults napped longer and more often with age, and progression of Alzheimer's dementia more than doubled the annual increase in nap duration and frequency; longer and more frequent naps were associated with higher risk of Alzheimer's dementia; excessive napping and worse cognition a year later were correlated in both directions.[^lip] | Observational; cannot show that napping causes dementia. |
+| Teece 2023 (*Sleep*) | Randomised crossover trial; 15 professional rugby union athletes; a daytime nap (under 1 hour) between training sessions versus no nap | In favour of the nap: higher 6-second peak power on a cycle ergometer, less perceived fatigue and muscle soreness, and lower perceived exertion in a fixed-intensity session.[^tee] | Small sample of elite athletes; short-term performance only, not long-term health. |
 
 [^zho]: Zhong G et al., Sleep Med 2015;16:811–819.
 [^pan]: Pan Z et al., Sleep Med 2020;74:165–172.
@@ -75,6 +80,7 @@ Daytime napping is common in many countries and is often tracked by wearables as
 [^dut]: Dutheil F et al., Int J Environ Res Public Health 2021;18:10212.
 [^lij]: Li J et al., J Gerontol A Biol Sci Med Sci 2023;78:1853–1860.
 [^lip]: Li P et al., Alzheimers Dement 2023;19:158–168.
+[^tee]: Teece AR et al., Sleep 2023;46:zsad133.
 
 ## Controversies and open questions
 

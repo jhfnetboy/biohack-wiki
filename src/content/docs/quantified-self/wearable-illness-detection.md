@@ -43,6 +43,10 @@ sources:
     title: "Zwiers LC et al. (2025). Remote early detection of SARS-CoV-2 infections using a wearable-based algorithm: Results from the COVID-RED study, a prospective randomised single-blinded crossover trial. PLoS One 20:e0325116"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42621225/"
+    title: "Cacheda F et al. (2026). Early detection of infectious diseases using wearable sensor data through personalized baseline deviation modelling. Digit Health 12:20552076261477919"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Some smartwatches and smart rings offer "illness" or "readiness" alerts based on changes in resting heart rate, heart rate variability, skin temperature and activity. The idea is that infections change these signals before symptoms appear. This page summarises studies of wearable-based early detection of respiratory infections. It is not medical advice, and a wearable alert is not a diagnosis.
@@ -66,6 +70,7 @@ Some smartwatches and smart rings offer "illness" or "readiness" alerts based on
 | Temple 2023 (*J Infect Dis*) | Controlled influenza A (H3N2) challenge, 20 healthy adults, wearable ECG and activity sensors | Algorithm correctly identified 16 of 17 (94%) positive pre-symptomatic and asymptomatic individuals, on average 23 hours before symptom onset.[^tem] | Small, controlled challenge; needs validation in real-world cohorts. |
 | Phipps 2024 (*npj Digit Med*) | Algorithm study on Oura smart-ring data, 8,000+ participants, 1.3+ million hours | Pre-symptomatic COVID-19 detection ROC AUC 0.725 to 0.777 depending on correction techniques; detection of self-reported fever AUC 0.919 to 0.994; shortness of breath 0.574 to 0.635; early detection improved from an average of 3.5 to 4.1 days before a reported positive test.[^phi] | Self-reported labels; algorithm development study. |
 | Zwiers 2025, COVID-RED (*PLoS One*) | Prospective, single-blinded, two-period randomised crossover trial; 17,825 participants wore an Ava bracelet and reported symptoms; the experimental period used an algorithm combining bracelet and symptom data, the control period daily symptom reports only | The experimental algorithm alerted earlier than symptom reporting (the abstract reports a median of 0 versus 7 days before a positive SARS-CoV-2 test). Over a specified period it had high sensitivity (93.8–99.2%) but very low specificity (0.8–4.2%); on a given day sensitivity was 45–52% with specificity 38–50%. The experimental algorithm overestimated infections.[^zwi] | Crossover design; several authors employed by companies involved in the study; COVID-19 only. |
+| Cacheda 2026 (*Digit Health*) | Retrospective observational cohort using Evidation 2019–2020 Fitbit data; 435 participants; machine-learning models using short-term deviations from each person's own baseline | Personalised baseline-deviation features outperformed basic wearable features; the best configuration had an episode-level F1-score of 0.784, with alerts on average about 5.5 days before diagnosis; combining step and sleep features gave a trade-off between earliness and accuracy.[^cac] | Retrospective; one dataset; not tested prospectively as a live alert system. |
 
 [^mis]: Mishra T et al., Nat Biomed Eng 2020;4:1208–1220.
 [^ala]: Alavi A et al., Nat Med 2022;28:175–184.
@@ -73,6 +78,7 @@ Some smartwatches and smart rings offer "illness" or "readiness" alerts based on
 [^tem]: Temple DS et al., J Infect Dis 2023;227:864–872.
 [^phi]: Phipps J et al., npj Digit Med 2024;7:136.
 [^zwi]: Zwiers LC et al., PLoS One 2025;20:e0325116.
+[^cac]: Cacheda F et al., Digit Health 2026;12:20552076261477919.
 
 ## Controversies and open questions
 

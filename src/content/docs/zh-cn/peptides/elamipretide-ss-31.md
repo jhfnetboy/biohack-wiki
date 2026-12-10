@@ -48,6 +48,18 @@ sources:
     title: "Ehlers JP et al. (2025). ReCLAIM-2: A Randomized Phase II Clinical Trial Evaluating Elamipretide in Age-related Macular Degeneration, Geographic Atrophy Growth, Visual Function, and Ellipsoid Zone Preservation. Ophthalmol Sci 5:100628"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29500292/"
+    title: "Karaa A et al. (2018). Randomized dose-escalation trial of elamipretide in adults with primary mitochondrial myopathy. Neurology 90:e1212-e1221"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32096613/"
+    title: "Karaa A et al. (2020). A randomized crossover trial of elamipretide in adults with primary mitochondrial myopathy. J Cachexia Sarcopenia Muscle 11:909-918"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33077895/"
+    title: "Reid Thompson W et al. (2021). A phase 2/3 randomized clinical trial followed by an open-label extension to evaluate the effectiveness of elamipretide in Barth syndrome, a genetic disorder of mitochondrial cardiolipin metabolism. Genet Med 23:471-478"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 37
 ---
@@ -73,6 +85,9 @@ Elamipretide，又称 SS-31，是一种与线粒体内膜心磷脂结合的小�
 | FDA 新闻稿，2025 年 9 月 19 日 | 监管公告 | 加速批准基于膝关节伸肌肌力改善，FDA 认为这合理可能预测患者获益；FDA 要求进行批准后的随机、双盲、安慰剂对照试验，以确认这能转化为患者获益；也报告了严重反应。[^fda] | 公告，不是试验。 |
 | Hornby 2022（*Orphanet J Rare Dis*） | 回顾性、非干预性研究，用倾向评分将 TAZPOWER 开放标签延长期的 8 名患者与 19 名未治疗的自然史对照进行比较 | 6 分钟步行试验差异：第 64 周 79.7 米、第 76 周 91.0 米，均有利于 elamipretide；肌力也有利于 elamipretide；治疗组左心室每搏输出量增加，而对照组下降。[^hor] | 非随机；样本小；作者中有公司员工。 |
 | Ehlers 2025，ReCLAIM-2（*Ophthalmol Sci*） | 2 期、随机、安慰剂对照、双盲、多中心试验；176 名 55 岁及以上、患干性年龄相关性黄斑变性伴地图状萎缩的患者（elamipretide 组 117 人，安慰剂组 59 人）；48 周 | 未达到主要终点（低亮度视力和地图状萎缩面积）；椭圆体带丢失和退化的次要影像学终点在 elamipretide 组进展较少（与安慰剂相比分别减少 43% 和 47%，为名义 p 值）；低亮度视力提高 10 个字母或以上的患者更多（14.6% 对 2.1%）；不良事件分别为 86% 和 71%，多为注射部位反应。[^ehl] | 2 期；次要终点采用名义 p 值；作者中有公司员工。 |
+| Karaa 2018，MMPOWER（*Neurology*） | 1/2 期多中心、随机、双盲、安慰剂对照的静脉递增剂量试验；36 名基因确诊的原发性线粒体肌病成人；治疗 5 天 | 第 5 天最高剂量组 6 分钟步行距离平均增加 64.5 米，安慰剂组增加 20.4 米（p = 0.053）；报告存在剂量依赖性增加（p = 0.014）。[^k18] | 仅 5 天；样本小；作者呼吁开展更大规模、更长时间的试验。 |
+| Karaa 2020，MMPOWER-2（*J Cachexia Sarcopenia Muscle*） | 随机、双盲、安慰剂对照交叉试验；30 名基因确诊的原发性线粒体肌病参与者；每阶段 4 周 | elamipretide 组 6 分钟步行距离为 398.3 米，安慰剂组为 378.5 米（差值 19.8 米，95% CI −2.8 至 42.5，p = 0.0833）；部分患者自报疲劳评分有利于 elamipretide；80% 出现注射部位反应，多为轻度。[^k20] | 主要终点无统计学意义；治疗期短。 |
+| Reid Thompson 2021，TAZPOWER 随机期（*Genet Med*） | 2/3 期随机、双盲、安慰剂对照交叉试验，12 名 Barth 综合征患者，随后进入开放标签延长期 | 随机期内两个主要终点（6 分钟步行试验、Barth 症状评估）均未达到；开放标签延长期第 36 周时 6 分钟步行试验（+95.9 米）和症状评分有所改善，膝关节伸肌肌力也有改善。[^rt21] | 随机部分为阴性；之后的改善来自无对照的延长期。 |
 
 [^k23]: Karaa A 等，Neurology 2023;101:e238–e252。
 [^t24]: Thompson WR 等，Genet Med 2024;26:101138。
@@ -80,6 +95,9 @@ Elamipretide，又称 SS-31，是一种与线粒体内膜心磷脂结合的小�
 [^fda]: FDA，“FDA Grants Accelerated Approval to First Treatment for Barth Syndrome”，2025 年 9 月 19 日。
 [^hor]: Hornby B 等，Orphanet J Rare Dis 2022;17:336。
 [^ehl]: Ehlers JP 等，Ophthalmol Sci 2024;5:100628。
+[^k18]: Karaa A 等，Neurology 2018;90:e1212–e1221。
+[^k20]: Karaa A 等，J Cachexia Sarcopenia Muscle 2020;11:909–918。
+[^rt21]: Reid Thompson W 等，Genet Med 2021;23:471–478。
 
 ## 监管
 
