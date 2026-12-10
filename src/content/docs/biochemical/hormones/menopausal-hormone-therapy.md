@@ -60,6 +60,10 @@ sources:
     title: "ClinicalTrials.gov search: menopausal hormone therapy (5,728 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27028912/"
+    title: "Hodis HN et al. (2016). Vascular effects of early vs late postmenopausal estradiol (ELITE). N Engl J Med 374(13):1221-31"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -78,6 +82,7 @@ Menopausal hormone therapy (MHT, often called HRT) uses estrogen, with a progest
 
 ## Human evidence
 
+- **ELITE (Hodis et al. 2016).** Early vs late postmenopausal estradiol: CIMT progression slowed vs placebo when started &lt;6 years after menopause (0.0044 vs 0.0078 mm/year, P=0.008); no benefit when started ≥10 years after menopause (interaction P=0.007). Supports the timing hypothesis for a vascular intermediate endpoint — not a WHI-scale clinical-event trial.
 - **WHI estrogen plus progestin (2002).** After a mean 5.2 years, the trial was stopped because invasive breast cancer crossed its stopping boundary and the global index showed risks exceeding benefits. Hazard ratios: CHD 1.29 (1.02–1.63), breast cancer 1.26 (1.00–1.59), stroke 1.41 (1.07–1.85), pulmonary embolism 2.13 (1.39–3.25), colorectal cancer 0.63 (0.43–0.92), hip fracture 0.66 (0.45–0.98), total mortality 0.98 (0.82–1.18).
 - **Extended follow-up (Manson 2013).** Most risks and benefits faded after stopping, but breast cancer stayed higher with estrogen plus progestin over cumulative follow-up (HR 1.28, 1.11–1.48). Estrogen alone (women without a uterus) was more balanced; cumulative breast cancer was lower (HR 0.79, 0.65–0.97). Neither regimen changed all-cause mortality. Younger women (50–59) had more favourable results with estrogen alone.
 - **Mortality (Manson 2017).** In 27,347 women over 18 years, all-cause mortality was 27.1% with hormone therapy vs 27.6% with placebo (HR 0.99, 0.94–1.03). Women aged 50–59 fared relatively better than women 70–79 during the intervention phase (ratio of HRs 0.61, 0.43–0.87).

@@ -56,6 +56,10 @@ sources:
     title: "ClinicalTrials.gov search: menopausal hormone therapy (5,728 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27028912/"
+    title: "Hodis HN et al. (2016). Vascular effects of early vs late postmenopausal estradiol (ELITE). N Engl J Med 374(13):1221-31"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
