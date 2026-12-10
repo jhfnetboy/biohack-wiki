@@ -127,3 +127,4 @@ Melanotan II（MT-II）是 α-促黑素细胞激素的合成环状类似物，�
 - [FDA 第 2 类与撤回提名](/zh-cn/regulation/fda-503a-category-2/)
 - [2026 年 7 月 23–24 日 PCAC 会议](/zh-cn/regulation/pcac-2026-07-23/)
 - [肽概览](/zh-cn/peptides/)
+- [阿法诺肽（melanotan I）](/zh-cn/peptides/afamelanotide/)

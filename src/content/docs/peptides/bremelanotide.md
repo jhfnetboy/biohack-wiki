@@ -138,3 +138,4 @@ This page does not give doses, titration schedules, injection technique, prepara
 - [Peptides overview](/peptides/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)
+- [Afamelanotide (melanotan I)](/peptides/afamelanotide/)

@@ -138,3 +138,4 @@ Bremelanotide，又称 PT-141，是一种合成的黑皮质素受体激动剂。
 - [肽概览](/zh-cn/peptides/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [阿法诺肽（melanotan I）](/zh-cn/peptides/afamelanotide/)
