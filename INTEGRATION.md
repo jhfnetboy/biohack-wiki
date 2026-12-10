@@ -36,6 +36,9 @@ link('Retinal prostheses', '视网膜与视觉假体', 'จอประสาท
 link('AMI surgery', 'AMI 肌神经接口', 'การผ่าตัด AMI', 'bionic/agonist-antagonist-myoneural-interface'),
 link('Powered legs', '动力下肢假肢', 'ขาเทียมแบบมีมอเตอร์', 'bionic/powered-lower-limb-prostheses'),
 link('Microprocessor knees', '微处理器膝关节', 'ข้อเข่าเทียมไมโครโปรเซสเซอร์', 'bionic/microprocessor-knees'),
+link('Bionic pancreas', '仿生胰腺', 'ตับอ่อนเทียม', 'bionic/bionic-pancreas'),
+link('Functional electrical stimulation', '功能性电刺激', 'การกระตุ้นไฟฟ้าเชิงหน้าที่', 'bionic/functional-electrical-stimulation'),
+link('Vestibular implants', '前庭植入', 'อุปกรณ์ฝังระบบการทรงตัว', 'bionic/vestibular-implants'),
 ```
 
 ### Bionics — upgraded stubs (already in the sidebar; no new link needed)
