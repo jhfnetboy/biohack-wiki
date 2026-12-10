@@ -29,6 +29,10 @@ sources:
     title: "Zinman B et al. (2015). Empagliflozin, cardiovascular outcomes, and mortality in T2DM (EMPA-REG OUTCOME). N Engl J Med 373(22):2117-28"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39453837/"
+    title: "EMPA-KIDNEY Collaborative Group (2025). Long-term effects of empagliflozin in CKD after trial drug stop. N Engl J Med 392(8):777-787"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38991584/"
     title: "Apperloo EM et al. (2024). SMART-C: SGLT2i efficacy/safety with vs without background GLP-1 RA. Lancet Diabetes Endocrinol 12(8):545-557"
     accessed: "2026-12-10"
@@ -89,6 +93,8 @@ SGLT2 抑制剂（“flozin”类）使肾脏经尿排出更多葡萄糖。结�
 | 常见不良效应？ | 生殖器感染增加。 | 试验安全性 |
 
 ## 人体证据
+- **EMPA-KIDNEY 长期随访（Herrington 等 2025）。** 恩格列净 CKD 结局试验后的试验后监测：合并活性期+试验后期主要终点 HR 0.79（0.72–0.87）；仅试验后期 HR 0.87（0.76–0.99），尽管两臂开放标签 SGLT2i 使用相近（约 40–43%）。随机停药后约 12 个月内仍见额外心肾获益信号——标签 CKD/心肾证据车道，**非**长寿主张。
+
 
 - **EMPA-REG OUTCOME（Zinman 等 2015）。** 7,020 名高 CV 风险 T2DM；中位观察 3.1 年。主要结局 10.5% vs 12.1%（HR 0.86）。CV 死亡 3.7% vs 5.9%；心衰住院 2.7% vs 4.1%；全因死亡 5.7% vs 8.3%。心梗与卒中率无显著差异。生殖器感染增加；摘要总结中其他不良事件总体未增加。
 - **CREDENCE（Perkovic 等 2019）。** 伴白蛋白尿慢性肾病的 2 型糖尿病中卡格列净 vs 安慰剂：降低主要肾脏复合终点（终末期肾病、血肌酐翻倍或肾/CV 死亡）。类别里程碑标签肾脏结局试验——细节在 DailyMed/标签路径，而非长寿声称。

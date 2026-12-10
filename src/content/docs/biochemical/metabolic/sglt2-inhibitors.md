@@ -29,6 +29,10 @@ sources:
     title: "Zinman B et al. (2015). Empagliflozin, cardiovascular outcomes, and mortality in T2DM (EMPA-REG OUTCOME). N Engl J Med 373(22):2117-28"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39453837/"
+    title: "EMPA-KIDNEY Collaborative Group (2025). Long-term effects of empagliflozin in CKD after trial drug stop. N Engl J Med 392(8):777-787"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38991584/"
     title: "Apperloo EM et al. (2024). SMART-C: SGLT2i efficacy/safety with vs without background GLP-1 RA. Lancet Diabetes Endocrinol 12(8):545-557"
     accessed: "2026-12-10"
@@ -90,6 +94,8 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 | Common adverse effect? | Genital infections increased. | Trial safety |
 
 ## Human evidence
+- **EMPA-KIDNEY long-term follow-up (Herrington et al. 2025).** Post-trial monitoring after the active empagliflozin CKD outcome trial: combined active+post-trial primary-outcome HR 0.79 (0.72–0.87); post-trial-only HR 0.87 (0.76–0.99) despite similar open-label SGLT2i use (~40–43%) in both arms. Additional cardiorenal benefit signals persisted for up to ~12 months after randomised drug stop — labelled CKD/cardiorenal evidence lane, **not** a longevity claim.
+
 
 - **EMPA-REG OUTCOME (Zinman et al. 2015).** 7,020 people with T2DM at high CV risk; median observation 3.1 years. Primary outcome 10.5% vs 12.1% (HR 0.86, 95.02% CI 0.74–0.99). CV death 3.7% vs 5.9%; heart-failure hospitalisation 2.7% vs 4.1%; all-cause death 5.7% vs 8.3%. Myocardial infarction and stroke rates were not significantly different. Genital infections increased; other adverse events were not increased overall in the abstract summary.
 - **CREDENCE (Perkovic et al. 2019).** Canagliflozin vs placebo in type 2 diabetes with albuminuric chronic kidney disease: reduced the primary kidney composite (end-stage kidney disease, doubling of serum creatinine, or renal/CV death). Landmark labelled kidney-outcome trial for the class — details sit on the DailyMed/label pathway rather than a longevity claim.
