@@ -52,6 +52,10 @@ sources:
     title: "Jane L et al. (2015). Intermittent fasting interventions for overweight/obesity: systematic review protocol. JBI Database System Rev Implement Rep 13(10):60-8"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36190980/"
+    title: "Liu L et al. (2022). Metabolic efficacy of time-restricted eating in adults: systematic review and meta-analysis of RCTs. J Clin Endocrinol Metab 107(12):3428-3441"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -69,7 +73,8 @@ Intermittent fasting (IF) and time-restricted eating (TRE) limit *when* food is 
 ## Human evidence
 
 - **TREAT (Lowe et al. 2020).** 116 adults with overweight/obesity. TRE weight −0.94 kg; consistent meal timing −0.68 kg; between-group difference −0.26 kg (−1.30 to 0.78). Not more effective than eating throughout the day. Appendicular lean mass index fell more with TRE in the in-person subset.
-- **Liu et al. (2022).** 139 adults with obesity randomised to calorie restriction with or without time restriction; 118 completed 12 months. Weight −8.0 kg (TRE+CR) vs −6.3 kg (daily CR); net −1.8 kg (−4.0 to 0.4), not significant. Waist, BMI, fat, lean mass, blood pressure and metabolic risk factors were consistent with the primary result.
+- **Liu D et al. (2022).** 139 adults with obesity randomised to calorie restriction with or without time restriction; 118 completed 12 months. Weight −8.0 kg (TRE+CR) vs −6.3 kg (daily CR); net −1.8 kg (−4.0 to 0.4), not significant. Waist, BMI, fat, lean mass, blood pressure and metabolic risk factors were consistent with the primary result.
+- **Liu L et al. (2022) meta-analysis.** 17 RCTs (899 participants): TRE reduced body weight WMD −1.60 kg (−2.27 to −0.93) and fat mass WMD −1.48 kg (−1.59 to −1.38); stronger in overweight subgroups; some lipid benefits in overweight participants.
 - **Patikorn et al. (2021).** Umbrella of 11 meta-analyses (130 RCTs). 28 of 104 associations were statistically significant for BMI, weight, fat mass, lipids, glucose, insulin, HOMA-IR or blood pressure; IF also associated with reduced fat-free mass. Only one association had high-quality evidence (modified alternate-day fasting for 1–2 months and BMI). Most significant findings were low or very low quality.
 
 On 10 December 2026, ClinicalTrials.gov listed 1,064 records for "time-restricted eating".

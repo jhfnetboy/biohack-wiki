@@ -52,6 +52,10 @@ sources:
     title: "Jane L et al. (2015). Intermittent fasting interventions for overweight/obesity: systematic review protocol. JBI Database System Rev Implement Rep 13(10):60-8"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36190980/"
+    title: "Liu L et al. (2022). Metabolic efficacy of time-restricted eating in adults: systematic review and meta-analysis of RCTs. J Clin Endocrinol Metab 107(12):3428-3441"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
