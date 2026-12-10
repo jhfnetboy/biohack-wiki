@@ -44,6 +44,18 @@ sources:
     title: "Ozcam M et al. (2024). The gut-airway microbiome axis in health and respiratory diseases. Nat Rev Microbiol 22:492-506"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23734647/"
+    title: "Dickson RP, Erb-Downward JR, Huffnagle GB (2013). The role of the bacterial microbiome in lung disease. Expert Rev Respir Med 7:245-257"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30975495/"
+    title: "Budden KF et al. (2019). Functional effects of the microbiota in chronic respiratory disease. Lancet Respir Med 7:907-920"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31699101/"
+    title: "Kumpitsch C et al. (2019). The microbiome of the upper respiratory tract in health and disease. BMC Biol 17:87"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 24
 ---
@@ -61,13 +73,15 @@ sidebar:
 
 ## 健康的呼吸道
 
-肺长期以来被认为是无菌的；分子方法改变了这一看法（Charlson 等，2011；Natalini 等，2023）。Charlson 等沿呼吸道对 6 名健康人进行了密集取样。肺部细菌群落的组成与上呼吸道无法区分，但生物量低 2 至 4 个数量级；肺部特有的序列很少且不在个体间共享，没有独特的肺部微生物组。Natalini 等（2023）把肺部微生物组描述为低生物量，并由微生物迁入和清除的动态流动主导，因此其组成是流动而非固定的。
+肺长期以来被认为是无菌的；分子方法改变了这一看法（Charlson 等，2011；Dickson 等，2013；Natalini 等，2023）。Charlson 等沿呼吸道对 6 名健康人进行了密集取样。肺部细菌群落的组成与上呼吸道无法区分，但生物量低 2 至 4 个数量级；肺部特有的序列很少且不在个体间共享，没有独特的肺部微生物组。Natalini 等（2023）把肺部微生物组描述为低生物量，并由微生物迁入和清除的动态流动主导，因此其组成是流动而非固定的。
 
 Man 等（2017）把呼吸道微生物群描述为可能充当「守门人」，提供对呼吸道病原体定植的抵抗，并可能参与呼吸生理和免疫的成熟与稳态。
 
 ## 疾病关联
 
 Hilty 等（2010）比较了患哮喘或慢阻肺的成人与对照，以及儿童的气道微生物群。致病性变形菌门，尤其是嗜血杆菌，在成年哮喘或慢阻肺患者的支气管中比对照多得多，哮喘儿童也有类似增加；普雷沃菌在对照中更常见。作者认为哮喘气道中的支气管微生物群受到扰乱。这些是关联。
+
+关于慢性呼吸道疾病的综述描述了与哮喘、囊性纤维化、支气管扩张和慢阻肺相关的微生物多样性或丰度变化，涉及上、下呼吸道的细菌、病毒和真菌；Budden 等（2019）表示其功能机制才刚开始被阐明，并讨论了微生物群是否可能影响常见治疗的效果。上呼吸道提供了多种生态位：Kumpitsch 等（2019）综述了局部群落如何受呼吸道内的部位以及衰老、疾病、免疫反应、嗅觉和吸烟的影响。
 
 ## 肠-肺轴
 
@@ -93,6 +107,9 @@ Enaud 等（2020）和 Ozcam 等（2024）综述了双向肠-气道轴的证据�
 | Enaud 2020 | 综述 | 肠-肺轴 | 综述 |
 | Natalini 2023 | 综述 | 肺部微生物组低生物量且动态 | 综述 |
 | Ozcam 2024 | 综述 | 呼吸道疾病中的肠-气道轴 | 综述 |
+| Dickson 2013 | 综述 | 下呼吸道存在独特微生物群；意义未定 | 综述 |
+| Budden 2019 | 综述 | 慢性呼吸道疾病中的微生物组变化；功能正在阐明 | 综述 |
+| Kumpitsch 2019 | 综述 | 上呼吸道微生物组的生态位及影响因素 | 综述 |
 
 ## 证据小结
 

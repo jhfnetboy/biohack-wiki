@@ -44,6 +44,18 @@ sources:
     title: "Ozcam M et al. (2024). The gut-airway microbiome axis in health and respiratory diseases. Nat Rev Microbiol 22:492-506"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23734647/"
+    title: "Dickson RP, Erb-Downward JR, Huffnagle GB (2013). The role of the bacterial microbiome in lung disease. Expert Rev Respir Med 7:245-257"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30975495/"
+    title: "Budden KF et al. (2019). Functional effects of the microbiota in chronic respiratory disease. Lancet Respir Med 7:907-920"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31699101/"
+    title: "Kumpitsch C et al. (2019). The microbiome of the upper respiratory tract in health and disease. BMC Biol 17:87"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 24
 ---
@@ -61,13 +73,15 @@ The respiratory tract, from the nostrils to the lung alveoli, carries communitie
 
 ## The healthy respiratory tract
 
-The lungs were long considered sterile; molecular methods changed that view (Charlson et al., 2011; Natalini et al., 2023). Charlson et al. sampled six healthy people intensively along the respiratory tract. Lung bacterial communities were indistinguishable in composition from the upper airways but 2 to 4 logs lower in biomass; lung-specific sequences were rare and not shared among individuals, and there was no unique lung microbiome. Natalini et al. (2023) describe the lung microbiome as low-biomass and dominated by dynamic fluxes of microbial immigration and clearance, so its composition is fluid rather than fixed.
+The lungs were long considered sterile; molecular methods changed that view (Charlson et al., 2011; Dickson et al., 2013; Natalini et al., 2023). Charlson et al. sampled six healthy people intensively along the respiratory tract. Lung bacterial communities were indistinguishable in composition from the upper airways but 2 to 4 logs lower in biomass; lung-specific sequences were rare and not shared among individuals, and there was no unique lung microbiome. Natalini et al. (2023) describe the lung microbiome as low-biomass and dominated by dynamic fluxes of microbial immigration and clearance, so its composition is fluid rather than fixed.
 
 Man et al. (2017) describe the respiratory microbiota as probably acting as a gatekeeper that provides resistance to colonization by respiratory pathogens, and possibly involved in maturation and homeostasis of respiratory physiology and immunity.
 
 ## Disease associations
 
 Hilty et al. (2010) compared airway microbiota in adults with asthma or COPD and controls, and in children. Pathogenic Proteobacteria, particularly *Haemophilus*, were much more frequent in the bronchi of adult asthmatics or COPD patients than controls, with similar increases in asthmatic children; *Prevotella* was more frequent in controls. The authors suggest the bronchial microbiota is disturbed in asthmatic airways. These are associations.
+
+Reviews of chronic respiratory disease describe changes in microbial diversity or abundance associated with asthma, cystic fibrosis, bronchiectasis and COPD, involving bacteria, viruses and fungi from the upper and lower tract; Budden et al. (2019) say the functional mechanisms are only beginning to be elucidated and discuss whether microbiota could influence the efficacy of common therapies. The upper respiratory tract provides several niches: Kumpitsch et al. (2019) review how local communities are shaped by the site within the tract and by ageing, disease, immune responses, olfaction and smoking.
 
 ## The gut-lung axis
 
@@ -93,6 +107,9 @@ Because lung samples contain very little bacterial DNA, contamination from reage
 | Enaud 2020 | Review | Gut-lung axis | Review |
 | Natalini 2023 | Review | Lung microbiome is low-biomass and dynamic | Review |
 | Ozcam 2024 | Review | Gut-airway axis in respiratory diseases | Review |
+| Dickson 2013 | Review | Lower respiratory tract has a distinct microbiota; significance undetermined | Review |
+| Budden 2019 | Review | Microbiome changes in chronic respiratory disease; function being elucidated | Review |
+| Kumpitsch 2019 | Review | Upper respiratory tract microbiome niches and influencing factors | Review |
 
 ## Evidence summary
 
