@@ -60,6 +60,10 @@ sources:
     title: "ClinicalTrials.gov search: L-theanine (60 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21040626/"
+    title: "Giesbrecht T et al. (2010). L-theanine and caffeine improve cognitive performance and subjective alertness. Nutr Neurosci 13(6):283-90"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -89,6 +93,8 @@ sidebar:
 - **Payne 等（2025）。** 健康参与者中茶/茶氨酸/茶氨酸+咖啡因的 50 项 RCT 系统评价（≥1 项荟萃 15 项）。茶氨酸+咖啡因相对安慰剂在部分急性认知/情绪对比上呈小到中等优势（如选择反应时、数字警觉准确度、注意切换准确度、总体情绪），**置信区间常跨越方向/幅度不确定性**；单独茶氨酸在一项汇总对比中利于选择反应时。作者认为可能有认知/情绪获益并呼吁接近茶当量的自由生活研究——非产品叠加指南。
 
 2026 年 12 月 10 日，ClinicalTrials.gov 检索“L-theanine”返回 60 条记录。
+- **Giesbrecht 等（2010）。** 随机对照实验室研究：L-茶氨酸 + 咖啡因组合相对对照改善认知表现并提高主观警觉——常被消费“聪明咖啡”叙事引用的经典组合试验。小样本急性实验室信号；不确立慢性健康获益，也不能替代睡眠。
+
 
 ## 监管
 

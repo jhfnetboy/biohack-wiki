@@ -60,6 +60,10 @@ sources:
     title: "ClinicalTrials.gov search: L-theanine (60 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21040626/"
+    title: "Giesbrecht T et al. (2010). L-theanine and caffeine improve cognitive performance and subjective alertness. Nutr Neurosci 13(6):283-90"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -89,6 +93,8 @@ Caffeine is the most widely used psychoactive substance in food, and L-theanine 
 - **Payne et al. (2025).** Systematic review of 50 RCTs (15 in ≥1 meta-analysis) of tea / theanine / theanine+caffeine in healthy participants. Theanine+caffeine vs placebo showed small-to-moderate advantages on selected acute cognition/mood contrasts (e.g. choice reaction time, digit vigilance accuracy, attention-switching accuracy, overall mood) with **wide CIs** often spanning uncertainty about direction/magnitude; theanine alone favoured choice reaction time in one pooled contrast. Authors conclude possible cognitive/mood benefit and call for tea-equivalent free-living research — not a product stack guide.
 
 On 10 December 2026, ClinicalTrials.gov returned 60 records for "L-theanine".
+- **Giesbrecht et al. (2010).** Randomised controlled lab study: L-theanine + caffeine combination improved cognitive performance and increased subjective alertness vs control conditions as reported — classic combination trial often cited in consumer “smart coffee” framing. Small acute lab signal; does not establish chronic wellness benefit or replace sleep.
+
 
 ## Regulation
 
