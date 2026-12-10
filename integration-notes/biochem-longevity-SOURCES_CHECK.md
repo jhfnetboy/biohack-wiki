@@ -183,3 +183,5 @@ esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 362164
 
 - psychedelic-microdosing: Meshkat 2026 (PMID 42593636) healthy-adult meta — RCT nulls for depression/anxiety/stress
 - AKG Pabis 42166733; NAD Orr/NICE; Urolithin Zhao; Mannick 2021 detail earlier in evening
+
+- 2026-12-10: Couto-Alfonso 2026 IF older adults (PMID 42124054); CREDENCE Perkovic 2019 (PMID 30990260) on SGLT2.

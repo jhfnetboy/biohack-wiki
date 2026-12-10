@@ -29,6 +29,10 @@ sources:
     title: "Zinman B et al. (2015). Empagliflozin, cardiovascular outcomes, and mortality in T2DM (EMPA-REG OUTCOME). N Engl J Med 373(22):2117-28"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30990260/"
+    title: "Perkovic V et al. (2019). Canagliflozin and renal outcomes in T2DM and nephropathy (CREDENCE). N Engl J Med 380(24):2295-2306"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31495651/"
     title: "Neuen BL et al. (2019). SGLT2 inhibitors for prevention of kidney failure in T2DM: systematic review and meta-analysis. Lancet Diabetes Endocrinol 7(11):845-854"
     accessed: "2026-12-10"
@@ -73,6 +77,7 @@ SGLT2 抑制剂（“flozin”类）使肾脏经尿排出更多葡萄糖。结�
 | EMPA-REG 主要 CV 结局？ | 恩格列净更低（10.5% vs 12.1%，HR 0.86）。 | 大型 RCT |
 | CV 死亡 / 心衰住院？ | 更低（EMPA-REG 摘要中相对降低 38% 与 35%）。 | 大型 RCT |
 | T2DM 肾衰竭（类别）？ | 荟萃分析支持肾脏保护。 | 荟萃分析 |
+| CREDENCE（卡格列净，DKD）？ | 相对安慰剂降低主要肾脏复合终点。 | 大型 RCT |
 | 常见不良效应？ | 生殖器感染增加。 | 试验安全性 |
 
 ## 人体证据
