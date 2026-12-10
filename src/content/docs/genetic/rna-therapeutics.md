@@ -114,9 +114,10 @@ Alnylam (RNAi), Ionis (ASO), and partners such as Novartis (inclisiran) dominate
 
 ## Open questions
 
-- Which extrahepatic delivery chemistries will match GalNAc-liver success for CNS and muscle?
-- How durable must silencing be before patients prefer annual RNA doses over one-time editors?
-- What long-term safety surveillance is adequate for chronically dosed oligos?
+- Will GalNAc RNAi dosing frequency keep improving enough to blunt the “one-and-done” CRISPR value proposition for liver targets?
+- How should labels communicate pregnancy/breastfeeding data gaps for chronically dosed oligos?
+- When do real-world adherence failures erase Phase 3 LDL or neuropathy gains?
+
 
 ## Limits
 

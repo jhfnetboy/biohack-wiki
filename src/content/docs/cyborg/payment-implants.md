@@ -114,6 +114,7 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [VeriChip and medical ID](/cyborg/verichip-and-medical-id/)
 - [RFID and NFC implants](/cyborg/rfid-nfc-implants/)
 - [Workplace microchipping](/cyborg/workplace-microchipping/)
 - [Cyborg ethics and consent](/cyborg/cyborg-ethics/)

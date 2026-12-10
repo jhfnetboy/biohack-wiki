@@ -1074,3 +1074,8 @@ Spot-checked page numbers against previously fetched abstracts / known sources:
 | --- | --- | --- |
 | companies/ptc-therapeutics | Bushby 25042182 (13% nonsense; 6MWD Δ31.3 m; post hoc P=0.056); EMA Translarna 200; ptcbio.com 200 | OK; borderline P reported honestly |
 | genetic/in-vivo-editing Musunuru | PMID 40373211 abstract: 50% early-infancy mortality cite; 2 infusions ~7–8 mo; 7-week window; scavenger halved; no SAE | OK |
+
+## 2026-12-10 ~18:05 UTC+7 — newest-company URL recheck (35 URLs)
+
+- OK except: EMA EPAR hemgenix/libmeldy/roctavian/spinraza/zolgensma **429** (rate limit); FDA SCD press **401** flake (content previously retrieved 8 Dec 2023 Casgevy+Lyfgenia).
+- No link removals; product pages/PubMed remain primary where press flakes.

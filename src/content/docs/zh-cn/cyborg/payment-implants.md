@@ -110,6 +110,7 @@ BBC（2022）报道支付芯片创业公司与早期采用者。数字多为公�
 
 ## 另见
 
+- [VeriChip 与医用身份](/zh-cn/cyborg/verichip-and-medical-id/)
 - [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
 - [职场微芯片](/zh-cn/cyborg/workplace-microchipping/)
 - [医疗免责声明](/zh-cn/disclaimer/)

@@ -134,10 +134,9 @@ This page lists no prices and endorses no kit or clinic.
 
 ## Open questions
 
-- How will remanded CRISPR patent interference issues reshape licensing costs for clinical programmes after the 2025 Federal Circuit opinion?
-- Can prime and base editors fully displace nuclease Cas9 for therapies where indel by-products are unacceptable?
-- What surveillance duration is enough to bound oncogenic risk after ex vivo CRISPR HSPC products?
-- Will in-vivo CRISPR recover regulatory momentum after 2025 ATTR-CM liver-toxicity holds (see [in-vivo editing](/genetic/in-vivo-editing/))?
+- Which delivery platforms will make in-vivo CRISPR as reproducible as approved AAV gene-replacement products?
+- How should payers compare one-time CRISPR HSPC therapies with lifelong RNAi/ASO regimens for the same proteins?
+- What minimal long-term malignancy surveillance is enough after myeloablative ex-vivo CRISPR?
 
 
 ## Limits

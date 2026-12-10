@@ -117,6 +117,7 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Payment implants](/cyborg/payment-implants/)
 - [RFID and NFC implants](/cyborg/rfid-nfc-implants/)
 - [Implant biocompatibility and regulation](/cyborg/implant-biocompatibility-regulation/)
 - [Cyborg ethics and consent](/cyborg/cyborg-ethics/)
