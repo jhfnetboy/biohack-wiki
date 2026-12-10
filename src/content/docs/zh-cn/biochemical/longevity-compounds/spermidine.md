@@ -89,6 +89,10 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 
 Wirth 等（2018）在有痴呆风险的老年人中报告记忆中等效应信号（Cohen's d 约 0.77）；需更大重复。Schwarz 等（2018）侧重安全性/耐受性。
 
+## 人体证据细节
+
+Wirth 2018 是高危老年人中的小样本阳性记忆信号。SmartAge（Schwarz 2022）更大（n=100，12 个月，主观认知下降）且**主要记忆辨别终点阴性**，不良事件平衡——对过度解读早期亚精胺认知热情是有用提醒。Schwarz 2018 主要谈安全/耐受。机制性禁食–自噬论文（Hofer 2024）不能覆盖这些人体认知结果。
+
 ## 争议
 
 - **Supplement wheat-germ extracts** vary widely; content was not assayed here.

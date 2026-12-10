@@ -49,35 +49,62 @@ sources:
 sidebar:
   order: 4
 ---
-
-无营养不良的热量限制（CR）是许多动物中延长寿命的经典非药物干预。CALERIE 是非肥胖成人持续 CR 的主要随机人体试验。本页介绍其心血管代谢结果。不提供饮食方案。本页不是医疗建议。
+无营养不良的热量限制（CR）是许多动物中延长寿命的经典非药物干预。CALERIE 是非肥胖成人持续 CR 的主要随机人体试验。本页介绍其心脏代谢结果。不提供膳食计划。
 
 ## 一览
 
 | 问题 | 简短答案 | 证据 |
 | --- | --- | --- |
-| 参与者达到 25% CR 了吗？ | 两年平均约达到 11.9% 限制。 | RCT |
+| 受试者达到 25% CR 吗？ | 2 年实际平均限制约 11.9%。 | RCT |
 | 体重/脂肪？ | 持续 −7.5 kg；约 71% 为脂肪量。 | RCT |
-| 心血管代谢指标？ | 血脂、血压、CRP、胰岛素敏感性改善。 | RCT |
-| 人体寿命已证明？ | CALERIE 未证明（两年风险标志，非死亡率）。 | — |
+| 心脏代谢标记？ | 血脂、血压、CRP、胰岛素敏感性改善。 | RCT |
+| 已证明人类寿命？ | CALERIE 未证明（2 年风险标记，非死亡）。 | — |
 
-## 机制备注
+## 机制笔记
 
-CALERIE 的人体价值是无营养不良的受控能量限制，以心血管代谢风险标志为主要公开结局。肌肉转录组随访（Das 2023）问 CR 是否改变长寿相关基因程序——机制色彩，非寿命延长证明。
+CALERIE 的人体价值在于无营养不良的受控能量限制，以心脏代谢风险标记为主要公开结局。肌肉转录组随访（Das 2023）问 CR 是否移动与长寿相关的基因程序——机制色彩，不是寿命延长证明。
 
 ## 人体证据
 
-- **Kraus 等（2019）— CALERIE 2 期探索性结局。** 218 人开始 25% CR（n=143）或自由饮食对照（n=75）。实际摄入减少 11.9% vs 0.8%；体重 −7.5 kg vs +0.1 kg。两年中 LDL-C、总/HDL 比值、收缩压与舒张压、CRP 与胰岛素敏感性指数持续改善。
+- **Kraus 等（2019）— CALERIE 2 期探索结局。** 218 名成人开始 25% CR（n=143）或随意对照（n=75）。实际摄入减少 11.9% vs 0.8%；体重 −7.5 kg vs +0.1 kg。2 年内 LDL-C、总/HDL 比值、收缩/舒张压、CRP 与胰岛素敏感性指数持续改善。
+- **Das 等（2023）。** CALERIE 肌肉转录组——CR 调节应激反应与长寿相关基因转录。
+- 相关行为工作：Dorling 等（2025）考察 CALERIE 长期 CR 期间体力活动能量消耗。
 
-## 简史与未决问题
+## 简史
 
-动物 CR 延寿是老年科学经典非药物参照。CALERIE 把目标 25% 限制转化到非肥胖成人，测量风险标志而非死亡；实际达到约 12%。开放问题包括停止后获益是否持续、与运动能量消耗的权衡，以及与无热量赤字的限时进食比较。
+动物 CR 寿命效应可追溯到二十世纪初啮齿类工作；现代老年科学把 CR 当作参考非药物干预。CALERIE 把*目标* 25% 限制翻译到非肥胖人类，测量风险标记而非死亡。实际限制（~12%）低于目标——对任何生活方式“方案”都是依从性教训。
+
+## 未决问题
+
+- CR 结束后心脏代谢获益是否持续？
+- CR 与运动能量消耗如何权衡（Dorling 2025）？
+- 锁定的衰老生物标志（[Moqri 框架](/zh-cn/goals/longevity/blueprint-bryan-johnson/)）能否在标准化验之外显示可靠 CR 效应？
+- CR 与无热量赤字的限时进食比较（[间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)）。
+
+## 争议
+
+- **依从差距。** 规定 25% vs 实际 ~12% 影响动物到人类翻译的解读。
+- **CR vs TRE。** 仅时间安排不等于能量限制（[间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)；Liu 2022）。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| 持续 CR 改善人类心脏代谢风险标记 | A | Kraus 2019 |
+| CALERIE 证明更长人类寿命 | 不支持 | — |
+
+## 本站相关页
+
+CALERIE 亦在 [试验](/zh-cn/trials/calerie/) 下有摘要。无保证能量赤字的生活方式时间安排见 [间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)。药理营养感知对照包括 [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/) 与 [二甲双胍](/zh-cn/biochemical/longevity-compounds/metformin/)。
+
+## 限度
+
+不提供热量目标、禁食时间表或临床 CR 项目。
 
 ## 另见
-
-- [Blueprint 案例（批评）](/zh-cn/goals/longevity/blueprint-bryan-johnson/)
 
 - [间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)
 - [NIA ITP](/zh-cn/goals/longevity/nia-itp/)
 - [延寿目标](/zh-cn/goals/longevity/)
+- [Blueprint 案例（批评）](/zh-cn/goals/longevity/blueprint-bryan-johnson/)
 - [CALERIE：健康成人两年热量限制](/zh-cn/trials/calerie/)

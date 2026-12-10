@@ -90,6 +90,10 @@ Polyamine pathways intersect autophagy and translation control. Madeo et al. (20
 | Schwarz et al. 2018 | Safety/tolerability; older adults with subjective cognitive decline | Focused on safety/tolerability in mice and humans |
 | SmartAge protocol (Wirth 2019) | SCD RCT protocol paper | Larger follow-on design; check trial registries for outcomes |
 
+## Human evidence detail
+
+Wirth 2018 was a small positive memory signal in at-risk older adults. SmartAge (Schwarz 2022) was larger (n=100, 12 months, SCD) and **null on the primary mnemonic discrimination endpoint**, with balanced adverse events — a useful caution against over-reading early spermidine cognition enthusiasm. Schwarz 2018 primarily addressed safety/tolerability. Mechanistic fasting–autophagy papers (Hofer 2024) do not override these human cognition results.
+
 ## Controversies
 
 - **Supplement wheat-germ extracts** vary widely; content was not assayed here.

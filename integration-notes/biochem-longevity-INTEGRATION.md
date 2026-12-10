@@ -253,3 +253,7 @@ Merged `origin/main` (integrator maturity/type/description fixes). Deepened thin
 ## Evening note 19:24 +07
 
 Deepened senolytics (Hickson DKD), apoB physiology (Glavinovic), GLP-1 bridge (Sattar SURPASS CV meta; Kosiborod HFpEF pool). No dosing strings from abstracts.
+
+## Evening note 19:25 +07
+
+Rhodiola Olsson SHR-5 added with Punja negative contrast retained. Thin ZH magnesium and CALERIE pages expanded to match EN. Continuing ZH twin catch-up and EN deepen; no deploy.

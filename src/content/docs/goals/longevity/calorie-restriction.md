@@ -94,6 +94,10 @@ Animal CR lifespan effects date to early twentieth-century rodent work; modern g
 | Sustained CR improves cardiometabolic risk markers in humans | A | Kraus 2019 |
 | CALERIE proves longer human lifespan | Not supported | — |
 
+## Related pages on this wiki
+
+CALERIE is also summarised under [trials](/trials/calerie/). Lifestyle timing without guaranteed energy deficit is covered on [intermittent fasting](/biochemical/metabolic/intermittent-fasting/). Pharmacologic nutrient-sensing contrasts include [rapamycin](/biochemical/longevity-compounds/rapamycin/) and [metformin](/biochemical/longevity-compounds/metformin/).
+
 ## Limits
 
 No calorie targets, fasting schedules or clinical CR programs.

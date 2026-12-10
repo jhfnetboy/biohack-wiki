@@ -161,3 +161,9 @@ No dosing amounts added from SYDNEY 2 / GuidAge abstracts. `npm run check` passe
 - glp1 bridge: Sattar 2022 tirzepatide CV meta (35210595); Kosiborod 2024 HFpEF pool (39222642) — no weekly mg amounts
 - magnesium / GlyNAC: mechanism/history notes
 EN+ZH; npm check OK.
+
+## Deepen batch ~19:25 +07
+
+- rhodiola: Olsson 2009 SHR-5 (PMID 19016404) — no tablet/mg amounts
+- ZH magnesium full mirror; ZH calorie-restriction full; ZH rhodiola/spermidine
+- spermidine: SmartAge null emphasis
