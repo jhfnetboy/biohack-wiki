@@ -1,0 +1,100 @@
+---
+title: "Omega-3 脂肪酸"
+titleZh: "Omega-3 脂肪酸"
+description: "海洋 n-3 脂肪用于心脏与癌症预防：VITAL 主要终点阴性、REDUCE-IT 中 icosapent ethyl 获益、STRENGTH 中 omega-3 羧酸阴性，以及为何制剂不同。本页不是医疗建议。"
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "EPA"
+  - "DHA"
+  - "icosapent ethyl"
+  - "Vascepa"
+  - "fish oil"
+compoundClass:
+  - "long-chain polyunsaturated fatty acids"
+approvedProducts:
+  - "Vascepa (icosapent ethyl): FDA-approved to reduce CV risk on maximally tolerated statin therapy in selected adults with elevated triglycerides"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Dietary supplements are widely sold. Icosapent ethyl (Vascepa) is an FDA-approved prescription drug for cardiovascular risk reduction in labelled populations. High-dose mixed omega-3 products have separate labels."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415637/"
+    title: "Manson JE et al. (2019). Marine n-3 fatty acids and prevention of CVD and cancer (VITAL). N Engl J Med 380(1):23-32"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+    title: "Bhatt DL et al. (2019). Cardiovascular risk reduction with icosapent ethyl (REDUCE-IT). N Engl J Med 380(1):11-22"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33190147/"
+    title: "Nicholls SJ et al. (2020). High-dose omega-3 CA vs corn oil (STRENGTH). JAMA 324(22):2268-2280"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c1a2828-1583-4414-ab22-a60480e8e508"
+    title: "DailyMed. VASCEPA (icosapent ethyl) — FDA prescribing information (setid 9c1a2828-1583-4414-ab22-a60480e8e508)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39758310/"
+    title: "Zhang W et al. (2024). Unraveling discrepancies between REDUCE-IT and STRENGTH. Front Nutr 11:1490953"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415629/"
+    title: "Manson JE et al. (2019). Vitamin D arm of VITAL (shared platform). N Engl J Med 380(1):33-44"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=icosapent%20ethyl"
+    title: "ClinicalTrials.gov search: icosapent ethyl (checked 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34710343/"
+    title: "Verma S et al. (2021). REDUCE-IT CABG subgroup. Circulation 144(23):1845-1855"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33993205/"
+    title: "Nissen SE et al. (2021). Achieved ω-3 levels and MACE in STRENGTH: secondary analysis. JAMA Cardiol 6(8):910-917"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 11
+---
+来自鱼油的 omega-3 脂肪酸（EPA 与 DHA）是心脏病领域研究最多的补充剂之一。结果高度依赖产品：纯化 EPA 乙酯药物在一项大型结局试验中成功，而混合高剂量羧酸产品与预防试验中的标准补充剂量则否。本页区分这些发现。不提供剂量。
+
+## 一览
+
+| 问题 | 简短答案 | 证据 |
+| --- | --- | --- |
+| VITAL（1 g/日海洋 n-3，一级预防）？ | 未降低主要 CVD 或癌症。 | 大型 RCT |
+| REDUCE-IT（icosapent ethyl，高危、高 TG、他汀）？ | 主要事件 17.2% vs 22.0%（HR 0.75）。 | 大型 RCT |
+| STRENGTH（omega-3 羧酸 vs 玉米油）？ | 无差异（HR 0.99）；因无效提前终止。 | 大型 RCT |
+| Vascepa 获批了吗？ | 是，用于标签人群在他汀基础上的心血管风险降低。 | FDA 说明书 |
+
+## 人体证据
+
+- **VITAL n-3 组（Manson 等 2019）。** 25,871 人，中位 5.3 年。主要 CVD：386 vs 419（HR 0.92）。浸润性癌症 HR 1.03。总心梗作为次要终点较低（HR 0.72）。全因死亡率 HR 1.02。
+- **REDUCE-IT（Bhatt 等 2019）。** 8,179 名他汀治疗、甘油三酯升高患者，中位 4.9 年。主要终点 17.2% vs 22.0%（HR 0.75）。心血管死亡 4.3% vs 5.2%（HR 0.80）。房颤/扑动住院更多（3.1% vs 2.1%）。
+- **STRENGTH（Nicholls 等 2020）。** 13,078 人。Omega-3 CA vs 玉米油：12.0% vs 12.2%（HR 0.99）。因获益概率低提前终止。
+
+## 监管
+
+Vascepa（icosapent ethyl）适应证为：在最大耐受他汀基础上，用于甘油三酯升高（≥150 mg/dL）且有确诊心血管疾病或糖尿病伴额外危险因素的成人，降低心梗、卒中、冠脉血运重建与不稳定心绞痛住院（DailyMed）。非处方鱼油补充剂不可与该标签产品互换。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| 标准海洋 n-3 补充剂预防主要 CVD（VITAL 主要） | A，不支持 | VITAL 2019 |
+| Icosapent ethyl 降低标签高危患者缺血事件 | A | REDUCE-IT 2019 |
+| 高剂量混合 omega-3 CA 相对玉米油降低 MACE | A，不支持 | STRENGTH 2020 |
+
+## 另见
+
+- [维生素 D](/zh-cn/biochemical/metabolic/vitamin-d/)
+- [ApoB 与血脂](/zh-cn/biochemical/metabolic/apob-lipids/)
+- [代谢健康总览](/zh-cn/biochemical/metabolic/)

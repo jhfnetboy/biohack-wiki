@@ -52,3 +52,4 @@ compoundClass:
 - [Survodutide](/zh-cn/peptides/survodutide/)
 - [进口警报 66-80](/zh-cn/regulation/import-alert-66-80/)
 - [研究用标识笔记](/zh-cn/regulation/research-use-peptides-us/)
+- [Retatrutide：2 期试验与 TRIUMPH-1 三期结果](/zh-cn/trials/retatrutide-phase-2-3/)

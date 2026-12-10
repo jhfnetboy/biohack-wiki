@@ -1,0 +1,113 @@
+---
+title: "17α-Estradiol (ITP)"
+titleZh: "17α-雌二醇（ITP）"
+description: "C17 epimer of estradiol that extends male mouse lifespan in the NIA Interventions Testing Program, with weak female effects and mild feminisation — not a human longevity therapy. No doses."
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "17-alpha-estradiol"
+  - "17α-E2"
+  - "EST (ITP)"
+compoundClass:
+  - "steroidal estrogen epimer"
+mechanism: "Weakly estrogenic C17 epimer of 17β-estradiol; many male-biased metabolic and lifespan effects in mice appear ERα-linked (Santín-Márquez 2026 review)."
+evidenceLevel: "D"
+layer: "intervene"
+goals:
+  - extend
+maturity: "research"
+regulatoryStatus: "Research compound in aging biology. Not an FDA-approved longevity drug. Distinct from therapeutic 17β-estradiol products used in menopausal hormone therapy."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24245565/"
+    title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27312235/"
+    title: "Strong R et al. (2016). Longer lifespan in male mice treated with a weakly estrogenic agonist, antioxidant, α-glucosidase inhibitor or Nrf2-inducer. Aging Cell 15(5):872-84"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42142594/"
+    title: "Santín-Márquez R et al. (2026). 17α-Estradiol: mildly feminizing estrogen with sex-specific metabolic and lifespan benefits. Ageing Res Rev 119:103182"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35032571/"
+    title: "Isola JVV et al. (2022). Mild calorie restriction, but not 17α-estradiol, extends ovarian reserve and fertility in female mice. Exp Gerontol 159:111669"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39570905/"
+    title: "Corder KM et al. (2024). Negative effects of lifespan-extending intervention on resilience in mice. PLoS One 19(11):e0312440"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.nia.nih.gov/research/dab/interventions-testing-program-itp"
+    title: "NIA Interventions Testing Program"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/search?term=17-alpha-estradiol"
+    title: "ClinicalTrials.gov search: 17-alpha-estradiol (26 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36599349/"
+    title: "López-Otín C et al. (2023). Hallmarks of aging: an expanding universe. Cell 186(2):243-278"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 30
+---
+
+17α-Estradiol (17α-E2) is a C17 epimer of the canonical estrogen 17β-estradiol. In the NIA Interventions Testing Program (ITP) it extended lifespan **preferentially in male** genetically heterogeneous mice, with little or no female lifespan gain and only mild feminising effects relative to 17β-E2. It is a research tool, not a human anti-aging prescription. This page summarises ITP and related mouse work. It gives no human regimens.
+
+## History
+
+17α-E2 entered the ITP portfolio as a weakly estrogenic candidate distinct from menopausal 17β-estradiol products. Male-biased lifespan extension became a recurring ITP theme shared with acarbose and later canagliflozin.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| Male mouse median lifespan (ITP)? | Harrison 2014: +12% median in males; no significant female lifespan effect. | Multi-site mouse RCT-like ITP |
+| Higher dose follow-up? | Strong 2016: threefold higher dose robustly extended male median and maximal lifespan; still male-only. | ITP |
+| Human longevity trials? | Not established as a longevity drug in sources here. | — |
+| Same as menopausal estradiol? | No — different epimer; MHT uses 17β pathways/products. | Review |
+
+## Mechanism and sex bias
+
+Santín-Márquez et al. (2026) review 17α-E2 as a mildly feminising estrogen with sex-specific metabolic and lifespan benefits in males, many actions involving estrogen receptor α. Genomic vs non-genomic route and the molecular basis of male-biased efficacy remain open. Isola et al. (2022) found mild calorie restriction — not 17α-E2 — extended ovarian reserve/fertility measures in female mice, underscoring sex- and endpoint-specificity.
+
+## Key ITP results
+
+| Study | Design note | Main lifespan finding |
+| --- | --- | --- |
+| Harrison et al. 2014 | Heterogeneous mice, three sites; EST among four agents | Male median lifespan +12% (P=0.002); max lifespan not significantly increased; **no** female lifespan change |
+| Strong et al. 2016 | Higher and lower EST doses vs prior ITP | Threefold higher dose: robust male median **and** maximal lifespan extension; still males only |
+
+Site-to-site heterogeneity mattered in 2014 (stronger benefit at one site). Body-weight changes did not fully explain the sex difference.
+
+## Controversies and open questions
+
+- **Translation:** Mouse ITP wins do not imply safe or effective human use; estrogenic agents carry sex-specific risks.
+- **Resilience tradeoffs:** Corder et al. (2024) report negative effects of some lifespan-extending interventions on resilience endpoints in mice — relevant context when a compound lengthens life under protected conditions.
+- **Confusion with 17β-E2 / MHT:** Readers should not treat this page as guidance for menopausal hormone therapy ([MHT page](/biochemical/hormones/menopausal-hormone-therapy/)).
+- **Open:** optimal biological hypothesis (metabolic vs reproductive axis), female null mechanisms, and whether any human biomarker program is justified.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Extends male HET3 mouse lifespan (ITP) | D (animal multi-site) | Harrison 2014; Strong 2016 |
+| Extends female mouse lifespan | Not supported in ITP reports above | Harrison 2014 |
+| Proven human longevity drug | Not supported | — |
+
+## Limits
+
+No human dosing, compounding, or off-label hormone advice. Animal dietary study conditions are not prescriptions.
+
+## See also
+
+- [NIA Interventions Testing Program](/goals/longevity/nia-itp/)
+- [Acarbose (ITP)](/biochemical/longevity-compounds/acarbose/)
+- [Menopausal hormone therapy](/biochemical/hormones/menopausal-hormone-therapy/)
+- [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
