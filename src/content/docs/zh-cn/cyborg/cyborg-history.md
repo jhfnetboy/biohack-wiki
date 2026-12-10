@@ -83,6 +83,19 @@ Clynes 与 Kline 的宇航员控制论写作把赛博格定为扩展稳态的人
 
 脑机接口 → [神经科技](/zh-cn/neurohacking/)。肢体假肢 → [仿生](/zh-cn/bionic/)。本文件夹聚焦非神经皮下硬件。
 
+## 时间线表
+
+| 年份 | 节点 | 来源类型 |
+| --- | --- | --- |
+| 1960 | Clynes 与 Kline 在航天适应写作中创造 “cyborg” | 领域史 |
+| 1998 | Warwick RFID 风格手臂植入演示 | CNN |
+| 2003 | Warwick 正中神经阵列论文 | *Arch Neurol*（神经边界） |
+| 2004 | FDA II 类植入式射频患者 ID 应答器路径 | 21 CFR / 指导 |
+| 2000 年代中 | Harbisson 天线 / 护照叙事 | 二级媒体 |
+| 2012–2014 | Grinder 磁体文化；Circadia 植入 | WIRED；博物馆 |
+| 2017–2022 | 职场与支付芯片采用报道 | AP；BBC |
+| 2018 | Eversense 植入式 CGM FDA 批准（受监管对照） | FDA |
+
 ## 未决问题
 
 - 博物馆与历史学者应如何归档 grinder 器物而不美化不安全实践？
