@@ -241,3 +241,7 @@ Propose (do not create layout changes without permission). Sourced anchors only:
 - Longevity-compounds: 13 (incl. acarbose, 17α-E, lithium)
 - Goals/longevity: 5 (incl. Blueprint)
 - SOURCES_CHECK.md present on branch
+
+## Evening deepen continues (past 18:30 +07)
+
+SELECT, Newhouse, SmartAge null, Whitfield runners, Martin Cochrane KD, etc. See git log on enrich/biochem-longevity.

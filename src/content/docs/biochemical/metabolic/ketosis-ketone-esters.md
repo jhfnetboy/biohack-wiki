@@ -52,6 +52,10 @@ sources:
     title: "Lowe DA et al. (2020). TREAT RCT (dietary pattern context for metabolic interventions). JAMA Intern Med 180(11):1491-1499"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26859528/"
+    title: "Martin K et al. (2016). Ketogenic diet and other dietary treatments for epilepsy. Cochrane Database Syst Rev 2:CD001903"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -71,6 +75,7 @@ Ketosis is a metabolic state with elevated ketone bodies (mainly β-hydroxybutyr
 
 - **Cox et al. (2016).** Five studies in 39 high-performance athletes using a ketone ester without caloric restriction. Ketosis decreased muscle glycolysis and plasma lactate, provided an alternative substrate for oxidative phosphorylation, and increased intramuscular triacylglycerol oxidation during exercise even with normal glycogen, co-ingested carbohydrate and elevated insulin. The paper frames endurance implications rather than clinical disease outcomes.
 - **Margolis and O'Fallon (2020).** Systematic review of ketone supplementation for physical performance — concludes utility is not settled as a general enhancer (see full review for study-level detail).
+- **Epilepsy — Cochrane (Martin et al. 2016).** Dietary treatments including ketogenic diet for epilepsy — foundational systematic review lane distinct from sports ketone esters.
 - **Epilepsy.** Ruan et al. (2022) and Pizzo et al. (2022) overview systematic reviews/meta-analyses of ketogenic diets for seizures — a clinical nutrition indication distinct from sports drinks.
 
 On 10 December 2026, ClinicalTrials.gov listed 114 records for "ketone ester".

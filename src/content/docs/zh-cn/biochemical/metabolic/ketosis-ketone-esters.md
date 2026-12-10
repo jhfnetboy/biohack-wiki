@@ -52,6 +52,10 @@ sources:
     title: "Lowe DA et al. (2020). TREAT RCT (dietary pattern context for metabolic interventions). JAMA Intern Med 180(11):1491-1499"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26859528/"
+    title: "Martin K et al. (2016). Ketogenic diet and other dietary treatments for epilepsy. Cochrane Database Syst Rev 2:CD001903"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
