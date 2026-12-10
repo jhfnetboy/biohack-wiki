@@ -22,6 +22,14 @@ regulatoryStatus: "No FDA-approved human epigenome-editing medicine was identifi
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23452860/"
+    title: "Qi LS et al. (2013). Repurposing CRISPR as an RNA-guided platform for sequence-specific control of gene expression. Cell 152(5):1173-1183"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23849981/"
+    title: "Gilbert LA et al. (2013). CRISPR-mediated modular RNA-guided regulation of transcription in eukaryotes. Cell 154(2):442-451"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/25849900/"
     title: "Hilton IB et al. (2015). Epigenome editing by a CRISPR-Cas9-based acetyltransferase… Nat Biotechnol 33(5):510-517"
     accessed: "2026-12-10"
@@ -62,12 +70,13 @@ sidebar:
   order: 18
 ---
 
-表观基因组编辑使用可编程 DNA 结合蛋白（通常是无核酸酶活性的 Cas9，**dCas9**）融合染色质修饰结构域，在**不切断 DNA 双螺旋**的情况下上调或下调基因。里程碑工具论文包括 Hilton 等（2015）dCas9-p300 激活与 Nuñez 等（2021）CRISPRoff 可遗传沉默。**这是研究技术——不是消费级试剂盒类别。**
+表观基因组编辑使用可编程 DNA 结合蛋白（通常是无核酸酶活性的 Cas9，**dCas9**）融合染色质修饰结构域，在**不切断 DNA 双螺旋**的情况下上调或下调基因。奠基性 **CRISPRi** 论文（Qi 等 2013；Gilbert 等 2013）显示催化失活 Cas9 可在不切割 DNA 的情况下抑制或激活转录；Hilton 等（2015）加入 dCas9-p300 组蛋白乙酰化，Nuñez 等（2021）提出 CRISPRoff 可遗传沉默。**这是研究技术——不是消费级试剂盒类别。**
 
 ## 一览
 
 | 工具 / 论文 | 作用 | 来源 |
 | --- | --- | --- |
+| CRISPRi 奠基（Qi / Gilbert 2013） | 催化失活 Cas9 + gRNA 阻断转录（先细菌后真核）；融合招募抑制/激活结构域且无 DSB；Gilbert 的 RNA-seq 显示高特异性 | *Cell* |
 | dCas9-p300（Hilton 2015） | dCas9 融合 p300 乙酰转移酶核心；沉积 H3K27ac；可从启动子与近/远端增强子激活；单条 gRNA 即可 | *Nat Biotechnol* |
 | CRISPRoff（Nuñez 2021） | 瞬时 dCas9 融合写入器建立 DNA 甲基化 + 抑制性组蛋白修饰；沉默可经细胞分裂与干细胞→神经元分化维持 | *Cell* |
 | 相对核酸酶 CRISPR | 无故意双链断裂；脱靶与持久性剖面不同于切割型药物 | 工具论文 |
@@ -79,8 +88,9 @@ sidebar:
 
 经典 CRISPR-Cas9 药物（如 [Casgevy](/zh-cn/genetic/casgevy/)）在序列层面制造靶向断裂或依赖编辑结果。表观基因组编辑器则招募染色质标记的写入或擦除器：
 
+- **CRISPRi 奠基：** Qi 等（《Cell》2013）显示催化失活 Cas9（dCas9）与向导 RNA 共表达可特异干扰转录延伸或因子结合——即 **CRISPR interference**——在大肠杆菌中高效抑制靶基因且在其测定中无明显脱靶，并支持可逆多重抑制与早期哺乳动物证据。Gilbert 等（《Cell》2013）将该平台扩展到人与酵母：dCas9 融合效应结构域即可稳定抑制或激活，位点仅由 sgRNA 决定；融合抑制结构域可沉默多个内源基因，RNA-seq 显示 **高度特异** 的 CRISPRi 抑制。
 - **激活（CRISPRa 类）：** Hilton 的 dCas9-p300 在靶位点催化组蛋白 H3 第 27 位赖氨酸乙酰化，从启动子与增强子产生稳健转录激活，并在报告的全基因组测定中显示高特异性。
-- **抑制 / 记忆（CRISPRi / CRISPRoff 类）：** Nuñez 等描述 CRISPRoff 为可编程表观遗传记忆写入器。瞬时表达启动高度特异的 DNA 甲基化与基因抑制，并可在有丝分裂与神经元分化中维持。筛选显示大多数基因（包括许多缺乏经典 CpG 岛者）可被沉默。
+- **抑制 / 记忆（CRISPRi / CRISPRoff 类）：** Nuñez 等描述 CRISPRoff 为可编程表观遗传记忆写入器。瞬时表达启动高度特异的 DNA 甲基化与基因抑制，并可在有丝分裂与神经元分化中维持。筛选显示大多数基因（包括许多缺乏经典 CpG 岛者）可被沉默。CRISPRoff 是在 2013 年可逆 CRISPRi 概念之上的*表观遗传记忆*层。
 
 这些论文确立的是**细胞中的能力**，不是获批疗法。
 
@@ -102,6 +112,7 @@ Qian 等（PMID 36652535，2023）用**多重表观基因组编辑**在 Rett 综
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| dCas9 + gRNA 可不切割 DNA 而抑制转录（CRISPRi） | B（工具） | Qi 2013; Gilbert 2013 |
 | dCas9-p300 可经 H3K27ac 从启动子/增强子激活基因 | B（工具） | Hilton 2015 |
 | CRISPRoff 可启动经分化维持的可遗传基因沉默 | B（工具） | Nuñez 2021 |
 | 多重表观编辑可在 RTT 细胞模型中再激活 Xi *MECP2* | B（临床前） | Qian 2023 |

@@ -47,6 +47,10 @@ sources:
     title: "Network World (2006). Applied Digital / VeriChip chair comments on WI ban"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://docs.legis.wisconsin.gov/2005/related/acts/482.pdf"
+    title: "2005 Wisconsin Act 482 — Wis. Stat. §146.25 forced microchip ban; ≤$10,000/day forfeit"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32426543/"
     title: "Gangadharbatla H (2020). Biohacking: An exploratory study to understand the factors influencing the adoption of embedded technologies within the human body. Heliyon 6(5):e03931"
     accessed: "2026-12-10"
@@ -75,7 +79,7 @@ Halamka 等证明空中欺骗，弱化“植入物认证用户”的想法。
 
 ## 伦理与劳动外溢
 
-2000 年代中期伦理文献中的监控与同意主题，在 2017 年职场试点报道中再次出现。
+**2005 威斯康星州 Act 482**（2006 年公布）创设 §**146.25**：禁止**要求**个人接受微芯片植入，持续违规每日可罚不超过 **10,000 美元**。Network World（2006）记载 VeriChip 相关企业领导原则上同意该强制植入禁令，同时推广自愿医疗用途——为后来的[职场微芯片](/zh-cn/cyborg/workplace-microchipping/)争议埋下伏笔。2000 年代中期伦理文献中的监控与同意主题，在 2017 年职场试点报道中再次出现。
 
 ## 时间线
 
@@ -83,7 +87,7 @@ Halamka 等证明空中欺骗，弱化“植入物认证用户”的想法。
 | --- | --- | --- |
 | 2004 | FDA II 类植入式射频患者 ID 系统特殊控制指导 | FDA 指导 |
 | 2006 | Halamka 等演示 VeriChip 克隆/仿冒 | JAMIA |
-| 2006 | 威斯康星禁止强制微芯片植入 | Network World 报道 |
+| 2006 | **Wis. Act 482** / §146.25：不得要求植入；罚款≤**10,000** 美元/日 | Act 482 PDF; Network World |
 | 2008 | Foster & Jaeger 植入 RFID 伦理文章 | AJOB |
 | 2017+ | 职场与支付芯片重启同意主题 | AP；BBC |
 

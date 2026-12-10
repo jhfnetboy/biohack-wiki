@@ -1456,3 +1456,11 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 ## Wave11 append — SCID-X1 long-term cohorts (2026-12-10 ~19:25 +07)
 
 - `genetic/gene-therapy-safety-history` (+zh): Hacein-Bey-Abina *NEJM* 2010 PMID 20660403 — French n=9, median 9y, leukemia in 4 (1 death), sustained reconstitution in 7; Howe *JCI* 2008 PMID 18688286 — UK n=10 LMO2 T-ALL + NOTCH1/CDKN2A/STIL-TAL1. PubMed HTTP 203.
+
+
+## Wave12 append — WI Act 482 + CRISPRi foundation (2026-12-10 ~19:30 +07)
+
+- Merged `origin/main`; kept genetic `epigenetic-clocks` as Cellular pointer (EN+zh).
+- `cyborg/workplace-microchipping` (+zh): primary **2005 Wis. Act 482** PDF (WebFetch; curl egress 000) — §146.25 text, ≤$10,000/day forfeit.
+- `cyborg/verichip-and-medical-id` (+zh): same Act 482 primary + timeline/ethics cross-link.
+- `genetic/epigenome-editing` (+zh): Qi 2013 PMID 23452860 + Gilbert 2013 PMID 23849981 CRISPRi foundation (PubMed HTTP 203).

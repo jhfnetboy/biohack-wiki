@@ -47,6 +47,10 @@ sources:
     title: "Network World (2006). Applied Digital / VeriChip chair comments on WI ban"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://docs.legis.wisconsin.gov/2005/related/acts/482.pdf"
+    title: "2005 Wisconsin Act 482 — Wis. Stat. §146.25 forced microchip ban; ≤$10,000/day forfeit"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32426543/"
     title: "Gangadharbatla H (2020). Biohacking: An exploratory study to understand the factors influencing the adoption of embedded technologies within the human body. Heliyon 6(5):e03931"
     accessed: "2026-12-10"
@@ -77,7 +81,7 @@ Halamka et al. (2006) showed VeriChip signals could be cloned: an attacker who s
 
 ## Ethics and labour spillover
 
-Foster & Jaeger (2008) reviewed medical and proposed nonmedical uses, urging a national conversation before misuse. Network World (2006) recorded VeriChip leadership agreeing in principle with Wisconsin’s forced-implant ban while promoting voluntary medical uses—foreshadowing later [workplace microchipping](/cyborg/workplace-microchipping/) fights.
+Foster & Jaeger (2008) reviewed medical and proposed nonmedical uses, urging a national conversation before misuse. **2005 Wisconsin Act 482** (effective after **13 Jun 2006** publication) created §**146.25** barring anyone from *requiring* a microchip implant, with forfeiture of not more than **$10,000** per day of continued violation. Network World (2006) recorded VeriChip leadership agreeing in principle with that forced-implant ban while promoting voluntary medical uses—foreshadowing later [workplace microchipping](/cyborg/workplace-microchipping/) fights.
 
 ## Timeline
 
@@ -85,7 +89,7 @@ Foster & Jaeger (2008) reviewed medical and proposed nonmedical uses, urging a n
 | --- | --- | --- |
 | 2004 | FDA Class II special-controls guidance for implantable RF patient-ID systems | FDA guidance |
 | 2006 | Halamka et al. demonstrate VeriChip cloning / spoofing | JAMIA |
-| 2006 | Wisconsin bans forced microchip implants | Network World reporting |
+| 2006 | **Wis. Act 482** / §146.25: cannot require microchip; forfeit ≤**$10,000**/day | Act 482 PDF; Network World |
 | 2008 | Foster & Jaeger ethics essay on implantable RFID | AJOB |
 | 2017+ | Workplace and payment chips revive the same consent themes | AP; BBC |
 
