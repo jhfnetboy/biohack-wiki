@@ -55,6 +55,14 @@ sources:
     title: "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/3583493/"
+    title: "Monti JM et al. (1987). Study of delta sleep-inducing peptide efficacy in improving sleep on short-term administration to chronic insomniacs. Int J Clin Pharmacol Res 7:105-10 doi:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/7028502/"
+    title: "Schneider-Helmert D et al. (1981). The influence of synthetic DSIP (delta-sleep-inducing-peptide) on disturbed human sleep. Experientia 37:913-7"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 34
 ---
@@ -78,12 +86,16 @@ Emideltide 是δ睡眠诱导肽（DSIP）的非专有名称，这是一种九肽
 | Schneider-Helmert 1981（*Lancet*） | 短篇报告，标题为“合成δ睡眠诱导肽改善失眠者的睡眠” | 标题称有改善；PubMed 无摘要。[^s81] | 信件长度的报告；未独立阅读全文。 |
 | Schneider-Helmert 1987（*Eur Neurol*） | 14 名中年慢性失眠者，安慰剂对照双盲，连续 7 夜 | 首次及重复给药后夜间睡眠改善，效果维持到治疗后第一个晚上；白天警觉性和表现提高。[^s87] | 样本小；单一作者；未被下面的后期试验重复。 |
 | Bes 1992（*Neuropsychobiology*） | 16 名慢性失眠者，双盲配对平行组，5 个实验室夜晚，静脉注射 DSIP 或安慰剂 | 睡眠效率高于安慰剂，入睡潜伏期更短，但显著效应微弱，部分可归因于安慰剂组的偶然变化；包括主观睡眠质量在内的其他指标没有变化；作者结论是短期治疗“不太可能有重大治疗获益”。[^be] | 样本小；治疗时间短。 |
+| Schneider-Helmert 1981（*Experientia*） | 6 名中年慢性失眠患者；急性静脉注射合成 DSIP | 睡眠时间延长，睡眠质量提高、中断减少，REM 睡眠略增；无白天嗜睡；促睡眠作用仅在注射后第二小时起出现，第一小时提示轻微唤醒作用。[^s81b] | 仅 6 名参与者；急性给药。 |
+| Monti 1987（*Int J Clin Pharmacol Res*） | 慢性失眠患者的双盲交叉多导睡眠图研究；四个晚上静脉注射 DSIP 或安慰剂 | DSIP 下夜间觉醒次数和觉醒时间减少，但与基线或安慰剂夜相比无显著差异；总睡眠时间和 NREM 睡眠时间增加，主要是 2 期；作者结论是 DSIP 治疗下的睡眠改善临床意义不大。[^mon] | 样本小；短期。 |
 | Kovalzon 2006（*J Neurochem*） | 小型综述 | DSIP 的基因、蛋白和可能的受体从未被分离；综述指出某些人工 DSIP 类似物（而非 DSIP 本身）在动物中促进慢波睡眠。[^ko] | 以动物和生化研究为主的综述。 |
 | FDA 简报 2026 | 对 emideltide 游离碱和醋酸盐用于配制的监管审查 | 对于静脉用于慢性失眠、发作性睡病和阿片戒断，“有效性证据不足”；失眠研究“无定论，充其量是初步的”，阳性研究对照不佳、样本小；提名的皮下途径没有数据；该途径没有临床安全性数据；戒断研究报告了一过性头痛、恶心和眩晕以及一些低血压。[^fda] | 监管评估，不是试验。 |
 
 [^s81]: Schneider-Helmert D 等，Lancet 1981;1:1256–1257。
 [^s87]: Schneider-Helmert D，Eur Neurol 1987;27:120–129。
 [^be]: Bes F 等，Neuropsychobiology 1992;26:193–197。
+[^s81b]: Schneider-Helmert D、Schoenenberger GA，Experientia 1981;37:913–917。
+[^mon]: Monti JM 等，Int J Clin Pharmacol Res 1987;7:105–110。
 [^ko]: Kovalzon VM、Strekalova TV，J Neurochem 2006;97:303–309。
 [^fda]: FDA 简报文件，Emideltide 相关原料药物质，PCAC 会议，2026 年 7 月 23–24 日。
 

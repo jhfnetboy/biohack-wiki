@@ -60,6 +60,14 @@ sources:
     title: "EGRIFTA SV (tesamorelin) prescribing information, DailyMed / openFDA label record, effective July 2026"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41545261/"
+    title: "Badran AS et al. (2026). Body composition, hepatic fat, metabolic, and safety outcomes of Tesamorelin, a GHRH analogue, in HIV-associated lipodystrophy: A meta-analysis of randomized controlled trials. Obes Res Clin Pract 20:2-12"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39813152/"
+    title: "Ellis RJ et al. (2025). Effects of Tesamorelin on Neurocognitive Impairment in Persons With HIV and Abdominal Obesity. J Infect Dis 231:1230-1238"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 28
 ---
@@ -91,6 +99,8 @@ Tesamorelin 结合垂体细胞上的生长激素释放因子受体，刺激生�
 | Stanley 2019（*Lancet HIV*） | 随机双盲试验，61 名 HIV 感染合并脂肪肝者，12 个月 | 肝脂肪分数比安慰剂多下降 4.1 个百分点（相对 −37%）；35% 对 4% 降到 5% 脂肪肝阈值以下；血糖指标不变；tesamorelin 组注射部位不适更多。[^s19] | 样本小；对肝组织学的影响未确立；肝病不是说明书适应症。由 NIH 和 NIAID 资助。 |
 | Russo 2024（*AIDS*） | 对同一 61 人试验中使用整合酶抑制剂方案者的二次分析 | 在 15 名 tesamorelin 和 16 名安慰剂完成者中，tesamorelin 使内脏脂肪、肝脂肪和躯干与四肢脂肪比下降更多；血糖控制未恶化。[^r24] | 亚组很小；作者声明曾为生产商担任顾问并持有相关专利。 |
 | Baker 2012（*Arch Neurol*） | GHRH 类似物（tesamorelin）在轻度认知障碍成人和健康老年人中的 20 周随机试验 | 意向治疗分析显示认知获益（p = 0.03），执行功能最明显；IGF-1 升高 117%；体脂下降 7.4%；MCI 组空腹胰岛素升高；不良事件 68% 对 36%。[^b12] | 样本小、时间短；作者呼吁更长的试验；不是获批适应症。 |
+| Ellis 2025（*J Infect Dis*） | 随机试验，73 名 HIV 感染者伴腹部肥胖；tesamorelin 对比标准治疗，6 个月；主要结局为神经认知表现 | tesamorelin 组神经认知表现有改善趋势，但组间差异不显著（p = 0.673）；tesamorelin 组腰围下降更多（中位差 −2.7 cm）；作者认为没有明确的认知益处，并指出统计效能不足且无安慰剂组。[^ell] | 统计效能不足；无安慰剂。 |
+| Badran 2026（*Obes Res Clin Pract*） | HIV 相关脂肪营养不良中 tesamorelin 的 5 项随机试验的荟萃分析 | 内脏脂肪组织（MD −27.71 cm²）、躯干脂肪（−1.18 kg）、肝脂肪百分比（−4.28%）和腰围（−1.61 cm）减少；瘦体重增加（+1.42 kg）；皮下脂肪或 BMI 无显著减少；不良事件包括关节和肌肉疼痛、感觉异常和注射部位反应。[^bad] | 五项试验，均在 HIV 感染者中进行。 |
 
 [^f07]: Falutz J 等，N Engl J Med 2007;357:2359–2370。
 [^f08]: Falutz J 等，AIDS 2008;22:1719–1728。
@@ -99,6 +109,8 @@ Tesamorelin 结合垂体细胞上的生长激素释放因子受体，刺激生�
 [^s19]: Stanley TL 等，Lancet HIV 2019;6:e821–e830。
 [^r24]: Russo SC 等，AIDS 2024;38:1758–1764。
 [^b12]: Baker LD 等，Arch Neurol 2012;69:1420–1429。
+[^ell]: Ellis RJ 等，J Infect Dis 2025;231:1230–1238。
+[^bad]: Badran AS 等，Obes Res Clin Pract 2026;20:2–12。
 
 ## 监管
 
