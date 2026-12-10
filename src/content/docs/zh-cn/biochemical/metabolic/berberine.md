@@ -53,6 +53,10 @@ sources:
     title: "FDA. Dietary Supplements (landing page; berberine is marketed in the US as a supplement, not as an approved antidiabetic drug)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38016844/"
+    title: "Nazari A et al. (2024). Berberine on glycemic control and inflammatory biomarkers: umbrella meta-analysis of RCTs. Clin Ther 46(2):e64-e72"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---

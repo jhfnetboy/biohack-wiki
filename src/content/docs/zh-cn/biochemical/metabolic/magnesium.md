@@ -54,6 +54,10 @@ sources:
     title: "Lowe DA et al. (2020). TREAT RCT (context: lifestyle metabolic interventions). JAMA Intern Med 180(11):1491-1499"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33865376/"
+    title: "Mah J et al. (2021). Oral magnesium for insomnia in older adults: systematic review and meta-analysis. BMC Complement Med Ther 21(1):125"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---

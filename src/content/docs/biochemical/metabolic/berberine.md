@@ -53,6 +53,10 @@ sources:
     title: "FDA. Dietary Supplements (landing page; berberine is marketed in the US as a supplement, not as an approved antidiabetic drug)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38016844/"
+    title: "Nazari A et al. (2024). Berberine on glycemic control and inflammatory biomarkers: umbrella meta-analysis of RCTs. Clin Ther 46(2):e64-e72"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -73,6 +77,7 @@ Berberine is an alkaloid from plants such as *Coptis* and *Berberis*, long used 
 - **Liang et al. (2019).** 28 RCTs, 2,313 people with T2DM. Berberine vs control: FPG WMD −0.54 mmol/L (−0.77 to −0.30), postprandial glucose WMD −0.94 mmol/L (−1.27 to −0.61), HbA1c WMD −0.54 (−0.93 to −0.15). Subgroup analyses suggested smaller effects with longer treatment, higher daily amounts, or age over 60. Combination with hypoglycaemic drugs looked stronger than either alone in that analysis.
 - **Xie et al. (2022).** Another T2DM systematic review focused on glucose-lowering across baseline FPG/HbA1c strata; methods emphasise high-glucose-dependent insulin secretion claims. Full numeric forest plots were not re-extracted beyond the methods abstract for this page.
 - **Liu et al. (2025).** Placebo-controlled RCTs on metabolic-syndrome components: triglycerides WMD −0.367 mmol/L, FPG −0.515 mmol/L, waist −3.27 cm; no significant effect on HDL-C or blood pressure. Also lowered LDL-C, total cholesterol, BMI and 2-hour OGTT glucose. No significant difference in adverse events vs placebo in that pooled safety comparison.
+- **Nazari et al. (2024).** Umbrella meta-analysis: berberine associated with lower FBG, HbA1c, HOMA-IR, insulin, and inflammatory markers (IL-6, TNF-α, CRP) across pooled RCT metas — useful synthesis, still limited by quality of underlying trials.
 
 On 10 December 2026, ClinicalTrials.gov listed 136 records for "berberine".
 

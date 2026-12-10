@@ -54,6 +54,10 @@ sources:
     title: "Lowe DA et al. (2020). TREAT RCT (context: lifestyle metabolic interventions). JAMA Intern Med 180(11):1491-1499"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33865376/"
+    title: "Mah J et al. (2021). Oral magnesium for insomnia in older adults: systematic review and meta-analysis. BMC Complement Med Ther 21(1):125"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---
@@ -67,12 +71,14 @@ Magnesium is an essential mineral involved in insulin signalling and hundreds of
 | Improve glucose markers in diabetes / high risk? | Meta-analyses report improvements in fasting glucose and insulin-sensitivity markers. | Meta-analyses of RCTs |
 | Hard outcomes (MI, death)? | Not established by these glucose-focused metas. | — |
 | Obesity measures? | Small effects examined in a separate meta-analysis. | Meta-analysis |
+| Insomnia in older adults? | Mah 2021: shorter sleep latency; low-quality evidence. | Meta of small RCTs |
 
 ## Human evidence
 
 - **Veronese et al. (2021).** Double-blind RCTs of oral magnesium vs placebo in diabetes or high diabetes risk. Magnesium reduced fasting plasma glucose in people with diabetes; in high-risk people it improved plasma glucose and 2-hour OGTT glucose, and improved insulin-sensitivity markers. Effect sizes are reported as standardised mean differences in the paper.
 - **Simental-Mendía et al. (2016).** Earlier meta-analysis of RCTs on insulin sensitivity and glucose control — supports a signal on those biomarkers.
 - **Askari et al. (2021).** Dose-response meta-analysis on obesity measures — opened for completeness; not a substitute for diabetes outcome trials.
+- **Mah et al. (2021).** Three RCTs (151 older adults) of oral magnesium vs placebo for insomnia. Sleep onset latency −17.36 min vs placebo (95% CI −27.27 to −7.44); total sleep time +16.06 min (not significant). Authors judge evidence low/very-low quality with moderate-to-high bias risk — insufficient for firm clinical recommendations.
 
 ## Open questions
 
