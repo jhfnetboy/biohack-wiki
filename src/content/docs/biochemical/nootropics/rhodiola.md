@@ -27,6 +27,10 @@ sources:
     title: "Ishaque S et al. (2012). Rhodiola rosea for physical and mental fatigue: systematic review. BMC Complement Altern Med 12:70"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22228617/"
+    title: "Edwards D et al. (2012). Rhodiola WS 1375 open-label study in life-stress symptoms. Phytother Res 26(8):1220-5"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/41080184/"
     title: "Wang X et al. (2025). Rhodiola rosea supplementation, endurance performance and biomarkers: SR/MA. Front Nutr 12:1645346"
     accessed: "2026-12-10"
@@ -89,6 +93,8 @@ sidebar:
 Traditional adaptogen framing; proposed HPA-axis and monoaminergic effects remain incompletely mapped in rigorous human pharmacology (Ishaque 2012). Extract standardisation (e.g. SHR-5 in some trials) varies.
 
 ## Human evidence
+- **Edwards et al. (2012).** Multicentre open-label single-arm study (n=101) of standardised *Rhodiola rosea* extract WS® 1375 for 4 weeks in subjects with life-stress symptoms. Multiple stress, fatigue and disability questionnaires improved from baseline; adverse events mostly mild; no serious AEs reported. **Open-label / no placebo arm** — supportive tolerability and symptom-trend data, not confirmatory efficacy. **No regimen amounts reproduced.**
+
 
 ### Ishaque 2012 systematic review
 

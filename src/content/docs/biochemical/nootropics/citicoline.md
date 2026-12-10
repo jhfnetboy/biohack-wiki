@@ -27,6 +27,10 @@ sources:
     title: "Bonvicini M et al. (2023). Is citicoline effective in preventing and slowing down dementia? Systematic review and meta-analysis. Nutrients 15(2):386"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28458415/"
+    title: "Agarwal S et al. (2017). Is aura around citicoline fading? Systemic review (AIS/TBI). Indian J Pharmacol 49(1):4-9"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/33053828/"
     title: "Jasielski P et al. (2020). Application of citicoline in neurological disorders: a systematic review. Nutrients 12(10):3113"
     accessed: "2026-12-10"
@@ -79,6 +83,8 @@ Citicoline moved from hospital stroke wards (prescription markets in some countr
 Jasielski et al. (2020) describe citicoline as involved in cell-membrane synthesis, with additional incompletely explained functions under study in neurology, ophthalmology and psychiatry. It is widely available as a dietary supplement and often marketed for cognition.
 
 ## Human evidence
+- **Agarwal et al. (2017).** Systemic review/meta of 12 human trials of citicoline in acute ischaemic stroke and TBI. Neurological, domestic-adaptation and cognitive pooled outcomes were **not** significant vs control; functional outcomes showed a small favourable pooled OR (1.18, 95% CI 1.04–1.34). Authors conclude functional gains are clearer than neurological/cognitive recovery — tempering consumer “brain booster” framing drawn from dementia metas alone.
+
 
 ### Dementia and cognitive impairment
 

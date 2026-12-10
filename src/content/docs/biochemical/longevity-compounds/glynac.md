@@ -26,6 +26,10 @@ sources:
     title: "Kumar P et al. (2023). GlyNAC in older adults: randomised clinical trial. J Gerontol A Biol Sci Med Sci 78(1):75-89"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39060742/"
+    title: "Broome SC et al. (2024). Mitochondria as nutritional targets for muscle health in ageing. Sports Med 54(9):2291-2309"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/34587244/"
     title: "Sekhar RV (2021). GlyNAC supplementation and healthy aging: narrative synthesis of rodent and human trials. J Nutr 151(12):3606-3616"
     accessed: "2026-12-10"
@@ -92,6 +96,8 @@ Interest in correcting age-associated glutathione deficiency with glycine plus N
 | Kumar 2023 (NCT01870193) | RCT, 16 weeks; OA vs YA baseline contrast | OA: GSH deficiency and multiple defects vs YA; GlyNAC (not placebo) improved/corrected defects; safe/well tolerated as reported |
 
 ## Human evidence
+- **Broome et al. (2024).** Narrative review placing mitochondria as nutritional targets for age-related muscle and physical-function decline; discusses adjunct supplements with plausible mitochondrial mechanisms alongside exercise. Positions GlyNAC-class glutathione-precursor ideas in a broader sarcopenia/mito context without upgrading any single GlyNAC RCT to hard physical-function proof.
+
 
 - **Kumar et al. (2021).** Pilot: 24 weeks of GlyNAC in older adults improved GSH deficiency, OxS, mitochondrial measures, inflammation, IR, endothelial function, genotoxicity, cognition, strength, gait and body composition as reported; benefits **declined after 12 weeks off** — durability not automatic.
 - **Kumar et al. (2023).** Randomised clinical trial (NCT01870193): compared with young adults, older adults had GSH deficiency and multiple defects; GlyNAC (not placebo) improved/corrected these defects over 16 weeks and was described as safe and well tolerated.
