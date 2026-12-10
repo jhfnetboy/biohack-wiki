@@ -53,6 +53,10 @@ sources:
     title: "Lee SA et al. (2025). Systematic review and meta-analysis of effects of standalone digital mindfulness-based interventions on sleep in adults. NPJ Digit Med 8:742"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38851179/"
+    title: "O'Brien-Venus B et al. (2024). Systematic review of the safety of mindfulness-based interventions for psychosis. Clin Psychol Rev 112:102445"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 冥想和正念课程被广泛用于缓解压力、焦虑、改善睡眠和幸福感，并被集成到许多消费者应用和可穿戴设备中。研究数量多但不均衡：对某些心理结局的益处最清晰，对其他结局较弱或没有，并且有不良影响的报告。本页概述系统综述，不是医疗建议。
@@ -79,6 +83,7 @@ sources:
 | Li 2025（*Behav Sleep Med*） | 11 项随机试验的荟萃分析，1,052 名睡眠质量差的老年人 | 与对照组相比，基于冥想的身心干预改善了睡眠质量（SMD −0.66，95% CI −0.894 至 −0.426）和抑郁；对压力无显著效果；作者表示需要更多证据。[^liy] | 睡眠质量差的老年人；抑郁和焦虑的置信区间非常宽。 |
 | Galante 2023（*Nat Ment Health*） | 预先注册的个体参与者数据荟萃分析，纳入非临床环境中线下、由专家定义的正念课程与被动对照比较的随机试验；13 项试验共享数据，来自 8 个国家的 2,371 名参与者 | 课程结束后 1–6 个月的心理困扰低于被动对照（SMD −0.32，95% CI −0.41 至 −0.24）；未发现基线困扰、性别、年龄、教育程度或特质正念有明显的效应修饰作用；作者认为主要结果的可信度高。[^gal] | 仅为被动对照；研究对象是自愿参加的人群，采用团体、教师授课形式。 |
 | Lee 2025（*npj Digit Med*） | 18 项成人独立数字正念干预随机试验的系统综述和荟萃分析；睡眠结局涉及 4,870 名参与者 | 睡眠健康有中等程度改善（Hedges' g 0.38），心理健康也有中等程度改善（g 0.33）；荟萃回归显示与干预剂量存在剂量反应关系；高异质性和发表偏倚使证据确定性降至极低。[^lee2] | 证据确定性极低；应用和课程种类不一。 |
+| O'Brien-Venus 2024（*Clin Psychol Rev*） | 39 项关于正念干预用于精神病性障碍的随机试验（2,684 名参与者）的系统综述，考察八项伤害指标 | 伤害的报告不一致（0% 的研究报告了副作用，92% 报告了退出）；对照组的住院和危机服务使用风险高于干预组；不良事件、死亡、症状恶化或退出方面无显著差异；作者认为这些干预似乎安全，但伤害报告不够充分，无法进行平衡的利弊分析。[^obv] | 仅精神病性障碍人群；数据质量不一。 |
 
 [^goy]: Goyal M 等，JAMA Intern Med 2014;174:357–368。
 [^rus]: Rusch HL 等，Ann N Y Acad Sci 2019;1445:5–16。
@@ -88,6 +93,7 @@ sources:
 [^liy]: Li Y 等，Behav Sleep Med 2025;23:341–359。
 [^gal]: Galante J 等，Nat Ment Health 2023;1:462–476。
 [^lee2]: Lee SA 等，npj Digit Med 2025;8:742。
+[^obv]: O'Brien-Venus B 等，Clin Psychol Rev 2024;112:102445。
 
 ## 争议与悬而未决的问题
 

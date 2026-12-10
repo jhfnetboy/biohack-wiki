@@ -51,6 +51,10 @@ sources:
     title: "Franssen WMA et al. (2020). Can consumer wearable activity tracker-based interventions improve physical activity and cardiometabolic health in patients with chronic diseases? A systematic review and meta-analysis of randomised controlled trials. Int J Behav Nutr Phys Act 17:57"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40340847/"
+    title: "Kim Y et al. (2025). Effects of Integrating Wearable Activity Trackers With a Home-Based Multicomponent Exercise Intervention on Fall-Related Parameters and Physical Function in Older Adults: Randomized Controlled Trial. JMIR Mhealth Uhealth 13:e64458"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 健身追踪器和智能手表常常以“看到自己的步数会让你更活跃”为卖点。本页关注将可穿戴活动追踪器作为*干预手段*（旨在改变行为的工具）而非测量设备进行检验的随机试验和荟萃分析。关于设备计步的准确性，见[计步](/zh-cn/quantified-self/step-counting/)。本页不是医疗建议。
@@ -76,6 +80,7 @@ sources:
 | Ballavenuto 2025（*Maturitas*） | 系统综述和荟萃分析，6 项缺血性心脏病研究 | 可穿戴设备与主要不良心血管事件减少（RR 0.75）和全因死亡率降低（RR 0.64）相关；对心肌梗死、心血管死亡或住院无显著影响；证据确定性为低或极低。[^bal] | 研究少，质量中等。 |
 | Brickwood 2019（*JMIR mHealth Uhealth*） | 成人对照试验的系统综述和荟萃分析，比较消费级可穿戴活动追踪器与没有追踪器反馈的干预 | 每日步数（SMD 0.24，95% CI 0.16–0.33）、中高强度活动和能量消耗增加；久坐行为下降但不显著。[^bri] | 实施偏倚；活动干预的效果往往是短期的。 |
 | Franssen 2020（*Int J Behav Nutr Phys Act*） | 35 项随机试验的系统综述和荟萃分析，对象为慢性病患者和久坐老年人，干预基于消费级可穿戴活动追踪器 | 比对照组每天多走约 2,100 步；收缩压、腰围和低密度脂蛋白胆固醇较低。[^fra] | 人群混杂；常与咨询结合，因此追踪器本身的作用不清楚。 |
+| Kim 2025（*JMIR mHealth Uhealth*） | 12 周平行组随机试验；30 名有跌倒史的老年人（60 岁及以上）；活动追踪器加居家多组分运动与仅用活动追踪器自我监测相比；28 人完成 | 组内害怕跌倒有所改善（两组在一个量表上），身体功能也有改善（主要在追踪器加运动组）；两组之间在害怕跌倒或身体功能方面无显著差异；每日步数没有显著增加。[^kim] | 样本小；没有不使用追踪器的组。 |
 
 [^tan]: Tang MSS 等，JMIR Mhealth Uhealth 2020;8:e15576。
 [^li]: Li R 等，J Med Internet Res 2025;27:e59507。
@@ -85,6 +90,7 @@ sources:
 [^bal]: Ballavenuto JMA 等，Maturitas 2025;193:108186。
 [^bri]: Brickwood KJ 等，JMIR Mhealth Uhealth 2019;7:e11819。
 [^fra]: Franssen WMA 等，Int J Behav Nutr Phys Act 2020;17:57。
+[^kim]: Kim Y 等，JMIR mHealth Uhealth 2025;13:e64458。
 
 ## 争议与悬而未决的问题
 

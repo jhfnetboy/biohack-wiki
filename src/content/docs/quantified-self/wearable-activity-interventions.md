@@ -51,6 +51,10 @@ sources:
     title: "Franssen WMA et al. (2020). Can consumer wearable activity tracker-based interventions improve physical activity and cardiometabolic health in patients with chronic diseases? A systematic review and meta-analysis of randomised controlled trials. Int J Behav Nutr Phys Act 17:57"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40340847/"
+    title: "Kim Y et al. (2025). Effects of Integrating Wearable Activity Trackers With a Home-Based Multicomponent Exercise Intervention on Fall-Related Parameters and Physical Function in Older Adults: Randomized Controlled Trial. JMIR Mhealth Uhealth 13:e64458"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Fitness trackers and smartwatches are often sold on the promise that seeing your steps will make you more active. This page looks at randomised trials and meta-analyses that tested wearable activity trackers as an *intervention* — a tool intended to change behaviour — rather than as a measuring device. For how accurately devices count steps, see [step counting](/quantified-self/step-counting/). This page is not medical advice.
@@ -76,6 +80,7 @@ Fitness trackers and smartwatches are often sold on the promise that seeing your
 | Ballavenuto 2025 (*Maturitas*) | Systematic review and meta-analysis, 6 studies in ischemic heart disease | Wearables associated with fewer major adverse cardiovascular events (RR 0.75) and lower all-cause mortality (RR 0.64); no significant effects on myocardial infarction, cardiovascular mortality or hospitalisations; certainty low or very low.[^bal] | Few, moderate-quality studies. |
 | Brickwood 2019 (*JMIR mHealth Uhealth*) | Systematic review and meta-analysis of controlled trials in adults comparing consumer-based wearable activity trackers with interventions without tracker feedback | Daily steps (SMD 0.24, 95% CI 0.16–0.33), moderate-to-vigorous activity and energy expenditure increased; sedentary behaviour decreased non-significantly.[^bri] | Performance bias; effects of activity interventions are often short term. |
 | Franssen 2020 (*Int J Behav Nutr Phys Act*) | Systematic review and meta-analysis of 35 randomised trials of consumer wearable activity tracker-based interventions in people with chronic diseases and sedentary older adults | About 2,100 more steps per day than controls; lower systolic blood pressure, waist circumference and LDL cholesterol.[^fra] | Mixed populations; often combined with counselling, so the tracker effect alone is unclear. |
+| Kim 2025 (*JMIR mHealth Uhealth*) | 12-week parallel-group randomised trial; 30 older adults (60 or older) with a history of falling; activity tracker plus home-based multicomponent exercise versus activity tracker only for self-monitoring; 28 completed | Within-group improvements in fear of falling (both groups on one scale) and in physical function (mainly in the tracker-plus-exercise group); no significant between-group differences in fear of falling or physical function; daily step counts did not increase significantly.[^kim] | Small sample; no group without a tracker. |
 
 [^tan]: Tang MSS et al., JMIR Mhealth Uhealth 2020;8:e15576.
 [^li]: Li R et al., J Med Internet Res 2025;27:e59507.
@@ -85,6 +90,7 @@ Fitness trackers and smartwatches are often sold on the promise that seeing your
 [^bal]: Ballavenuto JMA et al., Maturitas 2025;193:108186.
 [^bri]: Brickwood KJ et al., JMIR Mhealth Uhealth 2019;7:e11819.
 [^fra]: Franssen WMA et al., Int J Behav Nutr Phys Act 2020;17:57.
+[^kim]: Kim Y et al., JMIR mHealth Uhealth 2025;13:e64458.
 
 ## Controversies and open questions
 

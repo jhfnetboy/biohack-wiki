@@ -53,6 +53,10 @@ sources:
     title: "Gao C et al. (2026). Objectively Measured Daytime Napping Patterns and All-Cause Mortality in Older Adults. JAMA Netw Open 9:e267938"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42558951/"
+    title: "Zheng J et al. (2026). The effect of daytime napping on the athletic performance of team ball sports athletes: systematic review and meta-analysis. Front Physiol 17:1878224"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 白天小睡在许多国家很常见，可穿戴设备常把它计入总睡眠。队列研究将习惯性小睡与健康结局相关联，但结果取决于小睡时长，而且小睡可能是其他问题的征兆。本页概述队列研究的荟萃分析，不是医疗建议。
@@ -78,6 +82,7 @@ sources:
 | Li P 2023（*Alzheimers Dement*） | 使用体动记录仪测量白天小睡的老年人纵向队列 | 老年人随年龄增长小睡更长、更频繁，而阿尔茨海默病性痴呆的进展使小睡时长和频率的年增长增加一倍以上；更长、更频繁的小睡与更高的阿尔茨海默病性痴呆风险相关；过度小睡与一年后认知较差之间呈双向相关。[^lip] | 观察性；不能证明小睡导致痴呆。 |
 | Teece 2023（*Sleep*） | 随机交叉试验；15 名职业橄榄球联盟运动员；训练课之间白天小睡（不到 1 小时）与不小睡相比 | 小睡组表现更好：功率自行车 6 秒峰值功率更高，主观疲劳和肌肉酸痛更轻，在固定强度训练中的主观用力程度更低。[^tee] | 精英运动员小样本；只涉及短期表现，不涉及长期健康。 |
 | Gao 2026（*JAMA Netw Open*） | 前瞻性队列，Rush 记忆与衰老项目；1,338 名 56 岁及以上社区居住成人，用最长 14 天的体动记录仪测量白天小睡（上午 9 点至晚上 7 点之间的睡眠）；平均随访 8.3 年，最长 19 年 | 小睡时间更长（每增加 1 小时校正 HR 1.13）和小睡频率更高（每天多一次小睡校正 HR 1.07）与较高的全因死亡率相关；上午小睡者的死亡风险高于午后早些时候小睡者（校正 HR 1.30）；小睡时长的日间变异与死亡率无关。[^gao] | 观察性；单一美国队列，多为女性；不能证明因果关系。 |
+| Zheng 2026（*Front Physiol*） | 12 项随机试验的系统综述和荟萃分析，179 名团队球类运动员；午后早些时候小睡与不小睡相比 | 耐力表现有较大的正向效应（SMD 0.96，95% CI 0.62–1.29），敏捷性有中等程度改善（SMD 0.55）；爆发力和力量的趋势不显著；较长的小睡（超过 60 分钟）对耐力和爆发力的效果最大；对认知和技术表现的影响不确定。[^zhe] | 运动员中的小型试验；不涉及长期健康。 |
 
 [^zho]: Zhong G 等，Sleep Med 2015;16:811–819。
 [^pan]: Pan Z 等，Sleep Med 2020;74:165–172。
@@ -87,6 +92,7 @@ sources:
 [^lip]: Li P 等，Alzheimers Dement 2023;19:158–168。
 [^tee]: Teece AR 等，Sleep 2023;46:zsad133。
 [^gao]: Gao C 等，JAMA Netw Open 2026;9:e267938。
+[^zhe]: Zheng J 等，Front Physiol 2026;17:1878224。
 
 ## 争议与悬而未决的问题
 

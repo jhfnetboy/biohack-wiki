@@ -53,6 +53,10 @@ sources:
     title: "Gao C et al. (2026). Objectively Measured Daytime Napping Patterns and All-Cause Mortality in Older Adults. JAMA Netw Open 9:e267938"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42558951/"
+    title: "Zheng J et al. (2026). The effect of daytime napping on the athletic performance of team ball sports athletes: systematic review and meta-analysis. Front Physiol 17:1878224"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Daytime napping is common in many countries and is often tracked by wearables as part of total sleep. Cohort studies link habitual napping with health outcomes, but the results depend on how long the naps are, and napping can be a sign of other problems. This page summarises meta-analyses of cohort studies. It is not medical advice.
@@ -78,6 +82,7 @@ Daytime napping is common in many countries and is often tracked by wearables as
 | Li P 2023 (*Alzheimers Dement*) | Longitudinal cohort of older adults with actigraphy-measured daytime napping | Older adults napped longer and more often with age, and progression of Alzheimer's dementia more than doubled the annual increase in nap duration and frequency; longer and more frequent naps were associated with higher risk of Alzheimer's dementia; excessive napping and worse cognition a year later were correlated in both directions.[^lip] | Observational; cannot show that napping causes dementia. |
 | Teece 2023 (*Sleep*) | Randomised crossover trial; 15 professional rugby union athletes; a daytime nap (under 1 hour) between training sessions versus no nap | In favour of the nap: higher 6-second peak power on a cycle ergometer, less perceived fatigue and muscle soreness, and lower perceived exertion in a fixed-intensity session.[^tee] | Small sample of elite athletes; short-term performance only, not long-term health. |
 | Gao 2026 (*JAMA Netw Open*) | Prospective cohort, Rush Memory and Aging Project; 1,338 community-dwelling adults aged 56 or older, daytime napping measured by up to 14 days of actigraphy (sleep between 9 am and 7 pm); mean follow-up 8.3 years, up to 19 years | Longer nap duration (adjusted HR 1.13 per 1-hour increase) and higher nap frequency (adjusted HR 1.07 per additional daily nap) were associated with higher all-cause mortality; morning nappers had higher mortality risk than early-afternoon nappers (adjusted HR 1.30); day-to-day variability in nap duration was not associated with mortality.[^gao] | Observational; one US cohort, mostly women; cannot show causation. |
+| Zheng 2026 (*Front Physiol*) | Systematic review and meta-analysis of 12 randomised trials, 179 team ball-sports athletes; early-afternoon naps versus no nap | Large positive effect on endurance performance (SMD 0.96, 95% CI 0.62–1.29) and moderate improvement in agility (SMD 0.55); power and strength trend not significant; longer naps (over 60 minutes) gave the largest endurance and power effects; effects on cognitive and technical performance uncertain.[^zhe] | Small trials in athletes; not about long-term health. |
 
 [^zho]: Zhong G et al., Sleep Med 2015;16:811–819.
 [^pan]: Pan Z et al., Sleep Med 2020;74:165–172.
@@ -87,6 +92,7 @@ Daytime napping is common in many countries and is often tracked by wearables as
 [^lip]: Li P et al., Alzheimers Dement 2023;19:158–168.
 [^tee]: Teece AR et al., Sleep 2023;46:zsad133.
 [^gao]: Gao C et al., JAMA Netw Open 2026;9:e267938.
+[^zhe]: Zheng J et al., Front Physiol 2026;17:1878224.
 
 ## Controversies and open questions
 
