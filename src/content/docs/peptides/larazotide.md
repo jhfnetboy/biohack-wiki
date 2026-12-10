@@ -55,6 +55,10 @@ sources:
     title: "Celiac Disease Foundation (21 June 2022). 9 Meters Discontinues Phase 3 Clinical Trial for Potential Celiac Disease Drug Larazotide"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40737433/"
+    title: "Yonker LM et al. (2025). Viral spike antigen clearance and augmented recovery in children with post-COVID multisystem inflammatory syndrome treated with larazotide. Sci Transl Med 17:eadu4284"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 36
 ---
@@ -80,6 +84,7 @@ Larazotide acetate (AT-1001) is an oral peptide of eight amino acids that acts a
 | Leffler 2015 (*Gastroenterology*) | Multicentre, randomised, double-blind, placebo-controlled; 342 adults with celiac disease on a gluten-free diet for 12 months or more; 12 weeks of treatment | Primary endpoint met only in the lowest dose group (fewer symptoms than placebo); exploratory outcomes in that group included a 26% decrease in symptomatic days; the two higher dose groups were no different from placebo for any endpoint; safety comparable with placebo.[^l15] | Benefit confined to one dose group; symptom (patient-reported) outcomes. |
 | Hoilat 2022 (*Clin Res Hepatol Gastroenterol*) | Systematic review and meta-analysis of 4 RCTs, 626 patients | LAMA ratio change did not differ from placebo; in gluten-challenge patients larazotide was associated with better gastrointestinal symptom scores, but not in gluten-free-diet patients; largely well tolerated.[^ho] | Few trials; industry-linked trials. |
 | Phase 3 CedLara (NCT03569007) | Phase 3, sponsor 9 Meters Biopharma; status "terminated", "trial terminated by Sponsor"; 307 enrolled | The Celiac Disease Foundation reported on 21 June 2022 that an independent statistician's interim analysis concluded a substantial number of new patients would be needed for meaningful results, and that the sponsor judged this too large to continue.[^cdf][^ct1] | No peer-reviewed phase 3 results found. |
+| Yonker 2025 (*Sci Transl Med*) | Phase 2a, randomised, double-blind, placebo-controlled trial; 12 children with multisystem inflammatory syndrome in children (MIS-C) after COVID-19; adjuvant larazotide for 3 weeks | No larazotide-related adverse events; children given larazotide had faster resolution of gastrointestinal symptoms, faster clearance of SARS-CoV-2 spike antigen and faster return to usual activities.[^yon] | Very small; adjuvant use in a rare post-COVID condition, not celiac disease. |
 
 [^l12]: Leffler DA et al., Am J Gastroenterol 2012;107:1554–1562.
 [^ke]: Kelly CP et al., Aliment Pharmacol Ther 2013;37:252–262.
@@ -87,6 +92,7 @@ Larazotide acetate (AT-1001) is an oral peptide of eight amino acids that acts a
 [^ho]: Hoilat GJ et al., Clin Res Hepatol Gastroenterol 2022;46:101782.
 [^cdf]: Celiac Disease Foundation, "9 Meters Discontinues Phase 3 Clinical Trial for Potential Celiac Disease Drug Larazotide", 21 June 2022.
 [^ct1]: ClinicalTrials.gov, NCT03569007, retrieved 10 December 2026.
+[^yon]: Yonker LM et al., Sci Transl Med 2025;17:eadu4284.
 
 ## Regulation
 

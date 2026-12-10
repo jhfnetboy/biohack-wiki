@@ -44,6 +44,10 @@ sources:
     title: "Hornby B et al. (2022). Natural history comparison study to assess the efficacy of elamipretide in patients with Barth syndrome. Orphanet J Rare Dis 17:336"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39605874/"
+    title: "Ehlers JP et al. (2025). ReCLAIM-2: A Randomized Phase II Clinical Trial Evaluating Elamipretide in Age-related Macular Degeneration, Geographic Atrophy Growth, Visual Function, and Ellipsoid Zone Preservation. Ophthalmol Sci 5:100628"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 37
 ---
@@ -68,12 +72,14 @@ Elamipretide，又称 SS-31，是一种与线粒体内膜心磷脂结合的小�
 | Shirley 2026，“首次批准”（*Drugs*） | 药物开发概述 | 报道 2025 年 9 月美国加速批准用于改善 Barth 综合征患者肌力，以及干性年龄相关性黄斑变性和线粒体肌病的 3 期开发。[^sh] | 概述性文章。 |
 | FDA 新闻稿，2025 年 9 月 19 日 | 监管公告 | 加速批准基于膝关节伸肌肌力改善，FDA 认为这合理可能预测患者获益；FDA 要求进行批准后的随机、双盲、安慰剂对照试验，以确认这能转化为患者获益；也报告了严重反应。[^fda] | 公告，不是试验。 |
 | Hornby 2022（*Orphanet J Rare Dis*） | 回顾性、非干预性研究，用倾向评分将 TAZPOWER 开放标签延长期的 8 名患者与 19 名未治疗的自然史对照进行比较 | 6 分钟步行试验差异：第 64 周 79.7 米、第 76 周 91.0 米，均有利于 elamipretide；肌力也有利于 elamipretide；治疗组左心室每搏输出量增加，而对照组下降。[^hor] | 非随机；样本小；作者中有公司员工。 |
+| Ehlers 2025，ReCLAIM-2（*Ophthalmol Sci*） | 2 期、随机、安慰剂对照、双盲、多中心试验；176 名 55 岁及以上、患干性年龄相关性黄斑变性伴地图状萎缩的患者（elamipretide 组 117 人，安慰剂组 59 人）；48 周 | 未达到主要终点（低亮度视力和地图状萎缩面积）；椭圆体带丢失和退化的次要影像学终点在 elamipretide 组进展较少（与安慰剂相比分别减少 43% 和 47%，为名义 p 值）；低亮度视力提高 10 个字母或以上的患者更多（14.6% 对 2.1%）；不良事件分别为 86% 和 71%，多为注射部位反应。[^ehl] | 2 期；次要终点采用名义 p 值；作者中有公司员工。 |
 
 [^k23]: Karaa A 等，Neurology 2023;101:e238–e252。
 [^t24]: Thompson WR 等，Genet Med 2024;26:101138。
 [^sh]: Shirley M，Drugs 2026;86:377–383。
 [^fda]: FDA，“FDA Grants Accelerated Approval to First Treatment for Barth Syndrome”，2025 年 9 月 19 日。
 [^hor]: Hornby B 等，Orphanet J Rare Dis 2022;17:336。
+[^ehl]: Ehlers JP 等，Ophthalmol Sci 2024;5:100628。
 
 ## 监管
 
@@ -85,6 +91,7 @@ Elamipretide，又称 SS-31，是一种与线粒体内膜心磷脂结合的小�
 - **开放标签与随机证据。** Barth 综合征报告的长期改善来自开放标签延长期，无法把期望效应与药物效应分开，且样本很小（10 人进入，8 人到达第 168 周）。
 - **外部对照比较。** 自然史对照比较（Hornby 2022）有利于 elamipretide，但它是回顾性且非随机的，因此不能取代 FDA 要求的验证性随机试验。
 - **另一种线粒体疾病的阴性 3 期。** 原发性线粒体肌病的 MMPOWER-3 为阴性，这限制了线粒体机制能在多大程度上被假定转化为获益。
+- **眼病。** 在干性年龄相关性黄斑变性（ReCLAIM-2）中，elamipretide 未达到主要终点；次要影像学指标上的信号属于产生假设的结果，正在 3 期试验中检验。
 - **加速批准是有条件的。** 患者获益仍需在所要求的试验中确认。
 - **消费者用途。** 未找到健康人群的试验；获批适应症是一种严重的遗传病。
 

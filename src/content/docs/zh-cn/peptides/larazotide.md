@@ -55,6 +55,10 @@ sources:
     title: "Celiac Disease Foundation (21 June 2022). 9 Meters Discontinues Phase 3 Clinical Trial for Potential Celiac Disease Drug Larazotide"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40737433/"
+    title: "Yonker LM et al. (2025). Viral spike antigen clearance and augmented recovery in children with post-COVID multisystem inflammatory syndrome treated with larazotide. Sci Transl Med 17:eadu4284"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 36
 ---
@@ -80,6 +84,7 @@ Larazotide acetate（AT-1001）是一种由八个氨基酸组成的口服肽，�
 | Leffler 2015（*Gastroenterology*） | 多中心、随机、双盲、安慰剂对照；342 名无麸质饮食 12 个月以上的乳糜泻成人；治疗 12 周 | 仅最低剂量组达到主要终点（症状少于安慰剂）；该组的探索性结局包括有症状天数减少 26%；两个较高剂量组在任何终点上都与安慰剂无差异；安全性与安慰剂相当。[^l15] | 获益仅限于一个剂量组；结局为患者报告的症状。 |
 | Hoilat 2022（*Clin Res Hepatol Gastroenterol*） | 4 项 RCT、626 名患者的系统综述和荟萃分析 | LAMA 比值变化与安慰剂无差异；在麸质激发患者中 larazotide 与更好的胃肠道症状评分相关，但在无麸质饮食患者中并非如此；总体耐受良好。[^ho] | 试验少；试验与企业有关联。 |
 | 3 期 CedLara（NCT03569007） | 3 期，申办方 9 Meters Biopharma；状态“已终止”，“申办方终止试验”；入组 307 人 | 乳糜泻基金会 2022 年 6 月 21 日报道，独立统计师的中期分析认为需要大量新增患者才能得到有意义的结果，申办方认为数量过大，无法继续。[^cdf][^ct1] | 未找到经同行评审的 3 期结果。 |
+| Yonker 2025（*Sci Transl Med*） | 2a 期、随机、双盲、安慰剂对照试验；12 名 COVID-19 后儿童多系统炎症综合征（MIS-C）患儿；辅助使用 larazotide 3 周 | 未报告与 larazotide 相关的不良事件；使用 larazotide 的儿童胃肠道症状消退更快、SARS-CoV-2 刺突抗原清除更快、恢复日常活动更快。[^yon] | 样本极小；在罕见的 COVID 后疾病中作为辅助治疗，而非乳糜泻。 |
 
 [^l12]: Leffler DA 等，Am J Gastroenterol 2012;107:1554–1562。
 [^ke]: Kelly CP 等，Aliment Pharmacol Ther 2013;37:252–262。
@@ -87,6 +92,7 @@ Larazotide acetate（AT-1001）是一种由八个氨基酸组成的口服肽，�
 [^ho]: Hoilat GJ 等，Clin Res Hepatol Gastroenterol 2022;46:101782。
 [^cdf]: 乳糜泻基金会，“9 Meters Discontinues Phase 3 Clinical Trial for Potential Celiac Disease Drug Larazotide”，2022 年 6 月 21 日。
 [^ct1]: ClinicalTrials.gov，NCT03569007，2026 年 12 月 10 日检索。
+[^yon]: Yonker LM 等，Sci Transl Med 2025;17:eadu4284。
 
 ## 监管
 

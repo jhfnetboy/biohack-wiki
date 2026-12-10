@@ -44,6 +44,10 @@ sources:
     title: "Hornby B et al. (2022). Natural history comparison study to assess the efficacy of elamipretide in patients with Barth syndrome. Orphanet J Rare Dis 17:336"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39605874/"
+    title: "Ehlers JP et al. (2025). ReCLAIM-2: A Randomized Phase II Clinical Trial Evaluating Elamipretide in Age-related Macular Degeneration, Geographic Atrophy Growth, Visual Function, and Ellipsoid Zone Preservation. Ophthalmol Sci 5:100628"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 37
 ---
@@ -68,12 +72,14 @@ Elamipretide, also called SS-31, is a small peptide that binds cardiolipin in th
 | Shirley 2026, "First Approval" (*Drugs*) | Drug-development summary | Reports the September 2025 US accelerated approval for improving muscle strength in Barth syndrome and phase 3 development in dry age-related macular degeneration and mitochondrial myopathies.[^sh] | Summary article. |
 | FDA press release, 19 September 2025 | Regulatory announcement | Accelerated approval is based on improved strength of the knee-extensor muscle, which FDA considers reasonably likely to predict patient benefit; FDA requires a post-approval randomised, double-blind, placebo-controlled trial to confirm that this translates into patient benefit; serious reactions have also been reported.[^fda] | Announcement, not a trial. |
 | Hornby 2022 (*Orphanet J Rare Dis*) | Retrospective, non-interventional comparison of 8 patients from the TAZPOWER open-label extension with 19 untreated natural-history controls, using propensity scores | 6-minute walk test difference 79.7 m at week 64 and 91.0 m at week 76 in favour of elamipretide; muscle strength also favoured elamipretide; left-ventricular stroke volume increased in treated patients but decreased in controls.[^hor] | Not randomised; small; includes company employees among authors. |
+| Ehlers 2025, ReCLAIM-2 (*Ophthalmol Sci*) | Phase 2, randomised, placebo-controlled, double-masked, multicentre trial; 176 patients aged 55 or older with dry age-related macular degeneration and geographic atrophy (117 elamipretide, 59 placebo); 48 weeks | Did not meet its primary endpoints (low-luminance visual acuity and geographic-atrophy area); secondary imaging endpoints of ellipsoid-zone loss and degradation progressed less with elamipretide (43% and 47% reductions versus placebo, nominal p values); more patients gained 10 or more letters of low-luminance acuity (14.6% vs 2.1%); adverse events in 86% versus 71%, mostly injection-site reactions.[^ehl] | Phase 2; secondary endpoints with nominal p values; company employees among authors. |
 
 [^k23]: Karaa A et al., Neurology 2023;101:e238–e252.
 [^t24]: Thompson WR et al., Genet Med 2024;26:101138.
 [^sh]: Shirley M, Drugs 2026;86:377–383.
 [^fda]: FDA, "FDA Grants Accelerated Approval to First Treatment for Barth Syndrome", 19 September 2025.
 [^hor]: Hornby B et al., Orphanet J Rare Dis 2022;17:336.
+[^ehl]: Ehlers JP et al., Ophthalmol Sci 2024;5:100628.
 
 ## Regulation
 
@@ -85,6 +91,7 @@ Elamipretide, also called SS-31, is a small peptide that binds cardiolipin in th
 - **Open-label versus randomised evidence.** The long-term improvements reported for Barth syndrome come from an open-label extension, where expectation effects cannot be separated from drug effects, in a very small group (10 entered, 8 reached week 168).
 - **External control comparisons.** The natural-history comparison (Hornby 2022) favoured elamipretide, but it is retrospective and not randomised, so it does not replace the confirmatory randomised trial FDA requires.
 - **Negative phase 3 in another mitochondrial disease.** MMPOWER-3 in primary mitochondrial myopathy was negative, which limits how far the mitochondrial mechanism can be assumed to translate into benefit.
+- **Eye disease.** In dry age-related macular degeneration (ReCLAIM-2), elamipretide missed its primary endpoints; signals on secondary imaging measures are hypothesis-generating and are being tested in phase 3.
 - **Accelerated approval is conditional.** Benefit to patients still has to be confirmed in the required trial.
 - **Consumer use.** No trials in healthy people were found; the approved indication is a severe genetic disease.
 

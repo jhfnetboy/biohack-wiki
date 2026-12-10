@@ -55,6 +55,14 @@ sources:
     title: "July 23–24, 2026: Meeting of the Pharmacy Compounding Advisory Committee (FDA)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40210573/"
+    title: "Yassin Alsabbagh A et al. (2025). Melanotan II nasal spray: a possible risk factor for oral mucosal malignant melanoma? Int J Oral Maxillofac Surg 54:806-808"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41752902/"
+    title: "Bonchev A (2026). Changes in Oral Mucosa Associated with Melanotan II Injections: A Case Report. Life (Basel) 16:"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 26
 ---
@@ -81,6 +89,8 @@ Melanotan II（MT-II）是 α-促黑素细胞激素的合成环状类似物，�
 | Hadley 与 Dorr 2006（*Peptides*） | 开发者撰写的历史综述 | 描述 melanotan I 作为晒黑剂，melanotan II 被试验用于勃起功能障碍，并称 melanotan II 的一种类似物（PT-141）处于初步 I/II 期试验并计划进入关键性试验。[^ha] | 由原开发者撰写。 |
 | Habbema 2017（*Int J Dermatol*） | 对非监管使用 α-MSH 类似物风险的综述 | 越来越多的病例报告描述原有痣的变化和新发发育不良痣；四例报告描述在使用 melanotan 期间或之后不久，原有痣上长出黑色素瘤；缺乏确切的因果证据；各国卫生机构已发出警告。[^hab] | 病例报告；综述无法确立因果或发生频率。 |
 | Peters 2020（*CEN Case Rep*） | 病例报告与文献综述 | 一例最可能归因于 melanotan II 的肾梗死，此前已有横纹肌溶解和肾衰竭的报告；可能机制包括促血栓作用和对肾脏的直接毒性。[^pe] | 单一病例。 |
+| Yassin Alsabbagh 2025（*Int J Oral Maxillofac Surg*） | 病例报告与文献综述 | 一名 22 岁女性为美黑使用 melanotan II 鼻喷剂后，上颌前部出现肿块；组织学确诊为黏膜恶性黑色素瘤；接受手术切除和免疫治疗。作者指出 melanotan II 未经许可，其销售在英国和许多其他国家属违法。[^yas] | 单一病例；为关联而非已证明的因果。 |
+| Bonchev 2026（*Life*） | 病例报告，随访三个月 | 一名患者为美黑在 64 天内自行注射 melanotan II，牙龈和颊黏膜出现褐色色素沉着；停用一个月后颊黏膜色素沉着几乎消失，而牙龈色素沉着在三个月时仍存在但颜色变浅。[^bon] | 单一病例。 |
 
 [^do]: Dorr RT 等，Life Sci 1996;58:1777–1784。
 [^w98]: Wessells H 等，J Urol 1998;160:389–393。
@@ -88,6 +98,8 @@ Melanotan II（MT-II）是 α-促黑素细胞激素的合成环状类似物，�
 [^ha]: Hadley ME、Dorr RT，Peptides 2006;27:921–930。
 [^hab]: Habbema L 等，Int J Dermatol 2017;56:975–980。
 [^pe]: Peters B 等，CEN Case Rep 2020;9:159–161。
+[^yas]: Yassin Alsabbagh A 等，Int J Oral Maxillofac Surg 2025;54:806–808。
+[^bon]: Bonchev A，Life 2026;16:265。
 
 ## 监管
 
@@ -102,6 +114,7 @@ Melanotan II（MT-II）是 α-促黑素细胞激素的合成环状类似物，�
 
 - **证据基础极小。** 仅有的对照人体数据是两项十人交叉研究和一项三人先导研究，均在 1990 年代，聚焦于勃起，而非晒黑或长期安全。
 - **痣与黑色素瘤。** 病例报告描述 melanotan 使用者的痣变化、新发痣和黑色素瘤；综述者称因果未证实，但这一信号正是皮肤科机构警告不要使用的原因。没有对照研究测量过风险。
+- **口腔色素沉着。** 较新的病例报告描述了使用 melanotan II 后牙龈和口腔黏膜色素沉着（Bonchev 2026），以及使用 melanotan II 鼻喷剂后发生口腔黏膜黑色素瘤（Yassin Alsabbagh 2025）；与皮肤病例报告一样，单一病例无法证明因果。
 - **全身性影响。** 报告包括肾梗死，FDA 还引用后部可逆性脑病综合征、拟交感神经毒性综合征和阴茎异常勃起。
 - **质量。** 网上销售的产品不受监管，本页未审阅对其内容物的任何分析。
 - **“晒黑肽”与已批准药物。** 相关的黑皮质素药物 [bremelanotide](/zh-cn/peptides/bremelanotide/) 已在大型试验中针对另一适应症进行检验；它的获批并不说明 melanotan II 的任何情况。

@@ -55,6 +55,14 @@ sources:
     title: "July 23–24, 2026: Meeting of the Pharmacy Compounding Advisory Committee (FDA)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40210573/"
+    title: "Yassin Alsabbagh A et al. (2025). Melanotan II nasal spray: a possible risk factor for oral mucosal malignant melanoma? Int J Oral Maxillofac Surg 54:806-808"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41752902/"
+    title: "Bonchev A (2026). Changes in Oral Mucosa Associated with Melanotan II Injections: A Case Report. Life (Basel) 16:"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 26
 ---
@@ -81,6 +89,8 @@ Melanotan II (MT-II) is a synthetic cyclic analogue of alpha-melanocyte-stimulat
 | Hadley and Dorr 2006 (*Peptides*) | Historical review by the developers | Describes melanotan I as a tanning agent and melanotan II as tested for erectile dysfunction, and says a melanotan II analogue (PT-141) was in initial phase I/II trials and scheduled for pivotal trials.[^ha] | Written by the original developers. |
 | Habbema 2017 (*Int J Dermatol*) | Review of risks of unregulated alpha-MSH analogue use | Increasing case reports of changes in existing moles and new dysplastic nevi; four case reports describe melanomas emerging from existing moles during or shortly after melanotan use; conclusive causal evidence is lacking; national health bodies have issued warnings.[^hab] | Case reports; the review cannot establish causation or frequency. |
 | Peters 2020 (*CEN Case Rep*) | Case report and literature review | A renal infarction most likely attributed to melanotan II, with earlier reports of rhabdomyolysis and kidney failure; possible mechanisms include thrombotic effects and direct kidney toxicity.[^pe] | Single case. |
+| Yassin Alsabbagh 2025 (*Int J Oral Maxillofac Surg*) | Case report and literature review | A 22-year-old woman who used a melanotan II nasal spray for tanning developed a mass in the anterior maxilla; histology confirmed mucosal malignant melanoma; treated with surgical resection and immunotherapy. The authors say melanotan II is unlicensed and its sale is illegal in the UK and many other countries.[^yas] | Single case; association, not proven causation. |
+| Bonchev 2026 (*Life*) | Case report, three-month follow-up | A patient who self-administered melanotan II injections over 64 days for tanning had brown pigmentation of the gums and buccal mucosa; buccal pigmentation nearly disappeared one month after stopping, while gum pigmentation persisted at three months but was less intense.[^bon] | Single case. |
 
 [^do]: Dorr RT et al., Life Sci 1996;58:1777–1784.
 [^w98]: Wessells H et al., J Urol 1998;160:389–393.
@@ -88,6 +98,8 @@ Melanotan II (MT-II) is a synthetic cyclic analogue of alpha-melanocyte-stimulat
 [^ha]: Hadley ME, Dorr RT, Peptides 2006;27:921–930.
 [^hab]: Habbema L et al., Int J Dermatol 2017;56:975–980.
 [^pe]: Peters B et al., CEN Case Rep 2020;9:159–161.
+[^yas]: Yassin Alsabbagh A et al., Int J Oral Maxillofac Surg 2025;54:806–808.
+[^bon]: Bonchev A, Life 2026;16:265.
 
 ## Regulation
 
@@ -102,6 +114,7 @@ Melanotan II (MT-II) is a synthetic cyclic analogue of alpha-melanocyte-stimulat
 
 - **Tiny evidence base.** The only controlled human data are two ten-man crossover studies and a three-man pilot, all in the 1990s and focused on erections, not on tanning or long-term safety.
 - **Moles and melanoma.** Case reports describe changing and new moles and melanomas in melanotan users; the reviewers say causation is not proven, but the signal is why dermatology bodies warn against use. No controlled study has measured the risk.
+- **Oral pigmentation.** Newer case reports describe pigmentation of the gums and mouth lining after melanotan II use (Bonchev 2026) and an oral mucosal melanoma after melanotan II nasal spray use (Yassin Alsabbagh 2025); as with the skin reports, a single case cannot show cause.
 - **Systemic effects.** Reports include renal infarction, and FDA cites posterior reversible encephalopathy syndrome, sympathomimetic toxidrome and priapism.
 - **Quality.** Products sold online are unregulated, and no analysis of their contents was reviewed for this page.
 - **"Tanning peptide" versus approved drugs.** A related melanocortin drug, [bremelanotide](/peptides/bremelanotide/), has been tested in large trials for a different indication; its approval says nothing about melanotan II.
