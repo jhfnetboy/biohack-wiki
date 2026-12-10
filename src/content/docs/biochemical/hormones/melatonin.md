@@ -74,6 +74,14 @@ sources:
     title: "Maruani J et al. (2018). Neurobiology of adaptation to seasons: relevance in bipolar disorders. Chronobiol Int 35(10):1335-1353"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15649737/"
+    title: "Brzezinski A et al. (2005). Effects of exogenous melatonin on sleep: a meta-analysis. Sleep Med Rev 9(1):41-50"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29397794/"
+    title: "Posadzki PP et al. (2018). Melatonin and health: umbrella review of outcomes and mechanisms. BMC Med 16(1):18"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -132,6 +140,8 @@ Lelak et al. (2022, CDC MMWR) reported 260,435 paediatric melatonin ingestions t
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Melatonin: modest latency/efficiency/duration gains (earlier meta) | A | Brzezinski 2005 |
+| Melatonin health claims: umbrella of mostly low-quality reviews | B | Posadzki 2018 |
 | Shortens sleep onset and slightly lengthens sleep in primary sleep disorders | A, modest | Ferracioli-Oda 2013 |
 | Improves PSQI sleep quality (mixed adult populations) | A, modest; heterogeneous | Fatemeh 2022 |
 | Reduces jet lag after long-haul east/west travel (5+ zones) | A | Herxheimer Cochrane 2002 |

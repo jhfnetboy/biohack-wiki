@@ -74,6 +74,14 @@ sources:
     title: "Maruani J et al. (2018). Neurobiology of adaptation to seasons: relevance in bipolar disorders. Chronobiol Int 35(10):1335-1353"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15649737/"
+    title: "Brzezinski A et al. (2005). Effects of exogenous melatonin on sleep: a meta-analysis. Sleep Med Rev 9(1):41-50"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29397794/"
+    title: "Posadzki PP et al. (2018). Melatonin and health: umbrella review of outcomes and mechanisms. BMC Med 16(1):18"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -130,6 +138,8 @@ Lelak 等（2022，CDC MMWR）报告 2012–2021 年美国毒物中心 260,435 �
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 褪黑素：潜伏期/效率/时长温和获益（较早荟萃） | A | Brzezinski 2005 |
+| 褪黑素健康声称：多为低质量综述的伞状图 | B | Posadzki 2018 |
 | 缩短入睡并略延长原发性睡眠障碍的睡眠 | A，温和 | Ferracioli-Oda 2013 |
 | 减少长途东西向旅行（≥5 时区）后的时差 | A | Herxheimer Cochrane 2002 |
 | 推荐用于成人慢性失眠 | 指南建议不用（弱） | AASM 2017 |
