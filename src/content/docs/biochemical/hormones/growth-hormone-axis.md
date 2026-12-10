@@ -85,6 +85,8 @@ Growth hormone (GH) from the pituitary drives production of insulin-like growth 
 ## History
 
 - **Rudman et al. (1990).** In men over 60 with low IGF-1, six months of GH raised IGF-1 to youthful levels and was accompanied by an 8.8% increase in lean body mass, a 14.4% decrease in adipose tissue and a 1.6% increase in lumbar bone density. The authors attributed part of age-related body change to reduced GH.
+- **Dutta et al. (2024).** Systematic review/meta of RCTs of GH therapy in MASLD (3 RCTs, 120 patients). After ~6 months, GH produced greater percent reduction in intrahepatic lipid on MRS and greater VAT-area reduction on DXA vs placebo, with expected IGF-1 rises. Disease-specific metabolic signal in a specialised indication lane — **not** an anti-aging GH endorsement; Liu 2007’s “cannot be recommended as antiaging therapy” still stands for healthy older adults. **No regimen amounts reproduced.**
+- **Mekala and Tritos (2009).** Meta-analysis of rhGH in adult obesity: modest fat-mass and visceral-adipose reductions and lean-mass gains without meaningful weight loss; lipid shifts favourable on average; fasting glucose/insulin rose in shorter studies; arthralgias, edema and paresthesias more common. Body-composition pharmacology — not longevity proof.
 - **Liu et al. (2007)** reviewed RCTs in healthy older people: GH gave small changes in body composition and higher rates of adverse events, and "cannot be recommended as an antiaging therapy".
 - **Liu et al. (2008)** found claims that GH enhances physical performance "are not supported"; it may raise lean mass without improving strength, and may worsen exercise capacity.
 - **Perls, Reisman and Olshansky (2005)** set out the clinical and legal problems of providing GH for "antiaging".
