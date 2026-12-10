@@ -46,6 +46,34 @@ sources:
     title: "Spera V et al. (2021). Pilot study on dose-dependent effects of transcranial photobiomodulation on brain electrical oscillations in Alzheimer's disease. J Alzheimers Dis 83:1481-98"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24474647/"
+    title: "Jimenez JJ et al. (2014). Efficacy and safety of a low-level laser device in the treatment of male and female pattern hair loss: a multicenter, randomized, sham device-controlled, double-blind study. Am J Clin Dermatol 15:115-27"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19913903/"
+    title: "Chow RT et al. (2009). Efficacy of low-level laser therapy in the management of neck pain: a systematic review and meta-analysis of randomised placebo or active-treatment controlled trials. Lancet 374:1897-908"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36171024/"
+    title: "Naterstad IF et al. (2022). Efficacy of low-level laser therapy in patients with lower extremity tendinopathy or plantar fasciitis: systematic review and meta-analysis of randomised controlled trials. BMJ Open 12:e059479"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31286228/"
+    title: "Zadik Y et al. (2019). Systematic review of photobiomodulation for the management of oral mucositis in cancer patients and clinical practice guidelines. Support Care Cancer 27:3969-3983"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32596723/"
+    title: "Shinhmar H et al. (2020). Optically Improved Mitochondrial Function Redeems Aged Human Visual Decline. J Gerontol A Biol Sci Med Sci 75:e49-e52"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28001756/"
+    title: "Naeser MA et al. (2016). Transcranial, Red/Near-Infrared Light-Emitting Diode Therapy to Improve Cognition in Chronic Traumatic Brain Injury. Photomed Laser Surg 34:610-626"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39423445/"
+    title: "de Oliveira BH et al. (2024). Transcranial photobiomodulation increases cognition and serum BDNF levels in adults over 50 years: A randomized, double-blind, placebo-controlled trial. J Photochem Photobiol B 260:113041"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 9
 ---
@@ -73,6 +101,19 @@ The leading explanation (de Freitas and Hamblin 2016; Chung 2012) is that red (r
 - **Brain (Spera 2021).** Transcranial PBM for Alzheimer's disease is at the small-pilot stage, measuring brain electrical activity rather than clinical outcomes. This is early, exploratory work.
 - **Pain and recovery.** PBM is used for musculoskeletal pain and recovery with mixed-quality evidence not detailed here.
 
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Wunsch and Matuschka 2014 (*Photomed Laser Surg*) | Controlled trial of red and near-infrared light on facial skin | Better patient satisfaction, fewer fine lines and wrinkles, less roughness and higher intradermal collagen density than controls.[^wun] | Cosmetic outcomes; short follow-up. |
+| Jimenez 2014 (*Am J Clin Dermatol*) | Four multicentre, randomised, sham-device-controlled, double-blind trials of one FDA-cleared laser comb; 128 men and 141 women randomised | At 26 weeks terminal hair density rose by about 18–26 per cm² in treated groups versus about 1.6–9.4 in sham groups; no serious adverse events.[^jim] | Single commercial device; 44 participants lost to follow-up; long-term effects unknown. |
+| Chow 2009 (*Lancet*) | Systematic review and meta-analysis of 16 randomised trials (820 patients) of laser therapy versus placebo or active control in neck pain | In 11 trials reporting a visual analogue scale, pain fell by about 20 mm on a 100 mm scale; chronic neck pain benefit persisted up to 22 weeks after treatment; side effects mild and similar to placebo.[^cho] | Heterogeneous trials and laser parameters. |
+| Naterstad 2022 (*BMJ Open*) | Meta-analysis of randomised trials in lower-limb tendinopathy and plantar fasciitis | Pain reduced by about 13 mm on a 100 mm scale at the end of therapy and about 12.6 mm 4–12 weeks later; the reviewers note wide confidence intervals and no long-term data.[^nat] | Authors include former officers of the World Association for Laser Therapy (declared); effect size uncertain. |
+| Zadik 2019 (*Support Care Cancer*) | MASCC/ISOO systematic review and guideline | Recommends photobiomodulation for prevention of oral mucositis in stem cell transplant and head and neck radiotherapy settings; no guideline possible for treating established mucositis or chemotherapy-related mucositis.[^zad] | Protocols vary widely and guidelines apply only to specific settings. |
+| Shinhmar 2020 (*J Gerontol A*) | Healthy volunteers aged 28–72 receiving 670 nm light | No effect in younger people; in those around 40 and older, improved blue-axis colour contrast sensitivity and rod thresholds.[^shi] | Surrogate vision measures; authors include an industry employee (declared in affiliations). |
+| Naeser 2016 (*Photomed Laser Surg*) | 11 patients with chronic traumatic brain injury receiving transcranial LED therapy | Improvements in executive function and verbal memory and fewer PTSD symptoms after treatment.[^nae] | Small pilot; the abstract describes no sham arm and says sham-controlled studies were ongoing. |
+| de Oliveira 2024 (*J Photochem Photobiol B*) | Randomised, double-blind, placebo-controlled trial of transcranial PBM in adults over 50 with mild cognitive impairment; 76 completed | Montreal Cognitive Assessment improved more than with placebo (p = 0.03) with higher serum BDNF; no change in depression, anxiety or neurodegeneration markers.[^oli] | Small; the senior author declares industry funding and patents on near-infrared psychiatry uses. |
+
 ## Regulation
 
 Some low-level light devices are FDA-cleared for specific indications, such as hair growth or pain relief. Many consumer red-light panels and masks are sold as general-wellness products and make no medical claim. Device clearance for one use does not validate unrelated claims.
@@ -87,6 +128,8 @@ The market includes full-body panels, face masks, handheld wands, and brain "hel
 - **Skin and hair versus everything else.** Evidence is strongest for skin and hair; brain, fat-loss and systemic longevity claims are weak or preliminary.
 - **Eye safety.** Bright near-infrared sources can be hazardous to the eyes.
 - **Blinding.** Many PBM trials are hard to blind, which can inflate subjective outcomes.
+- **Who ran the trials.** Several of the positive hair, brain and vision studies tested a specific commercial device or have authors with declared industry ties; the independent evidence is thinner than the number of papers suggests.
+- **Clinical versus consumer use.** The best-supported uses (such as preventing oral mucositis in cancer care) rely on specific clinical protocols and do not transfer to home panels.
 
 ## Evidence summary
 
@@ -116,3 +159,12 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Light and circadian rhythm](/lifestyle/light-circadian/)
 - [Hyperbaric oxygen](/lifestyle/hyperbaric-oxygen/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+
+[^wun]: Wunsch A, Matuschka K, Photomed Laser Surg 2014;32:93–100.
+[^jim]: Jimenez JJ et al., Am J Clin Dermatol 2014;15:115–127.
+[^cho]: Chow RT et al., Lancet 2009;374:1897–1908.
+[^nat]: Naterstad IF et al., BMJ Open 2022;12:e059479.
+[^zad]: Zadik Y et al., Support Care Cancer 2019;27:3969–3983.
+[^shi]: Shinhmar H et al., J Gerontol A Biol Sci Med Sci 2020;75:e49–e52.
+[^nae]: Naeser MA et al., Photomed Laser Surg 2016;34:610–626.
+[^oli]: de Oliveira BH et al., J Photochem Photobiol B 2024;260:113041.

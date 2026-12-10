@@ -17,7 +17,7 @@ goals:
   - extend
 maturity: "highly-experimental"
 regulatoryStatus: "Not an approved drug anywhere in the opened sources. On FDA's withdrawn compounding-nomination list and the PCAC 24 July 2026 agenda."
-riskNotes: "Human evidence is minimal. Key claims rest on cell-culture and fruit-fly studies from a single Russian group. FDA cites immunogenicity and characterization concerns."
+riskNotes: "Human evidence is minimal. Key claims rest on cell-culture and fruit-fly studies, mostly from one Russian group. FDA staff cite immunogenicity, characterization and carcinogenicity concerns."
 mechanism: "Synthetic tetrapeptide (Ala-Glu-Asp-Gly) derived from the pineal peptide epithalamin; reported in vitro to induce telomerase and lengthen telomeres."
 targets:
   - "telomerase (in vitro)"
@@ -46,6 +46,30 @@ sources:
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/2682058/"
     title: "Anisimov VN et al. (1989). Effect of low-molecular-weight factors of thymus and pineal gland on life span and spontaneous tumour development in female mice. Mech Ageing Dev 49:245-57"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40908429/"
+    title: "Al-Dulaimi S et al. (2025). Epitalon increases telomere length in human cell lines through telomerase upregulation or ALT activity. Biogerontology 26:178"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40141333/"
+    title: "Araj SK et al. (2025). Overview of Epitalon-Highly Bioactive Pineal Tetrapeptide with Promising Properties. Int J Mol Sci 26:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/media/193345/download"
+    title: "FDA Briefing Document for Epitalon-Related Bulk Drug Substances (PCAC 23-24 July 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.medpagetoday.com/publichealthpolicy/fdageneral/122345"
+    title: "Lou N. FDA Panel Finds a Peptide It Doesn't Like. MedPage Today 24 July 2026"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.raps.org/resource/fda-advisory-committee-backs-two-more-peptides-rejects-one-for-compounding-list.html"
+    title: "Eglovitch JS. FDA advisory committee backs two more peptides, rejects one for compounding list. RAPS 24 July 2026"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42884164/"
+    title: "Jain A et al. (2026). Epitalon and Epithalamin: A Narrative Review of Mechanistic, Preclinical, and Clinical Evidence. Int J Mol Sci 27:"
     accessed: "2026-12-10"
     type: "primary"
 sidebar:
@@ -80,17 +104,38 @@ Soviet and Russian researchers, led by Vladimir Khavinson, studied pineal-gland 
 
 The leap from flies and cultured cells to human "anti-ageing" is the central weakness of the marketing.
 
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Anisimov 1989 | Female mice given courses of pineal-gland-derived polypeptide factors (not synthetic epitalon) | Pineal factors increased lifespan by 20% in young and 17% in middle-aged mice and reduced tumour incidence in young mice.[^ani] | An extract, not the tetrapeptide; one sex and strain; from the research group that later developed epitalon. |
+| Khavinson 2000 | Fruit-fly culture medium | Lifespan increased by 11–16%.[^kh00] | Invertebrate; no clear dose-response. |
+| Khavinson 2003 and 2004 | Human fetal fibroblasts in culture | Induced telomerase activity, telomere elongation and passage beyond the usual division limit.[^kh03][^kh04] | Cell culture; same group. |
+| Al-Dulaimi 2025 | Human breast-cancer cell lines (21NT, BT474) and normal epithelial and fibroblast cells; independent UK university group | Reported dose-dependent telomere lengthening: through hTERT and telomerase upregulation in normal cells and through the alternative-lengthening (ALT) route in cancer cells.[^ald] | Cell lines only; the paper carries a later erratum; the authors state no competing interests. Lengthening telomeres in cancer cell lines raises, rather than settles, the safety question. |
+| Araj 2025 review | Narrative review of epitalon | Summarizes in vitro, in vivo and in silico work, says it remains uncertain whether the reported actions are the only mechanisms, and notes physico-chemical and structural studies of the peptide are limited.[^ara] | Review of mostly preclinical work. |
+| Jain 2026 review (*Int J Mol Sci*) | Narrative review of mechanistic, preclinical and human evidence for synthetic epitalon, treating epithalamin studies separately | Human evidence is limited to small physiological or biomarker studies and an older controlled study in retinitis pigmentosa; no adequately powered randomised trial has established efficacy; pharmacokinetic, dose-ranging and long-term safety data are inadequate; oncologic, immunogenicity, product-quality and regulatory uncertainties after a 2026 FDA advisory review remain unresolved. The authors call epitalon "biologically active but clinically unproven".[^jai] | Narrative review. |
+
+A PubMed search run for this page on 10 December 2026 (epitalon or epithalon in the title or abstract) returned 116 records; 71 of them (61%) list V. Khavinson as an author, and none is tagged as a randomized controlled trial.[^pmq]
+
+## FDA's July 2026 briefing document and the committee vote
+
+- FDA staff proposed not adding epitalon (free base or acetate) to the 503A bulks list. The proposed use evaluated was insomnia, with subcutaneous injection products. The briefing says the substances are not well characterized chemically and that no pharmacy was found compounding them.[^ebr]
+- On efficacy, FDA found no study of epitalon in patients with insomnia. The clinical information it did find concerns melatonin or melatonin-metabolite levels, whose therapeutic meaning is unclear without clinical outcomes; FDA did not identify animal studies of sleep behaviour or EEG endpoints.[^ebr]
+- On safety, FDA said it found no human safety data. It noted that the mouse studies it found used a fixed dose, female mice only and short exposure, and so cannot answer questions about genotoxicity or cancer risk. It added that because epitalon is reported to activate telomerase and lengthen telomeres, and longer telomeres are generally associated with increased cancer risk, the potential for carcinogenicity is a concern.[^ebr]
+- Reports of the 24 July 2026 session (MedPage Today; RAPS) say the committee voted 7–5, with one abstention, to recommend adding epitalon to the list, against the staff recommendation. In discussion, one member voted no citing poor characterization and carcinogenicity risk, and another citing a lack of safety data. FDA is not bound by the vote; whether it adopts it was not found in the sources used.[^mpt2][^raps]
+
 ## Regulation
 
 - **United States.** Epitalon is not an approved drug. FDA lists it among bulk substances **nominated for compounding but withdrawn**, citing immunogenicity risk for certain routes and lack of safety information. See [FDA Category 2 and withdrawn nominations](/regulation/fda-503a-category-2/).
-- **PCAC 2026.** FDA's Pharmacy Compounding Advisory Committee agenda for 24 July 2026 lists **epitalon** (free base and acetate; indication evaluated includes insomnia). See [PCAC meeting of 23–24 July 2026](/regulation/pcac-2026-07-23/).
+- **PCAC 2026.** FDA's Pharmacy Compounding Advisory Committee agenda for 24 July 2026 lists **epitalon** (free base and acetate; indication evaluated includes insomnia); the vote is reported above. See [PCAC meeting of 23–24 July 2026](/regulation/pcac-2026-07-23/).
 
 ## Controversies and open questions
 
-- **Single-group, in-vitro base.** The telomerase findings come largely from one research programme and have not been widely replicated.
-- **Telomere lengthening as a goal.** Activating telomerase is not an unambiguous good; it is also a feature of many cancers, which makes safety claims hard to support without human data.
+- **Concentrated authorship, thin replication.** Most of the literature comes from one research programme. A 2025 independent in vitro study from a UK university reports similar telomere lengthening, but only in cell lines.[^ald][^pmq]
+- **Telomere lengthening as a goal.** Activating telomerase is not an unambiguous good; it is also a feature of many cancers. FDA staff explicitly flagged carcinogenic potential, and the 2025 cell-line study found lengthening in cancer cells as well as normal cells.[^ebr][^ald]
 - **Extract versus peptide.** Some lifespan claims come from epithalamin (a pineal extract), not the defined tetrapeptide, and the two should not be conflated.
-- **No human trials.** The absence of controlled human data is the key limitation.
+- **No human trials.** The absence of controlled human data is the key limitation. FDA found no study in people with insomnia, the only use it evaluated.[^ebr]
+- **A vote that went against FDA staff.** The committee recommended listing despite the staff review; the committee had recently been reconstituted.[^raps]
 
 ## Evidence summary
 
@@ -120,3 +165,15 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Semax and Selank](/peptides/semax-selank/)
 - [Peptides overview](/peptides/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+
+[^ani]: Anisimov VN et al., Mech Ageing Dev 1989;49:245–257.
+[^kh00]: Khavinson VK et al., Mech Ageing Dev 2000;120:141–149.
+[^kh03]: Khavinson VKh et al., Bull Exp Biol Med 2003;135:590–592.
+[^kh04]: Khavinson VKh et al., Bull Exp Biol Med 2004;137:503–506.
+[^ald]: Al-Dulaimi S et al., Biogerontology 2025;26:178 (erratum 2025;27:1).
+[^ara]: Araj SK et al., Int J Mol Sci 2025;26:2691.
+[^jai]: Jain A et al., Int J Mol Sci 2026;27:e98922.
+[^pmq]: PubMed search run 10 December 2026 by the page author; counts change as records are added.
+[^ebr]: FDA, Briefing Document for Epitalon-Related Bulk Drug Substances, PCAC meeting of 23–24 July 2026.
+[^mpt2]: Lou N, MedPage Today, 24 July 2026, "FDA Panel Finds a Peptide It Doesn't Like".
+[^raps]: Eglovitch JS, RAPS Regulatory News, 24 July 2026, "FDA advisory committee backs two more peptides, rejects one for compounding list".

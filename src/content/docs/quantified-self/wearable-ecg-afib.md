@@ -84,6 +84,22 @@ sources:
     title: "ClinicalTrials.gov NCT04276441: Heartline study record (status checked 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41569211/"
+    title: "van Steijn NJ et al. (2026). Enhanced Detection and Prompt Diagnosis of Atrial Fibrillation Using Apple Watch: A Randomized Controlled Trial. J Am Coll Cardiol 87:1714-1728"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42033454/"
+    title: "Haase CB et al. (2026). Overdiagnosis in atrial fibrillation screening with wearables. Scand J Prim Health Care 44:2656694"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42551497/"
+    title: "Davies M et al. (2026). Smartwatch and wearable detection of atrial fibrillation: Current evidence and clinical implications. Trends Cardiovasc Med :"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.medpagetoday.com/cardiology/arrhythmias/119535"
+    title: "Lou N. Apple Watch Raises Afib Diagnoses in High-Risk Patients. MedPage Today 22 Jan 2026"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 5
 ---
@@ -132,7 +148,7 @@ Detecting AF is only useful if treating screen-detected AF prevents harm.
 - **STROKESTOP (Svennberg et al. 2021, *Lancet*).** 28,768 Swedes aged 75–76 were randomized to an invitation to two weeks of intermittent ECG screening or no invitation. After a median 6.9 years the combined endpoint (stroke, embolism, bleeding admission, death) was slightly lower with screening (HR 0.96, 95% CI 0.92–1.00; p = 0.045).
 - **Heartline.** A randomized, app-based US trial of adults 65 or older, comparing an Apple Watch with irregular-rhythm notification and ECG against an iPhone app alone, with time to AF diagnosis as the primary endpoint (design paper, Gibson 2023). ClinicalTrials.gov lists it as completed in January 2025. On 10 December 2026 the registry showed no posted results, and no results paper was found on PubMed.
 
-None of these trials used a consumer wearable as the screening tool, except Heartline, whose results are not yet available.
+None of these earlier trials used a consumer wearable as the screening tool, except Heartline, whose results are not yet available. The EQUAL trial (2026, below) is the first randomised trial of smartwatch screening in a high-stroke-risk population found.
 
 ## Regulation
 
@@ -143,6 +159,14 @@ None of these trials used a consumer wearable as the screening tool, except Hear
 ## Industry and commercial picture
 
 AF detection is now a standard feature in premium watches and several rings and bands, and it is one of the few wearable features with a medical-device label. The openFDA API listed the QDA (OTC ECG software) clearances cited above on 10 December 2026. No market-size estimate from a named research firm was opened. No prices are listed.
+
+## Newer randomised and review evidence
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| EQUAL (van Steijn 2026, *JACC*) | 437 outpatients aged 65 or older with CHA2DS2-VASc ≥2 (men) or ≥3 (women) at two Dutch centres, randomised to six months of Apple Watch monitoring (PPG plus single-lead ECG, read remotely within 24 hours) or usual care | New-onset AF in 21 of 219 (9.6%) versus 5 of 218 (2.3%); risk difference 7.3 percentage points (95% CI 2.9–11.7); hazard ratio 4.40 (1.66–11.66). Some asymptomatic episodes were found only in the watch group.[^eq] | Open-label, no sham; few events; not powered for clinical outcomes. MedPage Today reports the watch algorithm's positive predictive value at about 54%, and no significant difference in emergency visits or major cardiovascular events at six months.[^mp] |
+| Haase 2026 (Scand J Prim Health Care) | Hypothesis-generating pooled analysis of RCTs screening asymptomatic high-risk people with wearable-like ECG technology | Continuous monitoring nearly tripled AF diagnoses (OR 2.84; 95% CI 1.61–5.02) and doubled anticoagulant use; outcomes were not clearly better (pooled odds ratio for negative events 0.94, 95% CI 0.90–0.99); the authors estimate overdiagnosis of 8–29% or 47–65% depending on method.[^haa] | Not a systematic review; the authors call it hypothesis-generating. |
+| Davies 2026 (Trends Cardiovasc Med) | Narrative review of the evidence chain from detection to outcome | Population-scale studies showed feasibility but did not measure sensitivity; randomised trials show faster diagnosis, a process outcome, but none has shown that wearable-detected AF screening reduces stroke, embolism or death; the treatment evidence comes from implanted-device populations.[^dav] | A narrative review. |
 
 ## Controversies and risks
 
@@ -158,7 +182,8 @@ AF detection is now a standard feature in premium watches and several rings and 
 | Smartwatch PPG notifications identify people likely to have AF | B (large prospective single-arm studies) | Apple, Fitbit and Huawei Heart Studies |
 | The watch single-lead ECG classifies AF accurately against a 12-lead ECG | Diagnostic accuracy evidence, heterogeneous | Shahid 2025, Barrera 2025 |
 | Screening for AF reduces stroke | Not established; small or non-significant effects in RCTs of non-wearable screening | LOOP, STROKESTOP, USPSTF 2022 |
-| Wearable-based screening improves outcomes | No RCT result yet | Heartline (results not posted) |
+| Wearable-based screening improves detection | B (one RCT, open-label) | EQUAL 2026 |
+| Wearable-based screening improves clinical outcomes | Not shown | Heartline (results not posted); EQUAL not powered for outcomes |
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
@@ -173,3 +198,8 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Consumer wearables: Oura, WHOOP, Apple Watch](/quantified-self/consumer-wearables/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)
+
+[^eq]: van Steijn NJ et al., J Am Coll Cardiol 2026;87:1714–1728 (NCT05686330).
+[^mp]: Lou N, MedPage Today, 22 January 2026, on the EQUAL trial.
+[^haa]: Haase CB et al., Scand J Prim Health Care 2026;44:2656694.
+[^dav]: Davies M et al., Trends Cardiovasc Med 2026.

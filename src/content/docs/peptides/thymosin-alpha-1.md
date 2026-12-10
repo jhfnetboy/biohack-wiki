@@ -61,6 +61,14 @@ sources:
     title: "Gish RG et al. (2009). A randomized controlled trial of thymalfasin plus transarterial chemoembolization for unresectable hepatocellular carcinoma. Hepatol Int 3:480-9"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39814420/"
+    title: "Wu J et al. (2025). The efficacy and safety of thymosin α1 for sepsis (TESTS): multicentre, double blinded, randomised, placebo controlled, phase 3 trial. BMJ 388:e082583"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40969554/"
+    title: "Gu B et al. (2025). Efficacy of thymosin α1 for sepsis: a systematic review and meta-analysis of randomized controlled trials. Front Cell Infect Microbiol 15:1673959"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 30
 compoundClass:
@@ -98,6 +106,17 @@ Thymosin alpha-1 was isolated from the thymus and characterized by Allan Goldste
 
 The hepatitis B evidence is the strongest but is graded low-certainty and comes largely from China. The two COVID-19 studies point in opposite directions, which is a caution against reading observational results as proof.
 
+## Newer sepsis evidence
+
+The earlier single-blind sepsis trial (ETASS) was followed by a larger confirmatory trial:
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Wu 2025, TESTS (*BMJ*) | Multicentre, double-blind, placebo-controlled phase 3 trial at 22 centres in China; 1,106 adults with sepsis randomised 1:1 | 28-day all-cause mortality was 23.4% with thymosin α1 versus 24.1% with placebo (hazard ratio 0.99, 95% CI 0.77–1.27, P = 0.93); no secondary or safety outcome differed. Prespecified subgroups hinted at differences by age (under 60: hazard ratio 1.67; 60 and over: 0.81) and diabetes, with interaction P values of 0.01 and 0.04.[^tests] | Chinese centres only; supported in part by SciClone Pharmaceuticals, with grants and consulting fees disclosed by several authors; subgroup findings are hypothesis-generating. |
+| Gu 2025 (*Front Cell Infect Microbiol*) | Meta-analysis of 11 randomised trials (967 treated, 960 controls) | Pooled 28-day mortality odds ratio 0.73 (0.59–0.90), but high-quality trials (OR 0.82, 0.65–1.03) and multicentre trials (0.86, 0.68–1.08) showed no significant benefit; trial sequential analysis suggested the sample size was inadequate.[^gu] | Pooled results driven by smaller, lower-quality trials. |
+
+The large placebo-controlled trial found no mortality benefit, so the earlier "may be effective" signal from ETASS was not confirmed in the overall population.
+
 ## Regulation
 
 - **United States.** Thymosin alpha-1 is not FDA-approved. FDA lists "Thymosin-alpha 1 (Tα1)" among bulk drug substances **nominated for compounding but withdrawn**, and says compounded Tα1 may pose a significant immunogenicity risk for certain routes and that "the safety-related information is inadequate for the agency to sufficiently understand the extent of any safety issues". See [FDA Category 2 and withdrawn nominations](/regulation/fda-503a-category-2/).
@@ -116,7 +135,7 @@ The hepatitis B evidence is the strongest but is graded low-certainty and comes 
 | --- | --- | --- |
 | Thymosin-α1 modulates T-cell immunity | B | Garaci 2007 |
 | It may help chronic hepatitis B | A, low certainty | Cochrane 2026, Yang 2008 |
-| It reduces mortality in severe sepsis | Not significant | ETASS 2013 |
+| It reduces mortality in sepsis | Not supported | ETASS 2013 (not significant); TESTS 2025 (no benefit) |
 | It improves COVID-19 outcomes | Conflicting | Liu 2020 vs Liu 2021 |
 | It is a safe general immune booster for healthy people | Not established | — |
 
@@ -139,3 +158,6 @@ This page does not give doses, titration schedules, injection or implantation te
 - [TB-500 (thymosin beta-4 fragment)](/peptides/tb-500/)
 - [Research-use labelling in the US](/regulation/research-use-peptides-us/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+
+[^tests]: Wu J et al., BMJ 2025;388:e082583.
+[^gu]: Gu B et al., Front Cell Infect Microbiol 2025;15:1673959.
