@@ -78,6 +78,10 @@ sources:
     title: "Yildirim G et al. (2023). Long-term canagliflozin effects on skeleton of aged UM-HET3 mice. Geroscience 45(3):1933-1951"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17578509/"
+    title: "Miller RA et al. (2007). An Aging Interventions Testing Program: study design and interim report. Aging Cell 6(4):565-75"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
 ---
@@ -109,6 +113,8 @@ NIA 将 ITP 描述为旨在识别延长小鼠寿命与健康寿命的干预，�
 - **晚启动卡格列净及其他（Miller 2024）。** 16 月龄启动卡格列净仍延长雄性中位寿命（约 14%）；羟雌三醇延长雄性寿命、无雌性获益且可能晚寿伤害雌性；若干其他受试物两性均无获益。扩展 SGLT2i 性别二态与晚启动主题。
 - **雷帕霉素 + 阿卡波糖；卡托普利（Strong 2022）。** 9 月龄起组合使雄性寿命长于既往仅雷帕霉素队列；雌性组合与既往仅雷帕霉素相似。卡托普利给雌性小幅（约 4–5%）寿命增加。
 
+- **Miller 等（2007）。** 奠基性 ITP 设计/中期报告：遗传异质四向杂交小鼠、三个试验点（Jackson Lab、密歇根、德克萨斯）、检测约 10% 寿命变化的效力、T 细胞亚群与活动测定，以及每年征集合作者提出候选干预。第一队列药物（阿司匹林、NFP、4-OH-PBN、NDGA）说明中期分析已可见的多点对照——同为后续雷帕霉素/阿卡波糖/17α-E2/卡格列净阳性背后的架构（PMID: 17578509）。
+
 ## 本站如何使用 ITP 结果
 - **Partridge 等（2020）。** 《Nature Reviews Drug Discovery》衰老药物发现管线综述，将 ITP 等多站点小鼠计划作为人体转化前的关键临床前过滤器——强化 ITP 阳性仍需专门人体试验。
 
@@ -121,6 +127,7 @@ NIA 将 ITP 描述为旨在识别延长小鼠寿命与健康寿命的干预，�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| ITP 多点异质小鼠设计确立 | A（方法） | Miller 2007 |
 | ITP 是多站点小鼠寿命测试项目 | 项目文件 | NIA ITP |
 | 雷帕霉素延长异质小鼠寿命 | C | Harrison 2009 |
 | 雷帕霉素+阿卡波糖可优于既往仅雷帕霉素雄性队列 | C | Strong 2022 |

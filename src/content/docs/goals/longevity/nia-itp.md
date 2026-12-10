@@ -78,6 +78,10 @@ sources:
     title: "Yildirim G et al. (2023). Long-term canagliflozin effects on skeleton of aged UM-HET3 mice. Geroscience 45(3):1933-1951"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17578509/"
+    title: "Miller RA et al. (2007). An Aging Interventions Testing Program: study design and interim report. Aging Cell 6(4):565-75"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
 ---
@@ -112,6 +116,8 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 - **Late-start canagliflozin and other agents (Miller 2024).** Canagliflozin started at 16 months still increased male median lifespan (~14%); OH-estriol increased male lifespan without female benefit and may harm females late-life; several other agents (including AKG in that cohort’s framing) did not benefit either sex. Extends the SGLT2i sex-dimorphism story and late-life-start theme.
 - **Rapamycin + acarbose; captopril (Strong 2022).** Combination started at 9 months produced longer male lifespan than prior rapamycin-only cohorts; female combination similar to prior rapamycin-only. Captopril gave a small (~4–5%) female lifespan increase.
 
+- **Miller et al. (2007).** Foundational ITP design/interim report: genetically heterogeneous four-way-cross mice, three test sites (Jackson Lab, Michigan, Texas), power to detect ~10% lifespan changes, T-cell subset and activity assays, and an annual collaborator solicitation for candidate agents. First cohort agents (aspirin, NFP, 4-OH-PBN, NDGA) illustrate the multi-site control of site effects already visible at interim analysis — the same architecture behind later rapamycin/acarbose/17α-E2/canagliflozin positives (PMID: 17578509).
+
 ## How to use ITP results on this wiki
 
 - **Partridge et al. (2020).** Nature Reviews Drug Discovery overview of ageing-drug discovery pipelines, including multi-site mouse programmes like the ITP as a key preclinical filter before human translation — reinforces why ITP positives still need dedicated human trials.
@@ -124,6 +130,7 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| ITP multi-site heterogeneous-mouse design established | A (methods) | Miller 2007 |
 | ITP is a multi-site mouse lifespan testing program | Program documentation | NIA ITP |
 | Rapamycin extends heterogeneous-mouse lifespan | C | Harrison 2009 |
 | Rapamycin+acarbose can outperform prior rapamycin-only male cohorts | C | Strong 2022 |
