@@ -81,6 +81,8 @@ export const thUi: Record<string, string> = {
   "DIY biology community": "ชุมชนชีววิทยาแบบทำเอง",
   "Debates and risks": "ประเด็นถกเถียงและความเสี่ยง",
   "Definition only. Device validation is not summarized.": "มีเพียงคำนิยาม ไม่ได้สรุปการตรวจสอบอุปกรณ์",
+  "Metrics, wearable accuracy against ECG, outcome evidence, and the US wellness line.": "ตัวชี้วัด ความแม่นยำของอุปกรณ์สวมใส่เทียบกับ ECG หลักฐานด้านผลลัพธ์ และเส้นแบ่งผลิตภัณฑ์สุขภาพทั่วไปของสหรัฐฯ",
+  "Sold as a wellness metric. Overnight RMSSD from leading wearables tracked ECG closely in small studies.": "จำหน่ายในฐานะตัวชี้วัดสุขภาพทั่วไป ค่า RMSSD ช่วงกลางคืนจากอุปกรณ์สวมใส่ชั้นนำใกล้เคียงกับ ECG ในการศึกษาขนาดเล็ก",
   "Devices used for these practices": "อุปกรณ์ที่ใช้กับการปฏิบัตินี้",
   "Diagnosis from a sensor": "การวินิจฉัยจากเซนเซอร์",
   "Diet claims": "คำกล่าวอ้างเรื่องอาหาร",

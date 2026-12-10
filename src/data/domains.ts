@@ -1083,10 +1083,9 @@ export const domains: DomainDef[] = [
 			{
 				title: 'Heart-rate variability',
 				titleZh: '心率变异性',
-				text: 'Definition only. Device validation is not summarized.',
-				textZh: '只有定义。没有总结器械验证。',
+				text: 'Metrics, wearable accuracy against ECG, outcome evidence, and the US wellness line.',
+				textZh: '指标、可穿戴设备与心电图对比的准确度、结局证据，以及美国健康产品的边界。',
 				href: '/quantified-self/hrv/',
-				stub,
 			},
 			{
 				title: 'Sleep staging from wearables',
@@ -1131,12 +1130,11 @@ export const domains: DomainDef[] = [
 			{
 				title: 'HRV',
 				titleZh: '心率变异性',
-				text: 'Stub.',
-				textZh: '存根。',
+				text: 'Sold as a wellness metric. Overnight RMSSD from leading wearables tracked ECG closely in small studies.',
+				textZh: '作为健康指标销售。小型研究中，主流可穿戴设备的夜间 RMSSD 与心电图接近。',
 				href: '/quantified-self/hrv/',
-				maturity: 'unknown',
-				evidence: 'unrated',
-				stub,
+				maturity: 'commercial',
+				evidence: 'B',
 			},
 			{
 				title: 'Smart ring',
