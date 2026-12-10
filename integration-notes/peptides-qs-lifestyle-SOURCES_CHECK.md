@@ -144,3 +144,17 @@ FTC and justice.gov, Fierce Pharma, Boehringer, the Federal Register request-acc
 - Deepened pages: bremelanotide (Clayton 2022, Spielmans 2021 and 2024, Mintzes 2021, Kingsberg 2021 commentary), CJC-1295 (Sackmann-Sala 2009, Van Hout 2016, Villegas Meza 2026), ipamorelin (Villegas Meza 2026, Krug 2018), napping (Dutheil 2021, Li 2023), hydration (Goodman 2019, Katz 2021), elamipretide (Hornby 2022), LL-37 (Miranda 2023): the added figures match their abstracts.
 - **Fix:** `addsrc.sh` (build.py `--keep`) again dropped the existing frontmatter sources on `lifestyle/napping`, `lifestyle/hydration` and `peptides/ll-37` when adding new ones. Restored in `fd3f355` from the pre-edit versions; a diff against `c6af10b` shows no removed source entries.
 - en/zh number comparison: only format differences (43 million vs 4,300 万; "October 8" vs "10 月 8 日").
+
+## Rerun at `2dc94cf` (adds gratitude practices and wearable activity-tracker interventions; deepens 20 existing pages)
+
+- Scope now 81 pages, 883 source entries, 764 unique URLs.
+- PubMed: 620 unique PMIDs, all exist. The automated title/author/year match flagged the same 27 rows as before (abbreviation/accent differences), with no new mismatches.
+- DOI: 604 PMIDs carry a DOI; 550 resolved through Crossref, 53 got HTTP 429 and 1 an SSL error; all 54 of those redirect on doi.org (HTTP 302).
+- Other URLs: 144; 99 returned 200. Non-200: 403 x19, 401 x10, 400 x9, 404 x4, 405 x2, 000 x1 (same bot-blocked or archived sites as before).
+- New pages, checked against the PubMed abstracts:
+  - `lifestyle/gratitude-practices`: Choi 2025 (163 samples, 24,804 participants, g = 0.19, 95% CI 0.15–0.22), Davis 2016 (d = 0.31 vs measurement-only; d = −0.03 vs psychologically active comparison), Diniz 2023 (64 RCTs), Boggiss 2020 (19 studies; subjective sleep quality 5/8), Jackowska 2016 (119 young women), Tolcher 2024 match.
+  - `quantified-self/wearable-activity-interventions`: Tang 2020 (12 studies, 1,693; SMD 0.449), Li 2025 (23 trials, 4,566), Fawcett 2020, McDonough 2021 (31 trials), Gong 2024 (15 RCTs, 1,314), Ballavenuto 2025 match. The Zhuang 2026 journal citation has no page number (PubMed lists none).
+- Deepened pages: every added row was written from the PubMed abstract of the cited paper: COVID-RED Zwiers 2025, Lim 2015, Vittone 1997, Cooper 2009, Drake 2013, Gardiner 2025, Zhu 2026, van Wezel 2021, Olson 2022, Bartels 2026, Yassin Alsabbagh 2025, Bonchev 2026, Ehlers 2025, Yonker 2025, Monti 1987, Schneider-Helmert 1981 (Experientia), Badran 2026, Ellis 2025, Zhang J 2021, Zhang Y 2026, Foster 2023, Wang 2025, Li Y 2025, Guastella 2023, Li P 2023, Wensink 2021, Leaf 2024, Bizzoca 2026, Jain 2026, So-Ngern 2019, Hartescu 2022, Irwin 2020, Buffey 2022, Zhuang 2026, Doherty 2024.
+  - COVID-RED (Zwiers 2025): the abstract's phrase "median of 0 versus 7 days before a positive SARS-CoV-2 test" is quoted as-is, because the order of the two numbers is ambiguous.
+  - Water volumes in Zhang J 2021 and doses in Guastella 2023 are not repeated on the pages.
+- en/zh number comparison: only format differences (date forms such as "October 8" vs "10 月 8 日"; currency units such as $900 million vs 9 亿美元).

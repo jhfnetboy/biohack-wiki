@@ -1,7 +1,7 @@
 # Integration notes — peptides, quantified-self, lifestyle
 
 Branch: `enrich/peptides-qs-lifestyle` (writer: peptides / quantified-self / lifestyle).
-Updated 2026-12-10 (UTC+7), at branch head `f17dc89`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
+Updated 2026-12-10 (UTC+7), at branch head `2dc94cf`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
 All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Thai pages were created. `npm run check` and `SITE_URL=https://biohack-wiki.pages.dev npm run build` both pass. Nothing was deployed.
 
 ---
@@ -38,6 +38,8 @@ All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Tha
 | Oxytocin (intranasal) | peptides | 8 | New: approved obstetric injection (label, Drugs@FDA) vs intranasal behavioural trials: Sikich 2021 NEJM autism trial negative, Bonnieux 2026 42-trial meta-analysis; nasal Syntocinon discontinued |
 | Afamelanotide (melanotan I) | peptides | 4 | New: FDA-approved implant for EPP (NDA 210797, 2019), Langendonk 2015 NEJM trials, label hypersensitivity and skin-monitoring warnings; distinguished from melanotan II |
 | Wearable illness detection | quantified-self | 5 | New: Mishra 2020, Alavi 2022, Mitratza 2022 systematic review, Temple 2023 influenza challenge, Phipps 2024 Oura-ring algorithms; alerts not specific to infection. Needs the proposed sidebar link below |
+| Gratitude practices and journaling | lifestyle | 6 | New: Choi 2025 PNAS cross-cultural meta-analysis (g = 0.19), Davis 2016 comparison-group meta-analysis (no better than psychologically active comparisons), Diniz 2023 (64 RCTs), Boggiss 2020 physical health, Jackowska 2016, Tolcher 2024 |
+| Wearable activity-tracker interventions | quantified-self | 6 | New: Tang 2020 healthy adults, Li 2025 older adults, Fawcett 2020 long-term weight, McDonough 2021, Gong 2024 cardiac telerehabilitation, Ballavenuto 2025 ischemic heart disease. Needs the proposed sidebar link below |
 
 Each has an en and a zh-cn version.
 
@@ -67,6 +69,26 @@ Each has an en and a zh-cn version.
 | `lifestyle/meditation-mindfulness` | 5 | Added Lee 2026 umbrella review of mindfulness for blood pressure |
 | `lifestyle/sedentary-behaviour` | 6 | Added Gale 2026 activity-break meta-analysis and Chang 2024 substitution cohorts |
 | `peptides/ll-37` | 10 | Added Miranda 2023 randomised trial of LL-37 cream in diabetic foot ulcers |
+| `quantified-self/wearable-illness-detection` | 6 | Added COVID-RED randomised crossover trial (Zwiers 2025; high sensitivity, very low specificity) and a sensitivity-versus-specificity controversy bullet |
+| `peptides/afamelanotide` | 7 | Added Lim 2015 vitiligo RCT, Wensink 2021 review, Leaf 2024 US cohort |
+| `peptides/sermorelin` | 7 | Added Vittone 1997 nightly GHRH 1-29 study (nocturnal GH up, IGF-I unchanged) and a controversy bullet |
+| `lifestyle/mouth-taping` | 7 | Added Cooper 2009 asthma crossover RCT (no effect) and Bizzoca 2026 Instagram content study |
+| `lifestyle/caffeine-and-sleep` | 8 | Added Drake 2013 and Gardiner 2025 dose/timing trials, Zhu 2026 women meta-analysis, Irwin 2020 sleep-loss meta-analysis; controversy bullet on dose and timing |
+| `lifestyle/screen-time-digital-detox` | 7 | Added van Wezel 2021 (null), Olson 2022 nudge trial, Bartels 2026 healthcare-worker trial; controversy bullet on mixed trials |
+| `peptides/melanotan-ii` | 10 | Added oral pigmentation (Bonchev 2026) and oral mucosal melanoma (Yassin Alsabbagh 2025) case reports; controversy bullet |
+| `peptides/elamipretide-ss-31` | 6 | Added ReCLAIM-2 phase 2 geographic-atrophy trial (Ehlers 2025; primary endpoints missed); controversy bullet |
+| `peptides/larazotide` | 9 | Added Yonker 2025 phase 2a trial in MIS-C (12 children) |
+| `lifestyle/sleep` | 15 | Added Ruan 2025 sleep-hygiene meta-analysis (inferior to CBT-I), sleep-extension studies So-Ngern 2019 and Hartescu 2022 |
+| `peptides/epitalon` | 12 | Added Jain 2026 narrative review ("biologically active but clinically unproven") |
+| `peptides/emideltide-dsip` | 10 | Added Monti 1987 double-blind crossover and Schneider-Helmert 1981 (Experientia) |
+| `peptides/tesamorelin` | 11 | Added Badran 2026 meta-analysis of 5 RCTs and Ellis 2025 cognition trial (no between-group difference) |
+| `lifestyle/hydration` | 7 | Added water-restriction RCTs Zhang J 2021 and Zhang Y 2026 |
+| `lifestyle/social-connection` | 7 | Added Foster 2023 UK Biobank and Wang 2025 CVD meta-analysis |
+| `lifestyle/meditation-mindfulness` | 6 | Added Li 2025 meta-analysis in older adults with poor sleep |
+| `peptides/oxytocin` | 9 | Added Guastella 2023 trial in children with autism (no overall effect) |
+| `lifestyle/napping` | 6 | Added Li P 2023 actigraphy cohort (napping and Alzheimer's dementia, bidirectional) |
+| `lifestyle/sedentary-behaviour` | 8 | Added Buffey 2022 (standing vs walking breaks) and Zhuang 2026 cognition meta-analysis |
+| `quantified-self/consumer-wearables` | 14 | Added Doherty 2024 living umbrella review of wearable accuracy |
 | `regulation/pcac-2026-07-23`, `regulation/fda-503a-category-2` | — | Only a See-also link to emideltide (DSIP) added; vote tallies not touched |
 
 Other pages touched on this branch since round 1 (earlier sessions or other writers' merges): `peptides/bpc-157`, `cagrilintide`, `epitalon`, `ghk-cu`, `glp-1-agonists`, `mazdutide`, `mots-c`, `retatrutide`, `semaglutide`, `semax-selank`, `survodutide`, `tb-500`, `tirzepatide`, `index.mdx`; `lifestyle/resistance-training`, `time-restricted-eating`; `quantified-self/consumer-wearables`, `cuffless-blood-pressure`, `cycle-tracking`, `hrv`, `pulse-oximetry`, `sleep-tracking`, `step-counting`, `wearable-ecg-afib`, `wearable-health-data-privacy`.
@@ -77,6 +99,7 @@ Other pages touched on this branch since round 1 (earlier sessions or other writ
 - `peptides/cjc-1295` (5, now 8) and `peptides/ipamorelin` (6, now 8): only small or negative human studies exist in PubMed; padded nothing.
 - `peptides/melanotan-ii` (8): mostly case reports and small 1990s studies.
 - `peptides/ll-37` (9), `peptides/tesamorelin` (9), `peptides/emideltide-dsip` (8), `peptides/sermorelin` (6), `peptides/larazotide` (8), `peptides/elamipretide-ss-31` (4): good sources exhausted for the claims made; for DSIP the older studies (Schneider-Helmert 1981, Backmund 1998, Pollard 2001) have no PubMed abstract, so only the 1981 title is cited and the FDA briefing's summary of the withdrawal literature is used.
+- Later update (at `2dc94cf`): `peptides/melanotan-ii` is now 10, `peptides/tesamorelin` 11, `peptides/emideltide-dsip` 10. Still below 10: `peptides/sermorelin` (7; few adult studies exist), `peptides/larazotide` (9), `peptides/elamipretide-ss-31` (6), `peptides/afamelanotide` (7), `peptides/oxytocin` (9), `peptides/cjc-1295` and `peptides/ipamorelin` (8 each). Lifestyle pages below 10: gratitude (6, new), napping (6), meditation (6), sedentary behaviour (8), hydration (7), mouth taping (7), screen time (7), social connection (7), caffeine (8), nature exposure (9). QS below 10: wearable illness detection (6), wearable activity-tracker interventions (6, new). Good sources were not padded.
 - Peptide stubs `api-cdmo`, `reading-a-coa`, `synthesis-spps-lpps`, `lyophilized-handling`: no sources added; handling/preparation instructions are out of scope.
 
 Cross-links ("See also") were added from existing pages to the new ones: sleep, light-circadian, HRV, sleep-tracking, consumer-wearables, resistance-training, time-restricted-eating, KPV, semax-selank, GHK-Cu; later also from `lifestyle/sleep`, `regulation/pcac-2026-07-23` and `regulation/fda-503a-category-2` to `peptides/emideltide-dsip`, and from `peptides/cjc-1295`, `peptides/ipamorelin` and `peptides/tesamorelin` to `peptides/sermorelin` (en+zh).
@@ -105,6 +128,7 @@ link('Smart rings vs smartwatches', '智能戒指与智能手表', 'แหวน
 link('Continuous ketone monitoring', '连续酮体监测', 'การตรวจคีโตนต่อเนื่อง', 'quantified-self/continuous-ketone-monitoring'),
 link('Wearable data privacy', '可穿戴数据隐私', 'ความเป็นส่วนตัวของข้อมูลสวมใส่', 'quantified-self/wearable-health-data-privacy'),
 link('Wearable illness detection', '可穿戴设备疾病检测', 'อุปกรณ์สวมใส่ตรวจจับการเจ็บป่วย', 'quantified-self/wearable-illness-detection'),
+link('Wearable activity-tracker interventions', '可穿戴活动追踪器干预', 'การแทรกแซงด้วยอุปกรณ์ติดตามกิจกรรมแบบสวมใส่', 'quantified-self/wearable-activity-interventions'),
 ```
 
 Proposed new top-level groups: none required. Optional later split: "Environmental signals" (light, heat, cold, hypoxia, pressure) from generic "Lifestyle" — owner's layout decision.
@@ -132,6 +156,8 @@ Proposed new top-level groups: none required. Optional later split: "Environment
 | Greenspace exposure | 绿地暴露 | Contact with parks, forests and other green areas, studied for stress and health outcomes. | see `lifestyle/nature-exposure` |
 | Digital detox | 数字排毒 | Deliberate reduction of smartphone or social media use. | see `lifestyle/screen-time-digital-detox` |
 | Wearable illness detection | 可穿戴设备疾病检测 | Use of wearable signals (heart rate, temperature, activity) to flag possible infection, sometimes before symptoms. | see `quantified-self/wearable-illness-detection` |
+| Gratitude intervention | 感恩干预 | Deliberate practice such as gratitude lists, journals or letters, studied for well-being. | see `lifestyle/gratitude-practices` |
+| Wearable activity-tracker intervention | 可穿戴活动追踪器干预 | Use of a fitness tracker or smartwatch as a tool intended to change physical-activity behaviour. | see `quantified-self/wearable-activity-interventions` |
 
 Earlier glossary suggestions (pulse oximetry, occult hypoxemia, HRV, VO2max, zone 2, time-restricted eating, circadian rhythm, brown adipose tissue, peptide, SPPS, GLP-1 agonist, kisspeptin, 503A compounding, evidence level, maturity, CoA, De Novo) are unchanged.
 
