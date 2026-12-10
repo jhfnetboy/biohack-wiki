@@ -54,6 +54,10 @@ sources:
     title: "Krug O et al. (2018). Analysis of new growth promoting black market products. Growth Horm IGF Res 41:1-6"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42395176/"
+    title: "Dominikowski A et al. (2026). The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration. Front Endocrinol (Lausanne) 17:1822475"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 24
 ---
@@ -79,6 +83,7 @@ Ipamorelin 是一种合成五肽，通过作用于 ghrelin（生长激素促分�
 | Beck 2014（*Int J Colorectal Dis*） | 静脉用 ipamorelin 治疗肠切除后术后肠梗阻的 2 期多中心、双盲、安慰剂对照概念验证试验；入组 117 例 | 首次耐受进餐的中位时间 ipamorelin 组 25.3 小时，安慰剂组 32.6 小时（p = 0.15）；主要和次要疗效分析均无显著差异；治疗期间不良事件 87.5% 对 94.8%；评价为耐受良好。[^be] | 小型概念验证研究，手术类型多样，主要结果不显著；摘要未提及死亡，因此不清楚是否为 FDA 所指的研究。 |
 | Sigalos 2018（*Sex Med Rev*） | GH 促分泌素研究综述 | 长期对照研究很少；某些人群可能改善瘦体重等结局，对胰岛素敏感性和血糖有一定担忧；癌症发生率和长期安全性尚未研究。[^si] | 对一类异质药物的综述，并非专门针对 ipamorelin。 |
 | Villegas Meza 2026（*JBJS Rev*） | 关于运动医学中注射用肽的结构化叙述性综述 | 生长激素轴促分泌素（例如 CJC-1295、ipamorelin、tesamorelin）仍属试验性，安全性不确定，存在产品质量问题，并受到广泛的反兴奋剂限制；该综述认为运动医学中的注射用肽在很大程度上仍处于实验阶段。[^vm] | 叙述性综述；V 级证据。 |
+| Dominikowski 2026（*Front Endocrinol*） | 关于作用于 GH–IGF-1 轴的非管制促体能肽的叙述性综述，包括ipamorelin | 将这些肽按证据等级分层，从达到监管标准的随机试验到完全没有人体研究；列出已报告的不良反应，包括内分泌和代谢紊乱、液体潴留、肌肉骨骼症状和注射部位反应；指出非管制市场中产品成分和来源存在不确定性。[^dom] | 叙述性综述；没有增加新的试验数据。 |
 
 [^ra]: Raun K 等，Eur J Endocrinol 1998;139:552–561。
 [^go]: Gobburu JV 等，Pharm Res 1999;16:1412–1416。
@@ -86,6 +91,7 @@ Ipamorelin 是一种合成五肽，通过作用于 ghrelin（生长激素促分�
 [^si]: Sigalos JT、Pastuszak AW，Sex Med Rev 2018;6:45–53。
 [^vm]: Villegas Meza AD 等，JBJS Rev 2026;14。
 [^kr]: Krug O 等，Growth Horm IGF Res 2018;41:1–6。
+[^dom]: Dominikowski A 等，Front Endocrinol (Lausanne) 2026;17:1822475。
 
 ## 监管
 

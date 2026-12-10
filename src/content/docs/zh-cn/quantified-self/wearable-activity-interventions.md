@@ -43,6 +43,14 @@ sources:
     title: "Ballavenuto JMA et al. (2025). Wearable devices, ischemic heart disease and cardiovascular outcomes: A systematic review and meta-analysis. Maturitas 193:108186"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30977740/"
+    title: "Brickwood KJ et al. (2019). Consumer-Based Wearable Activity Trackers Increase Physical Activity Participation: Systematic Review and Meta-Analysis. JMIR Mhealth Uhealth 7:e11819"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32393357/"
+    title: "Franssen WMA et al. (2020). Can consumer wearable activity tracker-based interventions improve physical activity and cardiometabolic health in patients with chronic diseases? A systematic review and meta-analysis of randomised controlled trials. Int J Behav Nutr Phys Act 17:57"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 健身追踪器和智能手表常常以“看到自己的步数会让你更活跃”为卖点。本页关注将可穿戴活动追踪器作为*干预手段*（旨在改变行为的工具）而非测量设备进行检验的随机试验和荟萃分析。关于设备计步的准确性，见[计步](/zh-cn/quantified-self/step-counting/)。本页不是医疗建议。
@@ -66,6 +74,8 @@ sources:
 | McDonough 2021（*Br J Sports Med*） | 贝叶斯网络荟萃分析，31 项随机试验，对象为超重或肥胖并伴有慢性疾病的人群 | 仅使用商用可穿戴设备的干预是减轻体重较有效的策略之一（与对照相比 SMD −2.76）；对于 BMI，多组分加速度计/计步器策略排名最高。[^mcd] | 网络比较；对象为慢性病患者。 |
 | Gong 2024（*Geriatr Nurs*） | 15 项随机试验的荟萃分析，1,314 名心脏病患者；使用可穿戴心电或心率监测设备的居家心脏远程康复 | 射血分数（MD 2.12%）、6 分钟步行距离（MD 40 m）和峰值摄氧量改善；焦虑或抑郁总体上无差异，3 个月或以上的干预有益处。[^gon] | 是有监督的康复方案，而非消费者自我追踪。 |
 | Ballavenuto 2025（*Maturitas*） | 系统综述和荟萃分析，6 项缺血性心脏病研究 | 可穿戴设备与主要不良心血管事件减少（RR 0.75）和全因死亡率降低（RR 0.64）相关；对心肌梗死、心血管死亡或住院无显著影响；证据确定性为低或极低。[^bal] | 研究少，质量中等。 |
+| Brickwood 2019（*JMIR mHealth Uhealth*） | 成人对照试验的系统综述和荟萃分析，比较消费级可穿戴活动追踪器与没有追踪器反馈的干预 | 每日步数（SMD 0.24，95% CI 0.16–0.33）、中高强度活动和能量消耗增加；久坐行为下降但不显著。[^bri] | 实施偏倚；活动干预的效果往往是短期的。 |
+| Franssen 2020（*Int J Behav Nutr Phys Act*） | 35 项随机试验的系统综述和荟萃分析，对象为慢性病患者和久坐老年人，干预基于消费级可穿戴活动追踪器 | 比对照组每天多走约 2,100 步；收缩压、腰围和低密度脂蛋白胆固醇较低。[^fra] | 人群混杂；常与咨询结合，因此追踪器本身的作用不清楚。 |
 
 [^tan]: Tang MSS 等，JMIR Mhealth Uhealth 2020;8:e15576。
 [^li]: Li R 等，J Med Internet Res 2025;27:e59507。
@@ -73,6 +83,8 @@ sources:
 [^mcd]: McDonough DJ 等，Br J Sports Med 2021;55:917–925。
 [^gon]: Gong XY 等，Geriatr Nurs 2024;58:238–246。
 [^bal]: Ballavenuto JMA 等，Maturitas 2025;193:108186。
+[^bri]: Brickwood KJ 等，JMIR Mhealth Uhealth 2019;7:e11819。
+[^fra]: Franssen WMA 等，Int J Behav Nutr Phys Act 2020;17:57。
 
 ## 争议与悬而未决的问题
 

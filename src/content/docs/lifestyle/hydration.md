@@ -49,6 +49,14 @@ sources:
     title: "Zhang Y et al. (2026). Multimodal MRI local metrics and cognitive performance following water intake in 12-h water-restricted adults: a randomized controlled trial. Front Nutr 13:1831471"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32370147/"
+    title: "Drozdowska A et al. (2020). Water Consumption during a School Day and Children's Short-Term Cognitive Performance: The CogniDROP Randomized Intervention Trial. Nutrients 12:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36882739/"
+    title: "Nishi SK et al. (2023). Water intake, hydration status and 2-year changes in cognitive performance: a prospective cohort study. BMC Med 21:82"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Hydration — the body's water balance — is tracked with urine colour, body-weight change and, increasingly, wearable sensors. Claims about how much water to drink are common in wellness media. This page summarises systematic reviews on measuring hydration, on dehydration and cognition, and on water intake and mortality. It does not set intake targets and is not medical advice.
@@ -72,6 +80,8 @@ Hydration — the body's water balance — is tracked with urine colour, body-we
 | Katz 2021 (*J Acad Nutr Diet*) | Systematic review of hydration status and executive function, 33 studies, 3,636 participants | Little consistency across outcomes; roughly half of studies suggested unclear or neutral effects and half suggested effects, particularly on working memory, inhibitory control and attention.[^kat] | Heterogeneous methods; few long-term studies. |
 | Zhang J 2021 (*Nutrients*) | Randomised controlled trial, 76 healthy young adults aged 18–23; 24-hour water restriction, then water supplementation in three groups or none | After restriction, portrait-memory scores, vigour and self-esteem decreased and fatigue and total mood disturbance increased; water supplementation improved processing speed, working memory and mood in the supplemented groups, with no significant difference between supplemented groups.[^zj] | Young adults; short restriction; volumes not repeated here. |
 | Zhang Y 2026 (*Front Nutr*) | Randomised controlled trial; multimodal MRI and cognitive tests after 12-hour water restriction, different water-intake groups | 57.8% were dehydrated at baseline after restriction; localised brain-imaging differences between intake groups; no significant between-group cognitive differences, though some tests improved within groups.[^zy] | Preliminary; short-term; young adults. |
+| Drozdowska 2020, CogniDROP (*Nutrients*) | Cluster-randomised intervention trial; 14 classes, 250 fifth- and sixth-grade pupils in one German school; education on healthy drinking and promotion of water consumption versus control; computerised executive-function tasks | A non-linear relationship between water consumed and executive performance; the authors suggest a water-friendly school environment supports adequate intake and better short-term memory performance.[^dro] | One school; class-level randomisation; short term. |
+| Nishi 2023, PREDIMED-Plus (*BMC Med*) | Prospective cohort; 1,957 adults aged 55–75 with overweight or obesity and metabolic syndrome, high cardiovascular risk; serum osmolarity and questionnaires at baseline, cognitive battery at baseline and 2 years | Lower physiological hydration status (higher serum osmolarity) was associated with a greater decline in global cognitive function over 2 years; water intake from beverages and foods was not significantly associated with cognitive change.[^nis] | Observational; one high-risk population. |
 
 [^kos]: Kostelnik SB et al., J Am Coll Nutr 2021;40:172–179.
 [^wit]: Wittbrodt MT, Millard-Stafford M, Med Sci Sports Exerc 2018;50:2360–2368.
@@ -80,6 +90,8 @@ Hydration — the body's water balance — is tracked with urine colour, body-we
 [^kat]: Katz B et al., J Acad Nutr Diet 2021;121:1284–1305.e1.
 [^zj]: Zhang J et al., Nutrients 2021;13:3645.
 [^zy]: Zhang Y et al., Front Nutr 2026;13:1831471.
+[^dro]: Drozdowska A et al., Nutrients 2020;12:1297.
+[^nis]: Nishi SK et al., BMC Med 2023;21:82.
 
 ## Controversies and open questions
 

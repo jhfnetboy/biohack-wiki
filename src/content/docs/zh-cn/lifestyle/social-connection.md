@@ -50,6 +50,14 @@ sources:
     title: "Foster HME et al. (2023). Social connection and mortality in UK Biobank: a prospective cohort analysis. BMC Med 21:384"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39799979/"
+    title: "Sun Y et al. (2025). Interventions to Reduce Loneliness among Community-dwelling Older Adults: A Network Meta-analysis and Systematic Review. J Am Med Dir Assoc 26:105441"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42167082/"
+    title: "Wang Y et al. (2026). Impact of social prescribing on quality of life and loneliness in geriatric populations: A comprehensive meta-analysis of RCTs with implications for nursing practice. Geriatr Nurs 71:104098"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 社会联系——与他人关系的质量和数量——越来越多地与睡眠、运动和饮食一起被讨论为健康因素。一些生物黑客会追踪它，但证据主要是观察性的。本页概述队列研究和干预试验的荟萃分析，不是医疗建议。
@@ -74,6 +82,8 @@ sources:
 | Duffner 2024（*J Am Med Dir Assoc*） | 关于老年人（65 岁以上）孤独和社会孤立干预的系统综述和荟萃分析；67 项研究用于叙述性综合 | 55.9%（孤独）和 50.0%（社会孤立）的研究报告了显著的干预效果；对 27 项研究（1,756 名参与者）的荟萃分析提示孤独干预总体有中等效果（d = −0.47，95% CI −0.62 至 −0.32）；异质性很大。[^duf] | 干预措施异质；仅老年人。 |
 | Foster 2023（*BMC Med*） | 前瞻性 UK Biobank 队列分析，中位随访 12.6 年；社会联系的结构性指标（如独居、亲友来访）和功能性指标 | 所有社会联系指标均与全因死亡和心血管死亡独立相关；独居且从无亲友来访的人风险最高（与每日有来访且非独居者相比 HR 1.77）；结构和功能两方面均被判定为孤立者的心血管死亡风险更高（HR 1.63）。[^fos] | 观察性；单一队列。 |
 | Wang 2025（*BMC Public Health*） | 6 项队列研究的荟萃分析，5,253,128 名参与者 | 社会孤立或孤独与较高的心血管疾病风险相关（HR 1.17，95% CI 1.10 至 1.25），异质性高；社会孤立的风险略高于孤独（HR 1.39）。[^wan] | 观察性；异质性。 |
+| Sun 2025（*J Am Med Dir Assoc*） | 关于社区居住老年人减少孤独感干预的系统综述和网状荟萃分析；46 项定量研究，6,049 名参与者，另有 40 项定性研究 | 对孤独感的合并效应较大（SMD −0.95，95% CI −1.32 至 −0.58）；网状分析提示，包含心理社会内容、个体与团体相结合、面对面与线上相结合的干预似乎最有效。[^sun] | 研究设计和质量不一；研究间异质性大。 |
+| Wang Y 2026（*Geriatr Nurs*） | 26 项随机试验的荟萃分析，3,892 名 60 岁及以上社区居住成人，比较艺术类、身体活动类和社会类社会处方 | 社会处方改善了生活质量，并适度减轻了孤独感；艺术类干预对孤独感的效应最大，显著大于身体活动类和社会类方法。[^way] | 临床异质性大；亚组比较。 |
 
 [^hol]: Holt-Lunstad J 等，PLoS Med 2010;7:e1000316。
 [^val]: Valtorta NK 等，Heart 2016;102:1009–1016。
@@ -82,6 +92,8 @@ sources:
 [^duf]: Duffner LA 等，J Am Med Dir Assoc 2024;25:105110。
 [^fos]: Foster HME 等，BMC Med 2023;21:384。
 [^wan]: Wang L 等，BMC Public Health 2025;25:3082。
+[^sun]: Sun Y 等，J Am Med Dir Assoc 2025;26:105441。
+[^way]: Wang Y 等，Geriatr Nurs 2026;71:104098。
 
 ## 争议与悬而未决的问题
 

@@ -52,6 +52,10 @@ sources:
     title: "Vittone J et al. (1997). Effects of single nightly injections of growth hormone-releasing hormone (GHRH 1-29) in healthy elderly men. Metabolism 46:89-96"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42395176/"
+    title: "Dominikowski A et al. (2026). The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration. Front Endocrinol (Lausanne) 17:1822475"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 35
 ---
@@ -78,6 +82,7 @@ Sermorelin 是生长激素释放激素（GHRH）的合成 29 氨基酸片段，�
 | Vittone 1997（*Metabolism*） | 11 名 IGF-I 偏低、64–76 岁的健康男性；每晚注射 GHRH(1-29)，共 6 周；无安慰剂对照 | 夜间 GH 分泌和 GH 峰值幅度增加，IGF-I 无变化；六项肌力指标中两项和一项耐力测试改善；DEXA 测得的肌肉或脂肪、体重、葡萄糖、胰岛素或血脂无变化；未观察到明显不良影响。[^vit] | 样本小；无对照的前后比较。 |
 | Prakash 1999（*BioDrugs*） | 关于 sermorelin 用于儿童特发性 GH 缺乏症诊断和治疗的综述 | 每日一次皮下 sermorelin 在 12 个月内对部分青春期前儿童有效，少数儿童的数据提示效果可维持至 36 个月；最常见的不良事件是一过性面部潮红和注射部位疼痛。[^pr] | 综述；长期数据有限；对最终成人身高的影响未确定。 |
 | Mendias 2026（*Sports Med*） | 关于运动医学中已批准和未批准肽的叙述性综述，列出 sermorelin | 称许多未批准肽在动物模型中显示良好效果，但严格的人体安全性数据稀少，并有严重伤害的可能。[^me] | 叙述性综述；不专门针对 sermorelin。 |
+| Dominikowski 2026（*Front Endocrinol*） | 关于作用于 GH–IGF-1 轴的非管制促体能肽的叙述性综述，包括舍莫瑞林 | 将这些肽按证据等级分层，从达到监管标准的随机试验到完全没有人体研究；列出已报告的不良反应，包括内分泌和代谢紊乱、液体潴留、肌肉骨骼症状和注射部位反应；指出非管制市场中产品成分和来源存在不确定性。[^dom] | 叙述性综述；没有增加新的试验数据。 |
 
 [^sm]: Smith PJ、Brook CG，Arch Dis Child 1988;63:629–634。
 [^co]: Corpas E 等，J Clin Endocrinol Metab 1992;75:530–535。
@@ -85,6 +90,7 @@ Sermorelin 是生长激素释放激素（GHRH）的合成 29 氨基酸片段，�
 [^vit]: Vittone J 等，Metabolism 1997;46:89–96。
 [^pr]: Prakash A、Goa KL，BioDrugs 1999;12:139–157。
 [^me]: Mendias CL、Awan TM，Sports Med 2026;56:1921–1935。
+[^dom]: Dominikowski A 等，Front Endocrinol (Lausanne) 2026;17:1822475。
 
 ## 监管
 

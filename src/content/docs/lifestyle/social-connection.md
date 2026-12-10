@@ -50,6 +50,14 @@ sources:
     title: "Foster HME et al. (2023). Social connection and mortality in UK Biobank: a prospective cohort analysis. BMC Med 21:384"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39799979/"
+    title: "Sun Y et al. (2025). Interventions to Reduce Loneliness among Community-dwelling Older Adults: A Network Meta-analysis and Systematic Review. J Am Med Dir Assoc 26:105441"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42167082/"
+    title: "Wang Y et al. (2026). Impact of social prescribing on quality of life and loneliness in geriatric populations: A comprehensive meta-analysis of RCTs with implications for nursing practice. Geriatr Nurs 71:104098"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Social connection — the quality and quantity of relationships with other people — is increasingly discussed as a health factor alongside sleep, exercise and diet. Some biohackers track it, but the evidence is mostly observational. This page summarises meta-analyses of cohort studies and of intervention trials. It is not medical advice.
@@ -74,6 +82,8 @@ Social connection — the quality and quantity of relationships with other peopl
 | Duffner 2024 (*J Am Med Dir Assoc*) | Systematic review and meta-analysis of interventions for loneliness and social isolation in older adults (65+); 67 studies for narrative synthesis | Significant intervention effects reported in 55.9% (loneliness) and 50.0% (social isolation) of studies; meta-analysis of 27 studies (1,756 participants) suggested a medium overall effect for loneliness interventions (d = −0.47, 95% CI −0.62 to −0.32); substantial heterogeneity.[^duf] | Heterogeneous interventions; older adults only. |
 | Foster 2023 (*BMC Med*) | Prospective UK Biobank cohort analysis, median 12.6 years; structural (e.g. living alone, visits) and functional measures of social connection | All social-connection measures were independently associated with all-cause and CVD mortality; people who lived alone and never had friends or family visits had the highest risk (HR 1.77 vs daily visits and not living alone); isolation on both structural and functional components gave higher CVD mortality (HR 1.63).[^fos] | Observational; single cohort. |
 | Wang 2025 (*BMC Public Health*) | Meta-analysis of 6 cohort studies, 5,253,128 participants | Social isolation or loneliness associated with higher CVD risk (HR 1.17, 95% CI 1.10 to 1.25), with high heterogeneity; social isolation had a slightly higher risk than loneliness (HR 1.39).[^wan] | Observational; heterogeneous. |
+| Sun 2025 (*J Am Med Dir Assoc*) | Systematic review and network meta-analysis of interventions to reduce loneliness in community-dwelling older adults; 46 quantitative studies, 6,049 participants, plus 40 qualitative studies | Pooled effect on loneliness large (SMD −0.95, 95% CI −1.32 to −0.58); network analysis suggested interventions with psychosocial content, combined individual and group delivery, and mixed face-to-face and online contact seemed most effective.[^sun] | Mixed study designs and quality; large heterogeneity between studies. |
+| Wang Y 2026 (*Geriatr Nurs*) | Meta-analysis of 26 randomised trials, 3,892 community-dwelling adults aged 60 or older, comparing arts-, physical- and social-based social prescribing | Social prescribing improved quality of life and moderately reduced loneliness; arts-based interventions had the largest effect on loneliness, significantly greater than physical- and social-based approaches.[^way] | Substantial clinical heterogeneity; subgroup comparisons. |
 
 [^hol]: Holt-Lunstad J et al., PLoS Med 2010;7:e1000316.
 [^val]: Valtorta NK et al., Heart 2016;102:1009–1016.
@@ -82,6 +92,8 @@ Social connection — the quality and quantity of relationships with other peopl
 [^duf]: Duffner LA et al., J Am Med Dir Assoc 2024;25:105110.
 [^fos]: Foster HME et al., BMC Med 2023;21:384.
 [^wan]: Wang L et al., BMC Public Health 2025;25:3082.
+[^sun]: Sun Y et al., J Am Med Dir Assoc 2025;26:105441.
+[^way]: Wang Y et al., Geriatr Nurs 2026;71:104098.
 
 ## Controversies and open questions
 

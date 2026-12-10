@@ -43,6 +43,10 @@ sources:
     title: "Tolcher K et al. (2024). Evaluating the effects of gratitude interventions on college student well-being. J Am Coll Health 72:1321-1325"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34244182/"
+    title: "Tan TT et al. (2023). Mindful gratitude journaling: psychological distress, quality of life and suffering in advanced cancer: a randomised controlled trial. BMJ Support Palliat Care 13:e389-e396"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Gratitude practices — writing lists of things one is thankful for, keeping a gratitude journal, or writing a gratitude letter — are popular in self-help and are sometimes tracked in wellness apps. They are a form of positive-psychology intervention. This page compares the claims with meta-analyses and trials. It is not mental-health treatment advice.
@@ -66,6 +70,7 @@ Gratitude practices — writing lists of things one is thankful for, keeping a g
 | Boggiss 2020 (*J Psychosom Res*) | Systematic review of randomised gratitude interventions with physical-health or health-behaviour outcomes; 19 studies | Subjective sleep quality improved in 5 of 8 studies; blood pressure, glycaemic control, asthma control and eating behaviour each improved in single studies; inflammation markers and self-reported physical symptoms mixed; most studies had risk-of-bias concerns.[^bog] | Few studies per outcome. |
 | Jackowska 2016 (*J Health Psychol*) | Randomised controlled experiment, 119 young women; 2 weeks of gratitude versus active control (everyday events reporting) versus no treatment | Increases in well-being, optimism and sleep quality, and decreases in diastolic blood pressure; no relationships with cortisol.[^jac] | Young women only; short. |
 | Tolcher 2024 (*J Am Coll Health*) | Study of three gratitude interventions versus control in college students | All three gratitude groups improved in well-being over time, the control group did not; gratitude journaling had the largest impact.[^tol] | College students. |
+| Tan 2023 (*BMJ Support Palliat Care*) | Parallel-group, blinded randomised controlled trial; 92 adults with advanced cancer and elevated suffering scores; 7 days of mindful gratitude journaling (49) versus routine journaling (43) | Overall suffering scores fell from baseline in both groups; total hospital anxiety and depression scores and spiritual well-being scores improved significantly in the gratitude group but not in the control group after 7 days.[^tan2] | One week only; single centre; active comparison is routine journaling. |
 
 [^cho]: Choi H et al., Proc Natl Acad Sci U S A 2025;122:e2425193122.
 [^dav]: Davis DE et al., J Couns Psychol 2016;63:20–31.
@@ -73,6 +78,7 @@ Gratitude practices — writing lists of things one is thankful for, keeping a g
 [^bog]: Boggiss AL et al., J Psychosom Res 2020;135:110165.
 [^jac]: Jackowska M et al., J Health Psychol 2016;21:2207–2217.
 [^tol]: Tolcher K et al., J Am Coll Health 2024;72:1321–1325.
+[^tan2]: Tan TT et al., BMJ Support Palliat Care 2023;13:e389–e396.
 
 ## Controversies and open questions
 

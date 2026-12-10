@@ -49,6 +49,14 @@ sources:
     title: "Zhang Y et al. (2026). Multimodal MRI local metrics and cognitive performance following water intake in 12-h water-restricted adults: a randomized controlled trial. Front Nutr 13:1831471"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32370147/"
+    title: "Drozdowska A et al. (2020). Water Consumption during a School Day and Children's Short-Term Cognitive Performance: The CogniDROP Randomized Intervention Trial. Nutrients 12:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36882739/"
+    title: "Nishi SK et al. (2023). Water intake, hydration status and 2-year changes in cognitive performance: a prospective cohort study. BMC Med 21:82"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 水分——身体的水平衡——通过尿色、体重变化以及越来越多的可穿戴传感器来追踪。健康媒体中关于应该喝多少水的说法很常见。本页概述关于水分测量、脱水与认知、饮水与死亡率的系统综述。本页不设定摄入目标，也不是医疗建议。
@@ -72,6 +80,8 @@ sources:
 | Katz 2021（*J Acad Nutr Diet*） | 关于水分状态与执行功能的系统综述，33 项研究，3,636 名参与者 | 各结局之间一致性很低；大约一半的研究表明效果不明确或中性，一半表明有效果，尤其是在工作记忆、抑制控制和注意力方面。[^kat] | 方法异质；长期研究少。 |
 | Zhang J 2021（*Nutrients*） | 随机对照试验，76 名 18–23 岁健康年轻成人；限水 24 小时后，三个补水组或一个不补水组 | 限水后，肖像记忆测试得分、活力和自尊下降，疲劳和总体情绪困扰增加；补水组的处理速度、工作记忆和情绪有所改善，各补水组之间无显著差异。[^zj] | 年轻成人；短期限水；此处不重复具体水量。 |
 | Zhang Y 2026（*Front Nutr*） | 随机对照试验；限水 12 小时后，不同饮水组进行多模态 MRI 和认知测试 | 限水后基线时 57.8% 的参与者处于脱水状态；各饮水组之间存在局部脑影像差异；组间认知差异不显著，但部分测试在组内有所改善。[^zy] | 初步研究；短期；年轻成人。 |
+| Drozdowska 2020，CogniDROP（*Nutrients*） | 整群随机干预试验；德国一所学校 14 个班级、250 名五、六年级学生；健康饮水教育和促进饮水与对照相比；计算机化执行功能任务 | 饮水量与执行功能表现之间呈非线性关系；作者认为有利于饮水的学校环境有助于充足摄入和更好的短期记忆表现。[^dro] | 仅一所学校；按班级随机；短期。 |
+| Nishi 2023，PREDIMED-Plus（*BMC Med*） | 前瞻性队列；1,957 名 55–75 岁超重或肥胖并伴有代谢综合征的心血管高风险成人；基线测量血清渗透压和问卷调查，基线和 2 年后进行认知测试组合 | 生理性水合状态较低（血清渗透压较高）与 2 年内整体认知功能下降较大相关；来自饮料和食物的水摄入与认知变化无显著关联。[^nis] | 观察性；单一高风险人群。 |
 
 [^kos]: Kostelnik SB 等，J Am Coll Nutr 2021;40:172–179。
 [^wit]: Wittbrodt MT、Millard-Stafford M，Med Sci Sports Exerc 2018;50:2360–2368。
@@ -80,6 +90,8 @@ sources:
 [^kat]: Katz B 等，J Acad Nutr Diet 2021;121:1284–1305.e1。
 [^zj]: Zhang J 等，Nutrients 2021;13:3645。
 [^zy]: Zhang Y 等，Front Nutr 2026;13:1831471。
+[^dro]: Drozdowska A 等，Nutrients 2020;12:1297。
+[^nis]: Nishi SK 等，BMC Med 2023;21:82。
 
 ## 争议与悬而未决的问题
 

@@ -43,6 +43,10 @@ sources:
     title: "Tolcher K et al. (2024). Evaluating the effects of gratitude interventions on college student well-being. J Am Coll Health 72:1321-1325"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34244182/"
+    title: "Tan TT et al. (2023). Mindful gratitude journaling: psychological distress, quality of life and suffering in advanced cancer: a randomised controlled trial. BMJ Support Palliat Care 13:e389-e396"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 感恩练习——写下让自己感激的事情、记录感恩日记或写感恩信——在自助领域很流行，有时也会被健康类应用程序记录。它们属于积极心理学干预。本页将相关说法与荟萃分析和试验进行比较。本页不是心理健康治疗建议。
@@ -66,6 +70,7 @@ sources:
 | Boggiss 2020（*J Psychosom Res*） | 关于具有身体健康或健康行为结局的随机感恩干预的系统综述；19 项研究 | 8 项研究中有 5 项主观睡眠质量改善；血压、血糖控制、哮喘控制和饮食行为各在单项研究中改善；炎症标志物和自我报告的身体症状结果不一；大多数研究存在偏倚风险问题。[^bog] | 每个结局的研究少。 |
 | Jackowska 2016（*J Health Psychol*） | 随机对照实验，119 名年轻女性；2 周感恩练习对比积极对照（记录日常事件）对比不干预 | 幸福感、乐观和睡眠质量提高，舒张压下降；与皮质醇无关联。[^jac] | 仅年轻女性；时间短。 |
 | Tolcher 2024（*J Am Coll Health*） | 大学生中三种感恩干预与对照组的研究 | 三个感恩组的幸福感随时间改善，对照组没有；感恩日记的影响最大。[^tol] | 大学生。 |
+| Tan 2023（*BMJ Support Palliat Care*） | 平行组、盲法随机对照试验；92 名痛苦评分升高的晚期癌症成人；7 天正念感恩日记（49 人）与常规日记（43 人）相比 | 两组的总体痛苦评分均较基线下降；7 天后感恩组的医院焦虑抑郁量表总分和灵性健康评分显著改善，对照组没有。[^tan2] | 仅一周；单中心；主动对照为常规日记。 |
 
 [^cho]: Choi H 等，Proc Natl Acad Sci U S A 2025;122:e2425193122。
 [^dav]: Davis DE 等，J Couns Psychol 2016;63:20–31。
@@ -73,6 +78,7 @@ sources:
 [^bog]: Boggiss AL 等，J Psychosom Res 2020;135:110165。
 [^jac]: Jackowska M 等，J Health Psychol 2016;21:2207–2217。
 [^tol]: Tolcher K 等，J Am Coll Health 2024;72:1321–1325。
+[^tan2]: Tan TT 等，BMJ Support Palliat Care 2023;13:e389–e396。
 
 ## 争议与悬而未决的问题
 

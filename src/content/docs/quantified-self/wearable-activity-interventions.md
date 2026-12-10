@@ -43,6 +43,14 @@ sources:
     title: "Ballavenuto JMA et al. (2025). Wearable devices, ischemic heart disease and cardiovascular outcomes: A systematic review and meta-analysis. Maturitas 193:108186"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30977740/"
+    title: "Brickwood KJ et al. (2019). Consumer-Based Wearable Activity Trackers Increase Physical Activity Participation: Systematic Review and Meta-Analysis. JMIR Mhealth Uhealth 7:e11819"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32393357/"
+    title: "Franssen WMA et al. (2020). Can consumer wearable activity tracker-based interventions improve physical activity and cardiometabolic health in patients with chronic diseases? A systematic review and meta-analysis of randomised controlled trials. Int J Behav Nutr Phys Act 17:57"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Fitness trackers and smartwatches are often sold on the promise that seeing your steps will make you more active. This page looks at randomised trials and meta-analyses that tested wearable activity trackers as an *intervention* — a tool intended to change behaviour — rather than as a measuring device. For how accurately devices count steps, see [step counting](/quantified-self/step-counting/). This page is not medical advice.
@@ -66,6 +74,8 @@ Fitness trackers and smartwatches are often sold on the promise that seeing your
 | McDonough 2021 (*Br J Sports Med*) | Bayesian network meta-analysis, 31 randomised trials in people with overweight or obesity and chronic conditions | Commercial wearable-only interventions among the more effective strategies for body-weight reduction (SMD −2.76 versus control); for BMI, multicomponent accelerometer/pedometer strategies ranked highest.[^mcd] | Network comparisons; people with chronic conditions. |
 | Gong 2024 (*Geriatr Nurs*) | Meta-analysis of 15 randomised trials, 1,314 patients with heart disease; home-based cardiac telerehabilitation using wearable ECG or heart-rate monitors | Improved ejection fraction (MD 2.12%), 6-minute walk distance (MD 40 m) and peak oxygen uptake; no overall difference in anxiety or depression, with benefit in interventions of 3 months or more.[^gon] | Supervised rehabilitation programmes, not consumer self-tracking. |
 | Ballavenuto 2025 (*Maturitas*) | Systematic review and meta-analysis, 6 studies in ischemic heart disease | Wearables associated with fewer major adverse cardiovascular events (RR 0.75) and lower all-cause mortality (RR 0.64); no significant effects on myocardial infarction, cardiovascular mortality or hospitalisations; certainty low or very low.[^bal] | Few, moderate-quality studies. |
+| Brickwood 2019 (*JMIR mHealth Uhealth*) | Systematic review and meta-analysis of controlled trials in adults comparing consumer-based wearable activity trackers with interventions without tracker feedback | Daily steps (SMD 0.24, 95% CI 0.16–0.33), moderate-to-vigorous activity and energy expenditure increased; sedentary behaviour decreased non-significantly.[^bri] | Performance bias; effects of activity interventions are often short term. |
+| Franssen 2020 (*Int J Behav Nutr Phys Act*) | Systematic review and meta-analysis of 35 randomised trials of consumer wearable activity tracker-based interventions in people with chronic diseases and sedentary older adults | About 2,100 more steps per day than controls; lower systolic blood pressure, waist circumference and LDL cholesterol.[^fra] | Mixed populations; often combined with counselling, so the tracker effect alone is unclear. |
 
 [^tan]: Tang MSS et al., JMIR Mhealth Uhealth 2020;8:e15576.
 [^li]: Li R et al., J Med Internet Res 2025;27:e59507.
@@ -73,6 +83,8 @@ Fitness trackers and smartwatches are often sold on the promise that seeing your
 [^mcd]: McDonough DJ et al., Br J Sports Med 2021;55:917–925.
 [^gon]: Gong XY et al., Geriatr Nurs 2024;58:238–246.
 [^bal]: Ballavenuto JMA et al., Maturitas 2025;193:108186.
+[^bri]: Brickwood KJ et al., JMIR Mhealth Uhealth 2019;7:e11819.
+[^fra]: Franssen WMA et al., Int J Behav Nutr Phys Act 2020;17:57.
 
 ## Controversies and open questions
 
