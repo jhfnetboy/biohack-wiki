@@ -30,6 +30,10 @@ sources:
     title: "Ferracioli-Oda E, Qawasmi A, Bloch MH (2013). Meta-analysis: melatonin for the treatment of primary sleep disorders. PLoS One 8(5):e63773"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37434463/"
+    title: "Maruani J et al. (2023). Melatonin and ramelteon for insomnia disorder: SR/MA. J Sleep Res 32(6):e13939"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/33417003/"
     title: "Fatemeh G et al. (2022). Melatonin supplementation and sleep quality (PSQI): SR/MA of RCTs. J Neurol 269(1):205-216"
     accessed: "2026-12-10"
@@ -83,6 +87,8 @@ Melatonin is a hormone made by the pineal gland at night that helps time the sle
 | Any safety signal? | US paediatric ingestions reported to poison centres rose 530% from 2012 to 2021. | CDC MMWR |
 
 ## Human evidence
+- **Maruani et al. (2023).** Systematic review/meta-analysis of melatonin and ramelteon vs placebo for insomnia disorder (22 studies, 4 875 participants). Prolonged-release melatonin showed small-to-medium effects on subjective and objective sleep-onset latency and a small objective sleep-efficiency gain vs placebo; in the subgroup with mean age ≥55, objective sleep-efficiency effect was larger. Ramelteon showed larger short-term total-sleep-time and SOL signals in pooled analyses. Complements Fatemeh PSQI meta — still modest absolute latency shifts; **no regimen amounts reproduced.**
+
 
 - **Ferracioli-Oda, Qawasmi and Bloch (2013).** 19 RCTs, 1,683 people with primary sleep disorders: melatonin reduced sleep onset latency by 7.06 minutes (95% CI 4.37 to 9.75), increased total sleep time by 8.25 minutes (1.74 to 14.75) and improved sleep quality (SMD 0.22). The authors call the effects "modest" but say they did not fade with continued use, and that the absolute benefit is smaller than other insomnia drugs, with a relatively benign side-effect profile.
 - **Fatemeh et al. (2022).** Meta-analysis of 23 RCTs of melatonin on sleep quality by Pittsburgh Sleep Quality Index (PSQI) in adults with various diseases: pooled improvement WMD −1.24 PSQI points (95% CI −1.77 to −0.71) with substantial heterogeneity (I² ~81%). Complements the primary-insomnia latency/meta of Ferracioli-Oda — still modest absolute effects; not a dosing guide.

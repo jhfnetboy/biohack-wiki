@@ -24,6 +24,10 @@ sources:
     title: "Justice JN et al. (2019). Senolytics in idiopathic pulmonary fibrosis: first-in-human open-label pilot. EBioMedicine 40:554-563"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41564845/"
+    title: "Bian X et al. (2026). D+Q senolytics in murine diabetic kidney disease: inflammation, senescence, injury. EBioMedicine 124:106124"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31542391/"
     title: "Hickson LJ et al. (2019). Senolytics decrease senescent cells in humans: D+Q in diabetic kidney disease pilot. EBioMedicine 47:446-456"
     accessed: "2026-12-10"
@@ -76,6 +80,8 @@ Senolytics are agents proposed to selectively clear senescent cells — a hallma
 | Proven to extend human lifespan? | No. | — |
 
 ## Human evidence
+- **Bian et al. (2026).** Murine diabetic kidney disease: dasatinib+quercetin reduced kidney inflammation, senescent-cell abundance and injury while restoring selected geroprotective factors — animal mechanistic follow-on to the Hickson human DKD pilot. Reinforces the D+Q research lane; does **not** establish human aging or CKD outcome benefit. **No regimen amounts reproduced.**
+
 
 - **Justice et al. (2019).** Open-label pilot in 14 patients with stable IPF. Retention 100%; one serious adverse event. Non-serious events were mostly mild–moderate (respiratory, skin, GI). 6-minute walk, gait speed and chair-stands improved; pulmonary function and frailty index were unchanged. Circulating SASP changes were inconclusive.
 - **Hickson et al. (2019).** Open-label Phase 1 pilot in diabetic kidney disease (N=9). After a short oral D+Q course, adipose tissue senescent-cell burden fell within 11 days (fewer p16INK4A+ and p21CIP1+ cells; lower senescence-associated β-galactosidase activity; fewer limited-replicative adipocyte progenitors). Adipose macrophages and crown-like structures decreased; epidermal p16/p21 markers and circulating SASP factors (including IL-1α, IL-6, MMP-9/12) also fell. **This wiki does not reproduce regimen amounts.** Authors frame intermittent dosing conceptually; that is not consumer advice. Corrigendum published 2020 (PMID 31982828).
