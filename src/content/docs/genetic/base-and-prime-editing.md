@@ -57,6 +57,10 @@ sources:
     title: "FDA. Information About Self-Administration of Gene Therapy"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29813047/"
+    title: "Koblan LW et al. (2018). Improving cytidine and adenine base editors… Nat Biotechnol 36(9):843-846"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -86,6 +90,17 @@ Base editors and prime editors are CRISPR-derived tools that change DNA without 
 - **Prime editing, CGD.** Gori et al. (*NEJM*, 2026) described autologous CD34+ cells corrected with PM359 for the common *NCF1* delGT allele. Two participants received cells after busulfan conditioning; neutrophils and platelets engrafted promptly; adverse events matched conditioning; NADPH oxidase activity appeared within 1 month and persisted to last follow-up (6 and 4 months). NCT06559176.
 - **In vivo base editing, neonate.** Musunuru et al. (*NEJM*, 2025) reported a customised LNP base-editing therapy for severe CPS1 deficiency with two infusions at about 7–8 months of age, dietary protein increases, halved nitrogen-scavenger dose, and no serious adverse events in the short reported window—longer follow-up needed.
 - **Industry bet on base editing for CVD.** Lilly’s 17 Jun 2025 EX-99.1 announced acquisition of Verve, whose lead VERVE-102 is an in vivo PCSK9 gene-editing medicine in Phase 1b with FDA Fast Track; upfront about **$1.0 billion** plus CVR up to about **$1.3 billion** total potential consideration.
+
+## Key trials / programmes table
+
+| Programme | Editor class | Snapshot | Source |
+| --- | --- | --- | --- |
+| Founding CBE / ABE / prime | Methods | Komor 2016; Gaudelli 2017; Anzalone 2019 | *Nature* papers |
+| BE4 / ABE expression optimisation | Methods | NLS, codon, ancestral reconstruction improve editors | Koblan 2018 |
+| PM359 p47-CGD | Prime, ex vivo HSC | n=2; oxidase activity by 1 month (Gori 2026) | *NEJM* |
+| Neonatal CPS1 | In-vivo base editor | n-of-1; short-window metabolic gains (Musunuru 2025) | *NEJM* |
+| VERVE-102 PCSK9 | In-vivo base editor | Phase 1b; Lilly acquisition PR 17 Jun 2025 | Company PR |
+| Registry volume | — | 195 “base editing”; 6 “prime editing” (10 Dec 2026) | CT.gov API |
 
 ## Regulation
 

@@ -81,6 +81,16 @@ sidebar:
 
 爱好者无法复制临床级脱靶表征、释放检测或长期随访。监管禁止销售自我给药基因治疗产品。
 
+## 方法快照（非操作说明）
+
+| 主题 | 文献强调什么 | 本站链接 |
+| --- | --- | --- |
+| 脱靶作图 | IND 资料下的正交测序（GUIDE-seq 族及后继） | 本页 |
+| 靶上结构变异 | 即便向导“正确”，切割位点仍可能大片段缺失/重排 | 核酸酶 vs [碱基/先导](/zh-cn/genetic/base-and-prime-editing/) 权衡 |
+| 体外预处理 | 白消安类毒性可主导急性安全（Casgevy 经验） | [Casgevy](/zh-cn/genetic/casgevy/) |
+| 体内 LNP | 晚期队列可在早期数据温和后出现肝毒性 | [体内编辑](/zh-cn/genetic/in-vivo-editing/) |
+| DIY | 无 IND 级脱靶资料包 | [DIY 基因治疗](/zh-cn/genetic/diy-gene-therapy/) |
+
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |

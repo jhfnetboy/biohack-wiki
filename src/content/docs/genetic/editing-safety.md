@@ -82,6 +82,16 @@ Even perfect on-target edits fail if the vector harms the patient. FDA’s **14 
 
 Zettler et al. (2019) and FDA consumer pages stress that genetic biohacking sits poorly inside drug/device law when people self-administer. **No off-target assay replaces clinical manufacturing controls.**
 
+## Methods snapshot (non-protocol)
+
+| Theme | What the literature emphasises | Wiki link |
+| --- | --- | --- |
+| Off-target mapping | Orthogonal sequencing (GUIDE-seq family and successors) under IND packages | This page |
+| On-target structural variants | Large deletions / rearrangements at cut sites even when guide is “correct” | Nuclease vs [base/prime](/genetic/base-and-prime-editing/) trade-offs |
+| Ex vivo conditioning | Busulfan-like toxicity can dominate acute safety (Casgevy experience) | [Casgevy](/genetic/casgevy/) |
+| In-vivo LNP | Hepatotoxicity can appear in late-stage cohorts after mild early data | [In-vivo editing](/genetic/in-vivo-editing/) |
+| DIY | No IND-grade off-target package | [DIY gene therapy](/genetic/diy-gene-therapy/) |
+
 ## Evidence summary
 
 | Claim | Grade | Basis |

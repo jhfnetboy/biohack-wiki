@@ -56,6 +56,10 @@ sources:
     title: "FDA. Information About Self-Administration of Gene Therapy"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29813047/"
+    title: "Koblan LW et al. (2018). Improving cytidine and adenine base editors… Nat Biotechnol 36(9):843-846"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
