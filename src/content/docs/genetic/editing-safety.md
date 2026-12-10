@@ -81,14 +81,14 @@ Genome editors fail in more ways than “wrong base.” Off-target cuts, large d
 
 | Hazard | What sources show | Example |
 | --- | --- | --- |
-| Off-target cleavage | GUIDE-seq profiles genome-wide Cas9 off-targets. | Tsai 2015 |
+| Off-target cleavage | GUIDE-seq profiles genome-wide Cas9 off-targets (**13** RGNs / **2** cell lines in Tsai 2015). | Tsai 2015 |
 | Large deletions / rearrangements | CRISPR DSBs can yield large deletions and complex repairs. | Kosicki 2018 |
 | Delivery / organ toxicity | AAV and LNP programmes can injure liver; Elevidys label 2025; Intellia 2025 hold. | FDA; GEN |
 | Conditioning toxicity | Ex vivo CRISPR inherits busulfan/transplant risks. | Frangoul 2024 |
 
 ## Off-target detection
 
-Tsai et al. (2015) introduced **GUIDE-seq**, tagging DSBs to map Cas9 off-target sites genome-wide in living cells. Modern programmes combine GUIDE-seq-like methods, in silico nomination, and orthogonal assays. Freedman et al. (2026) review monitoring biological effects of somatic editing.
+Tsai et al. (*Nat Biotechnol* 2015; PMID 25513782) introduced **GUIDE-seq** (genome-wide, unbiased identification of DSBs enabled by sequencing): double-stranded oligodeoxynucleotides are captured into nuclease-induced DSBs, then sequenced to map cleavage sites in living cells. Applied to **13** RNA-guided nucleases in **two** human cell lines, GUIDE-seq showed wide variability in off-target activity and sequence features that computational nominators and ChIP-seq largely missed; most GUIDE-seq sites were **not** predicted by then-existing in silico methods. Truncated guide RNAs substantially reduced RGN-induced off-target DSBs in their experiments. Modern programmes still combine GUIDE-seq-class cell assays, in silico nomination, and orthogonal biochemical screens. Freedman et al. (2026) review monitoring biological effects of somatic editing.
 
 
 

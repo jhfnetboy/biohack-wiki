@@ -1518,3 +1518,10 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 - `genetic/aav-gene-therapy` (+zh): FDA Jun 24 / Jul 18 / Nov 14 2025 Elevidys path — 2 non-ambulatory fatal ALF → 3 deaths + AAVrh74 platform revoke + LGMD hold → boxed warning ambulatory-only + ~200-patient PMR (FDA pages HTTP 200).
 - `cyborg/sensory-augmentation` (+zh): Bach-y-Rita et al. *Nature* 1969 PMID 5818337 tactile vision substitution; Bach-y-Rita & Kercel *Trends Cogn Sci* 2003 DOI 10.1016/j.tics.2003.10.013 (PubMed/Crossref).
 - `genetic/stem-cell-embryo-models` (+zh): Clark et al. *Stem Cell Reports* 2021 PMID 34048690 / PMC8190666 — Category 1B/2 integrated vs non-integrated; 14-day removed from blanket Cat 3; Cat 3B uterine transfer of human SEMs prohibited.
+
+
+## Wave22 append — GUIDE-seq detail + CRISPRoff specs + VeriChip vet sarcoma cases (2026-12-10 ~20:45 +07)
+
+- `genetic/editing-safety` (+zh): Tsai *Nat Biotechnol* 2015 PMID 25513782 — GUIDE-seq on 13 RGNs / 2 cell lines; most OT sites missed by then-computational/ChIP-seq; truncated gRNAs reduce OT DSBs (PubMed 203).
+- `genetic/epigenome-editing` (+zh): Nuñez *Cell* 2021 PMID 33838111 — single dCas9 fusion; DNA methylation + repressive histones; stem→neuron maintenance; silencing beyond CGIs (PubMed 203).
+- `cyborg/verichip-and-medical-id` (+zh): Vascellari *Vet Pathol* 2006 PMID 16846997 dog fibrosarcoma at microchip; Daly *J Feline Med Surg* 2008 PMID 18313963 cat adjacent fibrosarcoma (causation unclear) — framed as biocompatibility vigilance, not human cancer proof (PubMed 203).

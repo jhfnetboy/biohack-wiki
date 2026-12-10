@@ -19,6 +19,14 @@ regulatoryStatus: "Implantable RF transponder systems for patient identification
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/16846997/"
+    title: "Vascellari M et al. (2006). Fibrosarcoma with typical features of postinjection sarcoma at site of microchip implant in a dog. Vet Pathol 43(4):545-548"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18313963/"
+    title: "Daly MK et al. (2008). Fibrosarcoma adjacent to the site of microchip implantation in a cat. J Feline Med Surg 10(2):202-205"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-880/subpart-G/section-880.6300"
     title: "21 CFR 880.6300"
     accessed: "2026-12-10"
@@ -87,9 +95,20 @@ Halamka 等证明空中欺骗，弱化“植入物认证用户”的想法。
 | --- | --- | --- |
 | 2004 | FDA II 类植入式射频患者 ID 系统特殊控制指导 | FDA 指导 |
 | 2006 | Halamka 等演示 VeriChip 克隆/仿冒 | JAMIA |
+| 2006 | Vascellari 等：犬微芯片位点纤维肉瘤（兽医病例） | 《Vet Pathol》 |
+| 2008 | Daly 等：猫芯片邻近纤维肉瘤（因果不明） | 《J Feline Med Surg》 |
 | 2006 | **Wis. Act 482** / §146.25：不得要求植入；罚款≤**10,000** 美元/日 | Act 482 PDF; Network World |
 | 2008 | Foster & Jaeger 植入 RFID 伦理文章 | AJOB |
 | 2017+ | 职场与支付芯片重启同意主题 | AP；BBC |
+
+## 动物微芯片相关肿瘤（警示，非人类证据）
+
+兽医病例文献记载识别用微芯片位点罕见肿瘤——**不是**随机化人类癌症试验，也**不能**证明 VeriChip 类医疗 ID 在人体致肉瘤：
+
+- Vascellari 等（《Vet Pathol》2006；PMID 16846997）：犬微芯片植入部位高级别浸润性**纤维肉瘤**，形态类似猫注射后肉瘤；作者提及犬与实验啮齿类芯片位点肿瘤的既往报告。
+- Daly 等（《J Feline Med Surg》2008；PMID 18313963）：猫宠物 ID 芯片**邻近**的纤维肉瘤；同一肩胛间区既往接种，故**无法确立因果**，但作者强调炎症并建议分开/观察接种与植入位点。
+
+FDA 2004 年植入式射频患者识别系统特殊控制框架已将不良组织反应列为潜在风险（Fram 2020 手外科综述亦呼应）。对读者：把动物病例当作**生物相容性警戒**信号——并见[植入物生物相容性](/zh-cn/cyborg/implant-biocompatibility-regulation/)——而不是量化的人类癌症发生率。
 
 ## 与 grinders 的连续性
 
@@ -117,6 +136,7 @@ VeriChip 已不再是植入话语的文化中心——支付芯片、职场试�
 | --- | --- | --- |
 | 医用 ID 应答器曾作为 II 类概念受监管 | 监管事实 | 21 CFR 880.6300 |
 | VeriChip 风格 ID 可克隆 | B | Halamka 2006 |
+| 微芯片位点罕见动物纤维肉瘤报告（非人类 RCT） | C（兽医病例） | Vascellari 2006; Daly 2008 |
 
 ## 未决问题
 

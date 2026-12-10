@@ -19,6 +19,14 @@ regulatoryStatus: "Implantable RF transponder systems for patient identification
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/16846997/"
+    title: "Vascellari M et al. (2006). Fibrosarcoma with typical features of postinjection sarcoma at site of microchip implant in a dog. Vet Pathol 43(4):545-548"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18313963/"
+    title: "Daly MK et al. (2008). Fibrosarcoma adjacent to the site of microchip implantation in a cat. J Feline Med Surg 10(2):202-205"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-880/subpart-G/section-880.6300"
     title: "21 CFR 880.6300"
     accessed: "2026-12-10"
@@ -89,9 +97,20 @@ Foster & Jaeger (2008) reviewed medical and proposed nonmedical uses, urging a n
 | --- | --- | --- |
 | 2004 | FDA Class II special-controls guidance for implantable RF patient-ID systems | FDA guidance |
 | 2006 | Halamka et al. demonstrate VeriChip cloning / spoofing | JAMIA |
+| 2006 | Vascellari et al.: dog fibrosarcoma at microchip site (vet case) | *Vet Pathol* |
+| 2008 | Daly et al.: cat fibrosarcoma adjacent to microchip (causation unclear) | *J Feline Med Surg* |
 | 2006 | **Wis. Act 482** / §146.25: cannot require microchip; forfeit ≤**$10,000**/day | Act 482 PDF; Network World |
 | 2008 | Foster & Jaeger ethics essay on implantable RFID | AJOB |
 | 2017+ | Workplace and payment chips revive the same consent themes | AP; BBC |
+
+## Animal microchip–associated tumours (caution, not human proof)
+
+Veterinary case literature documents rare neoplasms at identification-microchip sites—**not** randomised human cancer trials, and **not** proof that VeriChip-class medical IDs cause sarcoma in people:
+
+- Vascellari et al. (*Vet Pathol* 2006; PMID 16846997): high-grade infiltrative **fibrosarcoma** at a microchip implant site in a dog, morphologically resembling feline post-injection sarcomas; authors note prior reports of neoplastic growth at microchip sites in dogs and laboratory rodents.
+- Daly et al. (*J Feline Med Surg* 2008; PMID 18313963): **fibrosarcoma adjacent** to a pet ID microchip in a cat; prior vaccination at the same interscapular region meant **causation could not be established**, but authors flag inflammation and recommend separating/monitoring vaccine vs implant sites.
+
+FDA’s 2004 special-controls framing for implantable RF patient-ID systems already listed adverse tissue reaction among stated potential risks (echoed in Fram 2020’s hand-surgery overview). For readers: treat animal case reports as a **biocompatibility vigilance** signal—pair with [implant biocompatibility](/cyborg/implant-biocompatibility-regulation/)—not as a quantified human cancer rate.
 
 ## Continuity with grinders
 
@@ -118,6 +137,7 @@ VeriChip is no longer the cultural centre of implant discourse—payment chips, 
 | Implantable RF medical ID is a defined US device type | Regulatory | 21 CFR 880.6300 |
 | VeriChip-class tags are clonable over the air | B | Halamka 2006 |
 | Ethical risks include privacy and coercion | Documented | Foster 2008 |
+| Rare animal fibrosarcomas reported at microchip sites (not human RCTs) | C (vet cases) | Vascellari 2006; Daly 2008 |
 
 ## Open questions
 
