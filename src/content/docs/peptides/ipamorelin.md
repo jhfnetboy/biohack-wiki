@@ -46,6 +46,14 @@ sources:
     title: "July 23–24, 2026: Meeting of the Pharmacy Compounding Advisory Committee (FDA)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42160466/"
+    title: "Villegas Meza AD et al. (2026). Injectable Peptides in Sports Medicine: A Structured Narrative Review of Evidence, Safety, and Antidoping Implications. JBJS Rev 14:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29864719/"
+    title: "Krug O et al. (2018). Analysis of new growth promoting black market products. Growth Horm IGF Res 41:1-6"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 24
 ---
@@ -70,11 +78,14 @@ Ipamorelin is a synthetic pentapeptide that stimulates growth hormone (GH) relea
 | Gobburu 1999 (*Pharm Res*) | Dose-escalation trial in healthy men (8 per dose level, five infusion rates) | Dose-proportional pharmacokinetics with a terminal half-life of about 2 hours; a single episode of GH release at all dose levels, peaking at about 40 minutes then falling to negligible levels.[^go] | Pharmacology only; intravenous infusion; no clinical outcomes. |
 | Beck 2014 (*Int J Colorectal Dis*) | Phase 2 multicentre, double-blind, placebo-controlled proof-of-concept trial of intravenous ipamorelin for postoperative ileus after bowel resection; 117 patients enrolled | Median time to first tolerated meal 25.3 hours with ipamorelin versus 32.6 hours with placebo (p = 0.15); no significant differences in key or secondary efficacy analyses; treatment-emergent adverse events 87.5% versus 94.8%; judged well tolerated.[^be] | Small proof-of-concept study with varied surgeries and a non-significant primary result; the abstract does not mention deaths, so it is not clear whether it is the study FDA refers to. |
 | Sigalos 2018 (*Sex Med Rev*) | Review of GH secretagogue studies | Few long-term controlled studies; possible gains in lean mass and other outcomes in some groups, some concern about insulin sensitivity and glucose; cancer incidence and long-term safety remain unstudied.[^si] | Review of a heterogeneous class, not specific to ipamorelin. |
+| Villegas Meza 2026 (*JBJS Rev*) | Structured narrative review of injectable peptides in sports medicine | Growth-hormone-axis secretagogues (e.g., CJC-1295, ipamorelin, tesamorelin) remain investigational, with uncertain safety profiles, product-quality concerns and widespread antidoping restrictions; the review concludes injectable peptides for sports medicine remain largely experimental.[^vm] | Narrative review; level V evidence. |
 
 [^ra]: Raun K et al., Eur J Endocrinol 1998;139:552–561.
 [^go]: Gobburu JV et al., Pharm Res 1999;16:1412–1416.
 [^be]: Beck DE et al., Int J Colorectal Dis 2014;29:1527–1534.
 [^si]: Sigalos JT, Pastuszak AW, Sex Med Rev 2018;6:45–53.
+[^vm]: Villegas Meza AD et al., JBJS Rev 2026;14.
+[^kr]: Krug O et al., Growth Horm IGF Res 2018;41:1–6.
 
 ## Regulation
 
@@ -91,6 +102,7 @@ Ipamorelin is a synthetic pentapeptide that stimulates growth hormone (GH) relea
 - **FDA's death citation.** FDA refers to a published study with serious events including death after intravenous use for gastric motility. The postoperative-ileus trial reviewed here reports similar adverse-event rates in both arms and does not mention deaths in its abstract; which study FDA means is not identified on the pages reviewed.
 - **Class concerns.** Reviews of GH secretagogues flag possible effects on insulin sensitivity and glucose and leave cancer risk and long-term safety unevaluated.
 - **Quality.** Without public impurity data, the contents of grey-market products are unknown.
+- **Antidoping.** A 2018 analysis of black-market growth-promoting products identified a glycine-extended form of ipamorelin (Gly-Ipamorelin) among analogues of growth-hormone-releasing peptides.[^kr] The 2026 sports-medicine review notes widespread antidoping restrictions on GH-axis secretagogues.[^vm]
 
 ## Evidence summary
 

@@ -43,6 +43,26 @@ sources:
     title: "VYLEESI prescribing information, DailyMed / openFDA label record (effective November 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35147466/"
+    title: "Clayton AH et al. (2022). Safety Profile of Bremelanotide Across the Clinical Development Program. J Womens Health (Larchmt) 31:171-182"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36809187/"
+    title: "Spielmans GI et al. (2024). Small Effects, Questionable Outcomes: Bremelanotide for Hypoactive Sexual Desire Disorder. J Sex Res 61:540-561"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33678061/"
+    title: "Spielmans GI (2021). Re-Analyzing Phase III Bremelanotide Trials for 'Hypoactive Sexual Desire Disorder' in Women. J Sex Res 58:1085-1105"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34642243/"
+    title: "Mintzes B et al. (2021). Bremelanotide and flibanserin for low sexual desire in women: the fallacy of regulatory precedent. Drug Ther Bull 59:185-188"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33835907/"
+    title: "Kingsberg SA et al. (2021). Failure of a Meta-analysis: A Commentary on Glen Spielmans's 'Re-Analyzing Phase III Bremelanotide Trials for 'Hypoactive Sexual Desire Disorder in Women''. J Sex Res 58:1106-1107"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 27
 ---
@@ -67,10 +87,17 @@ Bremelanotide，又称 PT-141，是一种合成的黑皮质素受体激动剂。
 | Simon 2019（*Obstet Gynecol*） | 完成核心阶段的女性参加 52 周开放标签延长期：856 名符合条件者中 684 人入组，272 人完成 | 与治疗相关的恶心 40.4%、潮红 20.6%、头痛 12.0%；未见新的安全信号；继续治疗者的改善得以维持。[^s19] | 非对照，仅做描述性统计；多数参与者未完成延长期。 |
 | Simon 2022（*J Womens Health*） | 对 1,202 名疗效人群的预设亚组分析 | 在年龄、体重和 BMI 亚组及睾酮四分位组中，性欲和困扰均有显著改善，少数例外；无论是否使用激素避孕，困扰均有改善。[^s22] | 亚组分析；同样是公司资助的试验。 |
 | FDA 说明书 | 两项试验的合并安全性经验 | 因不良反应停药，bremelanotide 组 18%，安慰剂组 2%；接受至多 8 个月剂量的人中恶心 40%，导致 8% 停药；收缩压最多升高 6 mmHg、舒张压 3 mmHg，每次用药后数小时达峰。[^lab] | 监管机构对申办方试验的汇总。 |
+| Clayton 2022（*J Womens Health*） | 临床开发计划的安全性综述：43 项已完成研究中的 3,500 名受试者；3 期参与者使用 bremelanotide 最长 18 个月 | 合并双盲 3 期数据（N = 1,247）中最常见的不良事件：恶心 40.0% 对 1.3%，潮红 20.3% 对 1.3%，头痛 11.3% 对 1.9%；无死亡；血压出现小幅、短暂但显著的升高；连续每日给药至多 16 次后，超过三分之一的受试者出现局部色素沉着，按说明书建议用药时罕见。[^c22] | 作者多为申办方相关人员；跨研究合并。 |
+| Spielmans 2024（*J Sex Res*） | 对 RECONNECT 3 期试验测量效度和未发表结局的独立再分析 | ClinicalTrials.gov 指定的 11 项疗效结局中有 8 项此前未发表；这些结局的效应量从无到小；获益在统计学上有限，且仅限于在 HSDD 女性中效度证据很少的结局。[^sp24] | 二次再分析；试验研究者在一篇评论中对早先的再分析提出异议。[^k21] |
 
 [^k19]: Kingsberg SA 等，Obstet Gynecol 2019;134:899–908。
 [^s19]: Simon JA 等，Obstet Gynecol 2019;134:909–917。
 [^s22]: Simon JA 等，J Womens Health 2022;31:391–400。
+[^c22]: Clayton AH 等，J Womens Health 2022;31:171–182。
+[^sp24]: Spielmans GI、Ellefson EM，J Sex Res 2024;61:540–561。
+[^k21]: Kingsberg SA 等，J Sex Res 2021;58:1106–1107（对 Spielmans 2021 的评论）。
+[^sp21]: Spielmans GI，J Sex Res 2021;58:1085–1105。
+[^mi21]: Mintzes B、Tiefer L、Cosgrove L，Drug Ther Bull 2021;59:185–188。
 [^lab]: VYLEESI 处方信息，FDA / DailyMed（2026 年 10–11 月修订）。
 
 ## 监管
@@ -83,6 +110,8 @@ Bremelanotide，又称 PT-141，是一种合成的黑皮质素受体激动剂。
 ## 争议与悬而未决的问题
 
 - **获益有限。** 性欲领域的提高比安慰剂多 0.30–0.42 分（在一个简短的有效量表上），试验由开发者资助；这是否具有临床意义，试验报告留给临床医生和患者判断。
+- **独立再分析。** Spielmans（2021）基于 FDA 申请资料对 3 期数据进行了再分析，报告 bremelanotide 组因不良事件停药明显更多，并以完成试验且选择进入开放标签延长期来衡量，参与者更偏好安慰剂。[^sp21] 后来的一项分析发现 11 项注册疗效结局中有 8 项未发表，效应从无到小。[^sp24] 试验研究者发表了一篇题为“一项荟萃分析的失败”的评论，对 2021 年的再分析提出异议。[^k21]
+- **监管先例。** Mintzes 等（2021）认为，他们称疗效甚至弱于 flibanserin 的 bremelanotide 受益于 flibanserin 获批所确立的先例，并呼吁重新考虑这两项批准。[^mi21]
 - **耐受性。** 恶心常见；合并试验中治疗组 18% 因不良反应停药，安慰剂组 2%。
 - **人群狭窄。** 试验入组的是绝经前获得性、全面性 HSDD 女性，多为白人且在美国站点；说明书排除绝经后女性和男性。
 - **男性与“性表现”。** 这些试验只入组女性；针对男性或性表现的说法不能从这一获批适应症推出。关于相关化合物 melanotan II，见 [melanotan II 页面](/zh-cn/peptides/melanotan-ii/)。

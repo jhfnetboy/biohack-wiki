@@ -43,6 +43,26 @@ sources:
     title: "VYLEESI prescribing information, DailyMed / openFDA label record (effective November 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35147466/"
+    title: "Clayton AH et al. (2022). Safety Profile of Bremelanotide Across the Clinical Development Program. J Womens Health (Larchmt) 31:171-182"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36809187/"
+    title: "Spielmans GI et al. (2024). Small Effects, Questionable Outcomes: Bremelanotide for Hypoactive Sexual Desire Disorder. J Sex Res 61:540-561"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33678061/"
+    title: "Spielmans GI (2021). Re-Analyzing Phase III Bremelanotide Trials for 'Hypoactive Sexual Desire Disorder' in Women. J Sex Res 58:1085-1105"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34642243/"
+    title: "Mintzes B et al. (2021). Bremelanotide and flibanserin for low sexual desire in women: the fallacy of regulatory precedent. Drug Ther Bull 59:185-188"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33835907/"
+    title: "Kingsberg SA et al. (2021). Failure of a Meta-analysis: A Commentary on Glen Spielmans's 'Re-Analyzing Phase III Bremelanotide Trials for 'Hypoactive Sexual Desire Disorder in Women''. J Sex Res 58:1106-1107"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 27
 ---
@@ -67,10 +87,17 @@ Bremelanotide, also known as PT-141, is a synthetic melanocortin-receptor agonis
 | Simon 2019 (*Obstet Gynecol*) | 52-week open-label extension for women who completed the core phase: 684 of 856 eligible enrolled and 272 completed | Treatment-related nausea 40.4%, flushing 20.6%, headache 12.0%; no new safety signals; improvements were maintained in those who continued treatment.[^s19] | Uncontrolled, descriptive statistics only; most participants did not complete the extension. |
 | Simon 2022 (*J Womens Health*) | Prespecified subgroup analyses of the 1,202 efficacy-population patients | Significant improvements in desire and distress across age, weight and BMI subgroups and testosterone quartiles, with few exceptions; benefit in distress regardless of hormonal contraceptive use.[^s22] | Subgroups; same company-funded trials. |
 | FDA label | Pooled safety experience from the two trials | Discontinuation because of adverse reactions 18% with bremelanotide versus 2% with placebo; nausea 40% in those who received up to 8 monthly doses, leading to discontinuation in 8%; blood-pressure increases of up to 6 mmHg systolic and 3 mmHg diastolic that peak a few hours after each dose.[^lab] | Regulator summary of sponsor trials. |
+| Clayton 2022 (*J Womens Health*) | Safety review of the clinical development programme: 3,500 subjects in 43 completed studies; phase 3 participants took bremelanotide for up to 18 months | Most common adverse events in the integrated double-blind phase 3 data (N = 1,247): nausea 40.0% vs 1.3%, flushing 20.3% vs 1.3%, headache 11.3% vs 1.9%; no deaths; small, transient but significant blood-pressure increases; focal hyperpigmentation in more than one-third of subjects after up to 16 consecutive daily doses, rare when dosed as the label recommends.[^c22] | Mostly sponsor-affiliated authors; pooled across studies. |
+| Spielmans 2024 (*J Sex Res*) | Independent re-analysis of measurement validity and unpublished outcomes from the RECONNECT phase 3 trials | Results on 8 of the 11 ClinicalTrials.gov-specified efficacy outcomes were previously unpublished; on these, effect sizes ranged from nil to small; benefits were statistically modest and limited to outcomes with scant evidence of validity in women with HSDD.[^sp24] | Secondary re-analysis; the trials' investigators disputed an earlier re-analysis in a commentary.[^k21] |
 
 [^k19]: Kingsberg SA et al., Obstet Gynecol 2019;134:899–908.
 [^s19]: Simon JA et al., Obstet Gynecol 2019;134:909–917.
 [^s22]: Simon JA et al., J Womens Health 2022;31:391–400.
+[^c22]: Clayton AH et al., J Womens Health 2022;31:171–182.
+[^sp24]: Spielmans GI, Ellefson EM, J Sex Res 2024;61:540–561.
+[^k21]: Kingsberg SA et al., J Sex Res 2021;58:1106–1107 (commentary on Spielmans 2021).
+[^sp21]: Spielmans GI, J Sex Res 2021;58:1085–1105.
+[^mi21]: Mintzes B, Tiefer L, Cosgrove L, Drug Ther Bull 2021;59:185–188.
 [^lab]: VYLEESI prescribing information, FDA / DailyMed (revised October–November 2026).
 
 ## Regulation
@@ -83,6 +110,8 @@ Bremelanotide, also known as PT-141, is a synthetic melanocortin-receptor agonis
 ## Controversies and open questions
 
 - **Modest benefit.** The gains in the desire domain were 0.30–0.42 points more than placebo on a short validated scale, in trials the developers funded; whether that is clinically meaningful is a judgement the trial reports leave to clinicians and patients.
+- **Independent re-analyses.** Spielmans (2021) re-analysed the phase 3 data from the FDA application and reported that adverse-event discontinuation was substantially higher with bremelanotide and that participants preferred placebo, measured by completing the trial and choosing to enter the open-label extension.[^sp21] A later analysis found 8 of 11 registered efficacy outcomes unpublished, with nil-to-small effects.[^sp24] The trials' investigators published a commentary titled "Failure of a meta-analysis" disputing the 2021 re-analysis.[^k21]
+- **Regulatory precedent.** Mintzes and colleagues (2021) argued that bremelanotide, which they described as having even weaker efficacy than flibanserin, benefited from the precedent set by flibanserin's approval, and called for reconsideration of both approvals.[^mi21]
 - **Tolerability.** Nausea was frequent and 18% in the treatment group stopped because of adverse reactions in the pooled trials, versus 2% for placebo.
 - **Narrow population.** The trials enrolled premenopausal women with acquired, generalized HSDD, mostly white and at US sites; the label excludes postmenopausal women and men.
 - **Men and "performance".** These trials enrolled only women; claims for men or for performance do not carry over from this approved indication. For the related compound melanotan II, see the [melanotan II page](/peptides/melanotan-ii/).

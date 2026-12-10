@@ -46,6 +46,14 @@ sources:
     title: "July 23–24, 2026: Meeting of the Pharmacy Compounding Advisory Committee (FDA)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42160466/"
+    title: "Villegas Meza AD et al. (2026). Injectable Peptides in Sports Medicine: A Structured Narrative Review of Evidence, Safety, and Antidoping Implications. JBJS Rev 14:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29864719/"
+    title: "Krug O et al. (2018). Analysis of new growth promoting black market products. Growth Horm IGF Res 41:1-6"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 24
 ---
@@ -70,11 +78,14 @@ Ipamorelin 是一种合成五肽，通过作用于 ghrelin（生长激素促分�
 | Gobburu 1999（*Pharm Res*） | 健康男性剂量递增试验（每个剂量水平 8 人，五种输注速率） | 药代动力学与剂量成比例，终末半衰期约 2 小时；所有剂量水平均出现单次 GH 释放，约 40 分钟达峰，随后降至可忽略水平。[^go] | 仅为药理学研究；静脉输注；无临床结局。 |
 | Beck 2014（*Int J Colorectal Dis*） | 静脉用 ipamorelin 治疗肠切除后术后肠梗阻的 2 期多中心、双盲、安慰剂对照概念验证试验；入组 117 例 | 首次耐受进餐的中位时间 ipamorelin 组 25.3 小时，安慰剂组 32.6 小时（p = 0.15）；主要和次要疗效分析均无显著差异；治疗期间不良事件 87.5% 对 94.8%；评价为耐受良好。[^be] | 小型概念验证研究，手术类型多样，主要结果不显著；摘要未提及死亡，因此不清楚是否为 FDA 所指的研究。 |
 | Sigalos 2018（*Sex Med Rev*） | GH 促分泌素研究综述 | 长期对照研究很少；某些人群可能改善瘦体重等结局，对胰岛素敏感性和血糖有一定担忧；癌症发生率和长期安全性尚未研究。[^si] | 对一类异质药物的综述，并非专门针对 ipamorelin。 |
+| Villegas Meza 2026（*JBJS Rev*） | 关于运动医学中注射用肽的结构化叙述性综述 | 生长激素轴促分泌素（例如 CJC-1295、ipamorelin、tesamorelin）仍属试验性，安全性不确定，存在产品质量问题，并受到广泛的反兴奋剂限制；该综述认为运动医学中的注射用肽在很大程度上仍处于实验阶段。[^vm] | 叙述性综述；V 级证据。 |
 
 [^ra]: Raun K 等，Eur J Endocrinol 1998;139:552–561。
 [^go]: Gobburu JV 等，Pharm Res 1999;16:1412–1416。
 [^be]: Beck DE 等，Int J Colorectal Dis 2014;29:1527–1534。
 [^si]: Sigalos JT、Pastuszak AW，Sex Med Rev 2018;6:45–53。
+[^vm]: Villegas Meza AD 等，JBJS Rev 2026;14。
+[^kr]: Krug O 等，Growth Horm IGF Res 2018;41:1–6。
 
 ## 监管
 
@@ -91,6 +102,7 @@ Ipamorelin 是一种合成五肽，通过作用于 ghrelin（生长激素促分�
 - **FDA 引用的死亡事件。** FDA 提到一项已发表的研究，静脉用于胃动力后出现包括死亡在内的严重事件。这里审阅的术后肠梗阻试验报告两组不良事件率相近，摘要未提及死亡；已审阅页面中未能确定 FDA 指的是哪项研究。
 - **类别层面的顾虑。** 对 GH 促分泌素的综述提示可能影响胰岛素敏感性和血糖，癌症风险和长期安全性尚未评估。
 - **质量。** 没有公开的杂质数据，灰色市场产品的内容物未知。
+- **反兴奋剂。** 2018 年一项对黑市促生长产品的分析，在生长激素释放肽类似物中鉴定出一种甘氨酸延长形式的 ipamorelin（Gly-Ipamorelin）。[^kr] 2026 年的运动医学综述指出 GH 轴促分泌素受到广泛的反兴奋剂限制。[^vm]
 
 ## 证据小结
 
