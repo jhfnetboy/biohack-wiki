@@ -1067,3 +1067,10 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
 Spot-checked page numbers against previously fetched abstracts / known sources:
 - Casgevy Frangoul 29/30 (97%); RNA Adams mNIS −6.0; Editas Pierce 64%/12 adults; bluebird Kanter 35/Hb 8.5; BioMarin Ozelo 41.9/83.8%; Sangamo Tebas 1517 & 11–28%; Ionis Finkel 41%/51%; Leqvio Ray 52.3%/1561; Fitzgerald clocks 3.23 years — all matched.
 - Cochlear implant ClinicalTrials.gov totalCount **637** on 10 Dec 2026 added to cochlear pages.
+
+## 2026-12-10 ~18:03 UTC+7 — PTC/Translarna + Musunuru CPS1 deepen
+
+| Page | Sources checked | Result |
+| --- | --- | --- |
+| companies/ptc-therapeutics | Bushby 25042182 (13% nonsense; 6MWD Δ31.3 m; post hoc P=0.056); EMA Translarna 200; ptcbio.com 200 | OK; borderline P reported honestly |
+| genetic/in-vivo-editing Musunuru | PMID 40373211 abstract: 50% early-infancy mortality cite; 2 infusions ~7–8 mo; 7-week window; scavenger halved; no SAE | OK |

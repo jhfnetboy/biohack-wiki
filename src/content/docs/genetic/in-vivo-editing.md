@@ -97,7 +97,7 @@ Gillmore et al. (*NEJM* 2025): 36 patients, mean follow-up 27 months; deep durab
 
 ### Neonatal base editing
 
-Musunuru et al. (*NEJM* 2025) described rapid development and two infusions of a customised LNP base-editing therapy for severe CPS1 deficiency, with short-term metabolic improvements and no serious adverse events in the reported window.
+Musunuru et al. (*NEJM* 2025; PMID 40373211) described rapid development of a customised LNP base-editing therapy after a neonate was diagnosed with severe carbamoyl-phosphate synthetase 1 (CPS1) deficiency (authors cite an estimated **50%** mortality in early infancy). After regulatory approval, the patient received **two infusions** at about **7 and 8 months** of age. In the **7 weeks** after the first infusion, dietary protein could be increased and a nitrogen-scavenger medication reduced to **half** the starting dose, without unacceptable adverse events despite viral illnesses; **no serious adverse events** occurred in that report. Authors emphasise that longer follow-up is warranted.
 
 ### Verve / Lilly
 
