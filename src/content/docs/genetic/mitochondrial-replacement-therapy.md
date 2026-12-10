@@ -17,7 +17,7 @@ layer: "intervene"
 goals:
   - restore
 maturity: "early-clinical"
-regulatoryStatus: "The UK regulates mitochondrial donation via the HFEA; clinics need HFEA approval case-by-case. The UK was the first country to regulate the pathway. Other jurisdictions vary; this is not a DIY or consumer service. Not germline nuclear CRISPR editing."
+regulatoryStatus: "UK: HFEA case-by-case mitochondrial donation. US: FDA states clinical MRT research cannot legally proceed because annual appropriations since Dec 2015 bar FDA from accepting MRT clinical-research applications. Not DIY; not nuclear CRISPR germline editing."
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
@@ -35,6 +35,10 @@ sources:
     type: "primary"
   - url: "https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondrial-donation-treatment/"
     title: "HFEA. Mitochondrial donation treatment — patient/clinic overview"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/advisory-legal-restrictions-use-mitochondrial-replacement-techniques-introduce-donor-mitochondria"
+    title: "FDA. Advisory on Legal Restrictions on the Use of Mitochondrial Replacement Techniques…"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.who.int/publications/i/item/9789240030381"
@@ -67,6 +71,7 @@ Mitochondrial replacement therapy (MRT), also called **mitochondrial donation**,
 | Zhang spindle transfer (2017) | Leigh syndrome carrier (mtDNA **8993T&gt;G**); euploid male blastocyst with **5.7%** mutation load; live birth; neonatal loads **2.36–9.23%** across tested tissues; healthy at **7 months** (report) | *RBM Online* |
 | UK HFEA | First country to **regulate** mitochondrial donation; only very high-risk serious mtDNA disease; each request needs HFEA approval; limited evidence on risks/success | HFEA page |
 | Vs nuclear germline CRISPR | MRT replaces cytoplasm/mitochondria, not CRISPR-editing the nuclear genome à la He Jiankui | Contrast pages |
+| United States | FDA: clinical MRT research cannot legally proceed (appropriations rider since Dec 2015) | FDA advisory |
 
 ## Why mtDNA disease needs a different toolkit
 
@@ -83,6 +88,12 @@ Zhang et al. (*Reproductive BioMedicine Online* 2017) described a woman carrying
 ## UK regulation (HFEA)
 
 The HFEA patient page states that mitochondrial donation can help people at **very high risk** of passing a **serious** mitochondrial disease to children; less serious disease may not qualify. The UK is described as the **first country in the world to regulate** mitochondrial donation; evidence on risks and success rates remains limited; follow-up of children can improve understanding; **all requests need HFEA approval**. This wiki does not advise individuals on eligibility.
+
+
+
+## United States — clinical MRT research barred by appropriations rider
+
+FDA’s advisory on mitochondrial replacement techniques states that clinical use of MRT in the US falls within FDA authority, and that **since December 2015** Congress has included annual appropriations provisions that **prohibit FDA from accepting applications for clinical research using MRT**. FDA therefore states that **clinical research using MRT in humans cannot legally proceed in the United States**, while retaining enforcement authority against noncompliance. That is a sharp contrast with the UK’s HFEA-licensed pathway and helps explain reproductive travel pressure discussed in legal commentary—without this wiki endorsing travel for unregulated care.
 
 ## Ethics boundary vs nuclear germline editing
 
@@ -103,6 +114,7 @@ MRT is often labelled a “three-person” technique because mitochondrial DNA c
 | Low carryover may still drift upward in derived stem cells | B | Hyslop 2016 |
 | Spindle transfer used clinically with reported live birth and low-to-moderate neonatal loads | C/B (single report) | Zhang 2017 |
 | UK regulates MRT via HFEA case approval for high-risk serious disease | Regulatory | HFEA |
+| US clinical MRT research blocked from FDA acceptance of applications since Dec 2015 appropriations language | Regulatory | FDA advisory |
 | MRT guarantees zero mtDNA disease risk | Not supported | Hyslop caveat |
 
 ## Open questions

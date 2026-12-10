@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 18:37:15  (wave2 WHO/history deepens)
+Generated: 2026-12-10 18:38:18  (wave3 MRT US FDA)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1396,4 +1396,11 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 - `genetic/editing-safety` (+zh): historical baseline linking Gelsinger/SCID-X1; PMIDs 14567964, 14564000
 - `cyborg/cyborg-history` (+zh): North Sense 2017 timeline + sensory branch
 - `cyborg/implantable-sensors` (+zh): boundary with sensory augmentation
+
+
+
+## Wave3 append — US MRT bar
+
+- `genetic/mitochondrial-replacement-therapy` (+zh): FDA advisory — clinical MRT research cannot legally proceed in US (appropriations since Dec 2015). HTTP 200 on advisory URL.
+- MRI/sensory cross-links; in-vivo → safety-history links.
 

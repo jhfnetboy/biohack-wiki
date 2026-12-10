@@ -17,7 +17,7 @@ layer: "intervene"
 goals:
   - restore
 maturity: "early-clinical"
-regulatoryStatus: "The UK regulates mitochondrial donation via the HFEA; clinics need HFEA approval case-by-case. The UK was the first country to regulate the pathway. Other jurisdictions vary; this is not a DIY or consumer service. Not germline nuclear CRISPR editing."
+regulatoryStatus: "UK: HFEA case-by-case mitochondrial donation. US: FDA states clinical MRT research cannot legally proceed because annual appropriations since Dec 2015 bar FDA from accepting MRT clinical-research applications. Not DIY; not nuclear CRISPR germline editing."
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
@@ -35,6 +35,10 @@ sources:
     type: "primary"
   - url: "https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondrial-donation-treatment/"
     title: "HFEA. Mitochondrial donation treatment — patient/clinic overview"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/advisory-legal-restrictions-use-mitochondrial-replacement-techniques-introduce-donor-mitochondria"
+    title: "FDA. Advisory on Legal Restrictions on the Use of Mitochondrial Replacement Techniques…"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.who.int/publications/i/item/9789240030381"
@@ -67,6 +71,7 @@ sidebar:
 | Zhang 纺锤体移植（2017） | Leigh 综合征携带者（mtDNA **8993T&gt;G**）；整倍体男性囊胚突变负荷 **5.7%**；活产；新生儿各组织 **2.36–9.23%**；报告称 7 个月时健康 | *RBM Online* |
 | 英国 HFEA | 首个**监管**线粒体捐献的国家；仅限极高风险严重 mtDNA 病；每例需 HFEA 批准；风险/成功率证据有限 | HFEA 页 |
 | 相对核基因组 CRISPR | MRT 置换细胞质/线粒体，而非像贺建奎案那样 CRISPR 编辑核基因组 | 对照页 |
+| 美国 | FDA：临床 MRT 研究不能合法推进（自 2015-12 拨款附加条款） | FDA 咨询 |
 
 ## 为何 mtDNA 病需要不同工具箱
 
@@ -83,6 +88,12 @@ Zhang 等（《Reproductive BioMedicine Online》2017）描述一名携带 Leigh
 ## 英国监管（HFEA）
 
 HFEA 患者页写明：线粒体捐献可用于**极高风险**将**严重**线粒体病传给子女者；较轻类型可能不符合。英国被描述为**世界上首个监管**线粒体捐献的国家；风险与成功率证据仍有限；儿童随访可增进理解；**所有申请需 HFEA 批准**。本维基不就个人资格提供建议。
+
+
+
+## 美国——拨款附加条款禁止临床 MRT 研究受理
+
+FDA 关于线粒体置换技术的咨询说明：美国临床使用 MRT 属于 FDA 管辖；**自 2015 年 12 月起**国会年度拨款条款**禁止 FDA 受理使用 MRT 的临床研究申请**。因此 FDA 写明：**美国不能合法推进人体 MRT 临床研究**，同时保留对违规的执法权。这与英国 HFEA 许可路径形成鲜明对照，也有助于理解法律评论中讨论的跨境生殖压力——本维基不鼓励为未受监管护理而旅行。
 
 ## 伦理边界：相对核生殖系编辑
 
@@ -103,6 +114,7 @@ MRT 常因线粒体 DNA 来自供体而被贴上“三人”标签。它**不是
 | 低残留仍可能在衍生干细胞中上漂 | B | Hyslop 2016 |
 | 纺锤体移植已有临床活产报告且新生儿负荷为低至中等 | C/B（单报告） | Zhang 2017 |
 | 英国经 HFEA 个案批准监管高风险严重疾病的 MRT | 监管 | HFEA |
+| 美国自 2015-12 拨款措辞起禁止 FDA 受理临床 MRT 研究申请 | 监管 | FDA 咨询 |
 | MRT 保证零 mtDNA 病风险 | 不支持 | Hyslop 保留 |
 
 ## 未决问题
