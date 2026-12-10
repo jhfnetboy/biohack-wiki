@@ -56,11 +56,27 @@ sources:
     title: "Shieh PB et al. (2023). ASPIRO XLMTM AAV8 deaths — modern high-dose AAV liver lesson. Lancet Neurol 22(12):1125-1139"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19892975/"
+    title: "Cartier N et al. (2009). Hematopoietic stem cell gene therapy with a lentiviral vector in X-linked adrenoleukodystrophy. Science 326(5954):818-823"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20844535/"
+    title: "Cavazzana-Calvo M et al. (2010). Transfusion independence and HMGA2 activation after gene therapy of human β-thalassaemia. Nature 467(7313):318-322"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24622513/"
+    title: "Braun CJ et al. (2014). Gene therapy for Wiskott-Aldrich syndrome—long-term efficacy and genotoxicity. Sci Transl Med 6(227):227ra33"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23845947/"
+    title: "Aiuti A et al. (2013). Lentiviral hematopoietic stem cell gene therapy in patients with Wiskott-Aldrich syndrome. Science 341(6148):1233151"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
 
-两起早期灾难至今仍塑造监管与临床对基因治疗的讨论：**1999 年 Jesse Gelsinger 死亡**（部分鸟氨酸氨甲酰转移酶缺乏症 OTCD 的肝脏腺病毒输注），以及 SCID-X1 γ-逆转录病毒矫正后的**插入致白血病**。之后的 AAV 肝毒性事件（如 ASPIRO / Elevidys 标签）同属这一安全传统。**本页是历史证据与教训——不是操作指南。**
+两起早期灾难至今仍塑造监管与临床对基因治疗的讨论：**1999 年 Jesse Gelsinger 死亡**（部分鸟氨酸氨甲酰转移酶缺乏症 OTCD 的肝脏腺病毒输注），以及 SCID-X1 γ-逆转录病毒矫正后的**插入致白血病**。随后的**慢病毒时代**显示了持久临床获益（ALD、β-地中海贫血、WAS），而 γ-逆转录病毒 WAS 试验再次出现白血病——且早期慢病毒 β-地中海贫血成功依赖显性 **HMGA2** 激活克隆。之后的 AAV 肝毒性事件（如 ASPIRO / Elevidys 标签）同属这一安全传统。**本页是历史证据与教训——不是操作指南。**
 
 ## 一览
 
@@ -71,6 +87,10 @@ sidebar:
 | SCID-X1 / LMO2 | γc 基因转入 CD34 细胞成功矫正 9/10 后，**最年幼两名**患者约 3 年后出现失控的克隆性 T 细胞增殖，整合位点靠近 **LMO2** 启动子 | Hacein-Bey-Abina *Science* 2003 |
 | NEJM 通讯 | 成功治疗后的严重不良事件以 *NEJM* 通讯发表（2003） | PMID 12529469 |
 | 监管余波 | 不当死亡诉讼主题与伦理批评见后 Gelsinger 文献 | Smith 2002; Carmen 2001 |
+| ALD 慢病毒（Cartier） | 两名脑型 X-ALD 男孩；自体 CD34 + 慢病毒 *ABCD1*；24–30 月时 **9–14%** 谱系表达 ALD 蛋白；自 **14–16** 月起进行性脑脱髓鞘停止 | Cartier 2009 |
+| β-地贫 / HMGA2 | 成人 β<sup>E</sup>/β<sup>0</sup>；慢病毒 β-珠蛋白转移后 **33** 月中 **21** 月无需输血；Hb **9–10** g/dL（约 ⅓ 载体编码）；显性髓系偏倚克隆伴 **HMGA2** 激活 / 截短且抗 let-7 的 mRNA | Cavazzana-Calvo 2010 |
+| WAS γ-逆转录病毒白血病 | 德国 γ-逆转录病毒 WAS 试验：**9/10** 植入并获临床改善，但 **7** 例急性白血病（LMO2 / MDS1 / MN1 整合） | Braun 2014 |
+| WAS 慢病毒对照 | 三名患者；多克隆多谱系植入；**20–32** 月无癌基因偏倚选择或异常克隆扩张 | Aiuti 2013 |
 
 ## Jesse Gelsinger 与腺病毒 OTCD 基因转移（1999）
 
@@ -88,6 +108,16 @@ Hacein-Bey-Abina 等曾显示通过逆转录病毒介导的 γc 基因转入自�
 
 **读者要点：**临床获益与基因毒性风险可以并存。整合型 γ-逆转录病毒载体可通过增强子活性激活邻近癌基因——这一经典插入致癌教训推动领域转向更安全的载体架构。
 
+## 慢病毒时代：临床胜利与残留克隆谨慎（2009–2014）
+
+Cartier 等（《Science》2009）报告首例脑型 **X 连锁肾上腺脑白质营养不良** 的临床慢病毒造血干细胞基因治疗。两名无匹配供者的男孩接受自体 **CD34+** 细胞，经编码野生型 **ABCD1** 的慢病毒体外矫正后，在清髓处理后回输。在 **24–30 个月**随访中，**9–14%** 的粒细胞、单核细胞及 T/B 淋巴细胞表达 ALD 蛋白（多克隆重建）。进行性脑脱髓鞘自输注后 **14–16 个月起停止**——作者将其与异基因 HCT 结局相比较。
+
+Cavazzana-Calvo、Leboulch 等（《Nature》2010）治疗一名严重输血依赖的成人 **β<sup>E</sup>/β<sup>0</sup>-地中海贫血**患者。慢病毒 β-珠蛋白基因转移后 **33 个月**时，他已有 **21 个月**无需输血，血红蛋白 **9–10 g/dL**，约三分之一为载体编码。大部分获益来自一个**显性、髓系偏倚克隆**：载体整合在红系细胞中激活 **HMGA2**，并产生对 **let-7** microRNA 降解不敏感的截短 HMGA2 mRNA。论文将克隆优势表述为可能随机，或源于 HMGA2 失调所致“迄今良性”扩张——这一疗效–克隆张力仍指导插入监测。
+
+Braun 等（《Sci Transl Med》2014）对德国 **γ-逆转录病毒** WAS 试验的长期随访凸显载体架构的重要性：**10 人中 9 人**持续植入并获临床改善，但**七人**发生急性白血病（1 例 AML、4 例 T-ALL、2 例原发 T-ALL 继发 AML），显性克隆整合于 **LMO2**（六例 T-ALL）、**MDS1**（两例 AML）或 **MN1**（一例 AML），常伴额外细胞遗传学改变。相比之下，Aiuti 等（《Science》2013）在减低强度预处理后用**慢病毒** WASP 载体治疗**三名** WAS 患者：稳定 WASP+ 植入、临床改善、高度多克隆多谱系造血，**无**癌基因附近整合选择，**20–32 个月**无异常克隆扩张。
+
+**读者要点：**从 γ-逆转录病毒 LTR 转向自失活慢病毒设计降低——但并未消除——插入担忧。即便是被称赞的慢病毒成功（ALD 停止进展；摆脱输血）仍需克隆追踪；γ-逆转录病毒 WAS 再次证明临床获益可与高致白血病风险并存。
+
 ## 与现代 AAV 安全的连续性
 
 高剂量系统性 AAV 仍面对剂量相关**肝毒性**与罕见致命肝衰竭（见 [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)）。机制不同于 1999 腺病毒 SIRS 或 SCID-X1 LMO2 白血病，但同属治理叙事：**没有持久、剂量清醒的安全，就没有真正的疗效。**
@@ -101,11 +131,16 @@ Hacein-Bey-Abina 等曾显示通过逆转录病毒介导的 γc 基因转入自�
 | SCID-X1 γ-逆转录病毒治疗可致 LMO2 驱动的克隆性 T 细胞增殖 | A | Hacein-Bey-Abina 2003 |
 | 插入致癌是整合型载体的已知风险类别 | A | 同上 + 领域实践 |
 | 后 Gelsinger 时代重塑监督政治与试验伦理话语 | 有记载 | Carmen 2001; Smith 2002 |
+| 慢病毒造血干细胞基因治疗可停止脑型 ALD 脱髓鞘进展 | A | Cartier 2009 |
+| 早期慢病毒 β-地贫成功可依赖显性 HMGA2 激活克隆 | A | Cavazzana-Calvo 2010 |
+| γ-逆转录病毒 WAS 基因治疗在有效同时带有实质致白血病风险 | A | Braun 2014 |
+| 早期慢病毒 WAS 队列呈多克隆植入且中期无癌基因偏倚克隆 | A | Aiuti 2013 |
 
 ## 未决问题
 
 - 哪些固有免疫生物标志物最能在首次人体系统性给药前预测灾难性腺病毒样反应？
-- 慢病毒与 AAV 产品的长期插入监测应如何标准化？
+- 慢病毒与 AAV 产品的长期插入监测应如何标准化，包括 HMGA2 类“良性”克隆扩张？
+- 整合位点风险评分能否在首次人体使用前前瞻区分 γ-逆转录病毒类致白血病与慢病毒多克隆模式？
 - 现代 AAV 空/满衣壳制造改进如何改变相对早期 Ad5 经验的剂量–毒性曲线？
 
 ## 限度

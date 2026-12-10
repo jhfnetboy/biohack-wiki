@@ -1445,3 +1445,9 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 - NHMRC mitochondrial-donation: curl egress 000; content verified via WebFetch tool (keep citation).
 - Intermittent FDA 401 / EurekAlert+ipscell 403 / some Wayback 000 — known; PubMed/DOI/primary regulators preferred when swapping.
 
+
+
+## Wave10 append — lentiviral safety history + gene-doping detection (2026-12-10 ~19:20 +07)
+
+- `genetic/gene-therapy-safety-history` (+zh): Cartier 2009 ALD lentiviral (PMID 19892975); Cavazzana-Calvo 2010 β-thalassaemia HMGA2 clone (PMID 20844535); Braun 2014 WAS γ-retroviral leukemias 7/10 (PMID 24622513); Aiuti 2013 lentiviral WAS polyclonal (PMID 23845947). All PubMed HTTP 203.
+- `genetic/gene-doping` (+zh): Baoutina 2010 EPO exon/exon-junction PCR (PMID 20463760); Beiter 2011 AAV blood detection 20 µl/56 d mouse, 200 µl human, n=327 field samples (PMID 20811468). PubMed HTTP 203. Deduped redundant Mesonzhnik paragraphs.

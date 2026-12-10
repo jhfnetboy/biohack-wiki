@@ -51,6 +51,14 @@ sources:
     title: "Raper SE et al. (2003). Gelsinger fatal adenovirus response — safety caution for non-medical gene transfer"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20463760/"
+    title: "Baoutina A et al. (2010). Gene doping detection: evaluation of approach for direct detection of gene transfer using erythropoietin as a model system. Gene Ther 17(8):1022-1032"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20811468/"
+    title: "Beiter T et al. (2011). Direct and long-term detection of gene doping in conventional blood samples. Gene Ther 18(3):225-231"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---
@@ -66,18 +74,20 @@ sidebar:
 | Why AAV | rAAV viewed as relatively safe/reliable among viral vectors for prolonged expression—hence a doping-detection priority | Mesonzhnik 2026 |
 | Therapeutic contrast | Approved AAV medicines (e.g. SMA / retina programmes) show what regulated gene transfer can do medically | Mendell 2017; AAV page |
 | DIY overlap | Self-administered gene therapy / kits remain illegal under FDA framing regardless of sport intent | FDA; Zettler 2019 |
+| Exon–exon PCR (Baoutina) | EPO model: assays target cDNA exon/exon junctions absent from intron-interrupted endogenous gene — enables trace transgenic DNA in blood | Baoutina 2010 |
+| Blood window (Beiter) | Mouse AAV-IM model: transgenic DNA detectable from **20 µl** blood up to **56 days**; human protocol **200 µl**; field screen of **327** athlete samples | Beiter 2011 |
 
 ## What WADA prohibits
 
 WADA’s Prohibited List groups gene and cell doping under **M3**. Companion WADA science pages and brochures explain the agency’s concern that the same tools used for genetic disease could be misused for endurance, strength, or recovery advantages. Exact list text is updated annually—athletes and teams must read the current List, not this wiki summary.
 
-## Detection research (rAAV focus)
+## Detection research (direct PCR → rAAV focus)
 
-Mesonzhnik et al. (*Drug Testing and Analysis*, 2026) review how rAAV therapeutics create a dual-use problem: powerful medicine, plausible doping vector. They summarise two decades of strategies for long-term detection of gene doping and note that **no confirmed athletic case** had been officially identified at the time of writing. Absence of confirmed cases is **not** proof of absence of attempts; it partly reflects detection difficulty (tissue targeting, low blood DNA levels, distinguishing therapy from doping).
+Early laboratory work showed that **transgene DNA itself**—not just altered proteins—can be a doping analyte. Baoutina et al. (*Gene Therapy* 2010) used **erythropoietin (EPO)** as a model and built real-time PCR assays targeting sequences at **exon/exon junctions** in the transgene cDNA. Those junctions are absent from the endogenous gene (interrupted by introns), so the assays can pick up **trace transgenic DNA** against a large genomic background. The authors argued the approach could support small-volume blood testing in routine out-of-competition programmes.
 
-Mesonzhnik et al. emphasise that rAAV’s long expression window is exactly why anti-doping science prioritises it—and why **absence of confirmed cases** partly reflects hard detection (tissue targeting, low circulating DNA, distinguishing therapy from doping), not proof that attempts never occur. Athletes receiving legitimate gene therapy create a documentation challenge for laboratories separating authorised treatment from M3 violations.
+Beiter et al. (*Gene Therapy* 2011) generalised a related idea: amplify **intronless** transgenic sequences for six candidate performance genes and return a yes/no answer from peripheral blood. In a mouse model after intramuscular **AAV** gene transfer—still among the most plausible misuse vectors—they obtained positive signals from as little as **20 µl** of blood for up to **56 days**. For human testing they implemented a protocol using **200 µl** blood and validated practicability on **327** samples from professional and recreational athletes under field conditions (specificity/reproducibility framing in that paper—not a claim that gene doping was found).
 
-
+Mesonzhnik et al. (*Drug Testing and Analysis*, 2026) review how modern **rAAV therapeutics** intensify the dual-use problem and summarise two decades of long-term detection strategies. They note that **no confirmed official athletic gene-doping case** had been identified at the time of writing. Absence of confirmed cases is **not** proof of absence of attempts; it partly reflects tissue targeting, low circulating DNA, and the hard problem of separating authorised rare-disease gene therapy from M3 violations. rAAV’s long expression window is exactly why anti-doping science prioritises it.
 
 ## Safety and ethics (non-instructional)
 
@@ -92,6 +102,9 @@ Non-medical gene transfer inherits the full risk catalogue of viral vectors—im
 | No confirmed official sport gene-doping case in cited review | Secondary | Mesonzhnik 2026 |
 | rAAV is a priority analyte class for anti-doping science | B (review) | Mesonzhnik 2026 |
 | DIY/self-admin gene therapy sales are illegal (US FDA framing) | Regulatory | FDA |
+| Exon/exon-junction PCR can selectively detect transgenic EPO DNA vs endogenous gene | B (method) | Baoutina 2010 |
+| AAV-delivered transgenes can remain detectable in tiny blood volumes for weeks in animal models | B (method) | Beiter 2011 |
+| Direct blood PCR workflows were stress-tested on hundreds of athlete samples | B (method) | Beiter 2011 |
 
 ## Open questions
 

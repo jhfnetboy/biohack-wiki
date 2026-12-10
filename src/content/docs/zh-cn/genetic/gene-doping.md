@@ -51,6 +51,14 @@ sources:
     title: "Raper SE et al. (2003). Gelsinger fatal adenovirus response — safety caution for non-medical gene transfer"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20463760/"
+    title: "Baoutina A et al. (2010). Gene doping detection: evaluation of approach for direct detection of gene transfer using erythropoietin as a model system. Gene Ther 17(8):1022-1032"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20811468/"
+    title: "Beiter T et al. (2011). Direct and long-term detection of gene doping in conventional blood samples. Gene Ther 18(3):225-231"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---
@@ -66,18 +74,20 @@ sidebar:
 | 为何 AAV | rAAV 在病毒载体中被视为相对安全/可靠、可长期表达——故成检测重点 | Mesonzhnik 2026 |
 | 治疗对照 | 已批准 AAV 药物显示受监管基因转移的医学能力 | Mendell 2017; AAV 页 |
 | DIY 重叠 | 无论是否为体育目的，自我给药基因治疗/试剂盒在 FDA 框架下仍属违法销售 | FDA; Zettler 2019 |
+| 外显子–外显子 PCR（Baoutina） | EPO 模型：针对 cDNA 外显子/外显子连接（内源基因被内含子打断而不含）——可在血中检出痕量转基因 DNA | Baoutina 2010 |
+| 血液窗口（Beiter） | 小鼠 AAV 肌注模型：**20 µl** 血最长 **56 天**可检出；人体方案 **200 µl**；现场筛查 **327** 份运动员样本 | Beiter 2011 |
 
 ## WADA 禁止什么
 
 WADA 禁用清单将基因与细胞兴奋剂归入 **M3**。配套科学页与手册说明：用于遗传疾病的工具也可能被滥用于耐力、力量或恢复优势。清单文本每年更新——运动员与团队须阅读现行清单，而非本维基摘要。
 
-## 检测研究（聚焦 rAAV）
+## 检测研究（直接 PCR → 聚焦 rAAV）
 
-Mesonzhnik 等（《Drug Testing and Analysis》2026）综述 rAAV 治疗带来的双重用途问题：强力药物，亦是可能的兴奋剂载体。他们总结二十年来的长期检测策略，并指出撰稿时**尚无经确认的运动病例**。无确认病例**不等于**无人尝试；部分反映检测难度（组织靶向、血中 DNA 水平低、区分治疗与兴奋剂）。
+早期实验室工作表明，**转基因 DNA 本身**——而不仅是改变的蛋白——可以成为兴奋剂分析物。Baoutina 等（《Gene Therapy》2010）以**促红细胞生成素（EPO）**为模型，建立针对转基因 cDNA **外显子/外显子连接**的实时 PCR。这些连接在内源基因中因内含子打断而不存在，因而可在巨大基因组背景下检出**痕量转基因 DNA**。作者认为该方法可支持常规赛外小体积血液检测。
 
-Mesonzhnik 等强调：rAAV 的长期表达窗口正是反兴奋剂科学优先关注它的原因——也解释了**无确认病例**部分反映检测困难（组织靶向、循环 DNA 低、区分治疗与兴奋剂），而非证明无人尝试。接受合法基因治疗的运动员给实验室区分授权治疗与 M3 违规带来文书与科学双重挑战。
+Beiter 等（《Gene Therapy》2011）推广相关思路：扩增**无内含子**转基因序列以覆盖六个候选表现基因，并依据外周血中是否存在转基因 DNA 给出是否判定。在小鼠肌内 **AAV** 基因转移模型中——仍是最可能被滥用的载体之一——他们用少至 **20 µl** 血液在长达 **56 天**内获得阳性信号。面向人体检测，他们实现了使用 **200 µl** 血液的方案，并在现场条件下对职业与业余运动员的 **327** 份样本验证了可行性（该文强调特异性/可重复性框架——并非声称检出了基因兴奋剂）。
 
-
+Mesonzhnik 等（《Drug Testing and Analysis》2026）综述现代 **rAAV 治疗**如何加剧双重用途问题，并总结二十年长期检测策略。他们指出撰稿时**尚无经官方确认的运动基因兴奋剂病例**。无确认病例**不等于**无人尝试；部分反映组织靶向、循环 DNA 低，以及区分授权罕见病基因治疗与 M3 违规的难题。rAAV 的长期表达窗口正是反兴奋剂科学优先关注它的原因。
 
 ## 安全与伦理（非操作）
 
@@ -92,6 +102,9 @@ Mesonzhnik 等强调：rAAV 的长期表达窗口正是反兴奋剂科学优先�
 | 所引综述中无官方确认的体育基因兴奋剂病例 | 二级 | Mesonzhnik 2026 |
 | rAAV 是反兴奋剂科学的优先分析物类别 | B（综述） | Mesonzhnik 2026 |
 | DIY/自我给药基因治疗销售违法（美国 FDA 框架） | 监管 | FDA |
+| 外显子/外显子连接 PCR 可选择性检出转基因 EPO DNA | B（方法） | Baoutina 2010 |
+| AAV 递送的转基因可在动物模型极小血量中数周可检出 | B（方法） | Beiter 2011 |
+| 直接血液 PCR 流程曾在数百份运动员样本上压力测试 | B（方法） | Beiter 2011 |
 
 ## 未决问题
 
