@@ -61,6 +61,14 @@ sources:
     title: "Gish RG et al. (2009). A randomized controlled trial of thymalfasin plus transarterial chemoembolization for unresectable hepatocellular carcinoma. Hepatol Int 3:480-9"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39814420/"
+    title: "Wu J et al. (2025). The efficacy and safety of thymosin α1 for sepsis (TESTS): multicentre, double blinded, randomised, placebo controlled, phase 3 trial. BMJ 388:e082583"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40969554/"
+    title: "Gu B et al. (2025). Efficacy of thymosin α1 for sepsis: a systematic review and meta-analysis of randomized controlled trials. Front Cell Infect Microbiol 15:1673959"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 30
 compoundClass:
@@ -98,6 +106,17 @@ compoundClass:
 
 乙肝证据最强，但被评为低确定性，且主要来自中国。两项 COVID-19 研究结论相反，这提醒不应把观察性结果当作证明。
 
+## 较新的脓毒症证据
+
+较早的单盲脓毒症试验（ETASS）之后，又有了更大的确证性试验：
+
+| 研究 | 设计 | 报告的结果 | 主要局限 |
+| --- | --- | --- | --- |
+| Wu 2025，TESTS（*BMJ*） | 在中国 22 个中心进行的多中心、双盲、安慰剂对照 3 期试验；1,106 名脓毒症成人按 1:1 随机 | 28 天全因死亡率胸腺素 α1 组 23.4%，安慰剂组 24.1%（风险比 0.99，95% CI 0.77–1.27，P = 0.93）；次要和安全性结局均无差异。预设亚组提示按年龄（60 岁以下：风险比 1.67；60 岁及以上：0.81）和糖尿病存在差异，交互 P 值分别为 0.01 和 0.04。[^tests] | 仅中国中心；部分由 SciClone Pharmaceuticals 支持，多位作者已声明获得其资助或咨询费；亚组发现仅产生假设。 |
+| Gu 2025（*Front Cell Infect Microbiol*） | 11 项随机试验的荟萃分析（治疗组 967 人，对照组 960 人） | 合并 28 天死亡率比值比 0.73（0.59–0.90），但高质量试验（OR 0.82，0.65–1.03）和多中心试验（0.86，0.68–1.08）未显示显著获益；试验序贯分析提示样本量不足。[^gu] | 合并结果由较小、质量较低的试验驱动。 |
+
+这项大型安慰剂对照试验未发现死亡率获益，因此 ETASS 较早的“可能有效”信号在总体人群中未得到证实。
+
 ## 监管
 
 - **美国。** 胸腺素 α1 未获 FDA 批准。FDA 将"Thymosin-alpha 1 (Tα1)"列入**曾被提名用于复方配制但已撤回**的原料，并称复方配制的 Tα1 在某些给药途径下可能带来重大免疫原性风险，"安全相关信息不足以让该机构充分了解任何安全问题的程度"。见 [FDA 二类与撤回提名](/zh-cn/regulation/fda-503a-category-2/)。
@@ -116,7 +135,7 @@ compoundClass:
 | --- | --- | --- |
 | 胸腺素 α1 调节 T 细胞免疫 | B | Garaci 2007 |
 | 它可能对慢性乙型肝炎有帮助 | A，低确定性 | Cochrane 2026、Yang 2008 |
-| 它降低严重脓毒症死亡率 | 不显著 | ETASS 2013 |
+| 它降低脓毒症死亡率 | 不支持 | ETASS 2013（不显著）；TESTS 2025（无获益） |
 | 它改善 COVID-19 结局 | 相互矛盾 | Liu 2020 对 Liu 2021 |
 | 它是健康人安全的一般免疫增强剂 | 未确立 | — |
 
@@ -139,3 +158,6 @@ compoundClass:
 - **为何 COVID-19 结果相互矛盾？** 观察性队列与小型试验得出相反结论；没有大型、设计良好的对照试验能判定它是否有效。
 - **为何一些国家批准而美国不批？** 它在境外作为肝炎治疗和佐剂上市，而 FDA 将其列入存在表征顾虑的复配物质。单凭证据无法解释这一监管差异。
 - **机制与适用场景是什么？** 其免疫调节作用描述宽泛；究竟哪些患者（若有）获益、在何种条件下获益，仍无定论。
+
+[^tests]: Wu J 等，BMJ 2025;388:e082583。
+[^gu]: Gu B 等，Front Cell Infect Microbiol 2025;15:1673959。

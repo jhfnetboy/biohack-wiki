@@ -55,6 +55,18 @@ sources:
     title: "Heinonen I, Laukkanen JA (2018). Effects of heat and cold on health, with special reference to Finnish sauna bathing. Am J Physiol Regul Integr Comp Physiol 314:R629-38"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26174323/"
+    title: "Roberts LA et al. (2015). Post-exercise cold water immersion attenuates acute anabolic signalling and long-term adaptations in muscle to strength training. J Physiol 593:4285-301"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31513450/"
+    title: "Fyfe JJ et al. (2019). Cold water immersion attenuates anabolic signaling and skeletal muscle fiber hypertrophy, but not strength gain, following whole-body resistance training. J Appl Physiol (1985) 127:1403-1418"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28833689/"
+    title: "Tipton MJ et al. (2017). Cold water immersion: kill or cure? Exp Physiol 102:1335-1355"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 6
 ---
@@ -88,6 +100,17 @@ sidebar:
 
 突然浸入冷水会触发"冷休克"反应——喘息反射和急促呼吸——可能导致吸入水而溺水，并在易感者中诱发危险的心律。把屏气与水结合尤其危险。患有心脏病、高血压、雷诺氏病或怀孕的人应先咨询医生。
 
+## 主要研究
+
+| 研究 | 设计 | 报告的结果 | 主要局限 |
+| --- | --- | --- | --- |
+| van Marken Lichtenbelt 2009（*N Engl J Med*） | 24 名健康男性（10 名偏瘦、14 名超重或肥胖），在热中性条件和轻度寒冷下接受 PET-CT | 24 人中有 23 人（96%）在寒冷时出现棕色脂肪活动，热中性条件下没有；超重或肥胖男性的活动较低，与 BMI 和体脂呈负相关。[^vml] | 仅年轻男性；是影像学而非体重变化。 |
+| Søberg 2021（*Cell Rep Med*） | 经验丰富的冬泳男性与对照比较 | 冬泳者静息时核心体温较低且未测到棕色脂肪活动，但寒冷诱发的产热和锁骨上皮肤温度升高幅度更大；棕色脂肪葡萄糖摄取的升高与对照相似；作者提出冬泳可能是提高能量消耗的一种方式。[^sob] | 小型横断面比较，不是减重试验；部分作者声明与企业有咨询关系。 |
+| Buijze 2016（*PLoS One*） | 随机试验，3,018 名成人被分配到为期 30 天、不同时长的（热转）冷水淋浴或对照，之后 60 天自愿使用 | 冷水淋浴组自报病假缺勤减少 29%（发生率比 0.71，p = 0.003）；患病天数无显著差异；无相关严重不良事件。[^bui] | 未设盲，结局为自报；2018 年发布了更正；无生物学指标。 |
+| Roberts 2015（*J Physiol*） | 两项针对活跃男性的研究：12 周力量训练后冷水浸泡或主动恢复（21 人），以及单次活检研究（9 人） | 主动恢复组的力量和肌肉量增加更多；II 型肌纤维面积和肌核数仅在主动恢复组增加；冷水浸泡后卫星细胞和合成代谢激酶的反应减弱。[^rob] | 样本小；年轻活跃男性。 |
+| Fyfe 2019（*J Appl Physiol*） | 比较运动后冷水浸泡（COLD）与对照条件的全身抗阻训练研究 | 两组腿举力量增益相近，但冷水浸泡使 II 型肌纤维增长和合成代谢信号减弱。[^fyf] | 肌纤维增长减弱而力量不受影响，实际影响不确定；摘要未给出样本量。 |
+| Tipton 2017（*Exp Physiol*） | 冷水浸泡证据的叙述性综述 | 不同说法的证据参差不齐：有些有合理依据，另一些的支持数据仍停留在“轶事性推测”；综述涵盖冷休克、溺水、心脏骤停和低体温等危害。[^tip] | 综述；无合并效应量。 |
+
 ## 监管
 
 冷暴露不是受监管的产品。不讨论设备或价格。
@@ -102,6 +125,9 @@ sidebar:
 - **减脂。** 棕色脂肪激活是真实的，但人体减重数据薄弱。
 - **适应权衡。** 抗阻训练后冷暴露可能削弱训练本应带来的适应。
 - **情绪。** 许多使用者报告感觉更好；长期对照的情绪数据有限。
+- **与肌肉增长的取舍。** 两项训练研究发现冷水浸泡后肌纤维增长减弱；其中一项力量增益相当（Fyfe 2019），另一项更小（Roberts 2015），所以实际代价取决于目标。
+- **自报的获益。** 最大的冷水淋浴试验依赖自报的病假缺勤，无法对参与者设盲，且患病天数没有变化（Buijze 2016）。
+- **冬泳者的棕色脂肪。** 经验丰富的冬泳者尽管寒冷诱发的产热更大，静息时却测不到棕色脂肪活动，所以棕色脂肪激活并非全部原因（Søberg 2021）。
 
 ## 证据小结
 
@@ -126,3 +152,10 @@ sidebar:
 - [呼吸训练](/zh-cn/lifestyle/breathwork/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [冷暴露试验：冷水淋浴、冷水浸泡与冬泳](/zh-cn/studies/cold-exposure-trials/)
+
+[^vml]: van Marken Lichtenbelt WD 等，N Engl J Med 2009;360:1500–1508。
+[^sob]: Søberg S 等，Cell Rep Med 2021;2:100408。
+[^bui]: Buijze GA 等，PLoS One 2016;11:e0161749。
+[^rob]: Roberts LA 等，J Physiol 2015;593:4285–4301。
+[^fyf]: Fyfe JJ 等，J Appl Physiol 2019;127:1403–1418。
+[^tip]: Tipton MJ 等，Exp Physiol 2017;102:1335–1355。
