@@ -96,6 +96,7 @@ Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
 - [Zone 2 training](/lifestyle/zone-2-training/)
 - [Resistance training](/lifestyle/resistance-training/)
 - [Step counting](/quantified-self/step-counting/)
+- [Wearable activity-tracker interventions](/quantified-self/wearable-activity-interventions/)
 
 [^who]: Bull FC et al., Br J Sports Med 2020;54:1451–1462.
 [^gal]: Gale JT et al., Obes Rev 2026;27:e70152.

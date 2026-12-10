@@ -78,6 +78,10 @@ sources:
     title: "Shokri-Kojori E et al. (2018). β-Amyloid accumulation in the human brain after one night of sleep deprivation. Proc Natl Acad Sci U S A 115:4483-4488"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40449065/"
+    title: "Ruan JY et al. (2025). Effects of sleep hygiene education for insomnia: A systematic review and meta-analysis. Sleep Med Rev 82:102109"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 1
 ---
@@ -128,6 +132,7 @@ Cappuccio 等（2010）合并了 16 项前瞻性研究的 27 个队列，共 1,3
 | Cappuccio 2010（*Sleep*） | 16 项前瞻性研究的荟萃分析（27 个队列，1,382,999 名参与者，112,566 例死亡） | 短睡眠（RR 1.12，1.06–1.18）和长睡眠（RR 1.30，1.22–1.38）的死亡率均较高。[^cap] | 睡眠为自报；长睡眠可能是疾病的标志；见[研究页面](/zh-cn/studies/sleep-duration-and-health/)。 |
 | Tasali 2022（*JAMA Intern Med*） | 随机试验，80 名习惯性睡眠不足的超重成人，在家中接受延长睡眠咨询或继续习惯性睡眠 | 睡眠每晚增加约 1.2 小时；能量摄入每天减少 270 kcal（95% CI −393 至 −147），能量消耗无显著变化，因此体重下降；未报告利益冲突。[^tas] | 年轻成人（平均年龄约 30 岁），随访短；延长睡眠是通过咨询实现的。 |
 | Trauer 2015（*Ann Intern Med*） | 20 项 CBT-I 随机试验的荟萃分析，1,162 名慢性失眠成人 | 入睡时间缩短 19 分钟，入睡后觉醒缩短 26 分钟，睡眠效率提高 9.9 个百分点；总睡眠时间仅增加 7.6 分钟（不显著）。[^tra] | 试验异质；许多未设盲。 |
+| Ruan 2025（*Sleep Med Rev*） | 42 项睡眠卫生教育（SHE）治疗失眠的随机试验的系统综述和荟萃分析，4,245 名成人 | SHE 前后失眠严重程度指数（ISI）评分改善（MD 3.4，95% CI 2.08 至 4.64），但在 ISI 上 SHE 劣于 CBT-I（MD 3.8）、部分 CBT-I（MD 4.5）、运动（MD 2.9）和穴位按压（MD 1.9）；85.71% 的试验总体偏倚风险高。[^rua] | 大多数试验偏倚风险高；SHE 作为单一疗法的证据不足。 |
 | Shokri-Kojori 2018（*PNAS*） | 20 名健康成人在休息良好的一夜和一夜睡眠剥夺后的 PET 成像 | 一夜不睡后右侧海马和丘脑的 β-淀粉样蛋白负荷升高；作者将其与情绪恶化联系起来。[^sho] | 样本小；淀粉样蛋白负荷不等于痴呆；一位作者的雇主提供了部分放射性示踪剂。 |
 | Xie 2013 与 Miao 2024 | 睡眠期间脑清除的小鼠研究 | Xie 报告睡眠时间质间隙增大 60%，β-淀粉样蛋白清除增加；Miao 报告睡眠和麻醉期间清除“显著降低而非增加”。[^xie] | 小鼠研究，方法不同；结论冲突。 |
 
@@ -145,6 +150,7 @@ Cappuccio 等（2010）合并了 16 项前瞻性研究的 27 个队列，共 1,3
 - **我们为什么睡觉。** 类淋巴清除假说存在争议（见上文）。
 - **追踪与焦虑。** 睡眠追踪器可能助长"睡眠完美主义"（见[睡眠追踪](/zh-cn/quantified-self/sleep-tracking/)）。
 - **补充剂。** 本页未审查多数助眠补充剂的证据；欧洲指南不建议用速释褪黑素或植物制剂治疗失眠。
+- **单独的睡眠卫生。** 睡眠卫生教育随时间改善了失眠评分，但劣于 CBT-I 和其他积极治疗，且大多数试验偏倚风险高（Ruan 2025）。
 
 ## 证据小结
 
@@ -188,3 +194,4 @@ Cappuccio 等（2010）合并了 16 项前瞻性研究的 27 个队列，共 1,3
 [^tra]: Trauer JM 等，Ann Intern Med 2015;163:191–204。
 [^sho]: Shokri-Kojori E 等，PNAS 2018;115:4483–4488。
 [^xie]: Xie L 等，Science 2013;342:373–377；Miao A 等，Nat Neurosci 2024;27:1046–1050。
+[^rua]: Ruan JY 等，Sleep Med Rev 2025;82:102109。

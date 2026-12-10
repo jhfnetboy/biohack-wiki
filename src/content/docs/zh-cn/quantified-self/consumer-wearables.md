@@ -158,3 +158,4 @@ sidebar:
 - [智能戒指与智能手表](/zh-cn/quantified-self/smart-rings-vs-smartwatches/)
 - [压力与皮质醇追踪](/zh-cn/quantified-self/stress-cortisol-tracking/)
 - [可穿戴设备疾病检测](/zh-cn/quantified-self/wearable-illness-detection/)
+- [可穿戴活动追踪器干预](/zh-cn/quantified-self/wearable-activity-interventions/)

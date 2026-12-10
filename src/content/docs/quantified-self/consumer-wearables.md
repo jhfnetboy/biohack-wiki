@@ -158,3 +158,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Smart rings versus smartwatches](/quantified-self/smart-rings-vs-smartwatches/)
 - [Stress and cortisol tracking](/quantified-self/stress-cortisol-tracking/)
 - [Wearable illness detection](/quantified-self/wearable-illness-detection/)
+- [Wearable activity-tracker interventions](/quantified-self/wearable-activity-interventions/)

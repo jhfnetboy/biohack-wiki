@@ -96,6 +96,7 @@ sources:
 - [二区训练](/zh-cn/lifestyle/zone-2-training/)
 - [抗阻训练](/zh-cn/lifestyle/resistance-training/)
 - [计步](/zh-cn/quantified-self/step-counting/)
+- [可穿戴活动追踪器干预](/zh-cn/quantified-self/wearable-activity-interventions/)
 
 [^who]: Bull FC 等，Br J Sports Med 2020;54:1451–1462。
 [^gal]: Gale JT 等，Obes Rev 2026;27:e70152。

@@ -78,6 +78,10 @@ sources:
     title: "Shokri-Kojori E et al. (2018). β-Amyloid accumulation in the human brain after one night of sleep deprivation. Proc Natl Acad Sci U S A 115:4483-4488"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40449065/"
+    title: "Ruan JY et al. (2025). Effects of sleep hygiene education for insomnia: A systematic review and meta-analysis. Sleep Med Rev 82:102109"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 1
 ---
@@ -128,6 +132,7 @@ These findings conflict, and the mouse studies used different methods. Claims th
 | Cappuccio 2010 (*Sleep*) | Meta-analysis of 16 prospective studies (27 cohorts, 1,382,999 participants, 112,566 deaths) | Higher mortality with short sleep (RR 1.12, 1.06–1.18) and long sleep (RR 1.30, 1.22–1.38).[^cap] | Self-reported sleep; long sleep may mark illness; see [the study page](/studies/sleep-duration-and-health/). |
 | Tasali 2022 (*JAMA Intern Med*) | Randomised trial, 80 adults with overweight who habitually slept short, sleep-extension counselling versus continuing habitual sleep, at home | Sleep rose by about 1.2 hours per night; energy intake fell by 270 kcal per day (95% CI −393 to −147) with no significant change in energy expenditure, so weight fell; no conflicts reported.[^tas] | Young adults (mean age about 30), short follow-up; sleep extension was achieved by counselling. |
 | Trauer 2015 (*Ann Intern Med*) | Meta-analysis of 20 randomised trials of CBT-I, 1,162 adults with chronic insomnia | Time to fall asleep fell by 19 minutes, wake after sleep onset by 26 minutes and sleep efficiency rose 9.9 percentage points; total sleep time rose only 7.6 minutes (not significant).[^tra] | Heterogeneous trials; many unblinded. |
+| Ruan 2025 (*Sleep Med Rev*) | Systematic review and meta-analysis of 42 randomised trials of sleep hygiene education (SHE) for insomnia, 4,245 adults | ISI score improved from before to after SHE (MD 3.4, 95% CI 2.08 to 4.64), but SHE was inferior to CBT-I (MD 3.8), partial CBT-I (MD 4.5), exercise (MD 2.9) and acupressure (MD 1.9) on the ISI; 85.71% of trials had high overall risk of bias.[^rua] | High risk of bias in most trials; SHE as a single therapy lacks sufficient evidence. |
 | Shokri-Kojori 2018 (*PNAS*) | PET imaging in 20 healthy adults after a rested night and after one night of sleep deprivation | β-amyloid burden rose in the right hippocampus and thalamus after one night without sleep; the authors link it to mood worsening.[^sho] | Small; amyloid burden is not dementia; one author's employer supplied part of the radiotracer. |
 | Xie 2013 and Miao 2024 | Mouse studies of brain clearance during sleep | Xie reported 60% larger interstitial space and more β-amyloid clearance in sleep; Miao reported clearance "markedly reduced, not increased" during sleep and anaesthesia.[^xie] | Mouse work with different methods; conflicting. |
 
@@ -145,6 +150,7 @@ Consumer "sleep tech" spans wearables, smart mattresses, apps, and digital CBT-I
 - **Why we sleep.** The glymphatic clearance hypothesis is contested (above).
 - **Tracking and anxiety.** Sleep trackers can feed "orthosomnia" (see [sleep tracking](/quantified-self/sleep-tracking/)).
 - **Supplements.** Evidence for most sleep supplements was not reviewed here; the European guideline does not recommend fast-release melatonin or phytotherapeutics for insomnia.
+- **Sleep hygiene alone.** Sleep hygiene education improved insomnia scores over time but was inferior to CBT-I and other active treatments, and most trials were at high risk of bias (Ruan 2025).
 
 ## Evidence summary
 
@@ -188,3 +194,4 @@ This page does not give doses, titration schedules, injection or implantation te
 [^tra]: Trauer JM et al., Ann Intern Med 2015;163:191–204.
 [^sho]: Shokri-Kojori E et al., PNAS 2018;115:4483–4488.
 [^xie]: Xie L et al., Science 2013;342:373–377; Miao A et al., Nat Neurosci 2024;27:1046–1050.
+[^rua]: Ruan JY et al., Sleep Med Rev 2025;82:102109.
