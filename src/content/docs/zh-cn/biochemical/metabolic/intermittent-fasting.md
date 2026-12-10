@@ -60,6 +60,10 @@ sources:
     title: "Liu L et al. (2022). Metabolic efficacy of time-restricted eating in adults: systematic review and meta-analysis of RCTs. J Clin Endocrinol Metab 107(12):3428-3441"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35834774/"
+    title: "Petersen MC et al. (2022). Complex physiology and clinical implications of time-restricted eating. Physiol Rev 102(4):1991-2034"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -74,6 +78,7 @@ sidebar:
 | IF 荟萃的伞状评价？ | 有些获益，但多数关联证据质量低。 | 伞状评价 |
 
 ## 人体证据
+- **Petersen 等（2022）。** *Physiological Reviews* 综述 TRE 生理与临床含义：啮齿治疗信号与昼夜–代谢交互强，但**人体结果、方案与人群异质**，难以下坚实临床结论。与 Chaix 2019 机制框架及 Liu 2022 TRE 叠加热量限制体重阴性并列——研究范式，非个性化禁食处方。
 - **Chaix 等（2019）。** 《Annual Review》综合：将昼夜生物学与营养科学整合为限时进食（TRE）研究/实践范式——把每日热量摄入对齐到一致进食窗口，经时钟与营养感应路径编排代谢。为人 TRE 试验（含后来 Liu D 2022 相对 CR 附加阴性）提供机制框架——**不是**个性化禁食方案。
 
 
