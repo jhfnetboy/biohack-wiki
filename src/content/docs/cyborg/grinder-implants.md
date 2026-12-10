@@ -122,6 +122,7 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Cyborg ethics](/cyborg/cyborg-ethics/)
 - [RFID and NFC implants](/cyborg/rfid-nfc-implants/)
 - [Magnet implants](/cyborg/magnet-implants/)
 - [Cyborg history](/cyborg/cyborg-history/)

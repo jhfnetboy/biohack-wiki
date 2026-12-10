@@ -119,6 +119,7 @@ Neuralink 等神经接口**不是** grinder 玩具；见[神经科技](/zh-cn/ne
 
 ## 另见
 
+- [赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)
 - [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
 - [磁体植入](/zh-cn/cyborg/magnet-implants/)
 - [赛博格史](/zh-cn/cyborg/cyborg-history/)
