@@ -51,6 +51,10 @@ sources:
     title: "NIA Interventions Testing Program (multi-site mouse standard contrasting n-of-1)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35029144/"
+    title: "Belsky DW et al. (2022). DunedinPACE, a DNA methylation biomarker of the pace of aging. Elife 11:e73420"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 40
 ---
