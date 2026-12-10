@@ -70,6 +70,18 @@ sources:
     title: "Warrier AA et al. (2024). Performance-enhancing drugs in healthy athletes: umbrella review of SRs/MAs. Sports Health 16(5):695-705"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25598171/"
+    title: "Kanayama G et al. (2015). Prolonged hypogonadism after AAS withdrawal. Addiction 110(5):823-831"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24112239/"
+    title: "Pope HG et al. (2014). Lifetime prevalence of AAS use and dependence in Americans. Am J Addict 23(4):371-377"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39373343/"
+    title: "Kaufman MJ et al. (2024). Long-term AAS use and cognition in middle-aged men. Am J Drug Alcohol Abuse 50(5):630-641"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---
@@ -122,6 +134,9 @@ Van Wagoner et al. (2017) bought 44 products sold online as SARMs. Only 23 (52%)
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Prolonged hypogonadism/depression after AAS withdrawal | B | Kanayama 2015 |
+| ~2.9–4.0M US lifetime AAS users; ~1M dependence estimate | B (modelled) | Pope 2014 |
+| No clear midlife CANTAB deficit vs non-users (observational) | B | Kaufman 2024 |
 | AAS raise strength/lean mass with lipid harms; no SARM SR in umbrella | B | Warrier 2024 |
 | Non-medical AAS use is common worldwide | B | Sagoe 2014 |
 | Long-term AAS use is associated with heart dysfunction and coronary plaque | B | Baggish 2017 |
