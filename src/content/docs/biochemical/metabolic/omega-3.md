@@ -71,7 +71,7 @@ Omega-3 fatty acids from fish oil (EPA and DHA) are among the most studied suppl
 
 | Question | Short answer | Evidence |
 | --- | --- | --- |
-| VITAL (1 g/day marine n-3, primary prevention)? | No reduction in major CVD or cancer. | Large RCT |
+| VITAL (standard marine n-3 supplement arm, primary prevention)? | No reduction in major CVD or cancer. | Large RCT |
 | REDUCE-IT (icosapent ethyl, high-risk, high TG on statin)? | Primary events 17.2% vs 22.0% (HR 0.75). | Large RCT |
 | STRENGTH (omega-3 carboxylic acids vs corn oil)? | No difference (HR 0.99); trial stopped for futility. | Large RCT |
 | Is Vascepa approved? | Yes, for labelled CV-risk reduction on statin therapy. | FDA label |
