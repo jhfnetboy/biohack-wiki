@@ -103,6 +103,18 @@ Wisconsin’s 2006 statute banning forced microchip implants (Network World) sho
 
 Clinicians quoted in ABC’s Grindfest coverage emphasise infection, inflammation, removal difficulty, and MRI incompatibility. Medical tourism to lightly regulated zones adds further uncertainty.
 
+
+## Quick map
+
+| Layer | Example | Why it matters |
+| --- | --- | --- |
+| Biocompatibility | ISO 10993 series | Cytotoxicity, irritation, implantation tests |
+| US device ID class | 21 CFR 880.6300 | Class II implantable RF patient-ID systems |
+| EU non-medical | MDR Annex XVI | Device-like rules without medical purpose |
+| Criminal law (E&W) | R v BM | Consent may not legalise serious elective body mods |
+| Labour | State RFID coercion bans | Soft coercion vs formal force |
+
+
 ## Evidence summary
 
 | Claim | Grade | Basis |

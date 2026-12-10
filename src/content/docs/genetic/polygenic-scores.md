@@ -115,6 +115,11 @@ FDA’s **22 Nov 2013** warning letter ordered 23andMe to stop marketing Persona
 | Embryo PRS ready for routine clinical use | Not supported | Forzano 2022; ACMG 2024 |
 | DTC disease-risk claims need regulator authorisation in the US | Regulatory | FDA 2013/2017 |
 
+
+## Ancestry and transferability
+
+Most early PRS were trained in European-ancestry cohorts. Transferability to other ancestries is an active research and equity issue: the same numerical score can mean different absolute risks across populations. Clinical reporting should state the training population and calibration limits rather than presenting a single “universal” percentile. Consumer marketing that ignores ancestry gaps oversells precision.
+
 ## Open questions
 
 - How should clinical labs report ancestry-dependent PRS calibration gaps without discouraging underrepresented patients?
