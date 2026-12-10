@@ -94,3 +94,14 @@ FTC and justice.gov, Fierce Pharma, Boehringer, the Federal Register request-acc
 - `peptides/larazotide`: Leffler 2015 (342 adults; lowest dose group only met the primary endpoint; 26% decrease in symptomatic days), Kelly 2013 (184 patients; no LAMA difference), Leffler 2012 (86 patients) and Hoilat 2022 (4 RCTs, 626 patients) match their abstracts. ClinicalTrials.gov API: NCT03569007 status TERMINATED, "Trial terminated by Sponsor", 307 enrolled; NCT07944625 not yet recruiting, first posted 18 November 2026. Celiac Disease Foundation (200 to curl) wording on the interim analysis matches. Beyond Celiac gave 403 to curl and is not cited.
 - No doses appear on either new page (dose groups described as "lowest dose group" etc.).
 - en/zh number comparison: the only new difference is "November 2026" vs "2026 年 11 月" on larazotide.
+
+## Rerun at `ef80e13` (adds elamipretide, ketone-monitoring and VO2max updates)
+
+- Scope now 66 pages, 748 source entries, 635 unique URLs.
+- PubMed: 495 unique PMIDs, all exist. The automated title/author/year match flagged 25 rows; as before these are abbreviation or accent differences.
+- DOI: 480 PMIDs carry a DOI; 454 resolved through Crossref, 26 got HTTP 429 and all 26 redirect on doi.org (HTTP 302).
+- Other URLs: 140; 103 returned 200. Non-200: 403 x19, 400 x7 (accessdata.fda.gov), 404 x4, 401 x4, 405 x2, 000 x1.
+- `peptides/elamipretide-ss-31`: FDA press release (19 September 2025, fetched 200) checked for accelerated approval, patients weighing at least 30 kg, knee-extensor strength as the basis, required confirmatory randomised trial, injection-site reactions and serious reactions. Karaa 2023 MMPOWER-3 (218 participants; 6MWT difference −3.2 m, 95% CI −18.7 to 12.3, p = 0.69; fatigue −0.07, p = 0.37) and Thompson 2024 (10 entered the extension, 8 reached week 168; cumulative 96.1 m) match their abstracts. A claim about the randomised Barth period from news reports (MedPage/Reuters) was removed because those pages were not verified here.
+- `quantified-self/continuous-ketone-monitoring`: Dhatariya 2026 (41381175) abstract matches: no substantial evidence yet for CKM ketone thresholds; endorsed by ISPAD; author ties to device makers.
+- `quantified-self/vo2max-estimation`: Carrier 2025 (39797066) abstract matches: 19 adults; VO2max MAPE 7.05% and concordance 0.73; blood-oxygen concordance 0.10.
+- No doses or prices on the new peptide pages.
