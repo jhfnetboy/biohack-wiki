@@ -1090,3 +1090,37 @@ Spot-checked page numbers against previously fetched abstracts / known sources:
 ## 2026-12-10 ~18:10 UTC+7 — Locatelli Casgevy TDT number recheck
 
 - Locatelli 38657265 abstract: transfusion independence 32/35 (91%); during independence mean total Hb **13.1** g/dL and mean fetal Hb **11.9** g/dL — matches casgevy.md.
+
+## Batch 2026-12-10 evening — new companies + deepen (Asia/Bangkok)
+
+### New company pages (en + zh-cn)
+
+| Page | Sources checked | Failures | Fixes |
+| --- | --- | --- | --- |
+| companies/krystal-biotech | Guide PMID 36516090 (203); doi 10.1056/NEJMoa2206663 (curl -L); Gurevich 35347281; FDA Vyjuvek 200; NCT04491604/03536143 200 | doi.org intermittent RemoteDisconnected on urllib; curl -L resolves | Numbers from Guide abstract: 31 pts; 67% vs 22% at 6 mo; 71% vs 20% at 3 mo; FDA May 19, 2023 |
+| companies/precision-biosciences | NCT06680232 200; Shoop PMID 38036771 203; doi 10.1038/s42255-023-00932-6 200 | none material | Registry-only efficacy; mitoARCUS labelled preclinical |
+| companies/meiragtx | NCT05926765/05926583/04312672 200; Russell/Assaf/Luxturna context | none material | No invented efficacy |
+| companies/four-d-mt | NCT05248230/04483440 200 | none material | Registry-only |
+
+URL sweep JSON: `notes-cyborg-genetic/urlcheck_new_companies_20261210.json` — **26/27** OK (PubMed 203 counted OK; one doi urllib flake).
+
+### Deepen / remediation
+
+| Page | Change |
+| --- | --- |
+| genetic/germline-editing-ethics (+zh) | WHO accountability themes; ISSCR Lovell-Badge 2021 PMID 34048692; table + OQs |
+| cyborg/magnet-implants (+zh) | Risk taxonomy table + OQ |
+| cyborg/payment-implants (+zh) | Regulatory ambiguity vs 21 CFR 880.6300 / Halamka |
+| cyborg/workplace-microchipping (+zh) | Soft coercion checklist |
+| cyborg/verichip-and-medical-id (+zh) | Authentication vs identification |
+| genetic/aav-gene-therapy (+zh) | See-also Krystal / MeiraGTx / 4DMT |
+| companies/index (+zh) | **Fixed duplicate frontmatter corruption**; added 4 companies |
+| INTEGRATION.md | Company rows + glossary (HSV-1 topical, Beremagene) + tally |
+
+### Constraints held
+
+No edits to `astro.config.mjs`, `studies/`, `trials/`. No deploy.
+
+### Frangoul 2021 spot-check (casgevy lineage)
+
+PMID 33283989 abstract: ~80% alleles at BCL11A enhancer edited; transfusion independence; SCD patient elimination of vaso-occlusive episodes — matches early-report framing on Casgevy page (Locatelli 2024 remains larger CLIMB cohort).

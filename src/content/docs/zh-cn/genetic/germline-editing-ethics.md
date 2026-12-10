@@ -65,6 +65,10 @@ sources:
     title: "Nature (2019). Lander et al. moratorium comment (HTML)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34048692/"
+    title: "Lovell-Badge R et al. (2021). ISSCR Guidelines for Stem Cell Research and Clinical Translation: The 2021 update. Stem Cell Reports 16(6):1398-1408"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -101,6 +105,10 @@ sidebar:
 
 **Lander 等**（*Nature* 2019；PMID 30867611）评论——Baylis、Zhang、Charpentier 等共同署名——敦促在安全、疗效与广泛社会共识标准满足之前，对**临床可遗传基因组编辑暂停**。该声明不同于 WHO 后来的机构框架，但同属贺建奎事件后的治理转向。
 
+WHO 出版登陆页对治理框架的公开介绍在涵盖体细胞与生殖系/可遗传用途的 stewardship 主题之外，强调**问责（accountability）**。配套《建议》（ISBN 9789240030381）面向会员国及其他行动者。本维基仅概括标题与高层主题，不能替代全文 PDF。
+
+**ISSCR 2021** 指南更新（Lovell-Badge 等，*Stem Cell Reports*；PMID 34048692）是关于干细胞研究与临床转化的重要科学学会文件。它与 WHO 面向会员国的框架并行——并非其内部章节——并强化 2018 年后的普遍预期：在满足严格条件之前，用于生殖的可遗传人类基因组编辑仍不属于可接受的临床实践。
+
 各国法律不同；许多司法辖区直接禁止生殖系生殖编辑。本站不提供分国法律意见。
 
 ## 关键文件表
@@ -110,6 +118,7 @@ sidebar:
 | Lander 等暂停评论 | 2019-03 | 科学界主导的暂停临床可遗传编辑呼吁 |
 | WHO 治理框架 | 2021-07-12 | 机构治理框架（ISBN 9789240030060） |
 | WHO 建议 | 2021-07-12 | 配套建议（ISBN 9789240030381） |
+| ISSCR 指南更新 | 2021 | 科学学会干细胞/临床转化规范（Lovell-Badge 等） |
 | Casgevy 批准 | 2023–2024 | 体细胞 CRISPR 药物路径——不是生殖系 |
 
 ## 争议
@@ -131,6 +140,8 @@ sidebar:
 - 国家立法应如何落实 WHO 的透明与问责主题，又不冻结体细胞编辑研究？
 - 何种证据阈值（若有）能满足 Lander 2019“广泛社会共识”标准？
 - 当禁令不均时，司法辖区应如何处理生殖旅游？
+- 国家监管机构应如何把 WHO 问责主题映射到既有药物、器械与研究伦理法规？
+- 跨境研究时，ISSCR 指南如何与 WHO 建议衔接？
 
 
 ## 边界

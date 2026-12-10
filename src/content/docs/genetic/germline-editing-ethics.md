@@ -65,6 +65,10 @@ sources:
     title: "Nature (2019). Lander et al. moratorium comment (HTML)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34048692/"
+    title: "Lovell-Badge R et al. (2021). ISSCR Guidelines for Stem Cell Research and Clinical Translation: The 2021 update. Stem Cell Reports 16(6):1398-1408"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -102,6 +106,10 @@ On **12 Jul 2021** WHO published two companion documents:
 
 The **Lander et al.** (*Nature* 2019; PMID 30867611) comment — co-authored by Baylis, Zhang, Charpentier and others — urged a **moratorium on clinical heritable genome editing** until safety, efficacy, and broad societal consensus criteria could be met. That statement is distinct from WHO’s later institutional framework but is part of the same post–He Jiankui governance turn.
 
+WHO’s public description of the governance framework emphasises **accountability** alongside stewardship themes spanning **somatic and germline/heritable** uses. The companion recommendations (ISBN 9789240030381) address Member States and other actors. This wiki summarises titles and high-level themes from the publication landing pages; it is not a substitute for the full PDFs.
+
+The **ISSCR 2021** guidelines update (Lovell-Badge et al., *Stem Cell Reports*; PMID 34048692) is a major scientific-society instrument on stem-cell research and clinical translation. It sits alongside—not inside—WHO’s Member-State-oriented framework, and reinforces the broader post-2018 expectation that heritable human genome editing for reproduction remain outside accepted clinical practice until stringent conditions are met.
+
 National laws differ; many jurisdictions ban reproductive germline editing outright. This wiki does not provide jurisdiction-by-jurisdiction legal advice.
 
 ## Key documents table
@@ -111,6 +119,7 @@ National laws differ; many jurisdictions ban reproductive germline editing outri
 | Lander et al. moratorium comment | Mar 2019 | Scientist-led call to pause clinical heritable editing |
 | WHO governance framework | 12 Jul 2021 | Institutional stewardship framework (ISBN 9789240030060) |
 | WHO recommendations | 12 Jul 2021 | Companion recommendations (ISBN 9789240030381) |
+| ISSCR guidelines update | 2021 | Scientific-society stem-cell / clinical-translation norms (Lovell-Badge et al.) |
 | Casgevy approvals | 2023–2024 | Somatic CRISPR path under drug/device regulation — not germline |
 
 ## Controversies
@@ -133,6 +142,8 @@ National laws differ; many jurisdictions ban reproductive germline editing outri
 - How should national statutes implement WHO’s transparency and accountability themes without freezing somatic editing research?
 - What evidence threshold would satisfy the Lander 2019 “broad societal consensus” criterion—if any?
 - How should jurisdictions handle reproductive tourism when bans are uneven?
+- How should national regulators map WHO accountability themes onto existing drug, device, and research-ethics statutes?
+- How do ISSCR guidelines interact with WHO recommendations when research crosses borders?
 
 
 ## Limits

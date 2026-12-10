@@ -101,6 +101,18 @@ Even where forced implantation is banned, career incentives can make “voluntar
 - Medical complications without occupational-health frameworks.
 - Conflating lifestyle NFC with Class II medical ID transponders (21 CFR 880.6300).
 
+
+## Soft coercion checklist (ethics framing)
+
+Journalism and ethics commentary (see [Cyborg ethics](/cyborg/cyborg-ethics/)) repeatedly flag patterns that make “voluntary” programmes feel mandatory:
+
+- Career or scheduling advantages reserved for chipped staff
+- Opt-out framed as distrust rather than a neutral preference
+- Employer ownership of the identifier without portable exit rights
+- Missing MRI/occupational-health counselling before enrolment
+
+These are governance red flags, not proof that every workplace programme is coercive.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |

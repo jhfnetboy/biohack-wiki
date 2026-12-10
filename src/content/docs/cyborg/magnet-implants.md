@@ -99,6 +99,19 @@ Reported and discussed risks include infection, encapsulation, magnet corrosion 
 
 Wishnitzer (1981) is a hand-surgery case note about gamblers’ fingertip magnets—not a trial of a “sixth sense” product. Later HCI papers treat magnets as engineering sensors. Marketing that blurs those genres into medical benefit claims is unsupported by the sources opened for this page.
 
+
+## Risk taxonomy (non-instructional)
+
+| Risk class | What sources discuss | Evidence grade |
+| --- | --- | --- |
+| Infection / encapsulation | Body-mod and hand-surgery literature; journalism | Case / expert caution |
+| Coating failure / corrosion | Community reports; engineering caveats | E / mechanistic |
+| Sensory trade-offs | Reduced fingertip acuity discussed anecdotally | E |
+| Imaging | MRI incompatibility for ferromagnetic implants | Expert caution (ABC Grindfest) |
+| Interference | Magnetic media / cards; workplace metal detectors | Mechanistic / journalism |
+
+No population registry quantifies DIY magnet complication rates for this page.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |
@@ -111,6 +124,7 @@ Wishnitzer (1981) is a hand-surgery case note about gamblers’ fingertip magnet
 
 - Can controlled human MRI studies classify glass-coated magnet designs by field strength safely?
 - Do infection rates differ meaningfully between professional body-modification artists and medical settings?
+- Can coating standards borrowed from medical implants be applied without creating a false “cleared device” impression?
 
 
 ## Limits

@@ -163,6 +163,9 @@ AAV 仍是视网膜、神经肌肉及其他罕见适应证中占主导的体内�
 - [BioMarin（Roctavian）](/zh-cn/companies/biomarin/)
 - [诺华（Zolgensma）](/zh-cn/companies/novartis-zolgensma/)
 - [Sarepta Therapeutics](/zh-cn/companies/sarepta-therapeutics/)
+- [Krystal Biotech](/zh-cn/companies/krystal-biotech/)（HSV 局部对比）
+- [MeiraGTx](/zh-cn/companies/meiragtx/)
+- [4D Molecular Therapeutics](/zh-cn/companies/four-d-mt/)
 - [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
 - [Casgevy](/zh-cn/genetic/casgevy/)
 - [基因概览](/zh-cn/genetic/)

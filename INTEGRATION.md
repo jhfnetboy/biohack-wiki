@@ -56,6 +56,14 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Editas Medicine | EDIT-101 LCA10 Pierce 2024 | `companies/editas-medicine.md` (**written**) |
 | Beam Therapeutics | BEAM-101 / BEACON SCD | `companies/beam-therapeutics.md` (**written**) |
 
+| Krystal Biotech | Vyjuvek / B-VEC DEB | `companies/krystal-biotech.md` (**written**) |
+
+| Precision BioSciences | ARCUS / PBGENE-HBV | `companies/precision-biosciences.md` (**written**) |
+
+| MeiraGTx | AAV xerostomia / RPGR | `companies/meiragtx.md` (**written**) |
+
+| 4D Molecular Therapeutics | 4D-710 CF / 4D-110 | `companies/four-d-mt.md` (**written**) |
+
 ## Glossary terms (for later glossary page — do not edit glossary here)
 
 | en | zh | one-line definition | source |
@@ -119,6 +127,10 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | MR Unsafe | MR 不安全 | Device posing unacceptable MRI hazards | ASTM labelling |
 
+| HSV-1 vector (topical) | 局部 HSV-1 载体 | Non-replicating herpes vector for topical gene delivery (B-VEC) | Guide 2022; Gurevich 2022 |
+
+| Beremagene / Vyjuvek | beremagene / Vyjuvek | Topical COL7A1 gene therapy for DEB | Guide 2022; FDA 19 May 2023 |
+
 ## Proposed new groups (owner approval needed)
 
 None required for these pages. Optional future subsection under Cyborg: “Medical ID & payments” vs “Grinder culture” — propose only.
@@ -133,6 +145,6 @@ None required for these pages. Optional future subsection under Cyborg: “Medic
 
 ## Overnight company tally (enrich/cyborg-genetic)
 
-Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou.
+Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou, Allogene, Tessera, Krystal Biotech, Precision BioSciences, MeiraGTx, 4DMT.
 
 Neuro stubs unchanged: Neuralink, Precision Neuroscience, Blackrock.

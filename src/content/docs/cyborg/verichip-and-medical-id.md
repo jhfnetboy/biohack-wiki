@@ -98,6 +98,11 @@ Hand surgeons still meet patients with web-space chips (Fram 2020). Lifestyle NF
 
 Halamka et al. (2006) separated **identification** (looking up a record from a static ID) from **authentication** (proving the bearer is who they claim). A cloneable implant ID fails authentication. Modern payment and access products that still rely on static UIDs inherit that critique unless they add cryptographic challenge–response or network-side tokenisation documented by the vendor.
 
+
+## Authentication vs identification
+
+Halamka et al. (2006) showed that an implantable RF medical ID could be **cloned over the air**. That finding separates **identification** (looking up a record) from **authentication** (proving you are the person entitled to act). Modern NFC medical-ID apps that still key off a static UID inherit the same logic: useful as a pointer, weak as a secret. Pair with [Payment implants](/cyborg/payment-implants/) when vendors blur those roles.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |

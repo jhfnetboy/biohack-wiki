@@ -98,6 +98,11 @@ Payment networks may tokenise card credentials after an implant tap, but that do
 - Infection/MRI issues shared with other [RFID implants](/cyborg/rfid-nfc-implants/).
 - Function creep into identity and access.
 
+
+## Regulatory ambiguity
+
+Payment implants sit at the intersection of **consumer NFC accessories**, **body modification**, and—when marketed with health claims—**medical-device** expectations. VeriChip-class medical ID tags are a defined US device type (21 CFR 880.6300); lifestyle payment chips generally are not. Halamka’s spoofing critique of implantable RF IDs remains relevant whenever a static UID is treated as authentication.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |
