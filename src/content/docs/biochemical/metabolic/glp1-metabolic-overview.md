@@ -57,6 +57,10 @@ sources:
     title: "Lincoff AM et al. (2023). Semaglutide and cardiovascular outcomes in obesity without diabetes (SELECT). N Engl J Med 389(24):2221-2232"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40281304/"
+    title: "Drucker DJ (2025). GLP-1-based therapies for diabetes, obesity and beyond. Nat Rev Drug Discov 24(8):631-650"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
@@ -76,6 +80,7 @@ GLP-1 receptor agonists and related incretin drugs are among the most effective 
 ## Landmark metabolic evidence (pointer)
 
 - **SURMOUNT-1 (Jastreboff et al. 2022).** Tirzepatide once weekly for obesity — large phase III weight-management RCT (see peptide page for full unpacking). This metabolic page does not re-litigate secondary end points.
+- **Drucker (2025).** Broad review of GLP-1-based therapies spanning diabetes, obesity and expanding indications — context for why this metabolic bridge exists beside peptide monographs.
 - **SELECT (Lincoff et al. 2023).** 17,604 adults with overweight/obesity **without** diabetes: semaglutide vs placebo; primary CV endpoint 6.5% vs 8.0% (HR 0.80, 95% CI 0.72–0.90). Discontinuations for adverse events higher with semaglutide (16.6% vs 8.2%). Outcome evidence beyond glycaemia — details and labelled use on [semaglutide](/peptides/semaglutide/).
 - Lifestyle weight loss without drugs remains relevant context ([intermittent fasting](/biochemical/metabolic/intermittent-fasting/); Liu 2022 calorie restriction ± TRE).
 

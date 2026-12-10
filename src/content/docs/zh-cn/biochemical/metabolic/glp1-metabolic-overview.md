@@ -57,6 +57,10 @@ sources:
     title: "Lincoff AM et al. (2023). Semaglutide and cardiovascular outcomes in obesity without diabetes (SELECT). N Engl J Med 389(24):2221-2232"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40281304/"
+    title: "Drucker DJ (2025). GLP-1-based therapies for diabetes, obesity and beyond. Nat Rev Drug Discov 24(8):631-650"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
