@@ -18,7 +18,7 @@ goals:
   - extend
 maturity: "research"
 regulatoryStatus: "不是受监管的产品。热对某些心脏病、孕期以及与酒精同用存在风险。"
-riskNotes: "Dehydration, fainting and arrhythmia are possible. Alcohol with sauna raises the risk of sudden death; very hot exposure may be unsafe in early pregnancy."
+riskNotes: "可能出现脱水、晕厥和心律失常；饮酒后桑拿会提高猝死风险；高温暴露在妊娠早期可能不安全。"
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:

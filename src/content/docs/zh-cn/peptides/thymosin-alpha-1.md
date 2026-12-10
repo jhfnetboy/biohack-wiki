@@ -17,8 +17,8 @@ goals:
   - restore
 maturity: "clinical-partial"
 regulatoryStatus: "未获 FDA 批准。在境外以 thymalfasin（Zadaxin）名义使用。FDA 将胸腺素 α1 列入曾被提名用于复方配制但已撤回的原料，并指出安全风险。"
-riskNotes: "FDA says the safety information is inadequate to understand the extent of any safety issues for compounded thymosin-alpha-1. Most trial evidence is from China and is low-certainty."
-mechanism: "Immunomodulator: increases MHC class I and Toll-like receptor expression and cytokine production, and restores T-cell numbers and function."
+riskNotes: "FDA 称，复方胸腺肽 α1 的安全性信息不足以了解任何安全问题的程度。多数试验证据来自中国，确定性低。"
+mechanism: "免疫调节剂：增加 MHC I 类分子和 Toll 样受体表达及细胞因子产生，恢复 T 细胞数量和功能。"
 targets:
   - "T cells"
   - "Toll-like receptors"

@@ -17,7 +17,7 @@ goals:
   - restore
 maturity: "commercial"
 regulatoryStatus: "多数经期 App 属一般健康类。Natural Cycles 通过 De Novo DEN170052（2018 年 8 月 10 日）获 FDA 许可作为软件避孕工具。"
-riskNotes: "Fertility-awareness methods have meaningful typical-use failure rates. Sensitive reproductive data have been shared with third parties (see the FTC Flo case)."
+riskNotes: "生育觉察法在典型使用下失败率不低。敏感的生殖数据曾被分享给第三方（见 FTC 对 Flo 的案件）。"
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:

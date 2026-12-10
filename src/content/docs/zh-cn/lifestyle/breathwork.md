@@ -19,7 +19,7 @@ goals:
   - enhance
 maturity: "research"
 regulatoryStatus: "不是受监管的产品。用力过度换气可引起晕厥，在水中或水边很危险。"
-riskNotes: "Hyperventilation-based methods can cause dizziness, tetany and fainting, and breath-holding near water can cause drowning."
+riskNotes: "过度换气类方法可导致头晕、手足搐搦和晕厥；在水边屏气可导致溺水。"
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:

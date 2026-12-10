@@ -18,7 +18,7 @@ goals:
   - restore
 maturity: "research"
 regulatoryStatus: "不是受监管的产品。无监督地呼吸低氧空气可能危险。"
-riskNotes: "Severe or unsupervised hypoxia can cause fainting, acute mountain sickness, and in extreme cases pulmonary or cerebral oedema. Intermittent hypoxia resembles sleep apnoea, which is harmful."
+riskNotes: "严重或无监督的低氧可导致晕厥、急性高山病，极端情况下可导致肺水肿或脑水肿；间歇性低氧类似有害的睡眠呼吸暂停。"
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:

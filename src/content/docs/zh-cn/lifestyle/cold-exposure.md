@@ -19,7 +19,7 @@ goals:
   - restore
 maturity: "research"
 regulatoryStatus: "不是受监管的产品。冷水存在溺水和心脏风险。"
-riskNotes: "Sudden cold-water immersion can cause cold shock, arrhythmia and drowning. Breath-holding in or near water is dangerous."
+riskNotes: "突然冷水浸泡可引起冷休克、心律失常和溺水；在水中或水边屏气很危险。"
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:

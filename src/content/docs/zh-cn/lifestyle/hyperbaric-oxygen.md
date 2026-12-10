@@ -17,7 +17,7 @@ goals:
   - extend
 maturity: "clinical-partial"
 regulatoryStatus: "经 FDA 批准用于一组明确的医学适应证；抗衰老和多数超适应证用途未获批准。"
-riskNotes: "Oxygen under pressure carries risks including ear and sinus barotrauma, oxygen toxicity, seizures and fire. Chambers should be medically supervised."
+riskNotes: "加压吸氧有耳和鼻窦气压伤、氧中毒、癫痫发作和火灾等风险，舱体应在医学监督下使用。"
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:

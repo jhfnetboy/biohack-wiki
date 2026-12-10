@@ -23,7 +23,7 @@ sources:
     title: "VYLEESI (bremelanotide injection) prescribing information, revised October 2026"
     accessed: "2026-11-20"
     type: "primary"
-regulatoryStatus: "VYLEESI (bremelanotide injection) labeling: initial U.S. approval 2019. This page does not evaluate other products sold as PT-141."
+regulatoryStatus: "VYLEESI（bremelanotide 注射液）说明书：2019 年在美国首次获批。本页不评价作为 PT-141 出售的其他产品。"
 sidebar:
   order: 27
 compoundClass:
