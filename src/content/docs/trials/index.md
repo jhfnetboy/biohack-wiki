@@ -1,18 +1,348 @@
 ---
 title: "Clinical trials"
 titleZh: "临床试验"
-description: "Trial pages will be written from ClinicalTrials.gov records. None were imported in this seed."
+description: "Key clinical trials by domain: NCT ID with ClinicalTrials.gov link, sponsor, phase, status, primary endpoint and published result. Registry data read on 10 December 2026."
 entityType: "navigation"
 domain: "cross-cutting"
 domains:
   - "cross-cutting"
 evidenceLevel: "unrated"
-lastReviewed: "2026-11-20"
+lastReviewed: "2026-12-10"
 status: "reviewed"
+sources:
+  - url: "https://clinicaltrials.gov/study/NCT00912041"
+    title: "NCT00912041: BrainGate2: Feasibility Study of an Intracortical Neural Interface System for Persons With Tetraplegia"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT01364480"
+    title: "NCT01364480: Microelectrode Brain-Machine Interface for Individuals With Tetraplegia"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03698149"
+    title: "NCT03698149: ECoG BMI for Motor and Speech Control"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04632290"
+    title: "NCT04632290: Brain-controlled Spinal Cord Stimulation in Patients With Spinal Cord Injury"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT06429735"
+    title: "NCT06429735: Precise Robotically IMplanted Brain-Computer InterfacE"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT05035823"
+    title: "NCT05035823: COMMAND Early Feasibility Study: Implantable BCI to Control a Digital Device for People With Paralysis"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT00196911"
+    title: "NCT00196911: STN-Stimulation Versus Best Medical Treatment in Advanced PD"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03720171"
+    title: "NCT03720171: e-OPRA Implant System for Lower Limb Amputees"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT00407602"
+    title: "NCT00407602: Argus® II Retinal Stimulation System Feasibility Protocol"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03344848"
+    title: "NCT03344848: Early Feasibility Study of the Orion Visual Cortical Prosthesis System"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03563313"
+    title: "NCT03563313: The International Diabetes Closed Loop (iDCL) Trial: Clinical Acceptance of the Artificial Pancreas"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03745287"
+    title: "NCT03745287: A Safety and Efficacy Study Evaluating CTX001 in Subjects With Severe Sickle Cell Disease"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03655678"
+    title: "NCT03655678: A Safety and Efficacy Study Evaluating CTX001 in Participants With Transfusion-Dependent β-Thalassemia"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT05356195"
+    title: "NCT05356195: Evaluation of Safety and Efficacy of CTX001 in Pediatric Participants With Transfusion-Dependent β-Thalassemia (TDT)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04601051"
+    title: "NCT04601051: Study to Evaluate Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of NTLA-2001 in Patients With Hereditary Transthyretin Amyloidosis With Polyneuropathy (ATTRv-PN) and Patients With Transthyretin Amyloidosis-Related Cardiomyopathy (ATTR-CM)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT06128629"
+    title: "NCT06128629: MAGNITUDE: A Phase 3 Study of NTLA-2001 in Participants With Transthyretin Amyloidosis With Cardiomyopathy (ATTR-CM)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT05398029"
+    title: "NCT05398029: A Study of VERVE-101 in Patients With Familial Hypercholesterolemia and Cardiovascular Disease"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT05456880"
+    title: "NCT05456880: BEACON: A Study Evaluating the Safety and Efficacy of BEAM-101 in Patients With Severe Sickle Cell Disease"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT02122952"
+    title: "NCT02122952: Gene Transfer Clinical Trial for Spinal Muscular Atrophy Type 1"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT00999609"
+    title: "NCT00999609: Safety and Efficacy Study in Subjects With Leber Congenital Amaurosis"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04786262"
+    title: "NCT04786262: A Safety, Tolerability, and Efficacy Study of VX-880 and VX-017 in Participants With Type 1 Diabetes"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04802733"
+    title: "NCT04802733: Phase 1 Safety and Tolerability Study of MSK-DA01 Cell Therapy for Advanced Parkinson's Disease"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT06944522"
+    title: "NCT06944522: A Study to Investigate the Efficacy and Safety of Bemdaneprocel in Adults Who Have Parkinson's Disease"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03183128"
+    title: "NCT03183128: ECOSPOR III - SER-109 Versus Placebo in the Treatment of Adults With Recurrent Clostridium Difficile Infection"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03931941"
+    title: "NCT03931941: Microbiota Restoration Therapy for Recurrent Clostridium Difficile Infection (PUNCH CD3-OLS)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT05251389"
+    title: "NCT05251389: FMT to Convert Response to Immunotherapy"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04758507"
+    title: "NCT04758507: Fecal Microbiota Transplantation to Improve Efficacy of Immune Checkpoint Inhibitors in Renal Cell Carcinoma"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03518034"
+    title: "NCT03518034: A Study to Evaluate the Effect of Testosterone Replacement Therapy (TRT) on the Incidence of Major Adverse Cardiovascular Events (MACE) and Efficacy Measures in Hypogonadal Men"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT00799617"
+    title: "NCT00799617: The Testosterone Trials in Older Men"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT02422745"
+    title: "NCT02422745: COcoa Supplement and Multivitamin Outcomes Study"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT01169259"
+    title: "NCT01169259: Vitamin D and Omega-3 Trial (VITAL)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03548935"
+    title: "NCT03548935: STEP 1: Research Study Investigating How Well Semaglutide Works in People Suffering From Overweight or Obesity"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04184622"
+    title: "NCT04184622: A Study of Tirzepatide (LY3298176) in Participants With Obesity or Overweight"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03574597"
+    title: "NCT03574597: Semaglutide Effects on Heart Disease and Stroke in Patients With Overweight or Obesity"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04881760"
+    title: "NCT04881760: A Study of LY3437943 in Participants Who Have Obesity or Are Overweight"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT05929066"
+    title: "NCT05929066: A Study of Retatrutide (LY3437943) in Participants Who Have Obesity or Overweight"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT00427193"
+    title: "NCT00427193: CALERIE: Comprehensive Assessment of Long-Term Effects of Reducing Intake of Energy"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT05651620"
+    title: "NCT05651620: The CALERIE™ Legacy Study"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04488601"
+    title: "NCT04488601: Participatory Evaluation (of) Aging (With) Rapamycin (for) Longevity Study"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04063124"
+    title: "NCT04063124: Senolytic Therapy to Modulate Progression of Alzheimer's Disease"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04375657"
+    title: "NCT04375657: Thymus Regeneration, Immunorestoration, and Insulin Mitigation Extension Trial"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03675724"
+    title: "NCT03675724: Alleviation by Fisetin of Frailty, Inflammation, and Related Measures in Older Adults"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT02432287"
+    title: "NCT02432287: Metformin in Longevity Study (MILES)."
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT01038583"
+    title: "NCT01038583: Aspirin in Reducing Events in the Elderly"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT01745263"
+    title: "NCT01745263: DO-HEALTH / Vitamin D3 - Omega3 - Home Exercise - Healthy Ageing and Longevity Trial"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03335800"
+    title: "NCT03335800: Apple Heart Study: Assessment of Wristwatch-Based Photoplethysmography to Identify Cardiac Arrhythmias"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04380415"
+    title: "NCT04380415: Validation of Software for Assessment of Atrial Fibrillation From PPG Data Acquired by a Wearable Smartwatch"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT02282397"
+    title: "NCT02282397: Multiple Daily Injections and Continuous Glucose Monitoring in Diabetes"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT01041989"
+    title: "NCT01041989: Finnish Geriatric Intervention Study to Prevent Cognitive Impairment and Disability"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03688126"
+    title: "NCT03688126: U.S. Study to Protect Brain Health Through Lifestyle Intervention to Reduce Risk"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03745612"
+    title: "NCT03745612: Time Restricted Feeding on Weight Loss and Cardio-protection (TREATY Trial)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT00017953"
+    title: "NCT00017953: Look AHEAD: Action for Health in Diabetes"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
+This page lists **52 key clinical trials**. Each NCT ID, sponsor, phase, status, enrolment and date was read from the ClinicalTrials.gov API on 10 December 2026 and matches the registry. 'Primary endpoint' summarises the registry's primary outcome; 'Published result' only states papers whose abstracts we opened. A blank result means we did not open a results paper, not that the trial has no results. This page gives no doses or regimens.
 
-When a trial page is added it needs an NCT number copied from the registry, plus the status and sponsor as printed there. No trial is seeded, so no results are stated.
+## How to read this page
 
-This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
+- Status is the registry status on the day we read it and will change. 'Est.' means enrolment is a planned number.
+- Early single-arm trials (phase 1, early feasibility) mainly answer safety, not efficacy.
+- Trials with no NCT number, such as TAME, are not in the tables.
+- Study abstracts are on the [Studies](/studies/) page.
+
+## Neurohacking and brain-computer interfaces
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| BrainGate2 feasibility study ([NCT00912041](https://clinicaltrials.gov/study/NCT00912041)) | Leigh R. Hochberg, MD, PhD. | N/A; n = 27 (est.) | Recruiting; 2009-05 to 2038-12 | Safety of the BrainGate2 neural interface system (one year post-implant) | Ongoing; results not posted on the registry. Ajiboye 2017 reports a participant enrolled in this trial. Papers: [Ajiboye 2017](https://pubmed.ncbi.nlm.nih.gov/28363483/) |
+| Pittsburgh microelectrode brain-machine interface study ([NCT01364480](https://clinicaltrials.gov/study/NCT01364480)) | Michael Boninger | N/A; n = 1 | Terminated; 2011-05-01 to 2022-11-26 | Number of participants with successful implant | Registry lists results. Collinger 2013 reports one participant with a seven-degree-of-freedom prosthetic limb: 91.6% mean reaching success against 6.2% chance, no adverse events. Papers: [Collinger 2013](https://pubmed.ncbi.nlm.nih.gov/23253623/) |
+| ECoG BMI for motor and speech control ([NCT03698149](https://clinicaltrials.gov/study/NCT03698149)) | Karunesh Ganguly | N/A; n = 3 (est.) | Recruiting; 2018-11-09 to 2030-08-15 | Incidence of treatment-emergent adverse events (safety and tolerability) | Moses 2021 reports decoding sentences at a median 15.2 words per minute (median word error rate 25.6%) from a 50-word vocabulary in one participant. Papers: [Moses 2021](https://pubmed.ncbi.nlm.nih.gov/34260835/) |
+| Brain-controlled spinal cord stimulation after spinal cord injury ([NCT04632290](https://clinicaltrials.gov/study/NCT04632290)) | Ecole Polytechnique Fédérale de Lausanne | N/A; n = 3 (est.) | Active, not recruiting; 2021-07-04 to 2028-03 | Safety measure | Lorach 2023 (brain-spine interface) reports one participant walking with the system; see the study entry. Papers: [Lorach 2023](https://pubmed.ncbi.nlm.nih.gov/37225984/) |
+| PRIME: Neuralink early feasibility study ([NCT06429735](https://clinicaltrials.gov/study/NCT06429735)) | Neuralink Corp | N/A; n = 15 (est.) | Active, not recruiting; 2024-01-09 to 2031-01 | Device-related and procedure-related adverse events (12 months post-implant) | No results posted on the registry; no peer-reviewed results were opened for this page. |
+| COMMAND early feasibility study (Synchron stent-electrode BCI) ([NCT05035823](https://clinicaltrials.gov/study/NCT05035823)) | Synchron Medical, Inc. | N/A; n = 6 | Active, not recruiting; 2022-04-27 to 2028-09 | Treatment-related serious adverse events (12 months post-implant) | No results posted on the registry; no peer-reviewed results were opened for this page. The preclinical stentrode paper is Oxley 2016 (sheep). Papers: [Oxley 2016](https://pubmed.ncbi.nlm.nih.gov/26854476/) |
+| German Parkinson Study Group deep-brain stimulation trial ([NCT00196911](https://clinicaltrials.gov/study/NCT00196911)) | German Parkinson Study Group (GPS) | Phase 3; n = 156 | Completed; 2001-01 to 2005-01 | Quality of life (PDQ-39) and motor severity off medication (UPDRS-III) | Deuschl 2006: stimulation beat medication alone on both endpoints (mean improvements 9.5 and 19.6 points); serious adverse events 13% vs 4%. Papers: [Deuschl 2006](https://pubmed.ncbi.nlm.nih.gov/16943402/) |
+
+## Bionics and exoskeletons
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| e-OPRA implant system for lower-limb amputees ([NCT03720171](https://clinicaltrials.gov/study/NCT03720171)) | Integrum | N/A; n = 2 | Completed; 2018-01-17 to 2025-03-08 | Electrode function | No results posted on the registry; no peer-reviewed results opened. Background: Ortiz-Catalan 2014 describes the osseointegrated neural interface concept. Papers: [Ortiz-Catalan 2014](https://pubmed.ncbi.nlm.nih.gov/25298322/) |
+
+## Implants and cyborg technology
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| Argus II retinal stimulation system feasibility protocol ([NCT00407602](https://clinicaltrials.gov/study/NCT00407602)) | Second Sight Medical Products | N/A; n = 30 | Completed; 2006-09 to 2019-12-31 | Visual acuity and a second primary outcome | Registry lists results. da Cruz 2016 reports 5-year results of a 30-patient Argus II trial (24 of 30 still implanted). The registry record also lists 30 participants. Papers: [da 2016](https://pubmed.ncbi.nlm.nih.gov/27453256/) |
+| Orion visual cortical prosthesis early feasibility study ([NCT03344848](https://clinicaltrials.gov/study/NCT03344848)) | Second Sight Medical Products | N/A; n = 6 (est.) | Active, not recruiting; 2017-11-20 to 2025-03-31 | Rate of device- or procedure-related adverse events | No results posted on the registry; no peer-reviewed results opened. |
+| iDCL: International Diabetes Closed-Loop trial ([NCT03563313](https://clinicaltrials.gov/study/NCT03563313)) | University of Virginia | N/A; n = 168 | Completed; 2018-06-28 to 2019-04-08 | Time in target glucose range | Brown 2019: time in range 71±12% (closed loop) vs 59±14% (control); adjusted difference 11 percentage points (95% CI 9–14). Papers: [Brown 2019](https://pubmed.ncbi.nlm.nih.gov/31618560/) |
+
+## Genetic engineering and gene therapy
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| CLIMB SCD-121 (exa-cel in severe sickle cell disease) ([NCT03745287](https://clinicaltrials.gov/study/NCT03745287)) | Vertex Pharmaceuticals Incorporated | Phase 2/3; n = 63 | Completed; 2018-11-27 to 2025-07-07 | Freedom from severe vaso-occlusive crises for ≥12 consecutive months; engraftment | Frangoul 2024: 29 of 30 evaluable patients (97%) free of vaso-occlusive crises for ≥12 months. Papers: [Frangoul 2024](https://pubmed.ncbi.nlm.nih.gov/38661449/) |
+| CLIMB THAL-111 (exa-cel in transfusion-dependent β-thalassemia) ([NCT03655678](https://clinicaltrials.gov/study/NCT03655678)) | Vertex Pharmaceuticals Incorporated | Phase 2/3; n = 59 | Completed; 2018-09-14 to 2025-11-13 | Transfusion independence for ≥12 consecutive months (TI12); engraftment | Locatelli 2024: 32 of 35 evaluable patients (91%) reached transfusion independence. Papers: [Locatelli 2024](https://pubmed.ncbi.nlm.nih.gov/38657265/) |
+| Exa-cel in children with transfusion-dependent β-thalassemia ([NCT05356195](https://clinicaltrials.gov/study/NCT05356195)) | Vertex Pharmaceuticals Incorporated | Phase 3; n = 16 | Active, not recruiting; 2022-05-03 to 2027-11-14 | Transfusion independence for ≥12 consecutive months (TI12) | No results posted on the registry; no peer-reviewed results opened. |
+| NTLA-2001 phase 1 in hereditary ATTR amyloidosis ([NCT04601051](https://clinicaltrials.gov/study/NCT04601051)) | Intellia Therapeutics | Phase 1; n = 72 | Completed; 2020-11-05 to 2025-09-12 | Treatment-emergent adverse events (13 primary measures on the registry) | Gillmore 2021 (first cohort): mean serum TTR fell by 52% and 87% at day 28 in two dose groups; few, mild adverse events. Papers: [Gillmore 2021](https://pubmed.ncbi.nlm.nih.gov/34215024/) |
+| MAGNITUDE: NTLA-2001 phase 3 in ATTR cardiomyopathy ([NCT06128629](https://clinicaltrials.gov/study/NCT06128629)) | Intellia Therapeutics | Phase 3; n = 1,200 (est.) | Recruiting; 2023-12-13 to 2028-04 | Composite of cardiovascular mortality and cardiovascular events | Ongoing; no results. |
+| VERVE-101 in heterozygous familial hypercholesterolemia ([NCT05398029](https://clinicaltrials.gov/study/NCT05398029)) | Eli Lilly and Company | Phase 1; n = 13 | Completed; 2022-07-05 to 2025-02-14 | Treatment-emergent, serious and special-interest adverse events up to day 365 | No results posted on the registry; no peer-reviewed results opened. |
+| BEACON: BEAM-101 base-edited cells in sickle cell disease ([NCT05456880](https://clinicaltrials.gov/study/NCT05456880)) | Beam Therapeutics Inc. | Phase 1/2; n = 15 (est.) | Active, not recruiting; 2022-08-30 to 2028-02 | Change in annualised severe vaso-occlusive crises; neutrophil engraftment | No results posted on the registry; no peer-reviewed results opened. |
+| Gene transfer trial for spinal muscular atrophy type 1 (phase 1) ([NCT02122952](https://clinicaltrials.gov/study/NCT02122952)) | Novartis Gene Therapies | Phase 1; n = 15 | Completed; 2014-05-05 to 2017-12-15 | Participants with a grade III or higher unanticipated treatment-related toxicity | Mendell 2017: all 15 patients alive and event-free at 20 months (historical cohort 8%). Papers: [Mendell 2017](https://pubmed.ncbi.nlm.nih.gov/29091557/) |
+| Voretigene neparvovec phase 3 in RPE65-mediated retinal dystrophy ([NCT00999609](https://clinicaltrials.gov/study/NCT00999609)) | Spark Therapeutics, Inc. | Phase 3; n = 31 | Active, not recruiting; 2012-10 to 2030-01 | Bilateral multi-luminance mobility testing (MLMT) | Russell 2017: MLMT change 1.8 vs 0.2 light levels (difference 1.6; 95% CI 0.72–2.41). The registry record lists 31 participants, as does the paper. Papers: [Russell 2017](https://pubmed.ncbi.nlm.nih.gov/28712537/) |
+
+## Cellular and regenerative medicine
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| VX-880 (zimislecel) in type 1 diabetes ([NCT04786262](https://clinicaltrials.gov/study/NCT04786262)) | Vertex Pharmaceuticals Incorporated | Phase 3; n = 57 (est.) | Recruiting; 2021-03-29 to 2031-12-31 | Part A: safety and tolerability (adverse events); further primary measures for later parts | Reichman 2025: 10 of 12 participants in parts B and C (83%) insulin-independent at day 365; two deaths among 14 participants. Papers: [Reichman 2025](https://pubmed.ncbi.nlm.nih.gov/40544428/) |
+| MSK-DA01 (bemdaneprocel) phase 1 in Parkinson's disease ([NCT04802733](https://clinicaltrials.gov/study/NCT04802733)) | BlueRock Therapeutics | Phase 1; n = 12 | Completed; 2021-05-03 to 2024-06-10 | Safety and tolerability | Tabar 2025: no adverse events related to the cell product; 18F-DOPA PET uptake rose at 18 months; MDS-UPDRS III OFF improved by an average of 23 points in the high-dose cohort. Papers: [Tabar 2025](https://pubmed.ncbi.nlm.nih.gov/40240592/) |
+| Bemdaneprocel phase 3 in Parkinson's disease ([NCT06944522](https://clinicaltrials.gov/study/NCT06944522)) | BlueRock Therapeutics | Phase 3; n = 102 (est.) | Recruiting; 2025-06-17 to 2034-08 | Change in PD-diary ON-time without troublesome dyskinesia | Ongoing; no results. |
+
+## Microbiome
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| ECOSPOR III (SER-109 vs placebo in recurrent C. difficile) ([NCT03183128](https://clinicaltrials.gov/study/NCT03183128)) | Seres Therapeutics, Inc. | Phase 3; n = 182 | Completed; 2017-07-10 to 2020-09-29 | Recurrence of C. difficile infection up to 8 weeks | Registry lists results. Feuerstadt 2022 (NEJM) reports the trial; figures are not summarised on this page. Papers: [Feuerstadt 2022](https://pubmed.ncbi.nlm.nih.gov/35045228/) |
+| PUNCH CD3 (RBX2660 microbiota restoration therapy) ([NCT03931941](https://clinicaltrials.gov/study/NCT03931941)) | Rebiotix Inc. | Phase 3; n = 793 | Completed; 2019-07-30 to 2023-07-21 | Safety and tolerability of RBX2660 in recurrent C. difficile infection | Registry lists results; figures are not summarised on this page. |
+| FMT to convert response to immunotherapy (Netherlands Cancer Institute) ([NCT05251389](https://clinicaltrials.gov/study/NCT05251389)) | The Netherlands Cancer Institute | Phase 1/2; n = 24 (est.) | Recruiting; 2022-08-31 to 2027-08 | Clinical benefit (stable disease, partial or complete response) | Recruiting; no results. |
+| FMT to improve immune checkpoint inhibitor efficacy in renal cell carcinoma ([NCT04758507](https://clinicaltrials.gov/study/NCT04758507)) | Fondazione Policlinico Universitario Agostino Gemelli IRCCS | Phase 1/2; n = 50 | Completed; 2021-02-18 to 2025-07-28 | Participants free from tumour progression (RECIST 1.1) | No results posted on the registry; no peer-reviewed results opened. |
+
+## Biochemical: hormones, nootropics and metabolic
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| TRAVERSE (testosterone replacement and cardiovascular safety) ([NCT03518034](https://clinicaltrials.gov/study/NCT03518034)) | AbbVie | Phase 4; n = 5,246 | Completed; 2018-05-03 to 2023-01-19 | Time to first major adverse cardiac event | Lincoff 2023: 7.0% (testosterone) vs 7.3% (placebo), HR 0.96 (95% CI 0.78–1.17), noninferior; more atrial fibrillation, acute kidney injury and pulmonary embolism with testosterone. Papers: [Lincoff 2023](https://pubmed.ncbi.nlm.nih.gov/37326322/) |
+| Testosterone Trials in older men ([NCT00799617](https://clinicaltrials.gov/study/NCT00799617)) | University of Pennsylvania | Phase 3; n = 790 | Completed; 2009-11 to 2018-12 | Seven primary outcomes in separate trials (sexual function, physical function, vitality and others) | Registry lists results; Snyder 2016 (NEJM) reports the trial. Its abstract was not available on PubMed, so figures are not summarised here. Papers: [Snyder 2016](https://pubmed.ncbi.nlm.nih.gov/27406354/) |
+| COSMOS (cocoa extract and multivitamin) ([NCT02422745](https://clinicaltrials.gov/study/NCT02422745)) | Brigham and Women's Hospital | Phase 4; n = 21,442 | Completed; 2015-06 to 2023-06-05 | Total cardiovascular events (cocoa extract) | Sesso 2022: HR 0.90 (95% CI 0.78–1.02; P=0.11) for total events; CVD death HR 0.73 (0.54–0.98), a secondary outcome. Papers: [Sesso 2022](https://pubmed.ncbi.nlm.nih.gov/35294962/) |
+| VITAL (vitamin D and omega-3) ([NCT01169259](https://clinicaltrials.gov/study/NCT01169259)) | Brigham and Women's Hospital | Phase 3; n = 25,871 | Active, not recruiting; 2010-07 to 2031-03 | Invasive cancer of any type; major cardiovascular event (5 years) | Registry lists results; no VITAL paper was opened for this page. |
+
+## Peptides and incretin drugs
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| STEP 1 (semaglutide in overweight or obesity) ([NCT03548935](https://clinicaltrials.gov/study/NCT03548935)) | Novo Nordisk A/S | Phase 3; n = 1,961 | Completed; 2018-06-04 to 2021-03-05 | Percent change in body weight; ≥5% weight reduction (to week 68) | Wilding 2021: −14.9% vs −2.4% (difference −12.4 points; 95% CI −13.4 to −11.5). Papers: [Wilding 2021](https://pubmed.ncbi.nlm.nih.gov/33567185/) |
+| SURMOUNT-1 (tirzepatide in obesity) ([NCT04184622](https://clinicaltrials.gov/study/NCT04184622)) | Eli Lilly and Company | Phase 3; n = 2,539 | Completed; 2019-12-04 to 2024-07-06 | Percent change in body weight; ≥5% weight reduction (week 72) | Jastreboff 2022: −15.0%, −19.5%, −20.9% across three dose groups vs −3.1% with placebo. Papers: [Jastreboff 2022](https://pubmed.ncbi.nlm.nih.gov/35658024/) |
+| SELECT (semaglutide cardiovascular outcomes) ([NCT03574597](https://clinicaltrials.gov/study/NCT03574597)) | Novo Nordisk A/S | Phase 3; n = 17,604 | Completed; 2018-10-24 to 2023-06-29 | Composite of cardiovascular death, non-fatal myocardial infarction or non-fatal stroke | Lincoff 2023: 6.5% vs 8.0%, HR 0.80 (95% CI 0.72–0.90). Papers: [Lincoff 2023](https://pubmed.ncbi.nlm.nih.gov/37952131/) |
+| Retatrutide phase 2 in obesity ([NCT04881760](https://clinicaltrials.gov/study/NCT04881760)) | Eli Lilly and Company | Phase 2; n = 338 | Completed; 2021-05-20 to 2022-11-22 | Mean percent change in body weight | Jastreboff 2023: −24.2% at 48 weeks in the highest dose group vs −2.1% with placebo. Papers: [Jastreboff 2023](https://pubmed.ncbi.nlm.nih.gov/37366315/) |
+| TRIUMPH-1 (retatrutide phase 3 in obesity) ([NCT05929066](https://clinicaltrials.gov/study/NCT05929066)) | Eli Lilly and Company | Phase 3; n = 2,335 | Completed; 2023-07-10 to 2026-04-30 | Percent change in body weight (four primary measures on the registry) | Registry status is completed with no results posted; no peer-reviewed results opened. |
+
+## Longevity science
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| CALERIE phase 2 (calorie restriction in non-obese adults) ([NCT00427193](https://clinicaltrials.gov/study/NCT00427193)) | Duke University | N/A; n = 238 | Completed; 2007-05 to 2012-11 | Core body temperature and resting metabolic rate changes (four primary measures) | Kraus 2019: mean calorie intake fell 11.9% in the restriction group (target 25%); LDL cholesterol, blood pressure, CRP and insulin sensitivity improved. Waziry 2023: DunedinPACE slowed, other clocks not significantly changed. Papers: [Kraus 2019](https://pubmed.ncbi.nlm.nih.gov/31303390/), [Redman 2018](https://pubmed.ncbi.nlm.nih.gov/29576535/), [Waziry 2023](https://pubmed.ncbi.nlm.nih.gov/37118425/) |
+| CALERIE Legacy Study (follow-up) ([NCT05651620](https://clinicaltrials.gov/study/NCT05651620)) | Tufts University | —; n = 216 (est.) | Active, not recruiting; 2023-04-06 to 2028-01-31 | Biological age (Klemera-Doubal method) and a second primary measure | Ongoing; no results. |
+| PEARL (rapamycin in healthy older adults) ([NCT04488601](https://clinicaltrials.gov/study/NCT04488601)) | AgelessRx | Phase 2; n = 129 | Completed; 2020-01-01 to 2023-12-30 | Change in visceral fat (DXA) | Registry status is completed with no results posted; no peer-reviewed results opened. The mouse basis is Harrison 2009. Papers: [Harrison 2009](https://pubmed.ncbi.nlm.nih.gov/19587680/) |
+| SToMP-AD (dasatinib + quercetin senolytic pilot in Alzheimer's disease) ([NCT04063124](https://clinicaltrials.gov/study/NCT04063124)) | The University of Texas Health Science Center at San Antonio | Phase 1/2; n = 5 | Completed; 2020-02-14 to 2023-01-30 | Brain penetrance of dasatinib and a second primary measure | Registry lists results (5 participants). The mouse basis is Xu 2018. Papers: [Xu 2018](https://pubmed.ncbi.nlm.nih.gov/29988130/) |
+| TRIIM-X (thymus regeneration protocol extension) ([NCT04375657](https://clinicaltrials.gov/study/NCT04375657)) | Intervene Immune, Inc. | Phase 2; n = 85 (est.) | Recruiting; 2020-11-23 to 2025-12 | Epigenetic age and two other primary measures | Recruiting; no results. The earlier pilot is Fahy 2019. Papers: [Fahy 2019](https://pubmed.ncbi.nlm.nih.gov/31496122/) |
+| AFFIRM-LITE (fisetin in older adults) ([NCT03675724](https://clinicaltrials.gov/study/NCT03675724)) | Mayo Clinic | Phase 2; n = 40 (est.) | Enrolling by invitation; 2018-11-15 to 2027-11 | Decrease in blood inflammation markers | No results posted on the registry. |
+| MILES (metformin in older adults) ([NCT02432287](https://clinicaltrials.gov/study/NCT02432287)) | Albert Einstein College of Medicine | Phase 4; n = 16 | Completed; 2014-10 to 2017-12 | Change in number of expressed genes in muscle and adipose tissue (RNA-seq) | Registry lists results (16 participants). A related report is Kulkarni 2018, not opened here. |
+| ASPREE (aspirin in older adults) ([NCT01038583](https://clinicaltrials.gov/study/NCT01038583)) | Hennepin Healthcare Research Institute | —; n = 19,114 | Unknown; 2010-01 to 2024-04 | Death, dementia or persistent physical disability | No results posted on the registry; no ASPREE paper was opened for this page. |
+| DO-HEALTH (vitamin D, omega-3 and exercise in older adults) ([NCT01745263](https://clinicaltrials.gov/study/NCT01745263)) | University of Zurich | Phase 3; n = 2,157 | Completed; 2012-12-20 to 2018-01-19 | Five primary outcomes: non-vertebral fractures, lower-extremity function, blood pressure and others | No results posted on the registry; no DO-HEALTH paper was opened for this page. |
+
+## Quantified self and wearables
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| Apple Heart Study ([NCT03335800](https://clinicaltrials.gov/study/NCT03335800)) | Apple Inc. | N/A; n = 419,927 | Completed; 2017-11-29 to 2019-02-21 | Atrial fibrillation >30 seconds on ECG patch; notification concordance | Perez 2019: 0.52% received notifications; 34% of those with analysable patches had atrial fibrillation; positive predictive value 0.84 (95% CI 0.76–0.92). Papers: [Perez 2019](https://pubmed.ncbi.nlm.nih.gov/31722151/) |
+| Fitbit atrial fibrillation software validation (Fitbit Heart Study) ([NCT04380415](https://clinicaltrials.gov/study/NCT04380415)) | Fitbit LLC | N/A; n = 450,000 | Completed; 2020-05-06 to 2021-03-08 | Simultaneous measurement of atrial fibrillation ≥30 seconds with detection | No results posted on the registry; the Lubitz 2022 paper was not located in PubMed for this page. |
+| DIAMOND (CGM with multiple daily injections) ([NCT02282397](https://clinicaltrials.gov/study/NCT02282397)) | DexCom, Inc. | N/A; n = 316 | Completed; 2014-09 to 2016-11 | Phase 1 (type 1 diabetes): HbA1c | Beck 2017 (158 adults with type 1 diabetes): adjusted HbA1c difference −0.6% (95% CI −0.8 to −0.3). The registry record lists 316 participants. Papers: [Beck 2017](https://pubmed.ncbi.nlm.nih.gov/28118453/) |
+
+## Lifestyle: exercise, sleep, heat, fasting and diet
+
+| Trial | Sponsor | Phase, enrolment | Status | Primary endpoint | Published result |
+| --- | --- | --- | --- | --- | --- |
+| FINGER (multidomain lifestyle intervention) ([NCT01041989](https://clinicaltrials.gov/study/NCT01041989)) | University of Eastern Finland | N/A; n = 1,260 | Completed; 2009-09 to 2023-01-17 | Cognitive impairment on a neuropsychological test battery (2 years) | Ngandu 2015: between-group difference in annual change in test score 0.022 (95% CI 0.002–0.042; p=0.030). Papers: [Ngandu 2015](https://pubmed.ncbi.nlm.nih.gov/25771249/) |
+| U.S. POINTER (structured vs self-guided lifestyle) ([NCT03688126](https://clinicaltrials.gov/study/NCT03688126)) | Wake Forest University Health Sciences | N/A; n = 2,000 | Completed; 2019-01-08 to 2025-05-16 | Global cognitive function composite score (up to 2 years) | Baker 2025: structured group rose 0.243 SD per year vs 0.213 for self-guided (difference 0.029; 95% CI 0.008–0.050; P=0.008). The registry lists 2000 participants; the paper reports 2111 enrolled. Papers: [Baker 2025](https://pubmed.ncbi.nlm.nih.gov/40720610/) |
+| TREATY: time-restricted eating vs calorie restriction ([NCT03745612](https://clinicaltrials.gov/study/NCT03745612)) | Nanfang Hospital, Southern Medical University | N/A; n = 139 | Completed; 2018-11-30 to 2021-07-28 | Change in body weight over 12 months | Liu 2022: −8.0 kg vs −6.3 kg, difference −1.8 kg (95% CI −4.0 to 0.4; P=0.11). Papers: [Liu 2022](https://pubmed.ncbi.nlm.nih.gov/35443107/) |
+| Look AHEAD (lifestyle intervention in type 2 diabetes) ([NCT00017953](https://clinicaltrials.gov/study/NCT00017953)) | Wake Forest University Health Sciences | N/A; n = 5,145 | Completed; 2001-06 to 2020-06-30 | First occurrence of a severe cardiovascular event | Registry lists results; no Look AHEAD paper was opened for this page. |
+
+## Limits
+
+Registry records are entered by sponsors and can lag real progress. The tables contain no prices and are not a recommendation to use any therapy. This page does not give doses, regimens, implantation or injection technique, preparation steps, or places to buy a product.
+
+## See also
+
+- [Studies](/studies/)
+- [Evidence and safety](/overview/evidence-and-safety/)
+- [Medical disclaimer](/disclaimer/)
