@@ -1030,3 +1030,10 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
 | cyborg/cochlear-implants | Boundary table editorial; FDA MRI URL already 200 | editorial |
 | cyborg/implant-biocompatibility-regulation | Annex XVI snapshot editorial | editorial |
 | genetic/polygenic-scores + epigenetic-clocks | OQ deepen | editorial |
+
+## 2026-12-10 ~17:57 UTC+7 — bluebird bio + RFID Halamka security snapshot
+
+| Page | Sources checked | Result |
+| --- | --- | --- |
+| companies/bluebird-bio | Kanter 34898139 (35 infused; Hb 8.5→≥11; 25/25 severe VOE resolution); Goyal 34898140 AML case; Lyfgenia/Zynteglo FDA 200; FDA SCD press intermittent 401 (content fetched earlier: 8 Dec 2023 Casgevy+Lyfgenia) | OK with FDA flake |
+| cyborg/rfid-nfc-implants | Halamka security snapshot editorial (PMID 16929037 already on page) | editorial |

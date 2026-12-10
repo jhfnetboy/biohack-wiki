@@ -103,6 +103,11 @@ Gangadharbatla (2020, N=1063 survey) modelled acceptance with perceived usefulne
 
 21 CFR 880.6300 defines a Class II implantable RF transponder system that stores a unique electronic ID used to look up health information in a database. Wisconsin’s 2006 law (Network World) banned forcing microchip implantation, with **$10,000 per day** fines until removal—illustrating early US concern about coercion even when voluntary workplace chips later appeared.
 
+
+## Security snapshot (Halamka 2006)
+
+Halamka et al. (*JAMIA* 2006) argued VeriChip-style implantable identifiers are suitable for **identification** (pointing to a record) but not for **authentication**, because the static ID can be skimmed and spoofed. That framing still shapes critiques of workplace and payment chips that rely on unauthenticated UIDs. Modern NFC payment products may add tokenization at the payment network layer—but the implant itself often still presents a cloneable identifier to local readers unless the product documentation proves otherwise.
+
 ## Controversies and risks
 
 - **Cloning / spoofing** of static IDs (Halamka 2006).

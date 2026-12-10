@@ -41,6 +41,7 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Ionis | Spinraza / nusinersen ENDEAR | `companies/ionis.md` (**written**) |
 | Novartis (Leqvio) | Inclisiran ORION-10/11 | `companies/novartis-leqvio.md` (**written**) |
 | Spark Therapeutics | Luxturna / voretigene | `companies/spark-therapeutics.md` (**written**) |
+| bluebird bio | Lyfgenia / LentiGlobin SCD | `companies/bluebird-bio.md` (**written**) |
 | uniQure | Hemgenix hemophilia B | `companies/uniqure.md` (**written**) |
 | Sangamo Therapeutics | Tebas CCR5 ZFN | `companies/sangamo-therapeutics.md` (**written**) |
 | Sarepta Therapeutics | Elevidys 2025 liver label | `companies/sarepta-therapeutics.md` (**written**) |
