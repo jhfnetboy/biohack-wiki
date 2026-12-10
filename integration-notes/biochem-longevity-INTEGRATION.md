@@ -298,3 +298,5 @@ Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, li
 - 2026-12-10 19:45 Asia/Bangkok: Miller 2024 ITP (PMID 38753230) late-start canagliflozin male↑/female↓ + AKG null; CITP overview Driscoll 2025 (PMID 40178707). Added to nia-itp, sglt2, AKG EN+ZH.
 
 - 2026-12-10 19:45 Asia/Bangkok: Rhodiola Wang 2025 endurance meta (PMID 41080184).
+
+- 2026-12-10 19:47 Asia/Bangkok: Mg Basit 2026 prediabetes meta (PMID 41641401); GlyNAC Sekhar 2021 narrative (PMID 34587244); metformin/rapamycin ZH rewrite earlier.

@@ -26,6 +26,10 @@ sources:
     title: "Veronese N et al. (2021). Oral magnesium for glucose metabolism parameters: systematic review and meta-analysis of double-blind RCTs. Nutrients 13(11)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41641401/"
+    title: "Basit A et al. (2026). Oral magnesium in prediabetes: glycemic and cardiometabolic meta-analysis. J Diabetes Metab Disord 25(1):45"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/27329332/"
     title: "Simental-Mendía LE et al. (2016). Magnesium supplementation, insulin sensitivity and glucose control: systematic review and meta-analysis of RCTs. Pharmacol Res 111:272-282"
     accessed: "2026-12-10"
@@ -80,6 +84,7 @@ sidebar:
 
 - **Veronese 等（2021）。** 糖尿病或高糖尿病风险者口服镁 vs 安慰剂的双盲 RCT。镁降低糖尿病者空腹血糖；高危者改善血糖与 2 小时 OGTT，并改善胰岛素敏感性指标。效应量在原文中以标准化均差报告。
 - **Simental-Mendía 等（2016）。** 更早关于胰岛素敏感性与血糖控制的 RCT 荟萃分析——支持这些生物标志信号。
+- **Basit 等（2026）。** 5 项 RCT（n=384）荟萃口服镁 vs 安慰剂用于**糖尿病前期**：空腹血糖降幅未达统计显著；餐后 2 小时 OGTT 血糖、HOMA-IR、甘油三酯、HDL-C 与血镁见显著汇总改善；血压与肥胖指标无显著变化。证据库小——盐/剂型亚组本站**不**作为产品建议复述。
 - **Askari 等（2021）。** 肥胖指标的剂量–反应荟萃——为完整性打开；不能替代糖尿病结局试验。
 - **Mah 等（2021）。** 三项 RCT（151 名老年人）口服镁 vs 安慰剂治疗失眠。入睡潜伏期相对安慰剂 −17.36 分钟（95% CI −27.27 至 −7.44）；总睡眠时间 +16.06 分钟（不显著）。作者判断证据为低/极低质量且偏倚风险中–高——不足以给出坚定临床建议。
 - **Chan 等（2022）。** 膳食补充剂与睡眠质量的更广荟萃——镁处于若干低确定性信号剂之间；引作睡眠补充声称并非镁专属的背景。

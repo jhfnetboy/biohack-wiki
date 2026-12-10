@@ -26,6 +26,10 @@ sources:
     title: "Kumar P et al. (2023). GlyNAC in older adults: randomised clinical trial. J Gerontol A Biol Sci Med Sci 78(1):75-89"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34587244/"
+    title: "Sekhar RV (2021). GlyNAC supplementation and healthy aging: narrative synthesis of rodent and human trials. J Nutr 151(12):3606-3616"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/35821844/"
     title: "Lizzo G et al. (2022). GlyNAC RCT in healthy older adults: glutathione redox primary endpoint. Front Aging 3:852569"
     accessed: "2026-12-10"
@@ -95,6 +99,7 @@ GlyNAC 是甘氨酸与 N-乙酰半胱氨酸的组合，用于支持谷胱甘肽�
 - **Kumar 等（2021）。** 试点：老年成人 GlyNAC 改善 GSH 缺乏、氧化应激、线粒体指标、炎症、胰岛素抵抗、内皮功能、基因毒性、认知、力量、步态与身体组成（作者报告）；**停用约 12 周后获益回退**——持久性并非自动。
 - **Kumar 等（2023）。** 随机临床试验（NCT01870193）：相对青年，老年有 GSH 缺乏与多项缺陷；GlyNAC（非安慰剂）在 16 周内改善/纠正这些缺陷，并报告安全耐受（小样本；许多次要终点）。
 - **Lizzo 等（2022）。** 健康老年成人更大 RCT（n=114；短程 GlyNAC vs 安慰剂臂）。**主要谷胱甘肽氧化还原终点总体未达标**；作者报告安全/耐受，仅在高氧化应激/低基线总 GSH 亚组见事后信号。与 Kumar 系列形成独立对照——重复与人群选择很重要。
+- **Sekhar（2021）。** GlyNAC 项目负责人叙事综合：总结啮齿与人体试验对 GSH、氧化应激、线粒体、炎症与功能指标的信号，并论证健康衰老潜力。有用的项目概览——**非**独立重复；应与 Lizzo 2022 主要 GSH 终点阴性并读。
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “GlyNAC” 仍以小样本代谢/功能试验为主，尚无硬寿命结局项目对本页开放。
 
