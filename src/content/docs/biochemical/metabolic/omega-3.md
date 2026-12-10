@@ -85,6 +85,10 @@ sources:
     title: "Sheppard JP et al. (2025). EPA vs EPA/DHA on CV mortality: meta-analysis of RCTs. JACC Adv 4(10 Pt 2):102149"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17398308/"
+    title: "Yokoyama M et al. (2007). EPA and major coronary events in hypercholesterolaemia (JELIS). Lancet 369(9567):1090-1098"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -96,6 +100,7 @@ Omega-3 fatty acids from fish oil (EPA and DHA) are among the most studied suppl
 | Question | Short answer | Evidence |
 | --- | --- | --- |
 | VITAL (standard marine n-3 supplement arm, primary prevention)? | No reduction in major CVD or cancer. | Large RCT |
+| JELIS (EPA + statin, Japan)? | Major coronary events 2.8% vs 3.5% (−19%). | Large RCT |
 | REDUCE-IT (icosapent ethyl, high-risk, high TG on statin)? | Primary events 17.2% vs 22.0% (HR 0.75). | Large RCT |
 | STRENGTH (omega-3 carboxylic acids vs corn oil)? | No difference (HR 0.99); trial stopped for futility. | Large RCT |
 | Is Vascepa approved? | Yes, for labelled CV-risk reduction on statin therapy. | FDA label |
@@ -109,6 +114,8 @@ Omega-3 fatty acids from fish oil (EPA and DHA) are among the most studied suppl
 - **Sheppard et al. (2025).** Meta-analysis of RCTs comparing purified EPA vs mixed EPA/DHA on CVD-attributable mortality (~127k participants across 16 trials including RESPECT-EPA). Authors report significant CVD-mortality reduction with purified EPA vs standard therapy, with the EPA/DHA mixed formulations not showing the same pooled mortality benefit in their synthesis — aligns with formulation-aware reading of REDUCE-IT vs STRENGTH.
 - **Sherratt et al. (2024).** Narrative review synthesising why mixed EPA+DHA low-dose and carboxylic-acid formulations often fail outcome trials (STRENGTH, OMEMI) while EPA-only programmes (JELIS, REDUCE-IT, RESPECT-EPA) reduced events in high-risk patients. Authors emphasise EPA-specific plaque/membrane/endothelial biology beyond triglyceride lowering and argue prescription-grade EPA-only formulations differ from fish-oil supplements. Supports formulation-aware reading of this page — **not** a license for OTC fish-oil stacks as REDUCE-IT equivalents.
 - **EVAPORATE (Budoff et al. 2020).** RCT of icosapent ethyl vs placebo on coronary plaque progression by MDCT in statin-treated patients with elevated triglycerides. Reported favourable effects on plaque progression endpoints as published — imaging mechanism companion to REDUCE-IT event reduction, not an OTC fish-oil claim. **No regimen amounts reproduced.**
+- **JELIS (Yokoyama et al. 2007).** Open-label, blinded-endpoint RCT in 18,645 Japanese hypercholesterolaemic patients (total cholesterol ≥6.5 mmol/L) assigned to EPA plus statin vs statin alone; mean follow-up 4.6 years. Primary major coronary events 2.8% vs 3.5% (19% relative reduction; p=0.011); unstable angina and non-fatal coronary events also lower. Sudden cardiac death and coronary death did not differ. Secondary-prevention subgroup (prior CAD) showed a significant 19% reduction; primary-prevention subgroup reduction was not significant. Early EPA-only outcome programme often cited beside REDUCE-IT — Japanese high-fish-intake context; **not** an OTC fish-oil stack claim. **No regimen amounts** (PMID: 17398308).
+
 - **REDUCE-IT (Bhatt et al. 2019).** 8,179 statin-treated patients with elevated triglycerides, median 4.9 years. Primary end point 17.2% vs 22.0% (HR 0.75, 0.68–0.83). Cardiovascular death 4.3% vs 5.2% (HR 0.80, 0.66–0.98). More hospitalisation for atrial fibrillation or flutter (3.1% vs 2.1%). Serious bleeding 2.7% vs 2.1% (P=0.06).
 - **STRENGTH (Nicholls et al. 2020).** 13,078 high-risk statin-treated patients. Omega-3 carboxylic acids vs corn oil: primary events 12.0% vs 12.2% (HR 0.99, 0.90–1.09). Stopped early for low probability of benefit. More gastrointestinal adverse events with omega-3 CA (24.7% vs 14.7%).
 - **Nissen et al. (2021).** STRENGTH secondary analysis relating achieved ω-3 levels to MACE — explores whether attained fatty-acid exposure explains the null primary result; does not convert STRENGTH into a positive outcome trial.
@@ -128,6 +135,7 @@ Vascepa (icosapent ethyl) is indicated as an adjunct to maximally tolerated stat
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Standard marine n-3 supplement prevents major CVD (VITAL primary) | A, not supported | VITAL 2019 |
+| JELIS: EPA+statin lowers major coronary events (Japan) | A/B | Yokoyama 2007 |
 | Icosapent ethyl reduces ischemic events in labelled high-risk patients | A | REDUCE-IT 2019 |
 | High-dose mixed omega-3 CA reduces MACE vs corn oil | A, not supported | STRENGTH 2020 |
 

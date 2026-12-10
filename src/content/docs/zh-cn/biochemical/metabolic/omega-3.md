@@ -85,6 +85,10 @@ sources:
     title: "Sheppard JP et al. (2025). EPA vs EPA/DHA on CV mortality: meta-analysis of RCTs. JACC Adv 4(10 Pt 2):102149"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17398308/"
+    title: "Yokoyama M et al. (2007). EPA and major coronary events in hypercholesterolaemia (JELIS). Lancet 369(9567):1090-1098"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -95,6 +99,7 @@ sidebar:
 | 问题 | 简短答案 | 证据 |
 | --- | --- | --- |
 | VITAL（标准海洋 n-3 补充剂臂，一级预防）？ | 未降低主要 CVD 或癌症。 | 大型 RCT |
+| JELIS（EPA+他汀，日本）？ | 重大冠脉事件 2.8% vs 3.5%（−19%）。 | 大型 RCT |
 | REDUCE-IT（icosapent ethyl，高危、高 TG、他汀）？ | 主要事件 17.2% vs 22.0%（HR 0.75）。 | 大型 RCT |
 | STRENGTH（omega-3 羧酸 vs 玉米油）？ | 无差异（HR 0.99）；因无效提前终止。 | 大型 RCT |
 | Vascepa 获批了吗？ | 是，用于标签人群在他汀基础上的心血管风险降低。 | FDA 说明书 |
@@ -107,6 +112,8 @@ sidebar:
 - **Sheppard 等（2025）。** 纯化 EPA vs 混合 EPA/DHA 对 CVD 归因死亡的 RCT 荟萃（16 项试验约 12.7 万人，含 RESPECT-EPA）。作者报告纯化 EPA 相对标准预防显著降低 CVD 死亡，混合 EPA/DHA 在其综合中未显示同等合并死亡获益——与 REDUCE-IT vs STRENGTH 的制剂敏感解读一致。
 - **Sherratt 等（2024）。** 叙事综述：为何混合 EPA+DHA 低剂量与羧酸制剂结局试验常失败（STRENGTH、OMEMI），而仅 EPA 方案（JELIS、REDUCE-IT、RESPECT-EPA）在高危人群降低事件。作者强调 EPA 特异斑块/膜/内皮生物学超出降甘油三酯，并主张处方级仅 EPA 制剂不同于鱼油补充剂。支持对本页作“制剂敏感”解读——**不是**把 OTC 鱼油堆叠等同 REDUCE-IT 的许可证。
 - **EVAPORATE（Budoff 等 2020）。** 他汀治疗且甘油三酯升高患者中二十碳五烯酸乙酯 vs 安慰剂的 MDCT 冠脉斑块进展 RCT。报告对斑块进展终点有利——作为 REDUCE-IT 事件降低的影像机制伴侣，非 OTC 鱼油声称。**不复述方案用量。**
+- **JELIS（Yokoyama 等 2007）。** 开放标签、盲终点 RCT，18,645 名日本高胆固醇血症患者（总胆固醇 ≥6.5 mmol/L）分配为 EPA 联合他汀 vs 单用他汀；平均随访 4.6 年。主要重大冠脉事件 2.8% vs 3.5%（相对降低 19%；p=0.011）；不稳定心绞痛与非致命冠脉事件亦更低。心源性猝死与冠脉死亡无差异。二级预防亚组（既往 CAD）显著降低 19%；一级预防亚组降低不显著。常与 REDUCE-IT 并提的早期仅 EPA 结局项目——日本高鱼类摄入语境；**非** OTC 鱼油堆叠声称。**无方案用量**（PMID: 17398308）。
+
 - **REDUCE-IT（Bhatt 等 2019）。** 8,179 名他汀治疗、甘油三酯升高患者，中位 4.9 年。主要终点 17.2% vs 22.0%（HR 0.75，0.68–0.83）。心血管死亡 4.3% vs 5.2%（HR 0.80，0.66–0.98）。房颤/扑动住院更多（3.1% vs 2.1%）。严重出血 2.7% vs 2.1%（P=0.06）。
 - **STRENGTH（Nicholls 等 2020）。** 13,078 名高危他汀治疗患者。Omega-3 羧酸 vs 玉米油：主要事件 12.0% vs 12.2%（HR 0.99，0.90–1.09）。因获益概率低提前终止。Omega-3 CA 胃肠不良事件更多（24.7% vs 14.7%）。
 - **Nissen 等（2021）。** STRENGTH 次要分析关联达到的 ω-3 水平与 MACE——探讨脂肪酸暴露是否解释主要阴性结果；不能把 STRENGTH 变成阳性结局试验。
@@ -126,6 +133,7 @@ Vascepa（icosapent ethyl）适应证为：在最大耐受他汀基础上，用�
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
 | 标准海洋 n-3 补充剂预防主要 CVD（VITAL 主要） | A，不支持 | VITAL 2019 |
+| JELIS：EPA+他汀降低重大冠脉事件（日本） | A/B | Yokoyama 2007 |
 | Icosapent ethyl 降低标签高危患者缺血事件 | A | REDUCE-IT 2019 |
 | 高剂量混合 omega-3 CA 相对玉米油降低 MACE | A，不支持 | STRENGTH 2020 |
 

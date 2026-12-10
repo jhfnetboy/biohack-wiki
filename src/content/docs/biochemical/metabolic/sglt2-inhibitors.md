@@ -85,6 +85,18 @@ sources:
     title: "Cherney DZI et al. (2017). Empagliflozin and UACR in T2DM with CVD: EMPA-REG OUTCOME exploratory analysis. Lancet Diabetes Endocrinol 5(8):610-621"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34449189/"
+    title: "Anker SD et al. (2021). Empagliflozin in HFpEF (EMPEROR-Preserved). N Engl J Med 385(16):1451-1461"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32865377/"
+    title: "Packer M et al. (2020). Empagliflozin in HFrEF (EMPEROR-Reduced). N Engl J Med 383(15):1413-1424"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31535829/"
+    title: "McMurray JJV et al. (2019). Dapagliflozin in HFrEF (DAPA-HF). N Engl J Med 381(21):1995-2008"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -99,6 +111,8 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 | CV death / HF hospitalisation? | Lower (38% and 35% relative reductions in EMPA-REG abstract). | Large RCT |
 | Kidney failure in T2DM (class)? | Meta-analysis supports kidney protection. | Meta-analysis |
 | CREDENCE (canagliflozin, DKD)? | Reduced primary kidney composite vs placebo. | Large RCT |
+| EMPEROR-Preserved (HFpEF)? | Primary CV death/HF hosp. lower (HR 0.79). | Large RCT |
+| DAPA-HF / EMPEROR-Reduced (HFrEF)? | Worsening HF/CV death lower vs placebo. | Large RCTs |
 | Common adverse effect? | Genital infections increased. | Trial safety |
 
 ## Human evidence
@@ -110,6 +124,10 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 - **CREDENCE (Perkovic et al. 2019).** Canagliflozin vs placebo in type 2 diabetes with albuminuric chronic kidney disease: reduced the primary kidney composite (end-stage kidney disease, doubling of serum creatinine, or renal/CV death). Landmark labelled kidney-outcome trial for the class — details sit on the DailyMed/label pathway rather than a longevity claim.
 - **Neuen et al. (2019).** Systematic review and meta-analysis of SGLT2 inhibitors for preventing kidney failure in T2DM — class synthesis around CREDENCE-era evidence.
 - Class reviews spanning CANVAS, DECLARE-TIMI 58, CREDENCE and EMPA-REG discuss cardiorenal consistency and heterogeneity (Kluger 2018; Yu 2021).
+
+- **EMPEROR-Preserved (Anker et al. 2021).** Double-blind RCT of empagliflozin vs placebo in 5,988 patients with class II–IV heart failure and ejection fraction >40% (median 26.2 months). Primary composite of CV death or HF hospitalisation: 13.8% vs 17.1% (HR 0.79, 0.69–0.90); effect driven mainly by fewer HF hospitalisations; total HF hospitalisations also lower (HR 0.73). Benefit appeared consistent with or without diabetes. Uncomplicated genital/UTI and hypotension more frequent with empagliflozin. Landmark labelled HFpEF outcome trial — **not** a longevity claim. **No regimen amounts** (PMID: 34449189).
+- **EMPEROR-Reduced (Packer et al. 2020).** Double-blind RCT of empagliflozin vs placebo in 3,730 patients with class II–IV HF and EF ≤40% (median 16 months). Primary CV death or worsening-HF hospitalisation: 19.4% vs 24.7% (HR 0.75, 0.65–0.86), consistent with/without diabetes; total HF hospitalisations lower (HR 0.70); slower eGFR decline and fewer serious renal outcomes reported. Genital infection more frequent with empagliflozin. Foundational HFrEF class evidence beside DAPA-HF — labelled cardiorenal use only. **No regimen amounts** (PMID: 32865377).
+- **DAPA-HF (McMurray et al. 2019).** Phase 3 placebo-controlled RCT of dapagliflozin in 4,744 patients with NYHA II–IV HF and EF ≤40% (median 18.2 months), with or without T2DM. Primary worsening HF or CV death: 16.3% vs 21.2% (HR 0.74, 0.65–0.85); first worsening-HF event HR 0.70; CV death HR 0.82; all-cause death HR 0.83. Findings similar with/without diabetes. Volume-depletion, renal, and hypoglycaemia AE frequencies did not differ between arms as reported. Landmark HFrEF outcome trial — **not** wellness longevity evidence. **No regimen amounts** (PMID: 31535829).
 
 - **Cherney et al. (2017; EMPA-REG exploratory).** Exploratory UACR analysis in EMPA-REG OUTCOME (T2DM + established CVD). Among treated patients with baseline UACR data (~6,953), empagliflozin vs placebo reduced urinary albumin excretion in short-term (week 12) and longer-term observation across baseline normo-, micro- and macroalbuminuria strata (placebo-adjusted geometric-mean UACR changes favouring empagliflozin in each stratum as published). Authors interpret short- and long-term albuminuria benefits irrespective of baseline albuminuria status — **kidney-marker companion** to the primary CV outcome, not a longevity claim. **No regimen amounts** (PMID: 28666775).
 
@@ -142,6 +160,9 @@ Miller et al. (2020) reported that canagliflozin extended lifespan in geneticall
 | --- | --- | --- |
 | Empagliflozin lowers UACR across albuminuria strata (EMPA-REG) | A/B (exploratory) | Cherney 2017 |
 | Empagliflozin reduces major CV events / CV death in high-risk T2DM | A | EMPA-REG 2015 |
+| Empagliflozin reduces CV death/HF hospitalisation in HFpEF (EMPEROR-Preserved) | A | Anker 2021 |
+| Empagliflozin reduces CV death/worsening HF in HFrEF (EMPEROR-Reduced) | A | Packer 2020 |
+| Dapagliflozin reduces worsening HF/CV death in HFrEF (DAPA-HF) | A | McMurray 2019 |
 | Class kidney protection in T2DM | A | Neuen 2019 |
 | Benefit proven in healthy non-diabetic adults for longevity | Not supported | — |
 
