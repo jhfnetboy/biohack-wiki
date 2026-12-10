@@ -228,3 +228,7 @@ Keep maturity clinical-partial on acarbose/lithium; Blueprint topic/cross-cuttin
 ## Update 2026-12-10 20:08 +07
 Unique PMIDs (biochemical + goals/longevity EN+ZH): **328**.
 Continuing overnight deepenings; npm run check before each push; MAIN_OK.
+
+## Recount 2026-12-10 20:17 Asia/Bangkok
+
+Unique PubMed IDs cited under biochemical + goals/longevity (EN+ZH): **346**.
