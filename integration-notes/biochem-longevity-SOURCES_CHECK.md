@@ -172,3 +172,6 @@ EN+ZH; npm check OK.
 
 - nad-precursors: Orr 2024 MCI NR pilot (37994989); McDermott 2024 NICE PAD (38871717) — no 1 g/day
 - ZH: adrenal-fatigue, apoB (FOURIER+controversies), lions-mane, nad-precursors full
+## PMID verify ~19:28 +07
+
+esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 36216435, 35210595, 39222642, 3899825, 15161807, 17065669, 33436817.
