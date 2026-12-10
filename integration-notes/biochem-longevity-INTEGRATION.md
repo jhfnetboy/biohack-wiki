@@ -368,3 +368,13 @@ Continued deepen through GH Blackman, lion's mane Vigna, citicoline Fioravanti, 
 **Glossary terms for integrator:** none new.
 **Forbidden untouched:** cgm.md, glossary, astro.config, layout, studies/, trials/, deploy.
 **Frontmatter preserved:** acarbose/lithium clinical-partial; Blueprint topic/cross-cutting.
+
+## Stop report — 2026-12-10 ~20:58 +07 (head 17fcc46)
+
+Stopped on **well-covered** criterion (unique EN biochemical+longevity PMIDs ~451; high-value unused PubMed increasingly scarce). Branch clean, MAIN_OK, npm run check passing throughout. Glossary.md not edited — **no new glossary terms for integrator**.
+
+### Pages deepened this resume (post-995bcc1, EN+ZH unless noted)
+SGLT2 (EMPEROR-Preserved/Reduced, DAPA-HF, DAPA-CKD, DELIVER, DECLARE, CANVAS); GLP-1 overview (FLOW primary Perkovic); omega-3 (JELIS); calorie-restriction (Colman WNPRC, Mattison NIA, Most 2017/2018); clomiphene (Wheeler); testosterone (Budoff CCTA, Resnick cognition); racetams (Zhang aphasia); rhodiola (Hung, Darbinyan); GlyNAC (Kumar HIV pilot); acarbose (ACE Holman, Hanefeld); melatonin (Brzezinski, Posadzki); 17α-estradiol (Harrison 2021 late-life); AAS (Kanayama, Pope, Kaufman); GH axis (Blackman); lion's mane (Vigna); citicoline (Fioravanti); nicotine (Gandelman); modafinil (Caldwell 2004); vitamin D (Bolland 2014 methods); urolithin A (Ryu, D'Amico); testosterone-in-women (Davis consensus); MHT (Chlebowski 2020 WHI BC long-term).
+
+Forbidden untouched: cgm.md, glossary, astro.config, layout, studies/, trials/, deploy.
+Frontmatter preserved: acarbose/lithium clinical-partial; Blueprint topic/cross-cutting.

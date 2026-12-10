@@ -264,3 +264,7 @@ EN biochemical+longevity unique PubMed IDs **~441**.
 ## Partial recount — 2026-12-10 20:58 +07
 
 EN biochemical+longevity unique PubMed IDs **~449**.
+
+## Stop recount — 2026-12-10 20:58 +07
+
+EN biochemical+longevity unique PubMed IDs **~451** at head `17fcc46`. EN/ZH PubMed URL mismatches: 0.
