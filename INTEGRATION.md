@@ -42,6 +42,8 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Novartis (Leqvio) | Inclisiran ORION-10/11 | `companies/novartis-leqvio.md` (**written**) |
 | Spark Therapeutics | Luxturna / voretigene | `companies/spark-therapeutics.md` (**written**) |
 | bluebird bio | Lyfgenia / LentiGlobin SCD | `companies/bluebird-bio.md` (**written**) |
+| BioMarin | Roctavian / valoctocogene | `companies/biomarin.md` (**written**) |
+| Novartis (Zolgensma) | Onasemnogene / SMA AAV | `companies/novartis-zolgensma.md` (**written**) |
 | uniQure | Hemgenix hemophilia B | `companies/uniqure.md` (**written**) |
 | Sangamo Therapeutics | Tebas CCR5 ZFN | `companies/sangamo-therapeutics.md` (**written**) |
 | Sarepta Therapeutics | Elevidys 2025 liver label | `companies/sarepta-therapeutics.md` (**written**) |
@@ -90,6 +92,12 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Nusinersen / Spinraza | nusinersen / Spinraza | ASO for SMA | Finkel 2017 |
 
 | Patisiran / Onpattro | patisiran / Onpattro | RNAi for hATTR | Adams 2018 |
+
+| Inclisiran / Leqvio | inclisiran / Leqvio | GalNAc siRNA for LDL-C | Ray 2020 |
+
+| Lovotibeglogene / Lyfgenia | lovotibeglogene / Lyfgenia | Lentiviral SCD gene therapy | Kanter 2022; FDA 2023 |
+
+| Valoctocogene / Roctavian | valoctocogene / Roctavian | AAV hemophilia A gene therapy | Ozelo 2022 |
 
 ## Proposed new groups (owner approval needed)
 

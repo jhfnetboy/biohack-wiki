@@ -103,8 +103,9 @@ Hand surgeons still meet patients with web-space chips (Fram 2020). Lifestyle NF
 
 ## Open questions
 
-- Are any Class II implantable RF patient-ID products still actively marketed in the US in 2026?
-- How should emergency departments treat hobbyist chips that mimic VeriChip form factors?
+- Did any large health system retain VeriChip-style workflows after the Halamka spoofing critique?
+- How should modern medical-ID apps that pair with NFC implants prove they are not doing authentication with a static UID?
+- What post-market surveillance exists for Class II implantable RF transponders still on the market?
 
 
 ## Limits

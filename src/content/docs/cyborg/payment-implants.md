@@ -103,8 +103,9 @@ Payment implants inherit the **cloneability lesson** from medical RFID IDs (Hala
 
 ## Open questions
 
-- Do tokenised payment implants resist cloning better than static RFID UIDs in independent audits?
-- What consumer-protection rules should apply when an implant is the only way to access employer perks?
+- Do tokenised payment networks meaningfully reduce clone risk versus raw NFC UIDs (Halamka framing)?
+- How many payment-implant users later request surgical removal after phone/wallet UX improves?
+- Should consumer-protection agencies treat implant payment products as financial devices, medical devices, or both?
 
 
 ## Limits

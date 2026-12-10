@@ -1037,3 +1037,10 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
 | --- | --- | --- |
 | companies/bluebird-bio | Kanter 34898139 (35 infused; Hb 8.5→≥11; 25/25 severe VOE resolution); Goyal 34898140 AML case; Lyfgenia/Zynteglo FDA 200; FDA SCD press intermittent 401 (content fetched earlier: 8 Dec 2023 Casgevy+Lyfgenia) | OK with FDA flake |
 | cyborg/rfid-nfc-implants | Halamka security snapshot editorial (PMID 16929037 already on page) | editorial |
+
+## 2026-12-10 ~17:58 UTC+7 — BioMarin/Roctavian + payment/workplace/verichip OQs
+
+| Page | Sources checked | Result |
+| --- | --- | --- |
+| companies/biomarin | Ozelo 35294811 (134 infused; FVIII +41.9 IU/dL; bleed −83.8%); Mahlangu 36812433 (week 104; bleed −84.5%; t½ 123 wk); FDA Roctavian intermittent 401 (approval letters 29–30 Jun 2023 from earlier 200 fetch) | OK with FDA flake |
+| payment/workplace/verichip | OQ deepen only | editorial |

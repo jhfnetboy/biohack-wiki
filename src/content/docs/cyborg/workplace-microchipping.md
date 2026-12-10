@@ -106,8 +106,9 @@ Wisconsin’s early ban on forced implantation shows legislatures separated **vo
 
 ## Open questions
 
-- How should “voluntariness” be audited when non-chipped workers lose convenience or shifts?
-- Which jurisdictions beyond Wisconsin have enforceable forced-implant bans with real penalties?
+- What labour standards make “voluntary” workplace chips meaningfully non-coercive when refusal risks promotion?
+- How often do employees request explant after leaving chip-friendly employers?
+- Should occupational-health guidance require MRI-access counselling before any workplace implant programme?
 
 
 ## Limits
