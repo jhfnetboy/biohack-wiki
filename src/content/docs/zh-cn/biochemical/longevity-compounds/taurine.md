@@ -69,6 +69,10 @@ sources:
     title: "Tyshkovskiy A et al. (2023). Distinct longevity mechanisms across species. Cell 186(13):2929-2949.e20"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29546641/"
+    title: "Waldron M et al. (2018). Oral taurine dose/period and endurance exercise performance: meta-analysis. Sports Med 48(5):1247-1253"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -102,6 +106,8 @@ Singh 等（2023）跨年龄测量循环牛磺酸，再在小鼠与猴中测试�
 - **基准：** CALERIE（Kraus 2019）展示多年受控人体代谢衰老干预的样子；牛磺酸在此处来源中尚无对等公开长寿大型试验。
 - **ITP：** 此处不将其当作 ITP 阳性化合物；多站点小鼠标准见 [NIA ITP](/zh-cn/goals/longevity/nia-itp/)。
 
+- **Waldron 等（2018）。** 单独口服牛磺酸对**耐力表现**的荟萃（10 篇；力竭时间亚分析 n=7）。总体效应有利于牛磺酸（Hedges’ g ≈ 0.40）；急性单次与多日方案在其模型中无差异；剂量在元回归中未调节功效效应。属**运动表现路径**——与 Nie 2026 心血管代谢标志互补，与 Singh 2023 衰老主张正交；非长寿结局试验。**此处无用量或方案**（PMID: 29546641）。
+
 ## 争议与未决问题
 
 - **因果 vs 标记：** 年龄相关下降可能是结果、原因或二者兼有。
@@ -113,6 +119,7 @@ Singh 等（2023）跨年龄测量循环牛磺酸，再在小鼠与猴中测试�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 口服牛磺酸改善耐力表现（小荟萃） | B | Waldron 2018 |
 | 循环牛磺酸随年龄下降（多种属） | C | Singh 2023 |
 | 补充延长小鼠寿命 / 猴健康寿命 | D（动物） | Singh 2023 |
 | 已证明的人体寿命或健康寿命药 | 不支持 | — |

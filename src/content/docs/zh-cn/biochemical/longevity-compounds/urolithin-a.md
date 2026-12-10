@@ -65,6 +65,10 @@ sources:
     title: "Zhao H et al. (2024). Urolithin A in resistance-trained male athletes: 8-week RCT. J Int Soc Sports Nutr 21(1):2419388"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32694802/"
+    title: "Andreux PA et al. (2019). Urolithin A first-in-human: safety and mitochondrial/cellular health molecular signature. Nat Metab 1(6):595-603"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -81,6 +85,10 @@ sidebar:
 | Muscle strength (middle-aged RCT)? | ~12% improvement reported; peak power (primary) not significantly improved. | RCT |
 | Muscle endurance (older adults)? | Improved contractions-to-fatigue vs placebo at 2 months. | RCT |
 | Immune aging trial? | 2025 randomised trial published (Denk et al.). | RCT |
+
+### 首次人体安全性与线粒体特征（Andreux 2019）
+
+Andreux 等（2019）报告健康久坐老年人口服尿石素 A 的首次人体试验：安全性良好（主要终点）、各测试暴露下血浆生物利用度，以及约 4 周规律摄入后血浆酰基肉碱与骨骼肌线粒体基因表达的调节（次要）。作者框定为改善线粒体/细胞健康的分子特征——属**生物标志/机理**，非功能长寿终点。本页后续 RCT（Singh 2022 等）检验的表现结局非本 Phase 1 式研究所主张（PMID: 32694802）。**不复述用量。**
 
 ## 人体证据
 
@@ -102,6 +110,7 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| UA 安全/可生物利用；线粒体基因特征（老年人） | B | Andreux 2019 |
 | UA can improve selected muscle performance measures | A | Singh 2022; Liu 2022 |
 | UA extends human lifespan | 不支持 | — |
 

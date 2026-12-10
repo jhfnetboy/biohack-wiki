@@ -65,6 +65,10 @@ sources:
     title: "Zhao H et al. (2024). Urolithin A in resistance-trained male athletes: 8-week RCT. J Int Soc Sports Nutr 21(1):2419388"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32694802/"
+    title: "Andreux PA et al. (2019). Urolithin A first-in-human: safety and mitochondrial/cellular health molecular signature. Nat Metab 1(6):595-603"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -80,6 +84,10 @@ Urolithin A is a metabolite produced by some gut microbiomes from ellagitannins 
 | Immune aging trial? | 2025 randomised trial published (Denk et al.). | RCT |
 | Elite runners (Whitfield 2025)? | Time-trial null; RPE/CK signals vs placebo. | RCT |
 | Resistance athletes (Zhao 2024)? | MVIC/RTF improved; 1RM NS (small n). | RCT |
+
+### First-in-human safety and mitochondrial signature (Andreux 2019)
+
+Andreux et al. (2019) reported the first-in-human trial of oral urolithin A in healthy sedentary older adults: favourable safety (primary), plasma bioavailability across tested exposures, and after ~4 weeks of regular intake modulation of plasma acylcarnitines and skeletal-muscle mitochondrial gene expression (secondary). Authors frame a molecular signature of improved mitochondrial/cellular health — **biomarker/mechanistic**, not a functional longevity endpoint. Later RCTs on this page (Singh 2022 and others) test performance outcomes that this Phase 1-style study did not claim (PMID: 32694802). **No amounts reproduced.**
 
 ## Human evidence
 
@@ -117,6 +125,7 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| UA safe/bioavailable; mitochondrial gene signature (older adults) | B | Andreux 2019 |
 | UA can improve selected muscle performance measures | A | Singh 2022; Liu 2022; Zhao 2024 (selected metrics) |
 | 6MWT improved across UA RCTs (pooled) | A, not supported (GRADE low) | Dao 2026 |
 | UA improves elite running time-trial performance | Not supported | Whitfield 2025 |

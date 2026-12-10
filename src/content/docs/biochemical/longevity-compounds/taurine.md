@@ -69,6 +69,10 @@ sources:
     title: "Tyshkovskiy A et al. (2023). Distinct longevity mechanisms across species. Cell 186(13):2929-2949.e20"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29546641/"
+    title: "Waldron M et al. (2018). Oral taurine dose/period and endurance exercise performance: meta-analysis. Sports Med 48(5):1247-1253"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
@@ -104,6 +108,8 @@ The paper associates taurine restoration with reduced cellular senescence signal
 - **Benchmark:** CALERIE (Kraus 2019) shows what a multi-year controlled human metabolic aging intervention looks like; taurine does not yet have an equivalent public longevity megatrial in sources here.
 - **ITP:** Not treated here as an ITP-positive compound; see the [NIA ITP](/goals/longevity/nia-itp/) page for the multi-site mouse standard.
 
+- **Waldron et al. (2018).** Meta-analysis of isolated oral taurine on **endurance performance** (10 articles; time-to-exhaustion sub-analysis n=7). Overall effect favoured taurine (Hedges’ g ≈ 0.40); acute single-intake vs multi-day periods did not differ in their models; dose did not moderate the ergogenic effect in meta-regression. **Sports-performance lane** — complementary to Nie 2026 cardiometabolic markers and orthogonal to Singh 2023 aging claims; not a longevity outcome trial. **No amounts or regimens here** (PMID: 29546641).
+
 ## Controversies and open questions
 
 - **Causality vs marker:** Age-related decline could be consequence, cause or both.
@@ -115,6 +121,7 @@ The paper associates taurine restoration with reduced cellular senescence signal
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Oral taurine improves endurance performance (small meta) | B | Waldron 2018 |
 | Circulating taurine falls with age (multi-species) | C | Singh 2023 |
 | Supplementation extends mouse lifespan / monkey healthspan | D (animal) | Singh 2023 |
 | Proven human lifespan or healthspan drug | Not supported | — |
