@@ -1488,3 +1488,9 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 ## Wave16 append — WHO DG Jul 2019 germline statement (2026-12-10 ~19:50 +07)
 
 - `genetic/germline-editing-ethics` (+zh): WHO news 26 Jul 2019 (HTTP 200) — Committee interim “irresponsible at this time” + DG Tedros acceptance; health-topics page restates; position paper listed as **6 pages** (ISBN 9789240030404).
+
+
+## Wave17 append — SIN SCID + Zolgensma TMA (2026-12-10 ~20:15 +07)
+
+- `genetic/gene-therapy-safety-history` (+zh): Hacein-Bey-Abina *NEJM* 2014 PMID 25295500 — SIN γ-retroviral SCID-X1 n=9; 7/8 T-cell recovery; leukemogenesis unknown at 12–39 mo; prior ~25% leukemia contrast (PubMed 203).
+- `genetic/aav-gene-therapy` (+zh): Day *Drug Safety* 2021 PMID 34383289 — 4 postmarketing TMA cases days 6–11; Chand *J Pediatr* 2021 PMID 33259859 — 3 infants TMA as of 1 Jul 2020 (PubMed 203).

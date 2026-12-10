@@ -51,6 +51,10 @@ sources:
     title: "Day JW et al. (2021). Clinical Trial and Postmarketing Safety of Onasemnogene Abeparvovec Therapy. Drug Saf 44(10):1109-1119"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33259859/"
+    title: "Chand DH et al. (2021). Thrombotic microangiopathy following onasemnogene abeparvovec for SMA: a case series. J Pediatr 231:265-268"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://www.fda.gov/news-events/press-announcements/fda-approves-new-safety-warning-and-revised-indication-limits-use-elevidys-following-reports-fatal"
     title: "FDA (14 Nov 2025). Elevidys boxed warning and ambulatory-only indication after fatal liver injury"
     accessed: "2026-12-10"
@@ -120,7 +124,9 @@ Maguire 等（《Ophthalmology》2021；PMID 33798654）报告 Phase 3 持久性
 
 ### Zolgensma（onasemnogene abeparvovec）
 
-Mendell 等（*NEJM* 2017）：15 例 SMA1 婴儿接受静脉 AAV9-*SMN*；截至 2017-08-07，全部在 20 月龄存活且无事件，历史队列生存约 **8%**；高剂量患者 CHOP INTEND 快速改善。FDA 于 **2019-05-24** 批准 Zolgensma 用于两岁以下 SMA，并有急性严重肝损伤黑框警告。Day 等（2021）综述临床与上市后安全性，包括皮质类固醇管理的肝毒性与上市后血栓性微血管病报告。
+Mendell 等（*NEJM* 2017）：15 例 SMA1 婴儿接受静脉 AAV9-*SMN*；截至 2017-08-07，全部在 20 月龄存活且无事件，历史队列生存约 **8%**；高剂量患者 CHOP INTEND 快速改善。FDA 于 **2019-05-24** 批准 Zolgensma 用于两岁以下 SMA，并有急性严重肝损伤黑框警告。
+
+Day 等（《Drug Safety》2021；PMID 34383289）综合临床试验与上市后安全：皮质类固醇管理的肝毒性、**一过性血小板减少**，以及上市后**血栓性微血管病（TMA）**信号。其所汇总的**临床研究数据集中无 TMA**；上市后 **4** 例 TMA 出现在给药后 **6–11 天**（呕吐、高血压、少尿/无尿和/或水肿；肌酐升、蛋白尿/血尿、伴裂红细胞的溶血性贫血）。干预包括输血、血浆置换、皮质类固醇、eculizumab 与支持治疗；1 例需血液透析。该报告中血小板减少/贫血缓解、肌酐恢复。Chand 等（《J Pediatr》2021；PMID 33259859）另报告截至 **2020-07-01** 的 **3** 例给药后 TMA 婴儿，强调早期识别。这些是**安全病例监测**数字，不是 DIY 说明。
 
 ### Hemgenix（etranacogene dezaparvovec）
 
@@ -170,6 +176,7 @@ AAV 仍是视网膜、神经肌肉及其他罕见适应证中占主导的体内�
 | --- | --- | --- |
 | 视网膜下 AAV-RPE65 改善低光移动 | A | Russell 2017 |
 | 全身 AAV9-SMN1 相对自然史改善 SMA1 生存/里程碑 | A | Mendell 2017；FDA 2019 |
+| onasemnogene 上市后 TMA（约第 6–11 天；病例级） | A（安全） | Day 2021; Chand 2021 |
 | Hemgenix 作为成人血友病 B AAV 基因治疗获授权 | A（监管） | FDA 2022-11-22；EMA EPAR |
 | 高剂量全身 AAV 与肝毒性/TMA 风险主题相关 | B（综述） | Assaf 2024 |
 | NHP 高剂量静脉 AAV（≥1×10¹⁴ GC/kg）损伤肝窦，伴第 3 日补体/血小板信号 | A（毒理） | Hordeaux 2024 |

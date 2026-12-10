@@ -51,6 +51,10 @@ sources:
     title: "Day JW et al. (2021). Clinical Trial and Postmarketing Safety of Onasemnogene Abeparvovec Therapy. Drug Saf 44(10):1109-1119"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33259859/"
+    title: "Chand DH et al. (2021). Thrombotic microangiopathy following onasemnogene abeparvovec for SMA: a case series. J Pediatr 231:265-268"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://www.fda.gov/news-events/press-announcements/fda-approves-new-safety-warning-and-revised-indication-limits-use-elevidys-following-reports-fatal"
     title: "FDA (14 Nov 2025). Elevidys boxed warning and ambulatory-only indication after fatal liver injury"
     accessed: "2026-12-10"
@@ -121,7 +125,9 @@ Maguire et al. (*Ophthalmology* 2021; PMID 33798654) reported Phase 3 durability
 
 ### Zolgensma (onasemnogene abeparvovec)
 
-Mendell et al. (*NEJM* 2017): 15 SMA1 infants received intravenous AAV9-*SMN*; as of the 7 Aug 2017 cutoff all were alive and event-free at 20 months of age versus **8%** survival in a historical cohort; high-dose patients showed rapid CHOP INTEND gains. FDA approved Zolgensma on **24 May 2019** for SMA in children under two, with a boxed warning for acute serious liver injury. Day et al. (2021) reviewed clinical and postmarketing safety, including hepatotoxicity managed with corticosteroids and postmarketing thrombotic microangiopathy reports.
+Mendell et al. (*NEJM* 2017): 15 SMA1 infants received intravenous AAV9-*SMN*; as of the 7 Aug 2017 cutoff all were alive and event-free at 20 months of age versus **8%** survival in a historical cohort; high-dose patients showed rapid CHOP INTEND gains. FDA approved Zolgensma on **24 May 2019** for SMA in children under two, with a boxed warning for acute serious liver injury.
+
+Day et al. (*Drug Safety* 2021; PMID 34383289) synthesised clinical-trial and postmarketing safety: hepatotoxicity managed with corticosteroids, **transient thrombocytopenia**, and **thrombotic microangiopathy (TMA)** as a postmarketing signal. **No TMA** appeared in the clinical-study dataset they summarised; **four** postmarketing TMA cases occurred **6–11 days** after dosing (vomiting, hypertension, oliguria/anuria and/or oedema; lab picture of creatinine rise, proteinuria/hematuria, hemolytic anemia with schistocytes). Interventions included transfusions, plasmapheresis, corticosteroids, eculizumab and supportive care; one patient needed hemodialysis. In that report, thrombocytopenia/anemia resolved and creatinine normalised. Chand et al. (*J Pediatr* 2021; PMID 33259859) separately described **three** infants with TMA after onasemnogene as of **1 Jul 2020**, emphasising early recognition. These numbers are **safety case surveillance**, not DIY instructions.
 
 ### Hemgenix (etranacogene dezaparvovec)
 
@@ -172,6 +178,7 @@ AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscula
 | Subretinal AAV-RPE65 improves low-light mobility | A | Russell 2017 |
 | Luxturna MLMT/light-sensitivity gains maintained to 3–4 years | A | Maguire 2021 |
 | Systemic AAV9-SMN1 improves SMA1 survival/milestones vs natural history | A | Mendell 2017; FDA 2019 |
+| Postmarketing TMA signal after onasemnogene (days 6–11; case series) | A (safety) | Day 2021; Chand 2021 |
 | Hemgenix authorised as adult hemophilia B AAV gene therapy | A (regulatory) | FDA 22 Nov 2022; EMA EPAR |
 | High-dose systemic AAV associated with hepatotoxicity/TMA risk themes | B (review) | Assaf 2024 |
 | NHP high-dose IV AAV (≥1×10¹⁴ GC/kg) injures liver sinusoids with day-3 complement/platelet signals | A (tox) | Hordeaux 2024 |
