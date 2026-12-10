@@ -60,6 +60,14 @@ sources:
     title: "EGRIFTA SV (tesamorelin) prescribing information, DailyMed / openFDA label record, effective July 2026"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41545261/"
+    title: "Badran AS et al. (2026). Body composition, hepatic fat, metabolic, and safety outcomes of Tesamorelin, a GHRH analogue, in HIV-associated lipodystrophy: A meta-analysis of randomized controlled trials. Obes Res Clin Pract 20:2-12"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39813152/"
+    title: "Ellis RJ et al. (2025). Effects of Tesamorelin on Neurocognitive Impairment in Persons With HIV and Abdominal Obesity. J Infect Dis 231:1230-1238"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 28
 ---
@@ -91,6 +99,8 @@ Tesamorelin binds growth-hormone-releasing factor receptors on pituitary cells a
 | Stanley 2019 (*Lancet HIV*) | Randomised double-blind trial, 61 people with HIV and fatty liver, 12 months | Liver fat fraction fell 4.1 percentage points more than placebo (−37% relative); 35% versus 4% fell below the 5% fatty-liver threshold; glucose measures unchanged; more injection-site complaints with tesamorelin.[^s19] | Small; effects on liver histology not established; liver disease is not a labelled indication. Funded by NIH and NIAID. |
 | Russo 2024 (*AIDS*) | Secondary analysis of the same 61-person trial in people on integrase-inhibitor regimens | In the 15 tesamorelin and 16 placebo completers, visceral fat, liver fat and trunk-to-limb fat ratio fell more with tesamorelin; no worsening of glucose control.[^r24] | Very small subgroup; authors disclose consulting for the manufacturer and a related patent. |
 | Baker 2012 (*Arch Neurol*) | 20-week randomised trial of a GHRH analogue (tesamorelin) in adults with mild cognitive impairment and healthy older adults | Intention-to-treat analysis favoured treatment on cognition (p = 0.03), strongest for executive function; IGF-1 rose 117%; body fat fell 7.4%; fasting insulin rose in the MCI group; adverse events 68% versus 36%.[^b12] | Small, short; the authors call for longer trials; not an approved indication. |
+| Ellis 2025 (*J Infect Dis*) | Randomised trial, 73 people with HIV and abdominal obesity; tesamorelin versus standard of care, 6 months; primary outcome neurocognitive performance | Trend toward improved neurocognitive performance with tesamorelin, but the between-group difference was not significant (p = 0.673); greater reduction in waist circumference with tesamorelin (median difference −2.7 cm); authors suggest no clear cognitive benefit, noting insufficient power and no placebo arm.[^ell] | Underpowered; no placebo. |
+| Badran 2026 (*Obes Res Clin Pract*) | Meta-analysis of 5 randomised trials of tesamorelin in HIV-associated lipodystrophy | Reduced visceral adipose tissue (MD −27.71 cm²), trunk fat (−1.18 kg), hepatic fat percentage (−4.28%) and waist circumference (−1.61 cm); lean body mass increased (+1.42 kg); no significant reduction in subcutaneous fat or BMI; adverse events included joint and muscle pain, paraesthesia and injection-site reactions.[^bad] | Five trials, all in people with HIV. |
 
 [^f07]: Falutz J et al., N Engl J Med 2007;357:2359–2370.
 [^f08]: Falutz J et al., AIDS 2008;22:1719–1728.
@@ -99,6 +109,8 @@ Tesamorelin binds growth-hormone-releasing factor receptors on pituitary cells a
 [^s19]: Stanley TL et al., Lancet HIV 2019;6:e821–e830.
 [^r24]: Russo SC et al., AIDS 2024;38:1758–1764.
 [^b12]: Baker LD et al., Arch Neurol 2012;69:1420–1429.
+[^ell]: Ellis RJ et al., J Infect Dis 2025;231:1230–1238.
+[^bad]: Badran AS et al., Obes Res Clin Pract 2026;20:2–12.
 
 ## Regulation
 

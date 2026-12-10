@@ -77,6 +77,7 @@ Caffeine is the most widely consumed psychoactive substance in the world, taken 
 | Gardiner 2025 (*Sleep*) | Placebo-controlled, double-blind, randomised crossover trial, 23 men with moderate habitual caffeine intake; 100 mg or 400 mg at 12, 8 or 4 h before bedtime; in-home partial polysomnography | No significant effect of 100 mg versus placebo; 400 mg within 12 h of bedtime delayed sleep onset and altered sleep architecture, and within 8 h increased sleep fragmentation; perceived sleep quality fell only when 400 mg was taken 4 h before bedtime. The objective–subjective mismatch suggests people may not perceive caffeine's effect on sleep.[^gar25] | Small; men only. |
 | Grgic 2020 (*Br J Sports Med*) | Umbrella review, 11 reviews with 21 meta-analyses | Caffeine was ergogenic for aerobic endurance, muscle strength, muscle endurance, power, jumping and exercise speed; evidence quality generally moderate; most studies in young men.[^grg] | Few women and older adults. |
 | Zhu 2026 (*Front Nutr*) | Systematic review and three-level meta-analysis, 20 randomised trials in women, 144 effect sizes | Acute caffeine improved exercise performance in women overall (Hedges' g = 0.37, 95% CI 0.24 to 0.50); no clear moderation by menstrual-cycle phase or hormonal contraceptive use; certainty low to very low.[^zhu] | Sparse subgroup data; risk-of-bias concerns. |
+| Irwin 2020 (*Neurosci Biobehav Rev*) | Systematic review and meta-analysis, 45 publications, 327 effect estimates, in sleep-deprived or sleep-restricted people | Acute caffeine improved attention response time (g = 0.86) and accuracy (g = 0.68), executive function (g = 0.35), reaction time, information-processing tasks, and vehicular-control measures in driving tests; authors conclude caffeine is an effective countermeasure to cognitive and physical impairments from sleep loss.[^irw] | Acute effects; does not restore lost sleep. |
 | Ding 2014 (*Circulation*) | Meta-analysis of 36 prospective cohorts, 1,279,804 participants | Nonlinear association with cardiovascular disease risk; moderate consumption inversely associated, lowest risk at 3 to 5 cups per day; heavy consumption not associated with elevated risk.[^din] | Observational; coffee, not isolated caffeine. |
 | Juliano 2004 (*Psychopharmacology*) | Critical review of 57 experimental and 9 survey studies of caffeine withdrawal | Ten symptom categories met validity criteria, including headache, fatigue, decreased alertness and irritability; in experimental studies headache incidence was 50%.[^jul] | Older literature. |
 
@@ -88,6 +89,7 @@ Caffeine is the most widely consumed psychoactive substance in the world, taken 
 [^dra]: Drake C et al., J Clin Sleep Med 2013;9:1195–1200.
 [^gar25]: Gardiner CL et al., Sleep 2025;48:zsae230.
 [^zhu]: Zhu J et al., Front Nutr 2026;13:1876198.
+[^irw]: Irwin C et al., Neurosci Biobehav Rev 2020;108:877–888.
 
 ## Controversies and open questions
 

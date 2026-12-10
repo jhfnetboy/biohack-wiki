@@ -55,6 +55,14 @@ sources:
     title: "July 23-24, 2026: Meeting of the Pharmacy Compounding Advisory Committee"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/3583493/"
+    title: "Monti JM et al. (1987). Study of delta sleep-inducing peptide efficacy in improving sleep on short-term administration to chronic insomniacs. Int J Clin Pharmacol Res 7:105-10 doi:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/7028502/"
+    title: "Schneider-Helmert D et al. (1981). The influence of synthetic DSIP (delta-sleep-inducing-peptide) on disturbed human sleep. Experientia 37:913-7"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 34
 ---
@@ -78,12 +86,16 @@ Emideltide is the nonproprietary name for delta sleep-inducing peptide (DSIP), a
 | Schneider-Helmert 1981 (*Lancet*) | Short report, title "Synthetic delta-sleep-inducing peptide improves sleep in insomniacs" | The title states improvement; no abstract is available in PubMed.[^s81] | Letter-length report; not independently read in full. |
 | Schneider-Helmert 1987 (*Eur Neurol*) | 14 middle-aged chronic insomniacs, placebo-controlled double-blind, 7 successive nights | Night sleep improved with the first and with repeated doses, effects maintained on the first post-treatment night; daytime alertness and performance increased.[^s87] | Small; single author; not replicated by the later trial below. |
 | Bes 1992 (*Neuropsychobiology*) | 16 chronic insomniacs, double-blind matched-pairs parallel groups, 5 laboratory nights, intravenous DSIP or placebo | Higher sleep efficiency and shorter sleep latency than placebo, but the significant effects were weak and partly attributable to an incidental change in the placebo group; other measures, including subjective sleep quality, did not change; the authors concluded short-term treatment "is not likely to be of major therapeutic benefit".[^be] | Small; short treatment. |
+| Schneider-Helmert 1981 (*Experientia*) | 6 middle-aged chronic insomniacs; acute intravenous synthetic DSIP | Longer sleep duration, higher sleep quality with fewer interruptions, slightly more REM sleep; no daytime sedation; sleep-promoting effects only from the second hour after injection, with a slight arousing effect in the first hour.[^s81b] | Six participants; acute dosing. |
+| Monti 1987 (*Int J Clin Pharmacol Res*) | Double-blind crossover polysomnography study in chronic insomniacs; intravenous DSIP or placebo over four nights | Fewer nocturnal awakenings and less waking time under DSIP, but no significant difference from baseline or placebo nights; total and NREM sleep time increased, mainly stage 2; the authors concluded sleep improvement under DSIP was of little clinical significance.[^mon] | Small; short-term. |
 | Kovalzon 2006 (*J Neurochem*) | Mini-review | The DSIP gene, protein and possible receptor were never isolated; the review notes that some artificial DSIP analogues, but not DSIP itself, promoted slow-wave sleep in animals.[^ko] | Review of mostly animal and biochemical work. |
 | FDA briefing 2026 | Regulatory review of emideltide free base and acetate for compounding | For intravenous use in chronic insomnia, narcolepsy and opioid withdrawal, "insufficient evidence concerning effectiveness"; insomnia studies "inconclusive and at best preliminary", positive studies with poor controls, small samples; no data for the nominated subcutaneous route; no clinical safety data for that route; withdrawal studies reported transient headache, nausea and vertigo and some hypotension.[^fda] | Regulatory assessment, not a trial. |
 
 [^s81]: Schneider-Helmert D et al., Lancet 1981;1:1256–1257.
 [^s87]: Schneider-Helmert D, Eur Neurol 1987;27:120–129.
 [^be]: Bes F et al., Neuropsychobiology 1992;26:193–197.
+[^s81b]: Schneider-Helmert D, Schoenenberger GA, Experientia 1981;37:913–917.
+[^mon]: Monti JM et al., Int J Clin Pharmacol Res 1987;7:105–110.
 [^ko]: Kovalzon VM, Strekalova TV, J Neurochem 2006;97:303–309.
 [^fda]: FDA Briefing Document, Emideltide-related bulk drug substances, PCAC meeting 23–24 July 2026.
 
