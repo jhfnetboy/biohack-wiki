@@ -72,6 +72,10 @@ sources:
     title: "Bannister CA et al. (2014). Mortality in metformin or sulphonylurea monotherapy vs matched non-diabetic controls. Diabetes Obes Metab 16(11):1165-73"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30906924/"
+    title: "Justice JN et al. (2018). Development of clinical trials to extend healthy lifespan (TAME case study). Cardiovasc Endocrinol Metab 7(4):80-83"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -112,6 +116,8 @@ sidebar:
 
 盐酸二甲双胍产品适应证为成人 2 型糖尿病中作为饮食与运动的辅助以改善血糖控制。FDA 二甲双胍信息页强调乳酸酸中毒风险（含二甲双胍标签的黑框警告）。衰老不是标签适应证。
 
+- **Justice 等（2018）— TAME 设计案例。** 描述衰老科学研究者如何准备检验靶向生物学衰老能否“一揽子”延缓多种衰老相关疾病，以 Targeting Aging with Metformin（TAME）概念作为大型衰老结局试验的协作共识案例，包括可推广到其他衰老科学指导试验的特征及选择生化/分子衰老标志的过程视角。与本页 Barzilai TAME 框架及 Justice 生物标志工作组论文互补——仍**非**已发表的 TAME 主结果（PMID: 30906924）。
+
 ## 争议
 
 - **Bannister 类观察性“比非糖尿病人活得更长”声称**易被过度解读；残余混杂是核心方法学风险。
@@ -123,6 +129,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| TAME 作为衰老科学结局试验模板 | B（设计/概念） | Justice 2018 |
 | 二甲双胍获批治疗 T2DM 高血糖 | A（标签） | FDA |
 | 早期二甲双胍强化控制：持久死亡/心梗遗留效应 | A（糖尿病结局） | Adler UKPDS 91 |
 | 二甲双胍已证明延长人类寿命 | 不支持 | — |

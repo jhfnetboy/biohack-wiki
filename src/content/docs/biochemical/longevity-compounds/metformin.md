@@ -72,6 +72,10 @@ sources:
     title: "Bannister CA et al. (2014). Mortality in metformin or sulphonylurea monotherapy vs matched non-diabetic controls. Diabetes Obes Metab 16(11):1165-73"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30906924/"
+    title: "Justice JN et al. (2018). Development of clinical trials to extend healthy lifespan (TAME case study). Cardiovasc Endocrinol Metab 7(4):80-83"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -118,6 +122,8 @@ Metformin hydrochloride products are indicated as adjuncts to diet and exercise 
 - Exercise interaction — some literature asks whether metformin blunts training adaptations (not settled here)
 - When to prefer labelled diabetes care vs geroscience curiosity in the same patient
 
+- **Justice et al. (2018) — TAME design case study.** Describes how geroscience investigators are preparing to test whether targeting biological aging can delay multiple age-related diseases “en suite,” using the Targeting Aging with Metformin (TAME) concept as a collaborative consensus case study for large aging-outcomes trials, including features extendable to other geroscience-guided trials and a process lens for selecting biochemical/molecular aging markers. Complements Barzilai TAME framing and the Justice biomarkers workgroup paper already on this page — still **not** published primary TAME results (PMID: 30906924).
+
 ## Controversies
 
 - **Bannister-style observational “longer than non-diabetics” claims** are easy to over-read; residual confounding is the core methodologic risk.
@@ -129,6 +135,7 @@ Metformin hydrochloride products are indicated as adjuncts to diet and exercise 
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| TAME as template for geroscience outcomes trials | B (design/concept) | Justice 2018 |
 | Metformin is approved to treat T2DM hyperglycemia | A (label) | FDA |
 | Early metformin intensive control: lasting death/MI legacy | A (diabetes outcomes) | Adler UKPDS 91 |
 | Metformin is proven to extend human lifespan | Not supported | — |
