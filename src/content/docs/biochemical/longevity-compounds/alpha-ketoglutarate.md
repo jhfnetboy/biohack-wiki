@@ -53,6 +53,14 @@ sources:
     title: "NIA ITP landing page (context for rigorous mouse lifespan testing)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37217632/"
+    title: "Sandalova E et al. (2023). ABLE trial protocol: Ca-AKG and biological age in middle-aged adults. Geroscience 45(5):2897-2907"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34847066/"
+    title: "Demidenko O et al. (2021). Rejuvant AKG formulation and TruAge DNAm age (retrospective n=42). Aging (Albany NY) 13(22):24485-24499"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 17
 ---
@@ -85,6 +93,11 @@ AKG sits at the intersection of the TCA cycle, amino-acid metabolism and epigene
 | Proposed mediator | IL-10 induction dampening chronic inflammation |
 
 This is a single-lab mouse study, not an NIA ITP three-site replication.
+
+## Human evidence (limited)
+
+- **ABLE protocol (Sandalova et al. 2023).** Registered double-blind RCT design of Ca-AKG vs placebo in middle-aged adults with elevated DNA-methylation age — protocol paper, not results.
+- **Demidenko et al. (2021).** Retrospective n=42 on a commercial AKG-vitamin formulation reporting large TruAge DNAm-age reductions. Treat as **low-grade / commercial** evidence: no randomised control, clock noise caveats apply ([Higgins-Chen 2022](/goals/longevity/blueprint-bryan-johnson/); Moqri 2023). Does not replace ITP-style or outcome RCTs.
 
 ## Open questions
 

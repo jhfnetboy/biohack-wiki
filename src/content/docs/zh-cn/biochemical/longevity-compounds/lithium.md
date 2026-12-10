@@ -55,6 +55,10 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging. Cell 186(2):243-278"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30947755/"
+    title: "Forlenza OV et al. (2019). Long-term lithium in older adults with amnestic MCI: RCT. Br J Psychiatry 215(5):668-674"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 32
 ---

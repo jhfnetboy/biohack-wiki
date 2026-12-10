@@ -137,3 +137,7 @@ Added/verified Whitfield 2025 urolithin runners (PMID 40839339) — TT null; RPE
 ## Follow-up (19:04 +07)
 
 Drucker 2025 GLP-1 review (PMID 40281304) added to metabolic bridge; ZH thin-twin expansions.
+
+## Follow-up (19:17 +07)
+
+PMID OK: 30947755 Forlenza lithium MCI RCT; 37217632 ABLE protocol; 34847066 Demidenko Rejuvant clocks (cited with critique, no dose from ABLE abstract).
