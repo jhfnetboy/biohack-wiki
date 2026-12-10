@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 18:39:37  (wave4 UK NEJM MRT births)
+Generated: 2026-12-10 18:42:30  (wave6 epigenome MECP2 + EMBARK/PGT fixes)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1409,4 +1409,11 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 ## Wave4 append — UK NEJM 2025 MRT births
 
 - `genetic/mitochondrial-replacement-therapy` (+zh): McFarland PMID 40689593 + Hyslop PMID 40673696 — 22 PNT pathway, 8 live births, heteroplasmy undetectable–16%; US FDA bar retained. PubMed HTTP 203.
+
+
+
+## Wave6 append
+
+- Epigenome: Qian 2023 MECP2 Xi reactivation preclinical (PMID 36652535, Sci Transl Med)
+- Prior wave fixes: EN AAV EMBARK +4.39 NSAA body; PGT-P Lencz modeling restored; FDA DIY kit illegality quote
 

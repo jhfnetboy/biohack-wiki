@@ -34,6 +34,10 @@ sources:
     title: "Nuñez JK et al. (2021). Genome-wide programmable transcriptional memory by CRISPR-based epigenome editing. Cell 184(9):2503-2519.e17"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36652535/"
+    title: "Qian J et al. (2023). Multiplex epigenome editing of MECP2 to rescue Rett syndrome neurons. Sci Transl Med"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31273115/"
     title: "Zettler PJ et al. (2019). Regulating genetic biohacking. Science 365(6448):34-36"
     accessed: "2026-12-10"
@@ -80,6 +84,12 @@ sidebar:
 
 这些论文确立的是**细胞中的能力**，不是获批疗法。
 
+
+
+## 临床前疾病模型（不是药物）
+
+Qian 等（PMID 36652535，2023）用**多重表观基因组编辑**在 Rett 综合征（RTT）人胚胎干细胞及衍生神经元中，尝试从失活 X 染色体重新激活沉默的野生型 *MECP2* 等位基因——包括 dCas9-Tet1 启动子去甲基化等。这是表观遗传再激活可在体外恢复 MECP2 表达的重要**疾病模型演示**。它**不是** FDA 批准疗法，也不给 DIY 表观试剂盒授权。
+
 ## 对生物黑客读者为何重要
 
 营销有时把“CRISPR”糊成单一 DIY 承诺。表观基因组编辑澄清三点：
@@ -94,6 +104,7 @@ sidebar:
 | --- | --- | --- |
 | dCas9-p300 可经 H3K27ac 从启动子/增强子激活基因 | B（工具） | Hilton 2015 |
 | CRISPRoff 可启动经分化维持的可遗传基因沉默 | B（工具） | Nuñez 2021 |
+| 多重表观编辑可在 RTT 细胞模型中再激活 Xi *MECP2* | B（临床前） | Qian 2023 |
 | 表观基因组编辑是 FDA 已批准的人体疗法类别 | 未发现证据 | — |
 | 销售用于自我给药的 DIY 基因治疗试剂盒在所引美国框架下违法 | 监管 | FDA 页 |
 

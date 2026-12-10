@@ -34,6 +34,10 @@ sources:
     title: "Nuñez JK et al. (2021). Genome-wide programmable transcriptional memory by CRISPR-based epigenome editing. Cell 184(9):2503-2519.e17"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36652535/"
+    title: "Qian J et al. (2023). Multiplex epigenome editing of MECP2 to rescue Rett syndrome neurons. Sci Transl Med"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31273115/"
     title: "Zettler PJ et al. (2019). Regulating genetic biohacking. Science 365(6448):34-36"
     accessed: "2026-12-10"
@@ -80,6 +84,12 @@ Classical CRISPR-Cas9 medicines (for example [Casgevy](/genetic/casgevy/)) creat
 
 Neither paper is a clinical trial. They establish **capability in cells**, not approved therapies.
 
+
+
+## Preclinical disease model (not a medicine)
+
+Qian et al. (*Sci Transl Med* 2023; PMID 36652535) applied **multiplex epigenome editing** to reactivate the silent wild-type *MECP2* allele from the inactive X chromosome in Rett syndrome (RTT) human embryonic stem cells and derived neurons—using dCas9-Tet1 promoter demethylation among other edits. That is an important **disease-model demonstration** that epigenetic reactivation can restore MECP2 expression in vitro. It is **not** an FDA-approved therapy and does not license DIY epigenome kits.
+
 ## Why it matters for biohack readers
 
 Marketing sometimes blurs “CRISPR” into a single DIY promise. Epigenome editing sharpens three distinctions:
@@ -94,6 +104,7 @@ Marketing sometimes blurs “CRISPR” into a single DIY promise. Epigenome edit
 | --- | --- | --- |
 | dCas9-p300 can activate genes from promoters/enhancers via H3K27ac | B (tool) | Hilton 2015 |
 | CRISPRoff can initiate heritable gene silencing maintained through differentiation | B (tool) | Nuñez 2021 |
+| Multiplex epigenome editing can reactivate Xi *MECP2* in RTT cell models | B (preclinical) | Qian 2023 |
 | Epigenome editing is an FDA-approved human therapy class | No evidence found | — |
 | DIY gene-therapy kit sales for self-administration are illegal in the US framing cited | Regulatory | FDA page |
 
