@@ -72,6 +72,10 @@ sources:
     title: "Chlebowski RT et al. (2023). WHI randomised trials of menopausal hormone therapy and breast cancer: findings in context. Menopause 30(4):454-461"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32721007/"
+    title: "Chlebowski RT et al. (2020). MHT and breast cancer incidence/mortality: long-term WHI follow-up. JAMA 324(4):369-380"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -100,6 +104,8 @@ sidebar:
 
 2026 年 12 月 10 日，ClinicalTrials.gov 对“menopausal hormone therapy”返回 5,728 条记录。
 
+- **Chlebowski 等（2020；WHI 长期乳腺癌）。** 两项 WHI MHT 试验累计中位随访 >20 年（27,347 人）。既往随机 CEE 单药（子宫切除）相对安慰剂乳腺癌发病率**更低**（HR 0.78，0.65–0.93）且乳腺癌死亡率**更低**（HR 0.60，0.37–0.97）。既往随机 CEE+MPA（有子宫）发病率**更高**（HR 1.28，1.13–1.45），乳腺癌死亡率无显著差异（HR 1.35，0.94–1.95）。雌激素单药 vs 雌+孕激素差异的里程碑长期 RCT 确认——**非**长寿适应症。**无方案用量**（PMID: 32721007）。
+
 - **Chlebowski 等（2023）。** 将 WHI 随机 MHT 试验与观察性队列在乳腺癌上的结果置于语境：指出不一致——队列常将雌激素单用与雌+孕均与更高发病率联系，而 WHI 显示雌+孕增加发病率（其框架中可持续约二十年），子宫切除后雌激素单用则**降低**乳腺癌发病率与死亡。作者审阅约 30 篇质疑 WHI 的评论并逐点回应；结论是考虑雌+孕治疗血管舒缩症状的女性应理解乳腺癌风险（PMID: 36727752）。与本页 Chlebowski 2024 雌激素单用荟萃及 Manson WHI 总结互补——**非**长寿适应证。
 
 ## 监管
@@ -120,6 +126,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| WHI >20 年：CEE 单药 ↓ 乳腺癌发病/死亡；CEE+MPA ↑ 发病 | A | Chlebowski 2020 |
 | WHI vs 队列：雌激素单用↓乳腺癌；雌+孕↑（语境综述） | A/B | Chlebowski 2023 |
 | 血管舒缩症状最有效治疗 | A | NAMS 2022（RCT 证据） |
 | 雌孕激素升高乳腺癌风险 | A | WHI 2002；Manson 2013 |

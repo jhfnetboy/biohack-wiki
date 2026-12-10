@@ -71,6 +71,10 @@ sources:
     title: "Hemachandra C et al. (2023). Testosterone and depression in postmenopausal women: SR of observational studies. Maturitas 168:62-70"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31498871/"
+    title: "Davis SR et al. (2019). Global Consensus Position Statement on the Use of Testosterone Therapy for Women. J Clin Endocrinol Metab 104(10):4660-4666"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 19
 ---
@@ -119,6 +123,7 @@ sidebar:
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
 | 内源性 T 预测绝经后抑郁 | 未确立（观察 SR） | Hemachandra 2023 |
+| 全球共识：女性 T 仅限特定性欲适应症 | A（立场） | Davis 2019 |
 | 内源性 T 预测绝经后认知 | 未确立（观察 SR） | Sultana 2023 |
 | 睾酮改善绝经后 HSDD 性功能 | A | Islam 2019；全球共识 |
 | 睾酮治疗女性疲倦、认知或预防疾病 | 不支持 | 全球共识 |

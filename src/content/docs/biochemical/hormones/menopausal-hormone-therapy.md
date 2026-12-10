@@ -76,6 +76,10 @@ sources:
     title: "Chlebowski RT et al. (2023). WHI randomised trials of menopausal hormone therapy and breast cancer: findings in context. Menopause 30(4):454-461"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32721007/"
+    title: "Chlebowski RT et al. (2020). MHT and breast cancer incidence/mortality: long-term WHI follow-up. JAMA 324(4):369-380"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -105,6 +109,8 @@ Menopausal hormone therapy (MHT, often called HRT) uses estrogen, with a progest
 
 On 10 December 2026, ClinicalTrials.gov returned 5,728 records for "menopausal hormone therapy".
 
+- **Chlebowski et al. (2020; WHI long-term BC).** Cumulative >20-year median follow-up of the two WHI MHT trials (27,347 women). Prior randomized CEE alone (hysterectomy) associated with **lower** breast-cancer incidence (HR 0.78, 0.65–0.93) and **lower** breast-cancer mortality (HR 0.60, 0.37–0.97) vs placebo. Prior randomized CEE+MPA (with uterus) associated with **higher** incidence (HR 1.28, 1.13–1.45) and no significant difference in breast-cancer mortality (HR 1.35, 0.94–1.95). Landmark long-horizon RCT confirmation of the estrogen-alone vs estrogen+progestin discordance — **not** a longevity indication. **No regimen amounts** (PMID: 32721007).
+
 - **Chlebowski et al. (2023).** Contextual review of WHI randomised MHT trials vs observational cohorts on breast cancer: notes discordance — cohorts often link both estrogen-alone and estrogen+progestin to higher incidence, while WHI found estrogen+progestin increases incidence (persisting ~two decades in their framing) whereas estrogen-alone after hysterectomy **decreased** breast-cancer incidence and mortality. Authors review ~30 commentaries challenging WHI and respond point-by-point; conclude women considering estrogen+progestin for vasomotor symptoms should understand breast-cancer risk (PMID: 36727752). Complements Chlebowski 2024 estrogen-alone meta and Manson WHI summaries on this page — **not** a longevity indication.
 
 ## Regulation
@@ -131,6 +137,7 @@ On 10 December 2026, ClinicalTrials.gov returned 5,728 records for "menopausal h
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| WHI >20y: CEE alone ↓ BC incidence/mortality; CEE+MPA ↑ incidence | A | Chlebowski 2020 |
 | WHI vs cohorts: E-alone ↓ BC; E+P ↑ BC (contextual review) | A/B | Chlebowski 2023 |
 | Most effective treatment for vasomotor symptoms | A | NAMS 2022 (RCT evidence) |
 | Estrogen plus progestin increases breast cancer risk | A | WHI 2002; Manson 2013 |

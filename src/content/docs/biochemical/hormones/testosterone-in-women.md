@@ -72,6 +72,10 @@ sources:
     title: "Hemachandra C et al. (2023). Testosterone and depression in postmenopausal women: SR of observational studies. Maturitas 168:62-70"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31498871/"
+    title: "Davis SR et al. (2019). Global Consensus Position Statement on the Use of Testosterone Therapy for Women. J Clin Endocrinol Metab 104(10):4660-4666"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 19
 ---
@@ -121,6 +125,7 @@ Testosterone is sometimes prescribed to women for low sexual desire after menopa
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Endogenous T predicts postmenopausal depression | Not established (obs SR) | Hemachandra 2023 |
+| Global consensus: T for women only in defined sexual-desire indications | A (position) | Davis 2019 |
 | Endogenous T predicts postmenopausal cognition | Not established (obs SR) | Sultana 2023 |
 | Testosterone improves sexual function in postmenopausal HSDD | A | Islam 2019; Global Consensus |
 | Testosterone treats fatigue, cognition or prevents disease in women | Not supported | Global Consensus |
