@@ -107,6 +107,7 @@ The rows below are an editorial map for navigation. The 2023 paper does not sort
 Wiki compound pages (rapamycin, senolytics, NAD precursors, etc.) illustrate **possible** experimental touchpoints. They are not proof that taking a named compound “fixes” the matching hallmark in humans. Geroscience translational reviews (e.g. Kritchevsky 2025) stress hard clinical endpoints over biomarker scoreboards.
 
 ## Controversies
+- **López-Otín et al. (2023) — Meta-hallmarks.** *Cell Metabolism* companion piece analysing overlap between aging hallmarks and cancer hallmarks (e.g. genomic instability, epigenetic alterations, chronic inflammation, dysbiosis as shared “meta-hallmarks”). Clarifies why some aging interventions can have oncology trade-offs — framework essay, **not** a treatment checklist.
 - **Qiu et al. (2023).** Narrative synthesis (co-authored with López-Otín and Kroemer among others) arguing that exercise sustains proposed “hallmarks of health” / counters aging hallmarks across organ systems. Useful bridge from the Cell hallmarks framework to a non-pharmacologic intervention with far stronger outcome evidence than most compounds on this wiki — **not** a compound stack substitute.
 
 
