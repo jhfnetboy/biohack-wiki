@@ -274,3 +274,5 @@ Urolithin: Whitfield TT-null + Zhao athletic RCT added. Continues deepen/ZH catc
 Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, lion’s mane, rhodiola) done. Large ZH twin catch-up + EN deepen (HOMA, GuidAge, ALA SYDNEY IV/oral, Hickson, GLP-1 CV/HFpEF, Olsson, NAD Orr/NICE, Urolithin Whitfield/Zhao, AKG Pabis, Mannick 2021, Forlenza ZH). Frequent `npm run check` + push. No astro/studies/trials/deploy. Target report ~05:00.
 
 - 2026-12-10: Couto-Alfonso 2026 IF older adults (PMID 42124054); CREDENCE Perkovic 2019 (PMID 30990260) on SGLT2.
+
+- 2026-12-10 19:35 Asia/Bangkok: ALA Shen 2026 NMA (PMID 42643396)+SYDNEY; GlyNAC Lizzo 2022 null primary (PMID 35821844)+ZH rewrite; AKG Gyanwali 2022 (PMID 34952764); SGLT2 CREDENCE human bullets EN+ZH.

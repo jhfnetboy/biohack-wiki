@@ -26,6 +26,10 @@ sources:
     title: "Hsieh RY et al. (2023). Oral alpha-lipoic acid for diabetic polyneuropathy: meta-analysis and systematic review. Nutrients 15(16)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42643396/"
+    title: "Shen J et al. (2026). Oral, IV, or sequential ALA for diabetic peripheral neuropathy: Bayesian NMA of RCTs. Front Neurol 17:1904967"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/17065669/"
     title: "Ziegler D et al. (2006). Oral ALA improves symptomatic diabetic polyneuropathy: SYDNEY 2 trial. Diabetes Care 29(11):2365-70"
     accessed: "2026-12-10"
@@ -88,6 +92,8 @@ ALA 以抗氧化/微循环叙事进入神经病变照护；口服荟萃（如 Hs
 ## 人体证据
 
 - **Hsieh 等（2023）。** 10 项 RCT（1,242 人）口服 ALA vs 安慰剂。总症状评分（作者报告剂量相关趋势）、神经功能残疾评分与总体满意度结果有利。VAS、振动觉阈、NIS-LL 与神经传导结果不利。作者呼吁更多预防神经症状的研究。
+- **Shen 等（2026）。** 口服 vs 静脉 vs 序贯 ALA 治疗糖尿病周围神经病变的贝叶斯网络荟萃（9 项 RCT）。经偏倚/敏感性分析后，作者强调**途径与阶段依赖**信号（静脉偏急性症状/损害评分；口服偏部分远端损害终点），并指出序贯方案“更优”主张在偏倚审视下减弱。本站记录比较证据争议——**不是**途径或方案处方。
+- **SYDNEY / SYDNEY 2（Ametov 2003；Ziegler 2006）。** 支撑现代口服荟萃的标志性症状性糖尿病多神经病 RCT（先静脉后口服项目）；已列入来源。症状评分改善不等于溃疡/截肢预防。
 - **Ametov 等（2003）— SYDNEY（静脉）。** 症状性糖尿病感觉运动多发神经病变中短程**静脉** ALA vs 安慰剂的平行双盲 RCT（n=120）。ALA 组 Total Symptom Score 改善更大（基线平均下降约 5.7 vs 1.8 分；p<0.001）；各 TSS 条目、神经损害评分与总体疗效亦偏向 ALA。**静脉方案不是补充剂建议**，也不可与口服产品互换。
 - **Ziegler 等（2006）— SYDNEY 2。** 多中心随机双盲安慰剂对照口服 ALA 试验（糖尿病远端对称性多发神经病变，181 人随机）。5 周内 ALA 组 Total Symptom Score 降幅大于安慰剂；刺痛/灼痛与总体疗效亦偏向 ALA。神经损害评分数值改善。胃肠不良事件随更高口服暴露带增加。**本站不复述方案用量。**
 - **Ziegler 等（2004）。** 较早的 ALA 症状性糖尿病多发神经病变荟萃——后续口服荟萃（Hsieh 2023）的更新基础。
@@ -113,6 +119,7 @@ ALA 被表述为抗氧化/氧化还原辅因子，影响糖尿病神经损伤相
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
 | 口服 ALA 降低 DSPN 感觉症状评分 | A | Hsieh 2023；SYDNEY 2 |
+| 途径排序（口服 vs 静脉 vs 序贯）已定论 | A，未定——偏倚敏感 NMA | Shen 2026 |
 | 口服 ALA 一致改善神经传导 | A，该荟萃不支持 | Hsieh 2023 |
 
 ## 限度

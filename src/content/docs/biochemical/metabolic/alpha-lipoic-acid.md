@@ -25,6 +25,10 @@ sources:
     title: "Hsieh RY et al. (2023). Oral alpha-lipoic acid for diabetic polyneuropathy: meta-analysis and systematic review. Nutrients 15(16)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42643396/"
+    title: "Shen J et al. (2026). Oral, IV, or sequential ALA for diabetic peripheral neuropathy: Bayesian NMA of RCTs. Front Neurol 17:1904967"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/17065669/"
     title: "Ziegler D et al. (2006). Oral ALA improves symptomatic diabetic polyneuropathy: SYDNEY 2 trial. Diabetes Care 29(11):2365-70"
     accessed: "2026-12-10"
@@ -86,6 +90,8 @@ ALA entered neuropathy care as an antioxidant/microcirculation story; oral meta-
 ## Human evidence
 
 - **Hsieh et al. (2023).** 10 RCTs (1,242 patients) of oral ALA vs placebo in diabetic polyneuropathy. Favourable results for total symptoms score (with a dose-related trend reported by the authors), neurological disability score and global satisfaction. Results for visual analogue scale, vibration perception threshold, NIS-LL and nerve conduction studies were not favourable. The authors call for more research on preventing neurological symptoms.
+- **Shen et al. (2026).** Bayesian network meta-analysis of oral vs intravenous vs sequential ALA routes for diabetic peripheral neuropathy (9 RCTs). After bias/sensitivity work, authors emphasise **route- and stage-dependent** signals (IV for acute symptom/impairment scores; oral for some distal impairment endpoints) and note that sequential-regimen superiority claims weakened under bias scrutiny. This wiki records the comparative-evidence debate — **not** a route or regimen prescription.
+- **SYDNEY / SYDNEY 2 (Ametov 2003; Ziegler 2006).** Landmark symptomatic diabetic polyneuropathy RCTs (IV then oral programmes) that underwrite modern oral metas; cited in sources. Symptom-score improvements do not equal ulcer/amputation prevention.
 - **Salinas et al. (2026).** Broader systematic review/meta-analysis on biochemical, clinical and inflammatory parameters in diabetic polyneuropathy — cited for newer pooled evidence (full numeric extraction limited on this pass).
 
 ## Mechanism notes
@@ -100,7 +106,7 @@ ALA is framed as an antioxidant / redox cofactor affecting microcirculation and 
 ## Controversies
 
 - **Symptom relief ≠ disease modification.** Improved scores do not automatically mean fewer ulcers or amputations.
-- **IV vs oral.** Some older literature used intravenous ALA; this page focuses on oral meta-analyses.
+- **IV vs oral.** Some older literature used intravenous ALA; Shen 2026 NMA revisits route ranking under bias sensitivity — still not a consumer protocol.
 - **Supplement quality** varies and was not assayed here.
 
 ## Evidence summary
@@ -109,6 +115,7 @@ ALA is framed as an antioxidant / redox cofactor affecting microcirculation and 
 | --- | --- | --- |
 | Oral ALA reduces sensory symptom scores in DSPN | A | Hsieh 2023 |
 | Oral ALA improves nerve conduction consistently | A, not supported in that meta | Hsieh 2023 |
+| Route ranking (oral vs IV vs sequential) settled | A, unsettled — bias-sensitive NMA | Shen 2026 |
 
 ## Limits
 

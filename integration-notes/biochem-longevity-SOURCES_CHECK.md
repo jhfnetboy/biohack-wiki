@@ -185,3 +185,5 @@ esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 362164
 - AKG Pabis 42166733; NAD Orr/NICE; Urolithin Zhao; Mannick 2021 detail earlier in evening
 
 - 2026-12-10: Couto-Alfonso 2026 IF older adults (PMID 42124054); CREDENCE Perkovic 2019 (PMID 30990260) on SGLT2.
+
+- 2026-12-10 19:35 Asia/Bangkok: ALA Shen 2026 NMA (PMID 42643396)+SYDNEY; GlyNAC Lizzo 2022 null primary (PMID 35821844)+ZH rewrite; AKG Gyanwali 2022 (PMID 34952764); SGLT2 CREDENCE human bullets EN+ZH.

@@ -78,12 +78,14 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 | EMPA-REG primary CV outcome? | Lower with empagliflozin (10.5% vs 12.1%, HR 0.86). | Large RCT |
 | CV death / HF hospitalisation? | Lower (38% and 35% relative reductions in EMPA-REG abstract). | Large RCT |
 | Kidney failure in T2DM (class)? | Meta-analysis supports kidney protection. | Meta-analysis |
+| CREDENCE (canagliflozin, DKD)? | Reduced primary kidney composite vs placebo. | Large RCT |
 | Common adverse effect? | Genital infections increased. | Trial safety |
 
 ## Human evidence
 
 - **EMPA-REG OUTCOME (Zinman et al. 2015).** 7,020 people with T2DM at high CV risk; median observation 3.1 years. Primary outcome 10.5% vs 12.1% (HR 0.86, 95.02% CI 0.74–0.99). CV death 3.7% vs 5.9%; heart-failure hospitalisation 2.7% vs 4.1%; all-cause death 5.7% vs 8.3%. Myocardial infarction and stroke rates were not significantly different. Genital infections increased; other adverse events were not increased overall in the abstract summary.
-- **Neuen et al. (2019).** Systematic review and meta-analysis of SGLT2 inhibitors for preventing kidney failure in T2DM — opened for class kidney evidence (full numeric extraction not repeated here beyond the citation).
+- **CREDENCE (Perkovic et al. 2019).** Canagliflozin vs placebo in type 2 diabetes with albuminuric chronic kidney disease: reduced the primary kidney composite (end-stage kidney disease, doubling of serum creatinine, or renal/CV death). Landmark labelled kidney-outcome trial for the class — details sit on the DailyMed/label pathway rather than a longevity claim.
+- **Neuen et al. (2019).** Systematic review and meta-analysis of SGLT2 inhibitors for preventing kidney failure in T2DM — class synthesis around CREDENCE-era evidence.
 - Class reviews spanning CANVAS, DECLARE-TIMI 58, CREDENCE and EMPA-REG discuss cardiorenal consistency and heterogeneity (Kluger 2018; Yu 2021).
 
 ## Regulation
