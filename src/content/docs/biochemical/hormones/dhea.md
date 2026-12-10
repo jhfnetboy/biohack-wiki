@@ -78,6 +78,7 @@ DHEA (dehydroepiandrosterone) is an adrenal steroid that the body converts into 
 ## Human evidence
 
 - **Nair et al. (2006).** Elderly women took DHEA and elderly men took DHEA, low-dose testosterone or placebo for 2 years. DHEA raised DHEA-S levels but had no significant effect on body composition, peak oxygen uptake, muscle strength or insulin sensitivity, and no quality-of-life gain. Women on DHEA had a small rise in bone density at the ultradistal radius. The authors concluded neither hormone had "physiologically relevant beneficial effects".
+- **Maggio et al. (2015).** Review of observational human studies (1994–2013) on DHEA/S and cognitive domains in older adults: mixed cross-sectional/longitudinal signals; neurosteroid biology is discussed but DHEA is **not** established as a proven cognitive drug. Distinct from the Nair/Cochrane intervention lane.
 - **Cochrane (Scheffers et al. 2015).** 28 trials (1,273 menopausal women). DHEA did not improve quality of life (SMD 0.16, −0.03 to 0.34) and was associated with androgenic side effects, mainly acne (OR 3.77, 1.36 to 10.4). Effects on menopausal symptoms were inconsistent.
 - **Intravaginal use.** Heo (2019) reviews intravaginal prasterone, approved in the EU for moderate-to-severe vulvovaginal atrophy and in the US for dyspareunia due to menopause, based on phase III trials ERC-231 and ERC-238. Portman et al. (2019) and Sauer et al. (2018) also review the intravaginal evidence.
 
