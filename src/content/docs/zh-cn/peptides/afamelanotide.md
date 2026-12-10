@@ -44,6 +44,14 @@ sources:
     title: "Lim HW et al. (2015). Afamelanotide and narrowband UV-B phototherapy for the treatment of vitiligo: a randomized multicenter trial. JAMA Dermatol 151:42-50"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38929673/"
+    title: "Leaf RK et al. (2024). Afamelanotide for Treatment of the Protoporphyrias: Impact on Quality of Life and Laboratory Parameters in a US Cohort. Life (Basel) 14:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33507118/"
+    title: "Wensink D et al. (2021). Afamelanotide for prevention of phototoxicity in erythropoietic protoporphyria. Expert Rev Clin Pharmacol 14:151-160"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 39
 ---
@@ -68,11 +76,15 @@ sidebar:
 | Wu 2021（*J Drugs Dermatol*） | 关于 EPP 以外阿法诺肽用途的叙述性综述 | 多形性日光疹和白癜风有随机证据；痤疮、Hailey-Hailey 病和日光性荨麻疹有较小的研究；几乎所有患者都出现弥漫性色素沉着；需要更大规模的研究。[^wu] | 叙述性综述。 |
 | Lim 2015（*JAMA Dermatol*） | 非节段型白癜风的随机多中心试验，皮肤光型 III–VI；阿法诺肽植入剂联合窄谱 UV-B（n = 28）对比单纯窄谱 UV-B（n = 27） | 联合组复色更优、更快（例如面部 41.0 天对 61.0 天，p = 0.001）；第 168 天复色率为 48.64% 对 33.26%；差异在光型 IV–VI 中更明显；值得注意的不良事件包括两组均有红斑，联合组有轻微感染和恶心。[^lim] | 样本小；与 UV-B 联合而非单用阿法诺肽；白癜风不是已批准的适应证。 |
 | Scenesse 处方信息 | 已批准的说明书 | 适应症限于有 EPP 光毒性反应史的成人；上市后报告了包括过敏性休克在内的严重超敏反应；可能使原有痣和雀斑变深；建议每年两次全身皮肤检查。[^lab] | 监管文件。 |
+| Wensink 2021（*Expert Rev Clin Pharmacol*） | 卟啉病中心临床医生撰写的关于阿法诺肽预防 EPP 光毒性的综述 | 临床研究显示日光暴露时间和生活质量显著增加；作者报告在其临床经验中该治疗比试验所示效果好得多；他们指出植入剂之间 60 天的间隔并非基于有效性研究；耐受性良好，常见不良事件为头痛、疲劳和恶心。[^wen] | 叙述性综述；作者的临床印象。 |
+| Leaf 2024（*Life*） | 回顾性美国队列，2021–2022 年在一家卟啉病中心接受治疗的 29 名卟啉病成人 | 在接受两个或以上植入剂的患者中，日晒后出现症状的中位时间从治疗前 12.5 分钟增加到治疗后 120 分钟（p < 0.001）；生活质量改善；原卟啉水平或肝功能生化指标无改善。[^lea] | 无对照的前后比较；单中心。 |
 
 [^lan]: Langendonk JG 等，N Engl J Med 2015;373:48–59。
 [^wu]: Wu J、Cotliar R，J Drugs Dermatol 2021;20:290–294。
 [^lim]: Lim HW 等，JAMA Dermatol 2015;151:42–50。
 [^lab]: SCENESSE（阿法诺肽）植入剂处方信息，DailyMed。
+[^wen]: Wensink D 等，Expert Rev Clin Pharmacol 2021;14:151–160。
+[^lea]: Leaf RK 等，Life 2024;14:689。
 
 ## 监管
 

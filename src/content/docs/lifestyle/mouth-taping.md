@@ -44,6 +44,10 @@ sources:
     title: "Cooper S et al. (2009). Effect of mouth taping at night on asthma control--a randomised single-blind crossover study. Respir Med 103:813-9"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42505726/"
+    title: "Bizzoca ME et al. (2026). The Spread of Non-Evidence-Based Health Claims on Social Media: The Case of #Mouthtape on Instagram, a Cross-Sectional Study. Dent J (Basel) 14:"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Mouth taping means taping the lips closed during sleep to encourage breathing through the nose. It spread through social media as a remedy for mouth breathing, snoring and sleep apnea. The published evidence is small and mixed, and reviews raise safety concerns. This page summarises that evidence. It is not medical advice; people with suspected sleep apnea should be assessed by a clinician (see [sleep apnea and home sleep testing](/quantified-self/sleep-apnea-home-testing/)).
@@ -63,6 +67,7 @@ Mouth taping means taping the lips closed during sleep to encourage breathing th
 | --- | --- | --- | --- |
 | Lee 2022 (*Healthcare*) | 20 mouth-breathers with mild obstructive sleep apnea; home sleep test at baseline and one week later with the mouth taped; no control group | Median apnea-hypopnea index fell from 8.3 to 4.7 events/h (p = 0.0002); snoring index improved; oxygen desaturation index and lowest saturation improved; 13 of 20 (65%) were "responders" on snoring.[^lee] | Tiny; uncontrolled; one week; participants had to tolerate taping. |
 | Cooper 2009 (*Respir Med*) | Randomised, single-blind crossover study, 51 participants with symptomatic asthma; 4 weeks of mouth taping at night versus 4 weeks of usual breathing | No difference in morning peak expiratory flow (mean difference −1 L/min) or symptom scores, nor in secondary measures; 36 participants found taping very or fairly acceptable. The authors concluded taping had no effect on asthma control.[^coo] | Asthma outcome, not sleep apnea; single-blind. |
+| Bizzoca 2026 (*Dent J*) | Cross-sectional study of Instagram posts with #Mouthtape | Commercial and medical claims predominated, with limited evidence-based information; content overwhelmingly promoted mouth taping, largely driven by commercial actors; supportive posts drew high engagement regardless of scientific validity.[^biz] | Social-media content analysis; does not test effectiveness. |
 | Rhee 2025 (*PLoS One*) | Systematic review; 10 studies, 213 patients | Two studies showed significant improvement in sleep-apnea markers such as apnea-hypopnea index or oxygen desaturations; other studies showed no difference and discussed potential risks including asphyxiation with nasal obstruction; many studies excluded people with nasal obstruction.[^rhe] | Heterogeneous small studies. |
 | Fangmeyer 2025 (*Am J Otolaryngol*) | Scoping review of literature and TikTok claims; 9 studies included | Two studies found significant improvements in obstructive sleep apnea metrics; a study in asthma found no benefit; the literature is markedly heterogeneous with little consensus; few TikTok claims have been evaluated.[^fan] | Scoping review. |
 | Alshehri 2026 (*OTO Open*) | Systematic review and meta-analysis of nasal obstruction; two mouth-taping studies reviewed narratively | Nasal obstruction was associated with an increase in apnea-hypopnea index (+13.78 events/h); the two mouth-taping studies found reduced apnea-hypopnea index in mild obstructive sleep apnea; heterogeneity limits generalisability.[^als] | Mouth-taping part not meta-analysed. |
@@ -70,6 +75,7 @@ Mouth taping means taping the lips closed during sleep to encourage breathing th
 
 [^lee]: Lee YC et al., Healthcare 2022;10:1755.
 [^coo]: Cooper S et al., Respir Med 2009;103:813–819.
+[^biz]: Bizzoca ME et al., Dent J 2026;14:418.
 [^rhe]: Rhee J et al., PLoS One 2025;20:e0323643.
 [^fan]: Fangmeyer SK et al., Am J Otolaryngol 2025;46:104545.
 [^als]: Alshehri NA et al., OTO Open 2026;10:e70294.

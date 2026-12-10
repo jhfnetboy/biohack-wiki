@@ -41,6 +41,14 @@ sources:
     title: "Katz B et al. (2021). Does Hydration Status Influence Executive Function? A Systematic Review. J Acad Nutr Diet 121:1284-1305.e1"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34684650/"
+    title: "Zhang J et al. (2021). Effects of Water Restriction and Supplementation on Cognitive Performances and Mood among Young Adults in Baoding, China: A Randomized Controlled Trial (RCT). Nutrients 13:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42221752/"
+    title: "Zhang Y et al. (2026). Multimodal MRI local metrics and cognitive performance following water intake in 12-h water-restricted adults: a randomized controlled trial. Front Nutr 13:1831471"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Hydration — the body's water balance — is tracked with urine colour, body-weight change and, increasingly, wearable sensors. Claims about how much water to drink are common in wellness media. This page summarises systematic reviews on measuring hydration, on dehydration and cognition, and on water intake and mortality. It does not set intake targets and is not medical advice.
@@ -62,12 +70,16 @@ Hydration — the body's water balance — is tracked with urine colour, body-we
 | Majdi 2021 (*Int J Clin Pract*) | Dose-response meta-analysis of 7 prospective cohorts, 116,816 participants | No significant association of drinking-water or total water intake with all-cause mortality overall; total water intake inversely associated with cardiovascular mortality (ES 0.86, 0.78–0.95).[^maj] | Observational; few cohorts; high heterogeneity for all-cause mortality. |
 | Goodman 2019 (*Physiol Behav*) | Systematic review and meta-analysis of active hypohydration and cognitive function | Overall cognitive performance not impaired by hypohydration (g = −0.177, 95% CI −0.532 to 0.179, p = 0.331), nor were attention, executive function, or learning and memory; results not always homogeneous.[^goo] | Contrasts with Wittbrodt 2018. |
 | Katz 2021 (*J Acad Nutr Diet*) | Systematic review of hydration status and executive function, 33 studies, 3,636 participants | Little consistency across outcomes; roughly half of studies suggested unclear or neutral effects and half suggested effects, particularly on working memory, inhibitory control and attention.[^kat] | Heterogeneous methods; few long-term studies. |
+| Zhang J 2021 (*Nutrients*) | Randomised controlled trial, 76 healthy young adults aged 18–23; 24-hour water restriction, then water supplementation in three groups or none | After restriction, portrait-memory scores, vigour and self-esteem decreased and fatigue and total mood disturbance increased; water supplementation improved processing speed, working memory and mood in the supplemented groups, with no significant difference between supplemented groups.[^zj] | Young adults; short restriction; volumes not repeated here. |
+| Zhang Y 2026 (*Front Nutr*) | Randomised controlled trial; multimodal MRI and cognitive tests after 12-hour water restriction, different water-intake groups | 57.8% were dehydrated at baseline after restriction; localised brain-imaging differences between intake groups; no significant between-group cognitive differences, though some tests improved within groups.[^zy] | Preliminary; short-term; young adults. |
 
 [^kos]: Kostelnik SB et al., J Am Coll Nutr 2021;40:172–179.
 [^wit]: Wittbrodt MT, Millard-Stafford M, Med Sci Sports Exerc 2018;50:2360–2368.
 [^maj]: Majdi M et al., Int J Clin Pract 2021;75:e14878.
 [^goo]: Goodman SPJ et al., Physiol Behav 2019;204:297–308.
 [^kat]: Katz B et al., J Acad Nutr Diet 2021;121:1284–1305.e1.
+[^zj]: Zhang J et al., Nutrients 2021;13:3645.
+[^zy]: Zhang Y et al., Front Nutr 2026;13:1831471.
 
 ## Controversies and open questions
 

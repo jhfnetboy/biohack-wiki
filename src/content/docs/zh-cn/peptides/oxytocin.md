@@ -55,6 +55,10 @@ sources:
     title: "Pitocin (oxytocin injection) prescribing information, DailyMed (label: not indicated for elective induction of labour; antepartum and postpartum obstetric indications)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36302965/"
+    title: "Guastella AJ et al. (2023). The effect of oxytocin nasal spray on social interaction in young children with autism: a randomized clinical trial. Mol Psychiatry 28:834-842"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 38
 ---
@@ -81,6 +85,7 @@ sidebar:
 | Leppanen 2017（*Neurosci Biobehav Rev*） | 33 项研究的综述；十项荟萃分析 | 单次给药改善了健康人识别基本情绪（尤其是恐惧）的能力以及积极情绪的表达；临床人群中无显著效果。[^lep] | 短暂的实验室任务。 |
 | Van IJzendoorn 2012（*Psychoneuroendocrinology*） | 实验的荟萃分析 | 增强面部情绪表情的识别，提高对内群体的信任；关于降低对外群体信任的假设未得到支持。[^van] | 早期小型研究。 |
 | Cai 2018（*Psychiatry Clin Neurosci*） | 不良事件的系统综述和荟萃分析，5 项试验，223 名参与者 | 最常见的不良事件：鼻部不适 14.3%、易激惹 9.0%、疲倦 7.2%；均与治疗分组无统计学关联。[^cai] | 试验少且小。 |
+| Guastella 2023（*Mol Psychiatry*） | 双盲、随机、安慰剂对照试验，之前有 3 周安慰剂导入期；87 名 3–12 岁自闭症儿童（催产素组 45 人，安慰剂组 42 人）；鼻喷催产素 12 周 | 对照料者评定的社交反应能力总体上无影响（p = 0.686）；显著的年龄交互作用提示在 3–5 岁儿童中可能有一定效果；临床医生评定的改善或次要指标上无益处；导入期已出现安慰剂效应；催产素耐受性良好，安慰剂组报告的不良影响更多。[^gua] | 样本小；此处不重复剂量和给药安排。 |
 
 [^sik]: Sikich L 等，N Engl J Med 2021;385:1462–1473。
 [^bon]: Bonnieux J 等，Neurosci Biobehav Rev 2026;187:106749。
@@ -88,6 +93,7 @@ sidebar:
 [^lep]: Leppanen J 等，Neurosci Biobehav Rev 2017;78:125–144。
 [^van]: Van IJzendoorn MH、Bakermans-Kranenburg MJ，Psychoneuroendocrinology 2012;37:438–443。
 [^cai]: Cai Q 等，Psychiatry Clin Neurosci 2018;72:140–151。
+[^gua]: Guastella AJ 等，Mol Psychiatry 2023;28:834–842。
 
 ## 监管
 

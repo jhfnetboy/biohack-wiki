@@ -41,6 +41,14 @@ sources:
     title: "Katz B et al. (2021). Does Hydration Status Influence Executive Function? A Systematic Review. J Acad Nutr Diet 121:1284-1305.e1"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34684650/"
+    title: "Zhang J et al. (2021). Effects of Water Restriction and Supplementation on Cognitive Performances and Mood among Young Adults in Baoding, China: A Randomized Controlled Trial (RCT). Nutrients 13:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42221752/"
+    title: "Zhang Y et al. (2026). Multimodal MRI local metrics and cognitive performance following water intake in 12-h water-restricted adults: a randomized controlled trial. Front Nutr 13:1831471"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 水分——身体的水平衡——通过尿色、体重变化以及越来越多的可穿戴传感器来追踪。健康媒体中关于应该喝多少水的说法很常见。本页概述关于水分测量、脱水与认知、饮水与死亡率的系统综述。本页不设定摄入目标，也不是医疗建议。
@@ -62,12 +70,16 @@ sources:
 | Majdi 2021（*Int J Clin Pract*） | 7 项前瞻性队列的剂量反应荟萃分析，116,816 名参与者 | 饮用水或总水分摄入总体上与全因死亡率无显著关联；总水分摄入与心血管死亡率呈负相关（ES 0.86，0.78–0.95）。[^maj] | 观察性；队列少；全因死亡率异质性高。 |
 | Goodman 2019（*Physiol Behav*） | 关于主动脱水与认知功能的系统综述和荟萃分析 | 脱水总体上未损害认知表现（g = −0.177，95% CI −0.532 至 0.179，p = 0.331），注意力、执行功能、学习和记忆也未受损；结果并非总是同质。[^goo] | 与 Wittbrodt 2018 相矛盾。 |
 | Katz 2021（*J Acad Nutr Diet*） | 关于水分状态与执行功能的系统综述，33 项研究，3,636 名参与者 | 各结局之间一致性很低；大约一半的研究表明效果不明确或中性，一半表明有效果，尤其是在工作记忆、抑制控制和注意力方面。[^kat] | 方法异质；长期研究少。 |
+| Zhang J 2021（*Nutrients*） | 随机对照试验，76 名 18–23 岁健康年轻成人；限水 24 小时后，三个补水组或一个不补水组 | 限水后，肖像记忆测试得分、活力和自尊下降，疲劳和总体情绪困扰增加；补水组的处理速度、工作记忆和情绪有所改善，各补水组之间无显著差异。[^zj] | 年轻成人；短期限水；此处不重复具体水量。 |
+| Zhang Y 2026（*Front Nutr*） | 随机对照试验；限水 12 小时后，不同饮水组进行多模态 MRI 和认知测试 | 限水后基线时 57.8% 的参与者处于脱水状态；各饮水组之间存在局部脑影像差异；组间认知差异不显著，但部分测试在组内有所改善。[^zy] | 初步研究；短期；年轻成人。 |
 
 [^kos]: Kostelnik SB 等，J Am Coll Nutr 2021;40:172–179。
 [^wit]: Wittbrodt MT、Millard-Stafford M，Med Sci Sports Exerc 2018;50:2360–2368。
 [^maj]: Majdi M 等，Int J Clin Pract 2021;75:e14878。
 [^goo]: Goodman SPJ 等，Physiol Behav 2019;204:297–308。
 [^kat]: Katz B 等，J Acad Nutr Diet 2021;121:1284–1305.e1。
+[^zj]: Zhang J 等，Nutrients 2021;13:3645。
+[^zy]: Zhang Y 等，Front Nutr 2026;13:1831471。
 
 ## 争议与悬而未决的问题
 
