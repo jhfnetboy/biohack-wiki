@@ -54,6 +54,10 @@ sources:
     title: "ClinicalTrials.gov search: CALERIE (checked 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26187233/"
+    title: "Ravussin E et al. (2015). A 2-year RCT of human caloric restriction: feasibility and predictors of health span (CALERIE). J Gerontol A Biol Sci Med Sci 70(9):1097-104"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -73,6 +77,8 @@ sidebar:
 CALERIE 的人体价值在于无营养不良的受控能量限制，以心脏代谢风险标记为主要公开结局。肌肉转录组随访（Das 2023）问 CR 是否移动与长寿相关的基因程序——机制色彩，不是寿命延长证明。
 
 ## 人体证据
+- **Ravussin 等（2015；CALERIE 2 期主文）。** 218 名非肥胖成人（BMI 约 21.9–28.0）随机进入为期 2 年、目标约 25% 热量限制相对随意饮食。实际达到约 11.7% CR，体重下降约 10.4% 并维持。完成率高（CR 82%，AL 95%）。校正体重变化后的静息代谢残差在 12 个月时 CR 下降更多（24 个月未持续）；T3 在 12 与 24 个月下降更多；TNF-α 在 24 个月下降更多；心血管代谢危险因素与校正后的日能量消耗改善，且未见生活质量不良信号。作者结论：非肥胖人群可持续 CR **可行**，达到的限制可改变生存/疾病风险相关指标——后续 Kraus 2019、Huffman 2022 等心血管代谢论文以此可行性为骨干（PMID: 26187233）。
+
 - **Waziry 等（2023；CALERIE 事后）。** CALERIE II 期 RCT 中 DNA 甲基化衰老测量：热量限制相对随意进食减缓 DunedinPACE 衰老**速率**，但 PhenoAge/GrimAge 生物学年龄估计**无**显著变化；效应量小。支持 CR 对某一速率算法的老年科学信号，不把时钟变动等同已证明寿命延长。补充 Kraus 心代谢与 Huffman 新兴脂质发现。
 
 
@@ -102,6 +108,7 @@ CALERIE 的人体价值在于无营养不良的受控能量限制，以心脏代
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 非肥胖成人可持续约 12% CR（2 年）可行 | A | Ravussin 2015 |
 | 持续 CR 改善人类心脏代谢风险标记 | A | Kraus 2019 |
 | CALERIE 证明更长人类寿命 | 不支持 | — |
 

@@ -68,6 +68,10 @@ sources:
     title: "Sabatine MS et al. (2017). Evolocumab and clinical outcomes in patients with CVD (FOURIER). N Engl J Med 376(18):1713-1722"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31070997/"
+    title: "Sniderman AD, Pencina M, Thanassoulis G. (2019). ApoB. Circ Res 124(10):1425-1427"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 19
 ---
@@ -92,6 +96,8 @@ Apolipoprotein B (apoB) sits on atherogenic lipoprotein particles (LDL, VLDL, re
 - **Sniderman et al. (2024).** UK Biobank adults free of baseline CVD (n=293,876; median ~11 years follow-up; ~20k new ASCVD events). ApoB correlated strongly with LDL-C/non-HDL-C yet showed **wide ranges at fixed conventional lipid strata**; high vs low apoB strata had meaningfully different 10-year ASCVD rates. Residual apoB remained predictive after accounting for LDL-C, non-HDL-C or triglycerides (plus HDL-C); residuals of those lipids were **not** significant once apoB was in the model. Authors conclude LDL-C/non-HDL-C/TG are not adequate clinical proxies for apoB.
 - **Sehayek et al. (2025).** Systematic review of discordance analyses comparing apoB (or LDL particle number) vs LDL-C / non-HDL-C across 15 studies (593 354 participants), on and off statin therapy. ApoB outperformed LDL-C in 9/9 studies; LDL-P beat LDL-C in 2/3; apoB was overall a more accurate ASCVD-risk marker than non-HDL-C in 7 studies (1 equivalent, 1 favouring non-HDL-C). Authors conclude neither LDL-C nor non-HDL-C are adequate clinical surrogates for apoB — supports apoB as the primary particle-number risk measure, **not** a consumer “optimisation protocol”.
 - Outcome context: [icosapent ethyl](/biochemical/metabolic/omega-3/) reduced events in REDUCE-IT; mixed high-dose omega-3 CA did not in STRENGTH — triglyceride-related strategies are agent-specific.
+
+- **Sniderman, Pencina & Thanassoulis (2019; Circ Res).** Short editorial restating apoB as the integrating particle-number marker for atherogenic lipoproteins — complementary framing beside the longer JAMA Cardiology narrative review and later UK Biobank discordance analyses on this page (PMID: 31070997).
 
 ## Mechanism notes
 

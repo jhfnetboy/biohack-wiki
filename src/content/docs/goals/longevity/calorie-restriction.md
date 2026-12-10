@@ -54,6 +54,10 @@ sources:
     title: "ClinicalTrials.gov search: CALERIE (checked 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26187233/"
+    title: "Ravussin E et al. (2015). A 2-year RCT of human caloric restriction: feasibility and predictors of health span (CALERIE). J Gerontol A Biol Sci Med Sci 70(9):1097-104"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -74,6 +78,8 @@ Calorie restriction (CR) without malnutrition is the classic non-drug interventi
 CALERIE's human value is controlled energy restriction without malnutrition, with cardiometabolic risk markers as primary public outcomes. Muscle transcriptomic follow-ons (Das 2023) ask whether CR shifts longevity-related gene programmes — mechanistic colour, not proof of lifespan extension.
 
 ## Human evidence
+- **Ravussin et al. (2015; CALERIE phase 2 primary).** 218 non-obese adults (BMI ~21.9–28.0) randomised to a 2-year intervention targeting ~25% CR vs ad libitum. Achieved CR averaged ~11.7%; weight loss ~10.4% maintained. Completion was high (82% CR, 95% AL). RMR residual fell more with CR at 12 months (not sustained at 24); T3 fell more at 12 and 24 months; TNF-α more at 24 months; cardiometabolic risk factors and weight-adjusted daily energy expenditure improved without adverse QoL signals. Authors conclude sustained CR is **feasible** in non-obese humans and that achieved restriction shifts survival/disease-risk correlates — the feasibility backbone later cardiometabolic papers (Kraus 2019; Huffman 2022) build on (PMID: 26187233).
+
 - **Waziry et al. (2023; CALERIE post hoc).** DNA-methylation aging measures in the CALERIE phase-2 RCT: CR slowed the **pace** of aging on DunedinPACE vs ad libitum, but did **not** significantly change PhenoAge/GrimAge biological-age estimates; effect sizes were small. Supports a geroscience signal for CR on one pace algorithm without equating clock shifts to proven lifespan extension. Complements Kraus cardiometabolic and Huffman emerging-lipid findings.
 
 
@@ -102,6 +108,7 @@ Animal CR lifespan effects date to early twentieth-century rodent work; modern g
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Sustained ~12% CR feasible in non-obese adults (2y) | A | Ravussin 2015 |
 | Sustained CR improves cardiometabolic risk markers in humans | A | Kraus 2019 |
 | CALERIE proves longer human lifespan | Not supported | — |
 

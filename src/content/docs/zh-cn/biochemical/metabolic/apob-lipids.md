@@ -68,6 +68,10 @@ sources:
     title: "Sabatine MS et al. (2017). Evolocumab and clinical outcomes in patients with CVD (FOURIER). N Engl J Med 376(18):1713-1722"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31070997/"
+    title: "Sniderman AD, Pencina M, Thanassoulis G. (2019). ApoB. Circ Res 124(10):1425-1427"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 19
 ---
@@ -80,6 +84,8 @@ sidebar:
 | apoB 在概念上增加什么？ | 在 LDL-C 之外统一致动脉粥样硬化颗粒负荷。 | 叙事综述 |
 | 与非 HDL-C / TG 不一致？ | 2024 年分析讨论其临床意义。 | 综述/分析 |
 | 降 TG 总是减少事件吗？ | 取决于药物（REDUCE-IT vs STRENGTH）。 | 大型 RCT |
+
+- **Sniderman、Pencina 与 Thanassoulis（2019；Circ Res）。** 短评重申 apoB 作为致动脉粥样硬化脂蛋白的整合性颗粒数标志物——与本页 JAMA Cardiology 叙事综述及后续英国生物银行不一致分析相互补充（PMID: 31070997）。
 
 ## 机制笔记
 

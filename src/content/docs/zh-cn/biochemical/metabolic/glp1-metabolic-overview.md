@@ -77,6 +77,10 @@ sources:
     title: "Deanfield J et al. (2024). Semaglutide and CV outcomes in obesity with prevalent heart failure: SELECT prespecified analysis. Lancet 404(10454):773-786"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39608381/"
+    title: "Badve SV et al. (2025). Effects of GLP-1 receptor agonists on kidney and cardiovascular disease outcomes: meta-analysis of RCTs. Lancet Diabetes Endocrinol 13(1):15-28"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
@@ -94,6 +98,7 @@ GLP-1 受体激动剂及相关肠促胰素药物是 2 型糖尿病与慢性体�
 | 司美格鲁肽 HFpEF 汇总事件 |
 | SELECT 心衰既往亚组 | 预先设定 CV 结局分析 | Deanfield 2024 | CV 死亡/HF 事件 HR 0.69；HF 事件 HR 0.59 | Kosiborod 2024 |
 | 与 SGLT2i 比较 | 机制不同；二者在糖尿病中均有结局数据 | [SGLT2 抑制剂](/zh-cn/biochemical/metabolic/sglt2-inhibitors/) |
+| 肾脏复合结局 + MACE（大型 GLP-1RA 荟萃） | 肾脏事件、MACE、死亡下降 | Badve 2025 |
 
 ## 里程碑代谢证据（指针）
 
@@ -106,6 +111,8 @@ GLP-1 受体激动剂及相关肠促胰素药物是 2 型糖尿病与慢性体�
 - **Kosiborod 等（2024）。** SELECT、FLOW、STEP-HFpEF 与 STEP-HFpEF DM 中有 HFpEF 史者的受试者水平汇总（22 282 中的 3 743）：每周一次皮下司美格鲁肽降低 CV 死亡或 HF 恶化事件（HR 0.69，0.53–0.89）及单独 HF 恶化事件（HR 0.59，0.41–0.82）；单独 CV 死亡不显著（HR 0.82，0.57–1.16）。**本桥接页不写方案用量**——标签用途见肽类页。
 - 无药生活方式减重仍是相关语境（[间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)；Liu 2022 热量限制 ± TRE）。
 
+- **Badve 等（2025）。** 大型 GLP-1RA vs 安慰剂 RCT 荟萃（≥500 人、≥12 个月；11 项；n=85,373，含 SELECT 事后纳入）。在 2 型糖尿病（n=67,769）中，GLP-1RA 使复合肾脏结局（肾衰竭、eGFR 持续下降≥50%或近似等价，或肾性死亡）降低 18%（HR 0.82，0.73–0.93），肾衰竭降低 16%（HR 0.84，0.72–0.99），MACE 降低 13%（HR 0.87，0.81–0.93），全因死亡降低 12%（HR 0.88，0.83–0.93）。纳入 SELECT（无糖尿病肥胖）后估计相似，未见明确异质性。合成安全性图景中严重不良事件（含急性胰腺炎与严重低血糖）未见实质差异。**肾脏 + 心血管结局综合**，属获批代谢适应证语境——非养生或长寿方案（PMID: 39608381）。
+
 ## 机制笔记（桥接层）
 
 GLP-1 受体激动剂增强葡萄糖依赖性胰岛素分泌、减慢胃排空并降低食欲；双 GIP/GLP-1 激动（替尔泊肽）增加第二条肠促胰素轴。结局试验现已从 HbA1c 延伸到动脉粥样硬化事件（SELECT）与心衰事件汇总（Kosiborod 2024）。药物级安全性表格在肽类页。
@@ -115,6 +122,13 @@ GLP-1 受体激动剂增强葡萄糖依赖性胰岛素分泌、减慢胃排空�
 - 不讨论剂量、滴定、复配或“微剂量”。
 - 不重复肽类页已维护的安全性表格。
 - 不提供厂商或价格信息。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| GLP-1RA 降低肾脏复合结局与 MACE（大型 RCT 荟萃） | A | Badve 2025 |
+| 司美格鲁肽降低无 T2D 肥胖的 MACE（SELECT） | A | Lincoff 2023 |
 
 ## 未决问题
 

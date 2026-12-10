@@ -77,6 +77,10 @@ sources:
     title: "Deanfield J et al. (2024). Semaglutide and CV outcomes in obesity with prevalent heart failure: SELECT prespecified analysis. Lancet 404(10454):773-786"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39608381/"
+    title: "Badve SV et al. (2025). Effects of GLP-1 receptor agonists on kidney and cardiovascular disease outcomes: meta-analysis of RCTs. Lancet Diabetes Endocrinol 13(1):15-28"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
@@ -95,6 +99,7 @@ GLP-1 receptor agonists and related incretin drugs are among the most effective 
 | Semaglutide HFpEF pooled events | CV death/HF events HR 0.69; HF events HR 0.59 | Kosiborod 2024 |
 | SELECT HF-prevalent subgroup | Prespecified CV outcomes analysis | Deanfield 2024 |
 | How they compare to SGLT2i | Different mechanisms; both have outcome data in diabetes | [SGLT2 inhibitors](/biochemical/metabolic/sglt2-inhibitors/) |
+| Kidney composite + MACE (large GLP-1RA meta) | ↓ kidney events, MACE, death | Badve 2025 |
 
 ## Landmark metabolic evidence (pointer)
 
@@ -106,6 +111,8 @@ GLP-1 receptor agonists and related incretin drugs are among the most effective 
 - **Kosiborod et al. (2024).** Pooled participant-level analysis of SELECT, FLOW, STEP-HFpEF and STEP-HFpEF DM among those with HFpEF history (3 743 of 22 282): once-weekly subcutaneous semaglutide reduced CV death or worsening HF events (HR 0.69, 0.53–0.89) and worsening HF events alone (HR 0.59, 0.41–0.82); CV death alone was not significant (HR 0.82, 0.57–1.16). **No regimen amounts on this bridge page** — see labelled use on peptide pages.
 - Lifestyle weight loss without drugs remains relevant context ([intermittent fasting](/biochemical/metabolic/intermittent-fasting/); Liu 2022 calorie restriction ± TRE).
 
+- **Badve et al. (2025).** Meta-analysis of large GLP-1RA vs placebo RCTs (≥500 participants, ≥12 months; 11 trials; n=85,373 including SELECT post hoc). In type 2 diabetes (n=67,769), GLP-1RAs reduced a composite kidney outcome (kidney failure, ≥50% eGFR decline or nearest equivalent, or kidney death) by 18% (HR 0.82, 0.73–0.93), kidney failure by 16% (HR 0.84, 0.72–0.99), MACE by 13% (HR 0.87, 0.81–0.93), and all-cause death by 12% (HR 0.88, 0.83–0.93). Including SELECT (obesity without diabetes) gave similar estimates with no clear heterogeneity. Serious adverse events including acute pancreatitis and severe hypoglycaemia did not differ materially in the synthesised safety picture. **Kidney + CV outcome synthesis** for labelled metabolic use — not a wellness or longevity protocol (PMID: 39608381).
+
 ## Mechanism notes (bridge-level)
 
 GLP-1 receptor agonists enhance glucose-dependent insulin secretion, slow gastric emptying and reduce appetite; dual GIP/GLP-1 agonism (tirzepatide) adds a second incretin axis. Outcome trials now extend beyond HbA1c to atherosclerotic events (SELECT) and heart-failure event pools (Kosiborod 2024). Drug-level safety tables live on peptide pages.
@@ -115,6 +122,13 @@ GLP-1 receptor agonists enhance glucose-dependent insulin secretion, slow gastri
 - No dosing, titration, compounding, or "microdosing" discussion.
 - No duplicate safety tables already maintained on peptide pages.
 - No vendor or price information.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| GLP-1RA reduce kidney composite + MACE (large RCT meta) | A | Badve 2025 |
+| Semaglutide reduces MACE in obesity without T2D (SELECT) | A | Lincoff 2023 |
 
 ## Open questions
 
