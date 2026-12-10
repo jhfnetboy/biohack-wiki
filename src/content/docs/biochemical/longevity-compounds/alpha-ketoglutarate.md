@@ -120,6 +120,8 @@ This is a single-lab mouse study, not an NIA ITP three-site replication.
 - **Miller et al. (2024) ITP.** UM-HET3 cohort: AKG did **not** extend lifespan in males or females — important null relative to non-ITP CaAKG mouse reports.
 
 - **ABLE protocol (Sandalova et al. 2023).** Registered double-blind RCT design of Ca-AKG vs placebo in middle-aged adults with elevated DNA-methylation age — protocol paper, not results.
+- **Gyanwali et al. (2022).** Narrative review of AKG dietary supplementation aimed at improving human health — summarises mechanistic rationale and the still-thin clinical evidence base. Useful bridge from mouse CaAKG enthusiasm to human uncertainty; does not itself report a conclusive longevity RCT.
+- **Cui et al. (2025).** Cell-level work identifying a target/mechanism for α-ketoglutaric acid delaying mesenchymal stem-cell senescence (OGFOD1–RPS23 axis reported). Adds molecular detail to the AKG geroscience story — **not** a human longevity or cognition trial; does not change the ITP UM-HET3 lifespan null (Miller 2024) or the still-unpublished ABLE outcomes.
 - **Demidenko et al. (2021).** Retrospective n=42 on a commercial AKG-vitamin formulation reporting large TruAge DNAm-age reductions. Treat as **low-grade / commercial** evidence: no randomised control, clock noise caveats apply ([Higgins-Chen 2022](/goals/longevity/blueprint-bryan-johnson/); Moqri 2023). Does not replace ITP-style or outcome RCTs.
 
 ## Open questions

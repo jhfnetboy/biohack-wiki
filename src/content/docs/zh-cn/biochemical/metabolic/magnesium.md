@@ -66,6 +66,10 @@ sources:
     title: "Chan V et al. (2022). Dietary supplements and sleep quality: systematic review and meta-analysis. Postgrad Med J 98(1158):285-293"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39009081/"
+    title: "Chen F et al. (2024). Magnesium and cognitive health in adults: systematic review and meta-analysis. Adv Nutr 15(8):100272"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---
@@ -88,6 +92,9 @@ sidebar:
 - **Askari 等（2021）。** 肥胖指标的剂量–反应荟萃——为完整性打开；不能替代糖尿病结局试验。
 - **Mah 等（2021）。** 三项 RCT（151 名老年人）口服镁 vs 安慰剂治疗失眠。入睡潜伏期相对安慰剂 −17.36 分钟（95% CI −27.27 至 −7.44）；总睡眠时间 +16.06 分钟（不显著）。作者判断证据为低/极低质量且偏倚风险中–高——不足以给出坚定临床建议。
 - **Chan 等（2022）。** 膳食补充剂与睡眠质量的更广荟萃——镁处于若干低确定性信号剂之间；引作睡眠补充声称并非镁专属的背景。
+- **Basit 等（2026）。** 糖尿病前期聚焦荟萃（5 项 RCT，n=384）。空腹血糖降幅不显著；2 小时 OGTT 血糖、HOMA-IR、甘油三酯、HDL-C 与血清镁有显著改善报告。血压、肥胖指标、LDL-C 与 hs-CRP 在该综述中无明确合并获益——仍属生物标志层面，非硬心血管结局。
+- **Chen 等（2024）。** 成人镁形态与认知结局的系统综述/荟萃（3 项 RCT，12 项队列）。有限 RCT 不足以就补充剂效应下结论；膳食镁与认知障碍关系因人群而不一致。队列中血清镁与全因痴呆/认知损害呈一致 **U 形**关联（相对约 0.85 mmol/L 的中段参考，过低与过高的合并 HR 均升高）。支持“关注状态”的解读——不是高剂量认知堆叠的许可证。
+
 
 ## 机制笔记
 
@@ -113,6 +120,7 @@ sidebar:
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
 | 口服镁改善部分血糖/胰岛素指标 | A | Veronese 2021；Simental-Mendía 2016 |
+| 血清镁与痴呆/损害的 U 形（队列） | B（观察性） | Chen 2024 |
 | 口服镁预防糖尿病并发症 | 此处未确立 | — |
 
 ## 限度

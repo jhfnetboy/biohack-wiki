@@ -66,6 +66,10 @@ sources:
     title: "Chan V et al. (2022). Dietary supplements and sleep quality: systematic review and meta-analysis. Postgrad Med J 98(1158):285-293"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39009081/"
+    title: "Chen F et al. (2024). Magnesium and cognitive health in adults: systematic review and meta-analysis. Adv Nutr 15(8):100272"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---
@@ -80,14 +84,17 @@ Magnesium is an essential mineral involved in insulin signalling and hundreds of
 | Hard outcomes (MI, death)? | Not established by these glucose-focused metas. | — |
 | Obesity measures? | Small effects examined in a separate meta-analysis. | Meta-analysis |
 | Insomnia in older adults? | Mah 2021: shorter sleep latency; low-quality evidence. | Meta of small RCTs |
+| Cognitive health / dementia risk? | Chen 2024: RCT evidence insufficient; serum Mg shows U-shape vs dementia/impairment in cohorts. | SR/MA |
 
 ## Human evidence
 
 - **Veronese et al. (2021).** Double-blind RCTs of oral magnesium vs placebo in diabetes or high diabetes risk. Magnesium reduced fasting plasma glucose in people with diabetes; in high-risk people it improved plasma glucose and 2-hour OGTT glucose, and improved insulin-sensitivity markers. Effect sizes are reported as standardised mean differences in the paper.
 - **Simental-Mendía et al. (2016).** Earlier meta-analysis of RCTs on insulin sensitivity and glucose control — supports a signal on those biomarkers.
 - **Askari et al. (2021).** Dose-response meta-analysis on obesity measures — opened for completeness; not a substitute for diabetes outcome trials.
+- **Basit et al. (2026).** Prediabetes-focused meta-analysis of five RCTs (n=384). Fasting plasma glucose reduction was not significant; significant improvements reported for 2-hour OGTT glucose, HOMA-IR, triglycerides, HDL-C and serum magnesium. Blood pressure, adiposity measures, LDL-C and hs-CRP showed no clear pooled benefit in that review — still biomarker-level evidence, not hard CV outcomes.
 - **Mah et al. (2021).** Three RCTs (151 older adults) of oral magnesium vs placebo for insomnia. Sleep onset latency −17.36 min vs placebo (95% CI −27.27 to −7.44); total sleep time +16.06 min (not significant). Authors judge evidence low/very-low quality with moderate-to-high bias risk — insufficient for firm clinical recommendations.
 - **Chan et al. (2022).** Broader meta of dietary supplements for sleep quality — magnesium sits among several agents with mixed/low-certainty signals; cited as context that sleep-supplement claims are not magnesium-specific.
+- **Chen et al. (2024).** Systematic review/meta of magnesium forms vs cognitive outcomes in adults (3 RCTs, 12 cohorts). Limited RCTs were insufficient to conclude on supplement effects. Dietary Mg vs cognitive disorders was inconsistent across populations. Cohorts showed a consistent **U-shaped** association of serum magnesium with all-cause dementia and cognitive impairment (pooled HRs elevated both below and above a mid-range serum reference vs ~0.85 mmol/L). Supports status-aware interpretation — not a license for high-dose cognitive stacking.
 
 ## Mechanism notes
 
@@ -104,6 +111,7 @@ Oral magnesium RCTs for glycaemia have been pooled repeatedly (Simental-Mendía 
 
 ## Controversies
 
+- **Cognition lane ≠ glucose metas.** Chen 2024’s U-shaped serum associations are observational; RCTs on cognitive endpoints remain too sparse to match Veronese-class glucose metas.
 - **Biomarker ≠ outcome.** Lower fasting glucose in a meta-analysis is not proof of fewer heart attacks.
 - **Deficiency vs repletion.** Benefits may concentrate in people with low magnesium status; trials mix populations.
 - **GI tolerability** of some salts limits adherence (not quantified here).
@@ -113,6 +121,7 @@ Oral magnesium RCTs for glycaemia have been pooled repeatedly (Simental-Mendía 
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Oral Mg improves selected glucose/insulin markers | A | Veronese 2021; Simental-Mendía 2016 |
+| Serum Mg U-shape vs dementia/impairment (cohorts) | B (observational) | Chen 2024 |
 | Oral Mg prevents diabetes complications | Not established here | — |
 
 ## Limits
