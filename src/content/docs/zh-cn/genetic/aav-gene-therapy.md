@@ -51,6 +51,10 @@ sources:
     title: "FDA (14 Nov 2025). Elevidys boxed warning and ambulatory-only indication after fatal liver injury"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42944976/"
+    title: "Three-Year Follow-Up of Delandistrogene Moxeparvovec… Long-Term Phase 3 EMBARK (2026). PMID 42944976"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://clinicaltrials.gov/api/v2/studies?query.term=adeno-associated%20virus&countTotal=true&pageSize=1"
     title: "ClinicalTrials.gov API v2 totalCount for adeno-associated virus (10 Dec 2026)"
     accessed: "2026-12-10"
@@ -119,6 +123,10 @@ Shieh 等（*Lancet Neurol* 2023；NCT03199469）报告在依赖呼吸机男孩�
 
 **2025-11-14** FDA 批准的标签增加严重肝损伤与急性肝衰竭（含致命结局）的**黑框警告**，将适应证限于 **≥4 岁可步行** DMD 患者，并在非步行男童致命急性肝衰竭报告后撤销非步行适应证。标签监测主题包括输注后 ≥3 个月每周肝检、≥2 个月靠近医疗机构等。并要求约 200 例患者的上市后观察研究。
 
+
+
+
+EMBARK 长期随访（PMID 42944976）：Part 1 接受单次静脉 **1.33×10¹⁴** vg/kg 的患者（n=64）在输注后 3 年，与匹配倾向评分加权外部对照（n=143）相比，North Star Ambulatory Assessment 总分相对基线的组间最小二乘均差为 **4.39** 分（名义 P=0.0002）。**功能信号不能取消 2025-11-14 FDA 黑框警告与仅限能行走适应症**——致命急性肝衰竭仍是标签上的主导安全限制。
 
 ## 机制与约束
 

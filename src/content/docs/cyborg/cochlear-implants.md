@@ -101,7 +101,7 @@ On **10 Dec 2026**, ClinicalTrials.gov listed **637** studies for the query “c
 
 ## CI vs lifestyle implants (boundary table)
 
-| Feature | Cochlear implant | Lifestyle RFID/NFC / magnet |
+| Feature | Cochlear implant | Lifestyle RFID/NFC / magnet / sensory-augmentation gadgets |
 | --- | --- | --- |
 | Regulatory class | Regulated medical device / prosthesis | Usually not a cleared sensory prosthesis |
 | Clinical pathway | Surgery + audiology mapping | Body-mod / consumer |
@@ -114,7 +114,7 @@ This table exists to stop category errors in “cyborg” discourse—not to ran
 
 - **Deaf-culture and identity debates.** Some communities contest paediatric implantation as cultural erasure; others emphasise language access. This page records that the debate exists; it does not adjudicate it.
 - **MRI safety.** FDA maintains a dedicated cochlear-implant MRI safety page—relevant also to the wiki’s [MRI and implants](/cyborg/mri-and-implants/) lifestyle-chip discussion, which must not be conflated with CI labelling.
-- **Not a grinder project.** CI systems require surgical teams, mapping audiology, and regulated hardware. Framing them next to RFID “chip parties” without that distinction misleads readers.
+- **Not a grinder project.** CI systems require surgical teams, mapping audiology, and regulated hardware. Framing them next to RFID “chip parties” or North Sense–class sensory gadgets without that distinction misleads readers.
 - **Outcome heterogeneity.** FDA’s explicit “no benefit” tail is part of informed expectation-setting.
 
 ## Evidence summary
@@ -142,6 +142,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Cyborg history](/cyborg/cyborg-history/)
 - [MRI and implants](/cyborg/mri-and-implants/)
 - [Implantable sensors](/cyborg/implantable-sensors/)
+- [Sensory augmentation](/cyborg/sensory-augmentation/)
 - [Bionics overview](/bionic/)
 - [Cyborg overview](/cyborg/)
 - [Medical disclaimer](/disclaimer/)

@@ -108,6 +108,10 @@ The educational takeaway is capability ≠ therapy. See [Editing safety](/geneti
 
 ## DIY CRISPR / gene-therapy kits — safety critique
 
+FDA’s self-administration page (opened for this wiki) states that gene therapy products intended for self-administration and “do it yourself” kits to produce gene therapies for self-administration **are being made available to the public** and that **sale of these products is against the law**. FDA warns about safety risks and cautions consumers to ensure any gene therapy they consider is FDA-approved or in a lawful clinical trial. Separately, FDA considers **any use of CRISPR/Cas9 gene editing in humans to be gene therapy**, with human clinical studies requiring an IND before initiation.
+
+
+
 Public reporting and FDA consumer materials converge on a hard distinction:
 
 | Marketing claim (typical) | What evidence/regulation actually say |
