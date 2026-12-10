@@ -175,3 +175,6 @@ EN+ZH; npm check OK.
 ## PMID verify ~19:28 +07
 
 esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 36216435, 35210595, 39222642, 3899825, 15161807, 17065669, 33436817.
+## Deepen ~19:29 +07
+
+- urolithin-a: Whitfield 2025 body text + Zhao 2024 (39487653); no 1000 mg/1 g strings

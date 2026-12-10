@@ -61,6 +61,10 @@ sources:
     title: "Whitfield J et al. (2025). Urolithin A in highly trained male distance runners: performance, recovery, mitochondrial biomarkers. Sports Med 55(12):3183-3200"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39487653/"
+    title: "Zhao H et al. (2024). Urolithin A in resistance-trained male athletes: 8-week RCT. J Int Soc Sports Nutr 21(1):2419388"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -83,6 +87,8 @@ Urolithin A is a metabolite produced by some gut microbiomes from ellagitannins 
 - **Singh et al. (2022).** Randomised, placebo-controlled trial in middle-aged adults (NCT03464500), two doses for 4 months. Muscle strength improved (~12%). Clinically meaningful improvements noted for VO2 peak and 6-minute walk, but peak power output (primary endpoint) did not significantly improve. Plasma acylcarnitines and CRP fell.
 - **Liu et al. (2022).** 66 older adults (mean age 71.7). Urolithin A improved muscle endurance (contractions until fatigue) in first dorsal interosseus and tibialis anterior at 2 months vs placebo; several acylcarnitines, ceramides and CRP were lower at 4 months.
 - **Denk et al. (2025).** Randomised, placebo-controlled trial on age-related immune decline — cited for expanding endpoints beyond muscle.
+- **Whitfield 等（2025）。** 竞技男性长跑运动员海拔训练营双盲平行 RCT（n=42）。**3000 m 计时赛两臂均未显著改善**。尿石素 A 相对安慰剂降低 RPE 并减少赛后肌酸激酶 AUC。有氧能力交互不显著。摘要列有厂商共同作者——解读需带此语境。**不复述方案用量。**
+- **Zhao 等（2024）。** 抗阻训练男性运动员 8 周随机双盲安慰剂对照（n=20）。相对安慰剂，UA 改善最大自主等长收缩与力竭次数；1RM 卧推/深蹲变化未达统计显著。炎症/氧化标记模式混杂。小样本；运动 niche，非长寿试验。
 
 On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 

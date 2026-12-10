@@ -61,6 +61,10 @@ sources:
     title: "Whitfield J et al. (2025). Urolithin A in highly trained male distance runners: performance, recovery, mitochondrial biomarkers. Sports Med 55(12):3183-3200"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39487653/"
+    title: "Zhao H et al. (2024). Urolithin A in resistance-trained male athletes: 8-week RCT. J Int Soc Sports Nutr 21(1):2419388"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -74,12 +78,16 @@ Urolithin A is a metabolite produced by some gut microbiomes from ellagitannins 
 | Muscle strength (middle-aged RCT)? | ~12% improvement reported; peak power (primary) not significantly improved. | RCT |
 | Muscle endurance (older adults)? | Improved contractions-to-fatigue vs placebo at 2 months. | RCT |
 | Immune aging trial? | 2025 randomised trial published (Denk et al.). | RCT |
+| Elite runners (Whitfield 2025)? | Time-trial null; RPE/CK signals vs placebo. | RCT |
+| Resistance athletes (Zhao 2024)? | MVIC/RTF improved; 1RM NS (small n). | RCT |
 
 ## Human evidence
 
 - **Singh et al. (2022).** Randomised, placebo-controlled trial in middle-aged adults (NCT03464500), two doses for 4 months. Muscle strength improved (~12%). Clinically meaningful improvements noted for VO2 peak and 6-minute walk, but peak power output (primary endpoint) did not significantly improve. Plasma acylcarnitines and CRP fell.
 - **Liu et al. (2022).** 66 older adults (mean age 71.7). Urolithin A improved muscle endurance (contractions until fatigue) in first dorsal interosseus and tibialis anterior at 2 months vs placebo; several acylcarnitines, ceramides and CRP were lower at 4 months.
 - **Denk et al. (2025).** Randomised, placebo-controlled trial on age-related immune decline — cited for expanding endpoints beyond muscle.
+- **Whitfield et al. (2025).** Double-blind parallel RCT in competitive male distance runners (n=42) during an altitude training camp. **3000 m time trial was not significantly improved** in either arm. Urolithin A lowered RPE and reduced post-trial creatine kinase AUC vs placebo. Aerobic-capacity interaction was not significant. Manufacturer co-authors are listed — interpret with that context. **No regimen amounts reproduced here.**
+- **Zhao et al. (2024).** Eight-week randomised, double-blind, placebo-controlled trial in resistance-trained male athletes (n=20). Vs placebo, UA improved maximum voluntary isometric contraction and repetitions-to-failure; 1RM bench/squat changes were not statistically significant. Inflammatory/oxidative marker patterns were mixed (between-group CRP favoured UA in the abstract). Small sample; athletic niche, not a longevity trial.
 
 On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
@@ -90,6 +98,8 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 | Liu et al. 2022 | Older adults (n=66 randomised), JAMA Netw Open | Improved muscle endurance (contractions to fatigue) in FDI and TA at 2 months vs placebo; acylcarnitine/ceramide shifts |
 | Singh et al. 2022 (NCT03464500) | Middle-aged adults, ~4 months | ~12% muscle strength improvement; aerobic endurance and 6-min walk signals reported |
 | Dao et al. 2026 systematic review | 5 RCTs (n=236) | 6MWT pooled MD not significant; GRADE low; other outcomes too heterogeneous to pool |
+| Whitfield 2025 | Trained male runners, altitude camp | 3000 m TT null; lower RPE and CK AUC vs placebo |
+| Zhao 2024 | Resistance-trained males, 8 weeks | MVIC/RTF ↑ vs placebo; 1RM NS |
 
 ## Open questions
 
@@ -106,7 +116,8 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
-| UA can improve selected muscle performance measures | A | Singh 2022; Liu 2022 |
+| UA can improve selected muscle performance measures | A | Singh 2022; Liu 2022; Zhao 2024 (selected metrics) |
+| UA improves elite running time-trial performance | Not supported | Whitfield 2025 |
 | UA extends human lifespan | Not supported | — |
 
 ## Limits

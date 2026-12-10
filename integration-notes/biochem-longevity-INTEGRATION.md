@@ -265,3 +265,6 @@ ZH catch-up: ketosis, intermittent fasting, NIA ITP, berberine, SGLT2, taurine e
 ## Evening note 19:27 +07
 
 NAD precursors: Orr MCI (null cognition) + NICE PAD walk benefit. ZH adrenal / apoB / lion’s mane / NAD expanded. Gap pages citicoline & lion’s mane already substantive EN+ZH.
+## Evening note 19:29 +07
+
+Urolithin: Whitfield TT-null + Zhao athletic RCT added. Continues deepen/ZH catch-up; head advancing on enrich/biochem-longevity.
