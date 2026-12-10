@@ -1494,3 +1494,9 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - `genetic/gene-therapy-safety-history` (+zh): Hacein-Bey-Abina *NEJM* 2014 PMID 25295500 — SIN γ-retroviral SCID-X1 n=9; 7/8 T-cell recovery; leukemogenesis unknown at 12–39 mo; prior ~25% leukemia contrast (PubMed 203).
 - `genetic/aav-gene-therapy` (+zh): Day *Drug Safety* 2021 PMID 34383289 — 4 postmarketing TMA cases days 6–11; Chand *J Pediatr* 2021 PMID 33259859 — 3 infants TMA as of 1 Jul 2020 (PubMed 203).
+
+
+## Wave18 append — MRI ASTM/FDA + patisiran OLE (2026-12-10 ~20:20 +07)
+
+- `cyborg/mri-and-implants` (+zh): Shellock *Radiology* 2009 PMID 19789253; FDA guidance media/74201 (HTTP 200, ~1 MB) — ASTM F2503 MR Safe/Conditional/Unsafe.
+- `genetic/rna-therapeutics` (+zh): Adams *Lancet Neurol* 2021 PMID 33212063 — global OLE 12-mo interim mNIS+7 −4.0; AE/death counts (PubMed 203).
