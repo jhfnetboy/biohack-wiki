@@ -29,6 +29,10 @@ sources:
     title: "Nair KS et al. (2006). DHEA in elderly women and DHEA or testosterone in elderly men. N Engl J Med 355(16):1647-59"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32675010/"
+    title: "Qin Y et al. (2020). DHEA supplementation and lipid profile: SR and dose-response MA of RCTs. Nutr Metab Cardiovasc Dis 30(9):1465-1475"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/24794824/"
     title: "Maggio M et al. (2015). DHEA and cognitive function in the elderly: review of observational human studies. J Steroid Biochem Mol Biol 145:281-92"
     accessed: "2026-12-10"
@@ -76,6 +80,8 @@ DHEA (dehydroepiandrosterone) is an adrenal steroid that the body converts into 
 | Is there an approved use? | Yes: intravaginal prasterone for menopausal vulvovaginal atrophy (EU) and dyspareunia (US). | Drug reviews |
 
 ## Human evidence
+- **Qin et al. (2020).** Systematic review/meta of 23 RCTs of DHEA supplementation on lipids: no significant pooled change in total cholesterol, LDL-C or triglycerides vs control; **HDL-C may decrease**. Authors call for longer RCTs with major adverse cardiac events — a cardiometabolic caution against wellness “hormone optimisation” framing. **No regimen amounts reproduced.**
+
 
 - **Nair et al. (2006).** Elderly women took DHEA and elderly men took DHEA, low-dose testosterone or placebo for 2 years. DHEA raised DHEA-S levels but had no significant effect on body composition, peak oxygen uptake, muscle strength or insulin sensitivity, and no quality-of-life gain. Women on DHEA had a small rise in bone density at the ultradistal radius. The authors concluded neither hormone had "physiologically relevant beneficial effects".
 - **Maggio et al. (2015).** Review of observational human studies (1994–2013) on DHEA/S and cognitive domains in older adults: mixed cross-sectional/longitudinal signals; neurosteroid biology is discussed but DHEA is **not** established as a proven cognitive drug. Distinct from the Nair/Cochrane intervention lane.
