@@ -1543,3 +1543,8 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - `genetic/crispr-cas9` (+zh): Jinek *Science* 2012 PMID 22745249 — crRNA:tracrRNA; HNH complementary / RuvC-like noncomplementary strand cleavage; single-guide chimera (PubMed 203).
 - `genetic/polygenic-scores` (+zh): Martin *Nat Genet* 2019 PMID 30926966 — clinical PRS several-fold more accurate in European ancestry; Eurocentric GWAS disparity risk (PubMed 203).
+
+
+## Wave26 append — Cong/Mali 2013 mammalian editing numbers (2026-12-10 ~20:55 +07)
+
+- `genetic/crispr-cas9` (+zh): Cong PMID 23287718 multiplex/nickase human+mouse; Mali PMID 23287722 AAVS1 rates 10–25%/8–13%/2–4% + ~190k gRNA resource (PubMed 203).
