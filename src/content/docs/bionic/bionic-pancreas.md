@@ -159,3 +159,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Continuous glucose monitoring](/quantified-self/cgm/)
 - [Cochlear implants](/bionic/cochlear-implants/)
 - [Medical disclaimer](/disclaimer/)
+- [Closed-loop insulin delivery (artificial pancreas) and CGM: the randomised evidence](/studies/closed-loop-insulin-delivery/)

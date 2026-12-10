@@ -1,0 +1,90 @@
+---
+title: "ApoB 与致动脉粥样硬化脂蛋白"
+titleZh: "ApoB 与致动脉粥样硬化脂蛋白"
+description: "为何载脂蛋白 B 被认为可统一 LDL-C 与非 HDL-C 的致动脉粥样硬化风险、叙事与系统综述结论，以及这与降甘油三酯试验的关系。本页不是医疗建议。"
+entityType: "topic"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "apolipoprotein B"
+  - "non-HDL-C"
+  - "LDL particle number"
+  - "atherogenic lipoproteins"
+evidenceLevel: "B"
+layer: "observe"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Laboratory analyte. Drug therapy targets (statins, icosapent ethyl, etc.) are regulated separately."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31642874/"
+    title: "Sniderman AD et al. (2019). Apolipoprotein B particles and cardiovascular disease: a narrative review. JAMA Cardiol 4(12):1287-1295"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38700053/"
+    title: "Sniderman AD et al. (2024). Discordance among apoB, non-HDL-C and triglycerides. Eur Heart J 45(27):2410-2418"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40681368/"
+    title: "Sehayek D et al. (2025). ApoB, LDL-C and non-HDL-C as markers of cardiovascular risk: systematic review. J Clin Lipidol 19(4):844-859"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+    title: "Bhatt DL et al. (2019). REDUCE-IT (triglycerides and CV outcomes). N Engl J Med 380(1):11-22"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33190147/"
+    title: "Nicholls SJ et al. (2020). STRENGTH omega-3 trial. JAMA 324(22):2268-2280"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c1a2828-1583-4414-ab22-a60480e8e508"
+    title: "DailyMed. VASCEPA (icosapent ethyl) label — triglyceride-related CV risk indication"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415637/"
+    title: "Manson JE et al. (2019). VITAL n-3 arm. N Engl J Med 380(1):23-32"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=apolipoprotein%20B%20cardiovascular"
+    title: "ClinicalTrials.gov search: apolipoprotein B cardiovascular (checked 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28304224/"
+    title: "Sabatine MS et al. (2017). Evolocumab and clinical outcomes in patients with CVD (FOURIER). N Engl J Med 376(18):1713-1722"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 19
+---
+载脂蛋白 B（apoB）位于致动脉粥样硬化脂蛋白颗粒（LDL、VLDL、残余颗粒）上。每个颗粒有一个 apoB，故血 apoB 浓度追踪颗粒数。脂质学家认为当 LDL-C、非 HDL-C 与甘油三酯不一致时，这可澄清风险。本页概括近期综述。不是处方指南。
+
+## 一览
+
+| 问题 | 简短答案 | 证据 |
+| --- | --- | --- |
+| apoB 在概念上增加什么？ | 在 LDL-C 之外统一致动脉粥样硬化颗粒负荷。 | 叙事综述 |
+| 与非 HDL-C / TG 不一致？ | 2024 年分析讨论其临床意义。 | 综述/分析 |
+| 降 TG 总是减少事件吗？ | 取决于药物（REDUCE-IT vs STRENGTH）。 | 大型 RCT |
+
+## 证据
+
+- **Sniderman 等（2019）。** 叙事综述结论：apoB“统一、放大并简化”传统血脂标志关于 apoB 脂蛋白致动脉粥样硬化风险的信息。
+- **Sniderman 等（2024）。** 讨论 apoB、非 HDL-C 与甘油三酯不一致及预防含义。
+- **Sehayek 等（2025）。** apoB、LDL-C 与非 HDL-C 作为 CV 风险标志的系统综述。
+- 结局背景：[icosapent ethyl](/zh-cn/biochemical/metabolic/omega-3/) 在 REDUCE-IT 降低事件；混合高剂量 omega-3 CA 在 STRENGTH 未降低——甘油三酯相关策略具有制剂特异性。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| ApoB 是致动脉粥样硬化颗粒数的连贯标志 | B | Sniderman 2019；Sehayek 2025 |
+| 任何降 TG 补充剂等同 REDUCE-IT | A，不支持 | STRENGTH 2020 vs REDUCE-IT 2019 |
+
+## 另见
+
+- [Omega-3 脂肪酸](/zh-cn/biochemical/metabolic/omega-3/)
+- [胰岛素抵抗](/zh-cn/biochemical/metabolic/insulin-resistance/)
+- [代谢健康总览](/zh-cn/biochemical/metabolic/)

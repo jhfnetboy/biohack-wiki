@@ -1,0 +1,100 @@
+---
+title: "维生素 D 与心血管代谢结局"
+titleZh: "维生素 D 与心血管代谢结局"
+description: "维生素 D 用于癌症、心血管疾病与死亡率的大型 RCT：VITAL 与 D-Health 结果、其显示与未显示之处，以及为何“优化”宣传超出试验。本页不是医疗建议。"
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "cholecalciferol"
+  - "25-hydroxyvitamin D"
+  - "VITAL"
+  - "D-Health"
+compoundClass:
+  - "secosteroid vitamin / hormone precursor"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "US: sold as a dietary supplement and as prescription vitamin D analogues for specific deficiency and bone indications. Large prevention RCTs tested supplemental vitamin D3."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415629/"
+    title: "Manson JE et al. (2019). Vitamin D supplements and prevention of cancer and cardiovascular disease (VITAL). N Engl J Med 380(1):33-44"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31733345/"
+    title: "Manson JE et al. (2020). Principal results of VITAL and updated meta-analyses of relevant vitamin D trials. J Steroid Biochem Mol Biol 198:105522"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35026158/"
+    title: "Neale RE et al. (2022). The D-Health Trial: vitamin D and mortality. Lancet Diabetes Endocrinol 10(2):120-128"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37380191/"
+    title: "Thompson B et al. (2023). Vitamin D supplementation and major cardiovascular events: D-Health RCT. BMJ 381:e075230"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36715270/"
+    title: "Pham H et al. (2023). Vitamin D supplementation and cognition — D-Health analyses. J Am Geriatr Soc 71(6):1773-1784"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/search?term=vitamin%20D%20cardiovascular"
+    title: "ClinicalTrials.gov search: vitamin D cardiovascular (records checked 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32789616/"
+    title: "Tice JA et al. (2020). Commentary on VITAL vitamin D results. J Gen Intern Med"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415637/"
+    title: "Manson JE et al. (2019). Marine n-3 fatty acids and prevention of CVD and cancer (VITAL omega-3 arm; shared trial platform). N Engl J Med 380(1):23-32"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 10
+---
+维生素 D 既是营养素也是激素前体。缺乏会导致佝偻病与骨软化症；在骨骼之外，大型随机试验检验补充剂能否在总体健康成人中预防癌症、心脏病或死亡。本页介绍这些预防试验。不是已确诊缺乏的治疗指南，也不提供剂量。
+
+## 一览
+
+| 问题 | 简短答案 | 证据 |
+| --- | --- | --- |
+| 预防癌症或主要 CVD（美国 VITAL）？ | 两个主要终点均否。 | 大型 RCT |
+| 降低全因死亡率（澳大利亚 D-Health）？ | 否（HR 1.04）。 | 大型 RCT |
+| D-Health 主要 CVD 事件？ | HR 0.91（0.81–1.01）；绝对差值小。 | 大型 RCT |
+
+## 简史
+
+维生素 D 从佝偻病预防扩展到 2000–2010 年代的“万能”叙事。大型结局 RCT（VITAL、D-Health）在总体充足成人中检验肿瘤与 CVD 预防声称——对这些主要终点大体令人失望。
+
+## 人体证据
+
+- **VITAL 维生素 D 组（Manson 等 2019）。** 25,871 名美国成人（含 5,106 名黑人参与者），中位 5.3 年。维生素 D vs 安慰剂：浸润性癌症 HR 0.96（0.88–1.06）；主要心血管事件 HR 0.97（0.85–1.12）。全因死亡率 HR 0.99（0.87–1.12）。
+- **D-Health 死亡率（Neale 等 2022）。** 21,315 名澳大利亚成人；干预 5 年，中位随访 5.7 年。全因死亡率 HR 1.04（0.93–1.18）；CVD 死亡 HR 0.96；癌症死亡 HR 1.15。
+- **D-Health 主要 CVD（Thompson 等 2023）。** 21,302 人分析中，主要 CVD：安慰剂 6.6%，维生素 D 6.0%（HR 0.91，0.81–1.01）。作者认为可能降低事件，但绝对风险差小（约 −5.8/1000；其标准化估计 NNT≈172）。心梗 HR 0.81；卒中 HR 0.99。
+
+## 争议
+
+- 针对癌症或心脏预防的“优化 25-OH-D”营销不被 VITAL 主要结果支持。
+- 这些大型试验中基线缺乏并不常见；结果未必适用于治疗明确缺乏。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| 补充维生素 D 预防健康成人癌症 | A，不支持 | VITAL 2019 |
+| 补充维生素 D 预防主要 CVD（VITAL 主要） | A，不支持 | VITAL 2019 |
+| 补充维生素 D 降低全因死亡率 | A，不支持 | D-Health 2022 |
+
+## 局限
+
+不提供剂量、目标 25-OH-D 或产品建议。
+
+## 另见
+
+- [Omega-3 脂肪酸](/zh-cn/biochemical/metabolic/omega-3/)
+- [代谢健康总览](/zh-cn/biochemical/metabolic/)

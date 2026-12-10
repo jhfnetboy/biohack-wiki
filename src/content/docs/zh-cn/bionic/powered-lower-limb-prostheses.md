@@ -134,3 +134,4 @@ sidebar:
 - [主动肌-拮抗肌肌神经接口](/zh-cn/bionic/agonist-antagonist-myoneural-interface/)
 - [外骨骼](/zh-cn/bionic/exoskeletons/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [外骨骼与动力假肢：研究测量了什么](/zh-cn/studies/exoskeletons-and-powered-prostheses/)

@@ -1,17 +1,54 @@
 ---
 title: "Cellular & Regenerative"
 titleZh: "细胞与再生"
-description: "Living cells and tissue as parts: stem cells, reprogramming, and tissue engineering. Educational stub. No protocols or clinics."
+description: "Living cells and tissue as parts: stem cells, reprogramming, epigenetic clocks and tissue engineering — academic origins, landmark papers and milestones. Educational; no protocols or clinics."
 entityType: "navigation"
 domain: "cellular"
 domains:
   - "cellular"
 evidenceLevel: "unrated"
-lastReviewed: "2026-11-20"
+lastReviewed: "2026-12-10"
 status: "reviewed"
 goals:
   - restore
   - extend
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13951335/"
+    title: "Gurdon JB (1962). The developmental capacity of nuclei taken from intestinal epithelium cells of feeding tadpoles. J Embryol Exp Morphol 10:622-40"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13464965/"
+    title: "Thomas ED et al. (1957). Intravenous infusion of bone marrow in patients receiving radiation and chemotherapy. N Engl J Med 257:491-6"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/8493529/"
+    title: "Langer R, Vacanti JP (1993). Tissue engineering. Science 260:920-6. doi:10.1126/science.8493529"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/9804556/"
+    title: "Thomson JA et al. (1998). Embryonic stem cell lines derived from human blastocysts. Science 282:1145-7. doi:10.1126/science.282.5391.1145"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/16904174/"
+    title: "Takahashi K, Yamanaka S (2006). Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors. Cell 126:663-76. doi:10.1016/j.cell.2006.07.024"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18035408/"
+    title: "Takahashi K et al. (2007). Induction of pluripotent stem cells from adult human fibroblasts by defined factors. Cell 131:861-72. doi:10.1016/j.cell.2007.11.019"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24138928/"
+    title: "Horvath S (2013). DNA methylation age of human tissues and cell types. Genome Biol 14:R115. doi:10.1186/gb-2013-14-10-r115"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27984723/"
+    title: "Ocampo A et al. (2016). In vivo amelioration of age-associated hallmarks by partial reprogramming. Cell 167:1719-33. doi:10.1016/j.cell.2016.11.052"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.nobelprize.org/prizes/medicine/2012/summary/"
+    title: "Nobel Prize in Physiology or Medicine 2012 (Gurdon and Yamanaka, for reprogramming mature cells to pluripotency)"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
@@ -19,3 +56,59 @@ sidebar:
 import DomainLanding from '../../../components/landing/DomainLanding.astro';
 
 <DomainLanding slug="cellular" />
+
+## Academic origins
+
+Regenerative medicine grew from a single provocative question: can a specialized cell be sent back to an earlier, more flexible state?
+
+- **1957** — E. Donnall Thomas performed the first human bone-marrow infusions, the seed of [hematopoietic stem-cell transplantation](/cellular/hsct/), the oldest routine cell therapy (Thomas et al., 1957).
+- **1962** — John Gurdon showed a frog egg could reprogram the nucleus of a mature intestinal cell into a whole tadpole, proving specialization is reversible (Gurdon, 1962).
+- **1993** — Robert Langer and Joseph Vacanti defined **tissue engineering** as a field, combining cells with scaffolds (Langer & Vacanti, 1993). See [Tissue engineering](/cellular/tissue-engineering/).
+- **1998** — James Thomson derived the first human embryonic stem-cell lines (Thomson et al., 1998), opening — and politically complicating — human pluripotent-cell research.
+- **2006–2007** — Shinya Yamanaka reprogrammed mouse then human skin cells into [induced pluripotent stem cells](/cellular/ipsc/) with four factors (Takahashi & Yamanaka, 2006; Takahashi et al., 2007), sidestepping embryos and winning the **2012 Nobel Prize** with Gurdon.
+- **2013** — Steve Horvath's [epigenetic clock](/cellular/epigenetic-clocks/) made "biological age" measurable from DNA methylation (Horvath, 2013).
+- **2016** — Ocampo et al. showed cyclic *partial* reprogramming reversed ageing signs in mice without turning cells cancerous, launching the [partial-reprogramming](/cellular/partial-reprogramming/) rejuvenation field.
+
+## Landmark papers
+
+| Year | Contribution | Reference |
+| --- | --- | --- |
+| 1957 | First human bone-marrow transplantation | Thomas et al., N Engl J Med |
+| 1962 | Nuclear reprogramming (cloned frog) | Gurdon, J Embryol Exp Morphol |
+| 1993 | Tissue engineering defined | Langer & Vacanti, Science |
+| 1998 | First human embryonic stem-cell lines | Thomson et al., Science |
+| 2006 | Mouse iPSCs from four factors | Takahashi & Yamanaka, Cell |
+| 2007 | Human iPSCs | Takahashi et al., Cell |
+| 2013 | DNA-methylation age ("epigenetic clock") | Horvath, Genome Biol |
+| 2016 | Partial reprogramming rejuvenates mice | Ocampo et al., Cell |
+
+Each entry page lists its own full, verified source set.
+
+## Milestones and approvals (sourced)
+
+- **2012** — Nobel Prize in Physiology or Medicine to Gurdon and Yamanaka for cellular reprogramming.
+- **2024** — FDA approved the first mesenchymal stromal-cell therapy, Ryoncil (remestemcel-L), for paediatric steroid-refractory graft-versus-host disease; see [MSC therapy](/cellular/msc-therapy/).
+- **2024** — FDA approved Symvess, an acellular tissue-engineered vessel; see [Tissue engineering](/cellular/tissue-engineering/).
+- **2026** — First conditional approval of an iPSC-derived cell product (for a blood disorder) in Japan; see [iPSCs](/cellular/ipsc/).
+
+Dates and approvals are documented on the linked entry pages.
+
+## Key concepts in this group
+
+- [Induced pluripotent stem cells (iPSCs)](/cellular/ipsc/)
+- [Partial (epigenetic) reprogramming](/cellular/partial-reprogramming/)
+- [Epigenetic clocks](/cellular/epigenetic-clocks/)
+- [Telomeres and telomerase](/cellular/telomeres/)
+- [Hematopoietic stem-cell transplantation](/cellular/hsct/)
+- [Mesenchymal stromal-cell (MSC) therapy](/cellular/msc-therapy/)
+- [CAR-T and engineered cell therapy](/cellular/car-t/)
+- [Exosomes and extracellular vesicles](/cellular/exosomes/)
+- [Therapeutic plasma exchange and "young blood"](/cellular/plasma-exchange/)
+- [Tissue engineering and organoids](/cellular/tissue-engineering/)
+- [Platelet-rich plasma (PRP)](/cellular/prp/)
+- [Stem cell clinics and unproven therapies](/cellular/stem-cell-clinics/)
+- [Cellular senescence, SASP and senolytics](/cellular/senescence-sasp/)
+- [Xenotransplantation (gene-edited pig organs)](/cellular/xenotransplantation/)
+- [Organoids](/cellular/organoids/)
+
+See also [Evidence and safety](/overview/evidence-and-safety/) for how claims on this site are graded.

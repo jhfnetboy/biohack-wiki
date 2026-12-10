@@ -1,0 +1,121 @@
+---
+title: "SGLT2 inhibitors"
+titleZh: "SGLT2 抑制剂"
+description: "Sodium-glucose cotransporter-2 inhibitors in type 2 diabetes and heart failure: EMPA-REG outcomes, class kidney meta-analysis, labelled indications, and genital-infection risk."
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "empagliflozin"
+  - "dapagliflozin"
+  - "canagliflozin"
+  - "Jardiance"
+  - "Flozins"
+compoundClass:
+  - "sodium-glucose cotransporter 2 (SGLT2) inhibitor"
+approvedProducts:
+  - "Jardiance (empagliflozin) and other class members — labelled for glycemic control and selected CV/HF indications"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Prescription drugs. Empagliflozin (Jardiance) is labelled to reduce CV death in adults with T2DM and established CVD, for heart-failure outcomes, and for glycemic control with diet and exercise (DailyMed)."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26378978/"
+    title: "Zinman B et al. (2015). Empagliflozin, cardiovascular outcomes, and mortality in T2DM (EMPA-REG OUTCOME). N Engl J Med 373(22):2117-28"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31495651/"
+    title: "Neuen BL et al. (2019). SGLT2 inhibitors for prevention of kidney failure in T2DM: systematic review and meta-analysis. Lancet Diabetes Endocrinol 7(11):845-854"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1782b947-4a72-4feb-a488-1469d9af82bd"
+    title: "DailyMed. JARDIANCE (empagliflozin) — FDA prescribing information"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31032602/"
+    title: "Kluger AY et al. (2018). Cardiorenal outcomes in CANVAS, DECLARE-TIMI 58, and EMPA-REG: systematic review. Rev Cardiovasc Med 19(2):41-49"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32979427/"
+    title: "Yu J et al. (2021). Heterogeneity of SGLT2i effects across EMPA-REG, CANVAS, DECLARE, CREDENCE. Int J Cardiol 324:165-172"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38323492/"
+    title: "Wanner C et al. (2024). How do SGLT2 inhibitors protect the kidney? EMPA-REG mediation analysis. Nephrol Dial Transplant 39(9):1504-1513"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=empagliflozin%20cardiovascular"
+    title: "ClinicalTrials.gov search: empagliflozin cardiovascular (checked 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31081589/"
+    title: "Nassif ME et al. (2019). Effects of SGLT2 inhibitors on heart failure. Diabetes Obes Metab 21 Suppl 2:19-23"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32990681/"
+    title: "Miller RA et al. (2020). Canagliflozin extends life span in male but not female heterogeneous mice. JCI Insight 5(21)"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 13
+---
+
+SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outcome trials transformed them from glucose drugs into heart-failure and kidney-protection medicines for selected patients. This page covers landmark trial results and labelled uses. It gives no doses.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| EMPA-REG primary CV outcome? | Lower with empagliflozin (10.5% vs 12.1%, HR 0.86). | Large RCT |
+| CV death / HF hospitalisation? | Lower (38% and 35% relative reductions in EMPA-REG abstract). | Large RCT |
+| Kidney failure in T2DM (class)? | Meta-analysis supports kidney protection. | Meta-analysis |
+| Common adverse effect? | Genital infections increased. | Trial safety |
+
+## Human evidence
+
+- **EMPA-REG OUTCOME (Zinman et al. 2015).** 7,020 people with T2DM at high CV risk; median observation 3.1 years. Primary outcome 10.5% vs 12.1% (HR 0.86, 95.02% CI 0.74–0.99). CV death 3.7% vs 5.9%; heart-failure hospitalisation 2.7% vs 4.1%; all-cause death 5.7% vs 8.3%. Myocardial infarction and stroke rates were not significantly different. Genital infections increased; other adverse events were not increased overall in the abstract summary.
+- **Neuen et al. (2019).** Systematic review and meta-analysis of SGLT2 inhibitors for preventing kidney failure in T2DM — opened for class kidney evidence (full numeric extraction not repeated here beyond the citation).
+- Class reviews spanning CANVAS, DECLARE-TIMI 58, CREDENCE and EMPA-REG discuss cardiorenal consistency and heterogeneity (Kluger 2018; Yu 2021).
+
+## Regulation
+
+Jardiance (empagliflozin) DailyMed indications include: reducing cardiovascular death and heart-failure hospitalisation in adults with heart failure; reducing cardiovascular death in adults with type 2 diabetes and established cardiovascular disease; and improving glycemic control with diet and exercise in adults with type 2 diabetes. Other class members have overlapping but not identical labels. These are prescription-only medicines.
+
+## Aging / ITP note
+
+Miller et al. (2020) reported that canagliflozin extended lifespan in genetically heterogeneous **male** but not female mice — an ITP-adjacent sex-dimorphic finding. That does **not** create a human longevity indication; human outcome trials (EMPA-REG and peers) remain the clinical evidence base for labeled cardiorenal use. See [NIA ITP](/goals/longevity/nia-itp/).
+
+## Open questions
+
+- How much of CV/kidney benefit is glucose-independent?
+- Role in non-diabetic heart failure and CKD — already expanding labels; longevity extrapolation still speculative
+- Genital infection and euglycemic DKA risk communication for wellness audiences
+
+## Controversies and risks
+
+- **Not a wellness supplement.** Outcome benefits were shown in labelled disease populations, not in healthy biohackers.
+- **Volume depletion, ketoacidosis risk signals, and genital/urogenital infections** appear in labels and trials; individual risk assessment is clinical.
+- **Off-label longevity use** has no outcome-trial support of the EMPA-REG kind.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Empagliflozin reduces major CV events / CV death in high-risk T2DM | A | EMPA-REG 2015 |
+| Class kidney protection in T2DM | A | Neuen 2019 |
+| Benefit proven in healthy non-diabetic adults for longevity | Not supported | — |
+
+## Limits
+
+No doses, brand switching advice, or self-treatment guidance.
+
+## See also
+
+- [GLP-1 agonists](/peptides/glp-1-agonists/)
+- [Insulin resistance](/biochemical/metabolic/insulin-resistance/)
+- [Metabolic health overview](/biochemical/metabolic/)

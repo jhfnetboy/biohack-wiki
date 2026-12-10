@@ -9,6 +9,35 @@ domains:
 evidenceLevel: "unrated"
 lastReviewed: "2026-11-20"
 status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27442063/"
+    title: "Swan M (2013). The Quantified Self: fundamental disruption in big data science and biological discovery. Big Data 1:85-99"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13089671/"
+    title: "Aserinsky E, Kleitman N (1953). Regularly occurring periods of eye motility, and concomitant phenomena, during sleep. Science 118:273-4"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13908591/"
+    title: "Holter NJ (1961). New method for heart studies. Science 134:1214-20"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18048890/"
+    title: "Severinghaus JW (2007). Takuo Aoyagi: discovery of pulse oximetry. Anesth Analg 105:S1-S4"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32897239/"
+    title: "Fuller D et al. (2020). Reliability and validity of commercially available wearable devices for measuring steps, energy expenditure, and heart rate: systematic review. JMIR Mhealth Uhealth 8:e18694"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33326721/"
+    title: "Sjoding MW et al. (2020). Racial bias in pulse oximetry measurement. N Engl J Med 383:2477-8"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/denovo.cfm?ID=DEN180044"
+    title: "FDA De Novo DEN180044: Apple ECG app, granted 11 Sep 2018"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
@@ -16,3 +45,40 @@ sidebar:
 import DomainLanding from '../../../components/landing/DomainLanding.astro';
 
 <DomainLanding slug="quantified-self" />
+
+## From self-tracking movement to clinical sensors
+
+"Quantified self" was coined in 2007 by *Wired* editors Gary Wolf and Kevin Kelly for people using devices and data to learn about themselves. Swan (2013) described how cheap sensors turned this into a wider data-science phenomenon. But the measurements long predate the name, and the field now spans hobby trackers and FDA-cleared diagnostics.
+
+### A short timeline
+
+| Year | Milestone | Source |
+| --- | --- | --- |
+| 1953 | Aserinsky and Kleitman describe REM sleep, the basis of all sleep staging | Aserinsky 1953 |
+| 1961 | Holter publishes continuous ambulatory ECG, the ancestor of wearable ECG | Holter 1961 |
+| 1972 | Takuo Aoyagi invents pulse oximetry; instruments marketed from ~1978 | Severinghaus 2007 |
+| 2007 | Wolf and Kelly coin "the Quantified Self" | Swan 2013 |
+| 2018 | FDA clears the first consumer smartwatch ECG app (Apple, De Novo DEN180044) and the first app contraceptive (Natural Cycles) | FDA DEN180044 |
+| 2020 | Sjoding and colleagues document racial bias in pulse oximetry, reshaping how sensor accuracy is judged | Sjoding 2020 |
+
+### What the evidence keeps showing
+
+- **Heart rate is accurate; calories are not.** Across devices, resting and steady-state heart rate track well, but energy-expenditure estimates are unreliable (Fuller 2020).
+- **A sensor reading is not a diagnosis.** Watch ECG, SpO2 and blood-pressure features range from FDA-cleared to general-wellness, and accuracy varies by context and skin tone.
+- **Context decides value.** The same number can guide care in a clinic and mislead at home.
+
+### Concepts in this domain
+
+- [Sleep tracking](/quantified-self/sleep-tracking/)
+- [Consumer wearables](/quantified-self/consumer-wearables/)
+- [Wearable ECG and AFib detection](/quantified-self/wearable-ecg-afib/)
+- [VO2max estimation](/quantified-self/vo2max-estimation/)
+- [Home blood tests](/quantified-self/home-blood-tests/)
+- [Body composition: DEXA vs BIA](/quantified-self/body-composition/)
+- [Pulse oximetry](/quantified-self/pulse-oximetry/)
+- [Cuffless blood pressure](/quantified-self/cuffless-blood-pressure/)
+- [Step counting](/quantified-self/step-counting/)
+- [Cycle and fertility tracking](/quantified-self/cycle-tracking/)
+- [Wearable health-data privacy](/quantified-self/wearable-health-data-privacy/)
+- [Heart-rate variability](/quantified-self/hrv/)
+

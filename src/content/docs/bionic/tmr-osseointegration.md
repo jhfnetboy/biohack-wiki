@@ -155,3 +155,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Agonist-antagonist myoneural interface](/bionic/agonist-antagonist-myoneural-interface/)
 - [Editorial policy](/policies/editorial/)
 - [Medical disclaimer](/disclaimer/)
+- [Targeted muscle reinnervation: nerve transfers for prosthesis control and pain](/studies/targeted-muscle-reinnervation/)

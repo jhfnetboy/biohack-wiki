@@ -9,6 +9,35 @@ domains:
 evidenceLevel: "unrated"
 lastReviewed: "2026-11-20"
 status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27442063/"
+    title: "Swan M (2013). The Quantified Self: fundamental disruption in big data science and biological discovery. Big Data 1:85-99"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13089671/"
+    title: "Aserinsky E, Kleitman N (1953). Regularly occurring periods of eye motility, and concomitant phenomena, during sleep. Science 118:273-4"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13908591/"
+    title: "Holter NJ (1961). New method for heart studies. Science 134:1214-20"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18048890/"
+    title: "Severinghaus JW (2007). Takuo Aoyagi: discovery of pulse oximetry. Anesth Analg 105:S1-S4"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32897239/"
+    title: "Fuller D et al. (2020). Reliability and validity of commercially available wearable devices. JMIR Mhealth Uhealth 8:e18694"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33326721/"
+    title: "Sjoding MW et al. (2020). Racial bias in pulse oximetry measurement. N Engl J Med 383:2477-8"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/denovo.cfm?ID=DEN180044"
+    title: "FDA De Novo DEN180044: Apple ECG app, granted 11 Sep 2018"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
@@ -16,3 +45,40 @@ sidebar:
 import DomainLanding from '../../../../components/landing/DomainLanding.astro';
 
 <DomainLanding slug="quantified-self" />
+
+## 从自我追踪运动到临床级传感器
+
+"自我量化"（Quantified Self）一词由《连线》编辑 Gary Wolf 和 Kevin Kelly 于 2007 年提出，指用设备和数据了解自身的人群；Swan（2013）描述了廉价传感器如何把它变成更广泛的数据科学现象。但这些测量本身远早于这个名字，如今这一领域横跨从爱好者手环到 FDA 批准的诊断设备。
+
+### 简要时间线
+
+| 年份 | 里程碑 | 来源 |
+| --- | --- | --- |
+| 1953 | Aserinsky 与 Kleitman 描述 REM 睡眠，所有睡眠分期的基础 | Aserinsky 1953 |
+| 1961 | Holter 发表连续动态心电图，可穿戴 ECG 的前身 | Holter 1961 |
+| 1972 | 青柳卓雄发明脉搏血氧仪，约 1978 年起上市 | Severinghaus 2007 |
+| 2007 | Wolf 与 Kelly 提出"自我量化" | Swan 2013 |
+| 2018 | FDA 批准首个消费级智能手表 ECG 应用（Apple，De Novo DEN180044）和首个应用避孕（Natural Cycles） | FDA DEN180044 |
+| 2020 | Sjoding 等记录脉搏血氧仪的种族偏差，改变了评判传感器准确性的方式 | Sjoding 2020 |
+
+### 证据反复显示的
+
+- **心率准，热量不准。** 各设备的静息与稳态心率追踪良好，但能量消耗估算不可靠（Fuller 2020）。
+- **传感器读数不是诊断。** 手表的 ECG、血氧和血压功能从 FDA 批准到一般健康用途不等，准确性因场景和肤色而异。
+- **场景决定价值。** 同一个数字在诊室可指导诊疗，在家可能误导。
+
+### 本领域的概念
+
+- [睡眠追踪](/zh-cn/quantified-self/sleep-tracking/)
+- [消费级可穿戴设备](/zh-cn/quantified-self/consumer-wearables/)
+- [可穿戴 ECG 与房颤检测](/zh-cn/quantified-self/wearable-ecg-afib/)
+- [VO2max 估算](/zh-cn/quantified-self/vo2max-estimation/)
+- [家用血检](/zh-cn/quantified-self/home-blood-tests/)
+- [身体成分：DEXA 与 BIA](/zh-cn/quantified-self/body-composition/)
+- [脉搏血氧](/zh-cn/quantified-self/pulse-oximetry/)
+- [无袖带血压](/zh-cn/quantified-self/cuffless-blood-pressure/)
+- [计步](/zh-cn/quantified-self/step-counting/)
+- [经期与生育追踪](/zh-cn/quantified-self/cycle-tracking/)
+- [可穿戴健康数据隐私](/zh-cn/quantified-self/wearable-health-data-privacy/)
+- [心率变异性](/zh-cn/quantified-self/hrv/)
+

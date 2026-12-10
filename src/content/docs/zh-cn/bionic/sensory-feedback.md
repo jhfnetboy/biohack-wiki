@@ -164,3 +164,4 @@ sidebar:
 - [仿生手](/zh-cn/bionic/bionic-hands/)
 - [犹他阵列](/zh-cn/neurohacking/bci/utah-array/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [仿生肢体中的感觉反馈：用神经刺激恢复触觉](/zh-cn/studies/sensory-feedback-bionic-limbs/)

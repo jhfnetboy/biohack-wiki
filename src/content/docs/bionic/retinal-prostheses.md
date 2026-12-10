@@ -146,3 +146,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Utah array](/neurohacking/bci/utah-array/)
 - [Sensory feedback for prostheses](/bionic/sensory-feedback/)
 - [Medical disclaimer](/disclaimer/)
+- [Retinal prostheses: Argus II, subretinal implants and PRIMA](/studies/retinal-prostheses/)

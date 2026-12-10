@@ -155,3 +155,4 @@ sidebar:
 - [主动肌-拮抗肌肌神经接口](/zh-cn/bionic/agonist-antagonist-myoneural-interface/)
 - [编辑方针](/zh-cn/policies/editorial/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [靶向肌肉神经移植：用于假肢控制与疼痛的神经转移](/zh-cn/studies/targeted-muscle-reinnervation/)

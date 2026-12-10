@@ -164,3 +164,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Bionic hands](/bionic/bionic-hands/)
 - [Utah array](/neurohacking/bci/utah-array/)
 - [Medical disclaimer](/disclaimer/)
+- [Sensory feedback in bionic limbs: nerve stimulation that restores touch](/studies/sensory-feedback-bionic-limbs/)

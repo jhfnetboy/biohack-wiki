@@ -52,3 +52,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Survodutide](/peptides/survodutide/)
 - [Import Alert 66-80](/regulation/import-alert-66-80/)
 - [Research-use labeling notes](/regulation/research-use-peptides-us/)
+- [Retatrutide: phase 2 trials and the TRIUMPH-1 phase 3 result](/trials/retatrutide-phase-2-3/)
