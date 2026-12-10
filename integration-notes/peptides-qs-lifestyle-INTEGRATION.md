@@ -1,7 +1,7 @@
 # Integration notes — peptides, quantified-self, lifestyle
 
 Branch: `enrich/peptides-qs-lifestyle` (writer: peptides / quantified-self / lifestyle).
-Updated 2026-12-10 (UTC+7), at branch head `e646cb2`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
+Updated 2026-12-10 (UTC+7), at branch head `126c479`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
 All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Thai pages were created. `npm run check` and `SITE_URL=https://biohack-wiki.pages.dev npm run build` both pass. Nothing was deployed.
 
 ---
@@ -22,6 +22,7 @@ All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Tha
 | KPV | peptides | 11 | New, critical framing |
 | LL-37 | peptides | 9 | New, critical framing (topical trials missed main endpoint; FDA lacks human safety data) |
 | Dihexa | peptides | 11 | New, critical framing (retraction, notice of concern) |
+| Emideltide (DSIP) | peptides | 8 | New, critical framing: conflicting old insomnia double-blind studies (Schneider-Helmert 1987 vs Bes 1992); FDA 2026 PCAC briefing found insufficient evidence of effectiveness and proposed not adding emideltide to the 503A Bulks List; no doses |
 
 Each has an en and a zh-cn version.
 
@@ -41,7 +42,9 @@ Each has an en and a zh-cn version.
 | `lifestyle/breathwork`, `lifestyle/hyperbaric-oxygen`, `lifestyle/hypoxia` | 10, 12, 11 | Key-studies tables, controversies |
 | `lifestyle/cold-exposure` | 11 | Key-studies table; links to `/studies/cold-exposure-trials/` |
 | `lifestyle/light-circadian` | 13 | Key-studies table |
-| `lifestyle/sleep` | 14 | Key-studies table (sleep extension trial, amyloid imaging); links to `/studies/sleep-duration-and-health/` |
+| `lifestyle/sleep` | 14 | Key-studies table (sleep extension trial, amyloid imaging); links to `/studies/sleep-duration-and-health/`; See-also link to emideltide (DSIP) |
+| `quantified-self/body-composition` | 12 | "More evidence on agreement" table (Bosy-Westphal 2008 bipolar vs tetrapolar limits of agreement, Dzator 2023 athletes meta-analysis, Ward 2019 perspective) and two controversies bullets |
+| `regulation/pcac-2026-07-23`, `regulation/fda-503a-category-2` | — | Only a See-also link to emideltide (DSIP) added; vote tallies not touched |
 
 Other pages touched on this branch since round 1 (earlier sessions or other writers' merges): `peptides/bpc-157`, `cagrilintide`, `epitalon`, `ghk-cu`, `glp-1-agonists`, `mazdutide`, `mots-c`, `retatrutide`, `semaglutide`, `semax-selank`, `survodutide`, `tb-500`, `tirzepatide`, `index.mdx`; `lifestyle/resistance-training`, `time-restricted-eating`; `quantified-self/consumer-wearables`, `cuffless-blood-pressure`, `cycle-tracking`, `hrv`, `pulse-oximetry`, `sleep-tracking`, `step-counting`, `wearable-ecg-afib`, `wearable-health-data-privacy`.
 
@@ -50,10 +53,10 @@ Other pages touched on this branch since round 1 (earlier sessions or other writ
 - `peptides/bremelanotide` (5): label plus the three RECONNECT publications; no other trials found.
 - `peptides/cjc-1295` (5) and `peptides/ipamorelin` (6): only small or negative human studies exist in PubMed; padded nothing.
 - `peptides/melanotan-ii` (8): mostly case reports and small 1990s studies.
-- `peptides/ll-37` (9), `peptides/tesamorelin` (9): good sources exhausted for the claims made.
+- `peptides/ll-37` (9), `peptides/tesamorelin` (9), `peptides/emideltide-dsip` (8): good sources exhausted for the claims made; for DSIP the older studies (Schneider-Helmert 1981, Backmund 1998, Pollard 2001) have no PubMed abstract, so only the 1981 title is cited and the FDA briefing's summary of the withdrawal literature is used.
 - Peptide stubs `api-cdmo`, `reading-a-coa`, `synthesis-spps-lpps`, `lyophilized-handling`: no sources added; handling/preparation instructions are out of scope.
 
-Cross-links ("See also") were added from existing pages to the new ones: sleep, light-circadian, HRV, sleep-tracking, consumer-wearables, resistance-training, time-restricted-eating, KPV, semax-selank, GHK-Cu.
+Cross-links ("See also") were added from existing pages to the new ones: sleep, light-circadian, HRV, sleep-tracking, consumer-wearables, resistance-training, time-restricted-eating, KPV, semax-selank, GHK-Cu; later also from `lifestyle/sleep`, `regulation/pcac-2026-07-23` and `regulation/fda-503a-category-2` to `peptides/emideltide-dsip` (en+zh).
 
 ---
 

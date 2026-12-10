@@ -1,15 +1,16 @@
 # Sources check — peptides, quantified-self, lifestyle
 
-Run: 2026-12-10, about 19:50–20:05 (UTC+7), branch `enrich/peptides-qs-lifestyle` at `9158eb4`.
-Scope: the 49 content pages (en; zh-cn mirrors have the same frontmatter) that differ between `origin/main` and this branch, plus the 8 company pages. Together that is 57 pages, 684 source entries, 579 unique URLs.
+Run: 2026-12-10, about 19:50–20:05 (UTC+7), branch `enrich/peptides-qs-lifestyle` at `9158eb4`; rerun 2026-12-10 about 20:10 (UTC+7) at branch head `126c479`.
+Scope (first run): the 49 content pages (en; zh-cn mirrors have the same frontmatter) that differ between `origin/main` and this branch, plus the 8 company pages. Together that is 57 pages, 684 source entries, 579 unique URLs.
+Scope (rerun at `126c479`): 61 pages (adds `peptides/emideltide-dsip`, and `quantified-self/body-composition`, `regulation/fda-503a-category-2`, `regulation/pcac-2026-07-23`, which this branch changed after the first run), 706 source entries, 596 unique URLs. The rerun covers the sleep-apnea/home-testing, chronotype and blue-light pages too.
 
 ## Method
 
 | Check | Scope | Method |
 | --- | --- | --- |
-| PubMed IDs | 447 unique PMIDs (449 URL entries incl. 2 PubMed search URLs) | NCBI esummary: the PMID exists; the cited title, first author and year were compared with the PubMed record by an automated string match, and every flagged row was read by hand. |
-| DOI | 432 PMIDs carry a DOI in PubMed | Crossref API (363 resolved). The other 69 got HTTP 429 (rate limit) from Crossref, so they were re-checked with doi.org, where all 69 redirect (HTTP 302) to a publisher page. |
-| Other URLs | 132 (FDA, accessdata.fda.gov, FTC, news, regulators, openFDA) | `curl -L` with a browser user agent, HTTP status; failures retried once. |
+| PubMed IDs | first run 447 unique PMIDs (449 URL entries incl. 2 PubMed search URLs); rerun 462 | NCBI esummary: the PMID exists; the cited title, first author and year were compared with the PubMed record by an automated string match, and every flagged row was read by hand. |
+| DOI | 447 PMIDs carry a DOI in PubMed (same in the rerun) | Crossref API (403 resolved in the rerun). The other 44 got HTTP 429 (rate limit) from Crossref, so they were re-checked with doi.org, where all 44 redirect (HTTP 302) to a publisher page. |
+| Other URLs | 132, rerun 134 (FDA, accessdata.fda.gov, FTC, news, regulators, openFDA) | `curl -L` with a browser user agent, HTTP status; failures retried once. |
 | Numbers in body text | every page | Each number in the body (years and single digits excluded) was searched in the PubMed abstracts and source titles of that page. The 237 leftovers were reviewed by sampling; see below. |
 | en/zh consistency | 57 page pairs | Numbers in each zh page compared with its en twin. |
 
@@ -17,19 +18,19 @@ Scope: the 49 content pages (en; zh-cn mirrors have the same frontmatter) that d
 
 | Type | OK | Not OK |
 | --- | --- | --- |
-| PubMed: PMID exists | 447 | 0 |
-| PubMed: title/author/year match | 447 | 0 real mismatches. The automated match flagged 22 rows; all were abbreviation or wording differences (e.g. "HRV" vs "heart rate variability", "AF" vs "atrial fibrillation", "COVID-19" vs "coronavirus disease 2019", accents such as Leńska-Mieciek, Greek letters). |
-| DOI resolves | 432 | 0 |
+| PubMed: PMID exists | 462 (rerun) | 0 |
+| PubMed: title/author/year match | 462 (rerun) | 0 real mismatches. The automated match flagged 23 rows in the rerun; all were abbreviation or wording differences (e.g. "HRV" vs "heart rate variability", "AF" vs "atrial fibrillation", "COVID-19" vs "coronavirus disease 2019", accents such as Leńska-Mieciek, Greek letters). |
+| DOI resolves | 447 | 0 |
 | PMIDs with no DOI in PubMed | 15 | Not a failure: older or book records (e.g. StatPearls, Surgeon General's Advisory, Zh Nevrol Psikhiatr); they resolve on PubMed. |
-| Other URLs HTTP 200 | 95 of 132 | 37 did not return 200 (see next table). |
+| Other URLs HTTP 200 | 99 of 134 (rerun) | 35 did not return 200 (see next table). The rerun count includes the new `peptides/emideltide-dsip` sources (the FDA emideltide briefing `fda.gov/media/193344/download` returned 200 on a fresh curl). |
 
 ## URLs that did not return HTTP 200 to curl
 
 | Status | URLs | Assessment |
 | --- | --- | --- |
 | 403 | 19 (MedPage Today x4, MedTech Dive x5, Medscape, TCTMD, BioSpace, Justia, Omdia, Washington AG, drugs.com FDA-consumer mirror, congress.gov CRS, JPET, MobiHealthNews) | Bot-blocking by the site, not proof the page is gone. Content of these was read earlier in the run or from search excerpts. |
-| 401 | 3 (FDA compounding-risk page; Reuters x2) | Bot-block. The FDA compounding page was saved earlier in the run (`pql-notes/fda_cat2.txt`, "content current as of 04/22/2026"). |
-| 400 | 8 (accessdata.fda.gov 510(k) and PMA pages) | accessdata.fda.gov rejects scripted requests. All 7 510(k) numbers (K140933 AliveCor, K233655 Abbott Lingo, K243236 WHOOP ECG, K231667 Withings Sleep Rx, K240929 Apple sleep-apnea notification, K250507 Apple hypertension notification, K261011 Samsung sleep-apnea feature) and PMA P160030 (FreeStyle Libre 14 Day) were confirmed through the openFDA API. |
+| 401 | 5 (FDA briefing `media/193348` for semax-selank, FDA WHOOP warning letter, FDA sleep-apnea press announcement, Reuters x2) | Bot-block that varies by request: a fresh curl of the same three FDA URLs returned 200. The FDA compounding page was saved earlier in the run (`pql-notes/fda_cat2.txt`, "content current as of 04/22/2026"). |
+| 400 | 4 unique accessdata.fda.gov 510(k) URLs in the rerun (8 entries in the first run) | accessdata.fda.gov rejects scripted requests. All 7 510(k) numbers (K140933 AliveCor, K233655 Abbott Lingo, K243236 WHOOP ECG, K231667 Withings Sleep Rx, K240929 Apple sleep-apnea notification, K250507 Apple hypertension notification, K261011 Samsung sleep-apnea feature) and PMA P160030 (FreeStyle Libre 14 Day) were confirmed through the openFDA API. |
 | 404 | 4 | 3 FTC Flo Health URLs (`cycle-tracking`, `wearable-health-data-privacy`): the Wayback availability API lists snapshots (Dec 2026). 1 openFDA query `applicant:"Oura"` on `companies/oura.md`: this is a query URL whose "no matches" answer is the point of the citation (title says "no matching record returned, 10 Dec 2026"), so it is expected. |
 | 405 | 2 (Ars Technica) | Bot-block. |
 | 000 | 1 (web.archive.org snapshot of the FDA Natural Cycles press release, `companies/natural-cycles.md`) | The snapshot host did not answer curl; the Wayback availability API lists a snapshot of the original FDA URL. |
@@ -66,3 +67,16 @@ FTC and justice.gov, Fierce Pharma, Boehringer, the Federal Register request-acc
 
 - Statements taken from paywalled full texts were checked against PubMed abstracts only, except the Miller 2022 full text.
 - Thai pages do not exist.
+
+## Rerun at `126c479` (pages changed after the first pass)
+
+- `peptides/emideltide-dsip` (new): 5 PubMed sources (6112579, 3622582, 1299794, 16539679, 265572) all exist with matching titles; 3 FDA URLs returned 200 to curl.
+  - Key-studies table checked against abstracts: Schneider-Helmert 1987 (14 chronic insomniacs, placebo-controlled double-blind, 7 nights); Bes 1992 (16, double-blind matched-pairs parallel groups, 5 laboratory nights, IV; "weak" significant effects, conclusion that major therapeutic benefit is unlikely).
+  - Kovalzon 2006: the quoted "extremely poorly documented and still weak" matches the abstract.
+  - FDA 2026 briefing (`pcac/193344` saved copy): checked "insufficient evidence concerning effectiveness", "inconclusive and at best preliminary", "poor study methodologies", no data for the nominated SC route, no clinical safety data for the SC route, no nonclinical toxicity studies identified, withdrawal studies reporting transient headache, nausea and vertigo with cases of hypotension, possible opioid-system stimulation leading to addiction, "not well-characterized", and "we propose not adding emideltide (free base) or emideltide acetate to the 503A Bulks List". All match.
+  - FDA compounding-risk page (fetched 200): emideltide (DSIP) wording on immunogenicity, peptide-related impurities and lack of safety information matches.
+  - Schneider-Helmert 1981 is a *Lancet* short report with no PubMed abstract; the page cites only its title.
+  - No doses appear on the page (the briefing's concentration is not repeated).
+- `quantified-self/body-composition`: "More evidence on agreement" checked against abstracts: Bosy-Westphal 2008 (106 adults; r² 0.92–0.96 and mean bias under 1.5% fat for two bipolar and one tetrapolar device; r² 0.82–0.84 and about 3% fat for another bipolar device; limits of agreement −6.59 to 4.61% fat tetrapolar, up to −14.54 to 8.58% fat bipolar) and Dzator 2023 (8 athlete studies, n = 461; 5 in the meta-analysis; FFM overestimate 2.78 (1.38–4.18)) all match. All 10 PubMed sources on the page resolve.
+- en/zh number comparison rerun for all 61 page pairs: differences are still unit conversions only (亿, 万, 12 月, $11 billion vs 110 亿美元). `peptides/emideltide-dsip` and `quantified-self/body-composition` show no en/zh number differences.
+- No claim or number needed a fix in the rerun.
