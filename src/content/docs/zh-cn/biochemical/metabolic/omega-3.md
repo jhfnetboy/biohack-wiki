@@ -29,6 +29,10 @@ sources:
     title: "Manson JE et al. (2019). Marine n-3 fatty acids and prevention of CVD and cancer (VITAL). N Engl J Med 380(1):23-32"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36378553/"
+    title: "Bassuk SS et al. (2023). Marine omega-3 supplementation and CVD prevention: update on randomized trial evidence. Cardiovasc Res 119(6):1297-1309"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/30415628/"
     title: "Bhatt DL et al. (2019). Cardiovascular risk reduction with icosapent ethyl (REDUCE-IT). N Engl J Med 380(1):11-22"
     accessed: "2026-12-10"
@@ -76,6 +80,7 @@ sidebar:
 | Vascepa 获批了吗？ | 是，用于标签人群在他汀基础上的心血管风险降低。 | FDA 说明书 |
 
 ## 人体证据
+- **Bassuk 等（2023）。** 以 VITAL 为大型一般人群一级预防 n-3 RCT 的更新综述，并覆盖二级预防试验与更新荟萃。重申 VITAL **主要重大 CVD 复合终点阴性**与部分次要冠脉信号，并强调 REDUCE-IT（icosapent ethyl）与 STRENGTH（omega-3 羧酸）在剂型/人群上的区别。本站不复述该综述中的补充剂或药物方案。
 
 - **VITAL n-3 组（Manson 等 2019）。** 25,871 人，中位 5.3 年。主要 CVD：386 vs 419（HR 0.92，0.80–1.06）。浸润性癌症 HR 1.03（0.93–1.13）。总心梗作为次要终点较低（HR 0.72，0.59–0.90）。全因死亡率 HR 1.02（0.90–1.15）。摘要总结中未观察到出血或其他严重不良事件过多。
 - **REDUCE-IT（Bhatt 等 2019）。** 8,179 名他汀治疗、甘油三酯升高患者，中位 4.9 年。主要终点 17.2% vs 22.0%（HR 0.75，0.68–0.83）。心血管死亡 4.3% vs 5.2%（HR 0.80，0.66–0.98）。房颤/扑动住院更多（3.1% vs 2.1%）。严重出血 2.7% vs 2.1%（P=0.06）。

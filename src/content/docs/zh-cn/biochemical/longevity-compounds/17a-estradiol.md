@@ -26,6 +26,10 @@ sources:
     title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31353414/"
+    title: "Mau T et al. (2020). ITP lifespan drugs and adipose tissue inflammation in aging (rapamycin, acarbose, 17α-estradiol). J Gerontol A 75(1):89-98"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/27312235/"
     title: "Strong R et al. (2016). Longer lifespan in male mice treated with a weakly estrogenic agonist, antioxidant, α-glucosidase inhibitor or Nrf2-inducer. Aging Cell 15(5):872-84"
     accessed: "2026-12-10"
@@ -85,6 +89,10 @@ Santín-Márquez 等（2026）综述 17α-E2 为轻度雌性化雌激素，对�
 | Strong 等 2016 | 相对既往 ITP 的更高与更低 EST 剂量 | 三倍更高剂量：稳健的雄性中位**与**最大寿命延长；仍仅雄性 |
 
 2014 年站点间异质性明显（一站获益更强）。体重变化不能完全解释性别差异。
+
+## 脂肪/炎症备注（ITP 化合物）
+
+- **Mau 等（2020）。** 比较 ITP 延寿药物对 HET3 小鼠性腺白色脂肪炎症的影响。雷帕霉素显著增加脂肪组织巨噬细胞（含 M1 偏向 ATM）；**阿卡波糖与 17α-雌二醇未强烈改变**所测肥胖/ATM/衰老/ER 应激表型——作者提示后两者可能并非主要通过脂肪炎症通路延寿（与雷帕霉素对照）。
 
 ## 争议与未决问题
 

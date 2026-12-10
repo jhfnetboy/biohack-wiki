@@ -29,6 +29,10 @@ sources:
     title: "Nair KS et al. (2006). DHEA in elderly women and DHEA or testosterone in elderly men. N Engl J Med 355(16):1647-59"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24794824/"
+    title: "Maggio M et al. (2015). DHEA and cognitive function in the elderly: review of observational human studies. J Steroid Biochem Mol Biol 145:281-92"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/25879093/"
     title: "Scheffers CS et al. (2015). Dehydroepiandrosterone for women in the peri- or postmenopausal phase. Cochrane Database Syst Rev CD011066"
     accessed: "2026-12-10"
@@ -71,6 +75,7 @@ DHEA（脱氢表雄酮）是肾上腺甾体，体内可转化为雄激素与雌�
 | 有获批用途吗？ | 有：阴道内普拉斯特酮用于绝经外阴阴道萎缩（欧盟）与性交痛（美国）。 | 药物综述 |
 
 ## 人体证据
+- **Maggio 等（2015）。** 1994–2013 年关于老年 DHEA/S 与认知域的观察性人体研究综述：横断面/纵向信号混杂；作者讨论神经甾体生物学，但**未**将 DHEA 确立为已证明的认知药物。干预证据与随龄 DHEA/S 下降是不同车道。
 
 - **Nair 等（2006）。** 老年女性服 DHEA，老年男性服 DHEA、低剂量睾酮或安慰剂共 2 年。DHEA 升高 DHEA-S，但对体成分、峰值摄氧量、肌力或胰岛素敏感性无显著效应，也无生活质量获益。DHEA 组女性尺骨远端骨密度小幅上升。作者结论两种激素均无“生理相关有益效应”。
 - **Cochrane（Scheffers 等 2015）。** 28 项试验（1,273 名绝经女性）。DHEA 未改善生活质量（SMD 0.16），并与雄激素副作用相关，主要痤疮（OR 3.77）。绝经症状效应不一致。

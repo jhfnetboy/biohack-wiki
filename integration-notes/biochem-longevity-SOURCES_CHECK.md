@@ -199,3 +199,5 @@ esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 362164
 - 2026-12-10 19:39 Asia/Bangkok: Lions mane Menon 2025 SR (PMID 40959699); acarbose EN Combination ITP Strong 2022 section fixed.
 
 - 2026-12-10 19:40 Asia/Bangkok: Taurine Nie 2026 cardiometabolic meta (PMID 41275513), Guan 2020, Acharjee 2023 commentary; no dose ranges.
+
+- 2026-12-10 19:40 Asia/Bangkok: Omega-3 Bassuk 2023 VITAL update (PMID 36378553, no g/day); 17a Mau 2020 adipose ITP (PMID 31353414); DHEA Maggio 2015 cognition review (PMID 24794824).
