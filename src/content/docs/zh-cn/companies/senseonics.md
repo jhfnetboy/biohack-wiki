@@ -71,6 +71,11 @@ Senseonics 开发 **Eversense**——带体外发射器的全植入式连续葡�
 - **准确性文献：** Christiansen 等（2018）及后续评估（含 Garg 等 2022）在研究方案下报告性能指标——具体数字见原论文与传感器专题页。
 - 2026-12-10 ClinicalTrials.gov 对 “Eversense CGM” 列出 **13** 项研究。
 
+
+## PRECISE II（Christiansen 2018）
+
+Christiansen 等：**90** 例；总体 MARD **8.8%**（95% CI 8.1–9.3%）；**93%** 值落在参比 20/20% 内；Clarke A+B **99.3%**；**91%** 传感器工作至第 **90** 天；1 例相关 SAE（**1.1%**）为取出传感器。详见 [植入式传感器](/zh-cn/cyborg/implantable-sensors/)。
+
 ## 本页不会包含
 
 不提供剂量、滴定方案、注射或植入操作、配制步骤、购物指导或价格。

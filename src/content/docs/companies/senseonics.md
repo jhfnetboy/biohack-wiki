@@ -71,6 +71,11 @@ Public site opened 10 Dec 2026. The company’s lead product class is long-wear 
 - **Accuracy literature:** Christiansen et al. (2018) and later evaluations (including Garg et al. 2022) report performance metrics under study protocols—numbers belong in those papers and the sensors topic page.
 - On 10 Dec 2026 ClinicalTrials.gov listed **13** studies for “Eversense CGM”.
 
+
+## PRECISE II (Christiansen 2018)
+
+Christiansen et al.: **90** participants; overall MARD **8.8%** (95% CI 8.1–9.3%); **93%** of values within 20/20% of reference; Clarke A+B **99.3%**; **91%** of sensors functional through day **90**; one related SAE (**1.1%**) for sensor removal. Details also on [implantable sensors](/cyborg/implantable-sensors/).
+
 ## What this page will not contain
 
 No doses, titration schedules, injection or implantation technique, preparation steps, shopping guidance, or price quotes.

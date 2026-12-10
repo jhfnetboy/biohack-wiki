@@ -96,6 +96,15 @@ On 4 Feb 2018 Traywick injected an untested herpes treatment on Facebook Live at
 - Legal exposure (unlicensed practice; illegal marketing).
 - Zettler et al. (2019) argue existing frameworks only partly cover genetic biohacking and need attention.
 
+
+## Timeline snapshot
+
+| Year | Note | Source |
+| --- | --- | --- |
+| 2017–2019 | Public self-injection / kit marketing controversies (Zayner; MIT TR) | MIT TR; FDA consumer pages |
+| 2019 | Zettler et al. map genetic-biohacking regulatory gaps | *Science* |
+| Ongoing | FDA warns against self-administration of gene therapy | FDA |
+
 ## Evidence summary
 
 | Claim | Grade | Basis |

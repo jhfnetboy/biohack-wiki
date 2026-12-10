@@ -64,6 +64,11 @@ uniQure 开发 **Hemgenix**（etranacogene dezaparvovec），用于成人血友�
 
 Hemgenix 是全身 AAV IX 因子基因替代产品。高剂量全身 AAV 安全主题（肝毒性、TMA）见 Assaf（2024）与 [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)。标签剂量不在本页范围。
 
+## 未决问题
+
+- IX 因子长期表达与抑制剂风险在批准队列之外将如何演变？
+- 空/满衣壳工艺改进能否把全身 AAV 肝信号降到足以扩大入选范围？
+
 ## 本页不会包含
 
 不提供剂量、滴定、注射/植入操作、配制、购物指导或报价。

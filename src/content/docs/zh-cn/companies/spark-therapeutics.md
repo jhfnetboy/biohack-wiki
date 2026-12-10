@@ -64,6 +64,11 @@ Spark Therapeutics 原研 **Luxturna**（voretigene neparvovec），美国首个
 
 Russell 等（*Lancet* 2017；NCT00999609）：干预组 1 年双侧 MLMT 平均变化 **+1.8（SD 1.1）** 光照等级。FDA 于 **2017-12-19** 批准 Luxturna。局部眼部 AAV 递送的全身毒性谱不同于 Assaf（2024）综述的高剂量静脉 AAV 产品。
 
+## 未决问题
+
+- 真实世界登记中 MLMT 获益在 III 期主要窗口之外有多持久？
+- 哪些下一代眼部 AAV 项目能实质扩展到 *RPE65* 之外？
+
 ## 本页不会包含
 
 不提供剂量、滴定、注射/植入操作、配制、购物指导或报价。

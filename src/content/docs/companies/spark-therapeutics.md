@@ -65,6 +65,11 @@ Spark Therapeutics originated **Luxturna** (voretigene neparvovec), the first US
 
 Russell et al. (*Lancet* 2017; NCT00999609): mean bilateral MLMT change **+1.8 (SD 1.1)** light levels at 1 year in the intervention arm. FDA approved Luxturna on **19 Dec 2017**. Local ocular AAV delivery has a different systemic toxicity profile than high-dose intravenous AAV products reviewed by Assaf (2024).
 
+## Open questions
+
+- How durable are MLMT gains beyond the Phase 3 primary window in real-world registries?
+- Which next-generation ocular AAV programmes meaningfully expand beyond *RPE65*?
+
 ## What this page will not contain
 
 No doses, titration schedules, injection or implantation technique, preparation steps, shopping guidance, or price quotes.

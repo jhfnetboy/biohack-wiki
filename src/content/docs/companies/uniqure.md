@@ -65,6 +65,11 @@ uniQure developed **Hemgenix** (etranacogene dezaparvovec), an AAV gene therapy 
 
 Hemgenix is a systemic AAV factor IX gene-replacement product. Safety themes for high-dose systemic AAV (hepatotoxicity, TMA) are reviewed by Assaf (2024) and summarised on [AAV gene therapy](/genetic/aav-gene-therapy/). Exact labelled dosing is out of scope here.
 
+## Open questions
+
+- How will long-term factor IX expression and inhibitor risk evolve beyond the initial approval cohorts?
+- Can empty/full manufacturing gains reduce systemic AAV liver signals enough to broaden eligibility?
+
 ## What this page will not contain
 
 No doses, titration schedules, injection or implantation technique, preparation steps, shopping guidance, or price quotes.
