@@ -1203,3 +1203,13 @@ Summary: `notes-cyborg-genetic/urlcheck_domain_sweep_summary.md`
 | --- | --- | --- | --- |
 | Locatelli PMID 38657265 | casgevy | 52 received; median FU 20.4 mo; 32/35 (91%; 95% CI 77–98) TI; mean Hb 13.1 / HbF 11.9; NCT03655678 | **Match** |
 | Fontana PMID 39555828 | in-vivo-editing / Intellia | n=36; TTR −89% day 28; −90% at 12 mo; 5 infusion reactions; 2 transient liver-enzyme elevations; NCT04601051 | **Match** |
+
+### Number spot-checks — RNA / bluebird / BioMarin landmarks
+
+| Citation | Page | Abstract check | Result |
+| --- | --- | --- | --- |
+| Finkel 2017 PMID 29091570 | rna-therapeutics | Final 37/73 (51%) vs 0/37 motor-milestone; ENDEAR NCT02193074 | **Match** (HR details in full abstract continuum) |
+| Adams 2018 PMID 29972753 | rna-therapeutics | n=225 (148/77); mNIS+7 −6.0 vs +28.0 (diff −34.0); APOLLO | **Match** |
+| Ray 2020 PMID 32187462 | rna-therapeutics | ORION-10/11 n=1561/1617; day 510 LDL ↓52.3% / 49.9% | **Match** |
+| Kanter 2022 PMID 34898139 | bluebird-bio | 43 collected / 35 infused; FU 17.3 mo; Hb 8.5→≥11; 85±8% RBC; 25/25 severe VOC resolution; baseline median 3.5/yr | **Match** |
+| Ozelo 2022 PMID 35294811 | biomarin | 134 infused; FVIII +41.9 IU/dL; concentrate use −98.6%; treated bleeding −83.8% | **Match** |

@@ -62,6 +62,11 @@ sidebar:
 
 Grinders are DIY bodyhackers who implant non-neural devices—magnets, NFC chips, LEDs, experimental sensors—to add senses or convenience. The scene is real, small, and poorly served by clinical evidence. **This page refuses placement instructions and seller rankings.**
 
+
+## What “grinder” means here
+
+In this wiki, **grinder** refers to the DIY electronic body-modification community documented in journalism (e.g. WIRED UK 2012) and museum/context collections (Powerhouse Circadia)—not to industrial grinding. Typical artefacts discussed elsewhere on the site include fingertip magnets, RFID/NFC chips, and experimental biosensors. Medical cochlear implants and approved CGMs are **boundary** technologies, not grinder projects.
+
 ## At a glance
 
 | Question | Short answer | Evidence |

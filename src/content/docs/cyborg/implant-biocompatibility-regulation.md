@@ -123,6 +123,16 @@ Clinicians quoted in ABC’s Grindfest coverage emphasise infection, inflammatio
 | Some US states prohibit forced implants | Legal fact | Wisconsin 2006 |
 | Consent always legalises serious DIY surgery in England & Wales | False per R v BM commentaries | Case law summaries |
 
+
+## Two regulatory tracks (do not conflate)
+
+| Track | Examples on this wiki | Typical oversight |
+| --- | --- | --- |
+| Medical implant / prosthesis | Cochlear implants; Class II RF medical ID (21 CFR 880.6300); Eversense CGM | Device/drug regulators; labelled MRI pathways |
+| Lifestyle insertable | Payment NFC; fingertip magnets; hobbyist RFID | Body-mod practice; consumer law; often **no** MR Conditional label |
+
+EU MDR **Annex XVI** can pull some non-medical products into device-like rules when they present similar risks—without converting them into therapeutic claims. See payment/workplace pages for soft-coercion themes.
+
 ## Open questions
 
 - Will more member states treat consumer NFC implants as Annex XVI-adjacent products?
