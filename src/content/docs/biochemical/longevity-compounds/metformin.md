@@ -68,6 +68,10 @@ sources:
     title: "NIA Interventions Testing Program (context for lifespan drug testing in mice)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25041462/"
+    title: "Bannister CA et al. (2014). Mortality in metformin or sulphonylurea monotherapy vs matched non-diabetic controls. Diabetes Obes Metab 16(11):1165-73"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -94,6 +98,7 @@ Labeled action centres on hepatic glucose production and insulin sensitivity in 
 
 ## Human / conceptual evidence
 
+- **Bannister et al. (2014).** UK CPRD observational comparison: first-line metformin monotherapy vs matched non-diabetic controls (and vs sulphonylurea). Often cited in “metformin users live longer than non-diabetics” media narratives — **confounding by indication, healthy-user and immortal-time biases remain central caveats**; does **not** replace TAME-style aging RCTs or create an aging indication. Pair with UKPDS legacy (Adler 2024) for labelled diabetes outcomes.
 - **Adler et al. (2024) — UKPDS 91.** Extended post-trial NHS-linked follow-up to 24 years after the original UKPDS interventional period. Glycaemic and **metformin legacy effects showed no sign of waning**. Early intensive glycaemic control with metformin vs conventional control retained overall relative risk reductions of about 20% for death from any cause and 31% for myocardial infarction (absolute risk reductions ~4.9% and ~6.2% in the paper’s summary). Supports near-lifelong complication-risk reduction from early intensive diabetes control — **labelled T2DM evidence, not an aging indication or TAME substitute.**
 - **Barzilai et al. (2016).** Argues metformin has protective effects against several age-related diseases in humans and "will be tested in the TAME trial" as a step toward next-generation aging drugs. This is a programmatic paper, not TAME results.
 - **Justice et al. (2018).** TAME Biomarkers Workgroup report: framework for selecting blood-based biomarkers for geroscience-guided trials — infrastructure around the TAME concept, not metformin aging-outcome results.
@@ -115,6 +120,7 @@ Metformin hydrochloride products are indicated as adjuncts to diet and exercise 
 
 ## Controversies
 
+- **Bannister-style observational “longer than non-diabetics” claims** are easy to over-read; residual confounding is the core methodologic risk.
 - **Observational longevity claims** can be confounded by indication and healthy-user effects.
 - **Exercise interaction concerns** appear in some geroscience discussions; not adjudicated here.
 - **ITP context:** mouse lifespan testing is a different programme ([NIA ITP](/goals/longevity/nia-itp/)); do not equate diabetes efficacy with ITP-style lifespan extension.

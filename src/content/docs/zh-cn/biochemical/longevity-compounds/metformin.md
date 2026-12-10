@@ -68,6 +68,10 @@ sources:
     title: "NIA Interventions Testing Program (context for lifespan drug testing in mice)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25041462/"
+    title: "Bannister CA et al. (2014). Mortality in metformin or sulphonylurea monotherapy vs matched non-diabetic controls. Diabetes Obes Metab 16(11):1165-73"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -94,6 +98,7 @@ sidebar:
 
 ## 人体 / 概念证据
 
+- **Bannister 等（2014）。** 英国 CPRD 观察比较：一线二甲双胍单药 vs 匹配非糖尿病对照（及 vs 磺脲）。常被“二甲双胍使用者比非糖尿病人活得更长”媒体叙事引用——**适应症混杂、健康使用者与 immortal-time 偏倚仍是核心告诫**；**不能**替代 TAME 式衰老 RCT 或创造衰老适应症。与 UKPDS 遗留效应（Adler 2024）并列阅读标签糖尿病结局。
 - **Adler 等（2024）— UKPDS 91。** 将 UKPDS 干预期后的 NHS 链接随访延至 24 年。血糖与**二甲双胍遗留效应未见衰减迹象**。相对常规控制，早期强化二甲双胍控制的全因死亡相对风险约降 20%、心肌梗死约降 31%（论文摘要中绝对风险降幅约 4.9% 与 6.2%）。支持诊断后早期强化血糖控制带来近终身并发症风险降低——**属标签 T2DM 证据，不是衰老适应症或 TAME 替代。**
 - **Barzilai 等（2016）。** 论证二甲双胍对人类若干年龄相关疾病有保护作用，并将在 TAME 试验中测试，作为下一代衰老药物的一步。这是纲领性论文，不是 TAME 结果。
 - **Justice 等（2018）。** TAME 生物标志工作组报告：老年科学指导试验中血液生物标志选择框架——围绕 TAME 概念的基础设施，非二甲双胍衰老结局结果。
@@ -109,6 +114,7 @@ sidebar:
 
 ## 争议
 
+- **Bannister 类观察性“比非糖尿病人活得更长”声称**易被过度解读；残余混杂是核心方法学风险。
 - **观察性长寿声称** 可能受适应证与健康使用者效应混淆。
 - **运动交互顾虑** 出现在部分老年科学讨论中；本页未裁决。
 - **ITP 语境：** 小鼠寿命测试是不同项目（见 [NIA ITP](/zh-cn/goals/longevity/nia-itp/)）；勿将糖尿病疗效等同于 ITP 式延寿。
