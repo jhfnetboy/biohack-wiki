@@ -52,6 +52,18 @@ sources:
     title: "Wensink D et al. (2021). Afamelanotide for prevention of phototoxicity in erythropoietic protoporphyria. Expert Rev Clin Pharmacol 14:151-160"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25494545/"
+    title: "Biolcati G et al. (2015). Long-term observational study of afamelanotide in 115 patients with erythropoietic protoporphyria. Br J Dermatol 172:1601-1612"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32186677/"
+    title: "Wensink D et al. (2020). Association of Afamelanotide With Improved Outcomes in Patients With Erythropoietic Protoporphyria in Clinical Practice. JAMA Dermatol 156:570-575"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40082741/"
+    title: "Homey B et al. (2025). German Cohort Observational Study to Investigate the Short- and Long-Term Safety and Clinical Effectiveness of Afamelanotide 16 mg (SCENESSE) in Patients With Erythropoietic Protoporphyria (EPP). Photodermatol Photoimmunol Photomed 41:e13012"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 39
 ---
@@ -78,6 +90,9 @@ sidebar:
 | Scenesse 处方信息 | 已批准的说明书 | 适应症限于有 EPP 光毒性反应史的成人；上市后报告了包括过敏性休克在内的严重超敏反应；可能使原有痣和雀斑变深；建议每年两次全身皮肤检查。[^lab] | 监管文件。 |
 | Wensink 2021（*Expert Rev Clin Pharmacol*） | 卟啉病中心临床医生撰写的关于阿法诺肽预防 EPP 光毒性的综述 | 临床研究显示日光暴露时间和生活质量显著增加；作者报告在其临床经验中该治疗比试验所示效果好得多；他们指出植入剂之间 60 天的间隔并非基于有效性研究；耐受性良好，常见不良事件为头痛、疲劳和恶心。[^wen] | 叙述性综述；作者的临床印象。 |
 | Leaf 2024（*Life*） | 回顾性美国队列，2021–2022 年在一家卟啉病中心接受治疗的 29 名卟啉病成人 | 在接受两个或以上植入剂的患者中，日晒后出现症状的中位时间从治疗前 12.5 分钟增加到治疗后 120 分钟（p < 0.001）；生活质量改善；原卟啉水平或肝功能生化指标无改善。[^lea] | 无对照的前后比较；单中心。 |
+| Biolcati 2015（*Br J Dermatol*） | 纵向观察研究；115 名门诊红细胞生成性原卟啉病（EPP）患者，在罗马和苏黎世共使用 1,023 个植入剂，时间最长 8 年 | EPP 专用生活质量评分从治疗前最高分的 31 ± 24% 升至开始使用阿法诺肽后的 74%，并一直保持；仅有轻微的、可归因于阿法诺肽的不良事件，主要为恶心；23% 因怀孕等其他原因停药。[^bio] | 观察性，无对照组；结局为自报。 |
+| Wensink 2020（*JAMA Dermatol*） | 由欧洲药品管理局指导和批准的单中心前瞻性上市后安全性和疗效队列；117 名 EPP 患者，中位随访 2.0 年 | 户外停留时间平均每周增加 6.1 小时（95% CI 3.62–8.67）；生活质量评分改善 14.01%；光毒性反应的疼痛减轻，但反应次数和持续时间无显著差异；有轻微的自限性不良事件（恶心、疲劳、头痛）。[^wen20] | 观察性，无对照组。 |
+| Homey 2025（*Photodermatol Photoimmunol Photomed*） | 欧洲 EPP 疾病登记中的德国上市后安全性研究；200 名接受治疗的患者，无未治疗者 | 真实世界条件下的安全性与临床试验一致，70 岁以上患者也如此；生活质量较基线显著提高；91.0% 开始治疗的患者继续治疗。[^hom] | 观察性；无未治疗对照组。 |
 
 [^lan]: Langendonk JG 等，N Engl J Med 2015;373:48–59。
 [^wu]: Wu J、Cotliar R，J Drugs Dermatol 2021;20:290–294。
@@ -85,6 +100,9 @@ sidebar:
 [^lab]: SCENESSE（阿法诺肽）植入剂处方信息，DailyMed。
 [^wen]: Wensink D 等，Expert Rev Clin Pharmacol 2021;14:151–160。
 [^lea]: Leaf RK 等，Life 2024;14:689。
+[^bio]: Biolcati G 等，Br J Dermatol 2015;172:1601–1612。
+[^wen20]: Wensink D 等，JAMA Dermatol 2020;156:570–575。
+[^hom]: Homey B 等，Photodermatol Photoimmunol Photomed 2025;41:e13012。
 
 ## 监管
 

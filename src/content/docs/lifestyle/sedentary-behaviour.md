@@ -54,6 +54,10 @@ sources:
     title: "Buffey AJ et al. (2022). The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis. Sports Med 52:1765-1787"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39630056/"
+    title: "Yin M et al. (2024). Optimal Frequency of Interrupting Prolonged Sitting for Cardiometabolic Health: A Systematic Review and Meta-Analysis of Randomized Crossover Trials. Scand J Med Sci Sports 34:e14769"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Sedentary behaviour means sitting or reclining while awake with very low energy use, such as desk work or watching television. Wearables now count sitting time and remind people to move. This page summarises what accelerometer-based cohort studies and trials of sitting breaks report. It is not medical advice.
@@ -79,6 +83,7 @@ Sedentary behaviour means sitting or reclining while awake with very low energy 
 | Chang 2024 (*BMC Med*) | Prospective cohorts (UK Biobank and NHANES) with isotemporal substitution modelling | Longer sitting was linked to higher all-cause and cause-specific mortality than sitting less than 5 h/day; replacing sedentary time with physical activity, even 30 minutes of walking for pleasure, reduced all-cause mortality risk by 3.5% (HR 0.965).[^cha] | Observational; modelled substitution. |
 | Buffey 2022 (*Sports Med*) | Systematic review and meta-analysis of 7 acute one-day randomised crossover trials, mostly overweight or obese adults | Standing breaks reduced post-meal glucose (Δ −0.31) but had no significant effect on insulin or systolic blood pressure; light-intensity walking breaks reduced post-meal glucose (Δ −0.72) and insulin (Δ −0.83), and were better than standing breaks.[^buf] | Acute, one-day laboratory studies. |
 | Zhuang 2026 (*Int J Behav Nutr Phys Act*) | Systematic review and three-level meta-analysis, 21 randomised crossover trials, 433 participants | Versus prolonged sitting, standing or activity breaks improved executive function (g = 0.18) and memory (g = 0.37); no clear improvement for global cognition, information processing or attention; certainty low or very low; benefits more pronounced in older adults and people with overweight or obesity.[^zhu] | Acute crossover trials; low certainty. |
+| Yin 2024 (*Scand J Med Sci Sports*) | Systematic review and three-level meta-analysis of 13 randomised crossover trials, 211 participants aged 24–66, comparing high-frequency (bouts at most 30 minutes apart) with low-frequency interruptions of prolonged sitting | High-frequency interruptions reduced glucose more than low-frequency ones (Hedge's g −0.30, 95% CI −0.57 to −0.03); no difference for insulin, triglycerides, blood pressure or flow-mediated dilation; evidence quality low (GRADE) for all outcomes.[^yin] | Acute laboratory studies; small samples. |
 
 [^eke]: Ekelund U et al., BMJ 2019;366:l4570.
 [^loh]: Loh R et al., Sports Med 2020;50:295–330.
@@ -113,3 +118,4 @@ Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
 [^cha]: Chang Q et al., BMC Med 2024;22:385.
 [^buf]: Buffey AJ et al., Sports Med 2022;52:1765–1787.
 [^zhu]: Zhuang M et al., Int J Behav Nutr Phys Act 2026;23.
+[^yin]: Yin M et al., Scand J Med Sci Sports 2024;34:e14769.

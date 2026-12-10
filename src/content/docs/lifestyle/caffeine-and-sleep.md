@@ -53,6 +53,10 @@ sources:
     title: "Zhu J et al. (2026). Acute caffeine ingestion and exercise performance in women: a systematic review and meta-analysis of menstrual-cycle phase and hormonal contraceptive status. Front Nutr 13:1876198"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41124973/"
+    title: "Chang YH et al. (2025). Age- and dose-specific effects of caffeine on sleep: A meta-analysis of controlled crossover trials. Sleep Med 136:106874"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Caffeine is the most widely consumed psychoactive substance in the world, taken in coffee, tea, cola, energy drinks and pre-workout supplements. People use it to fight sleepiness and to improve exercise performance, and it is also one of the most common causes of disturbed sleep. This page summarises what systematic reviews and meta-analyses report. It is not medical advice.
@@ -80,6 +84,7 @@ Caffeine is the most widely consumed psychoactive substance in the world, taken 
 | Irwin 2020 (*Neurosci Biobehav Rev*) | Systematic review and meta-analysis, 45 publications, 327 effect estimates, in sleep-deprived or sleep-restricted people | Acute caffeine improved attention response time (g = 0.86) and accuracy (g = 0.68), executive function (g = 0.35), reaction time, information-processing tasks, and vehicular-control measures in driving tests; authors conclude caffeine is an effective countermeasure to cognitive and physical impairments from sleep loss.[^irw] | Acute effects; does not restore lost sleep. |
 | Ding 2014 (*Circulation*) | Meta-analysis of 36 prospective cohorts, 1,279,804 participants | Nonlinear association with cardiovascular disease risk; moderate consumption inversely associated, lowest risk at 3 to 5 cups per day; heavy consumption not associated with elevated risk.[^din] | Observational; coffee, not isolated caffeine. |
 | Juliano 2004 (*Psychopharmacology*) | Critical review of 57 experimental and 9 survey studies of caffeine withdrawal | Ten symptom categories met validity criteria, including headache, fatigue, decreased alertness and irritability; in experimental studies headache incidence was 50%.[^jul] | Older literature. |
+| Chang 2025 (*Sleep Med*) | Meta-analysis of 22 controlled crossover trials with nighttime polysomnography, 956 healthy adults | Caffeine reduced total sleep time (MD −34.67 min), sleep efficiency (MD −4.74%) and slow-wave sleep proportion, and prolonged sleep onset latency (MD +8.35 min); no significant effect on REM sleep; effects seen in both young and middle-aged groups; no significant linear relationship with age or dose in meta-regression.[^cha25] | Acute laboratory dosing; healthy adults only. |
 
 [^gar]: Gardiner C et al., Sleep Med Rev 2023;69:101764.
 [^cla]: Clark I, Landolt HP, Sleep Med Rev 2017;31:70–78.
@@ -90,6 +95,7 @@ Caffeine is the most widely consumed psychoactive substance in the world, taken 
 [^gar25]: Gardiner CL et al., Sleep 2025;48:zsae230.
 [^zhu]: Zhu J et al., Front Nutr 2026;13:1876198.
 [^irw]: Irwin C et al., Neurosci Biobehav Rev 2020;108:877–888.
+[^cha25]: Chang YH et al., Sleep Med 2025;136:106874.
 
 ## Controversies and open questions
 

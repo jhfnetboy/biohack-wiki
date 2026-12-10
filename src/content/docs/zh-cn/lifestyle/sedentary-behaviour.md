@@ -54,6 +54,10 @@ sources:
     title: "Buffey AJ et al. (2022). The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis. Sports Med 52:1765-1787"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39630056/"
+    title: "Yin M et al. (2024). Optimal Frequency of Interrupting Prolonged Sitting for Cardiometabolic Health: A Systematic Review and Meta-Analysis of Randomized Crossover Trials. Scand J Med Sci Sports 34:e14769"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 久坐行为是指清醒时坐着或躺着、能量消耗很低的状态，例如伏案工作或看电视。可穿戴设备现在会统计久坐时间并提醒人们活动。本页概述基于加速度计的队列研究和久坐间歇试验的报告，不是医疗建议。
@@ -79,6 +83,7 @@ sources:
 | Chang 2024（*BMC Med*） | 前瞻性队列（英国生物银行和 NHANES），等时替代模型 | 与每天久坐少于 5 小时相比，久坐时间更长与更高的全因和病因特异性死亡率相关；用体力活动替代久坐时间，即使是 30 分钟的休闲步行，也使全因死亡风险降低 3.5%（HR 0.965）。[^cha] | 观察性；模型化替代。 |
 | Buffey 2022（*Sports Med*） | 7 项急性单日随机交叉试验的系统综述和荟萃分析，多数为超重或肥胖成人 | 站立打断降低了餐后血糖（Δ −0.31），但对胰岛素或收缩压无显著影响；低强度步行打断降低了餐后血糖（Δ −0.72）和胰岛素（Δ −0.83），且优于站立打断。[^buf] | 急性、单日实验室研究。 |
 | Zhuang 2026（*Int J Behav Nutr Phys Act*） | 系统综述和三水平荟萃分析，21 项随机交叉试验，433 名参与者 | 与持续久坐相比，站立或活动打断改善了执行功能（g = 0.18）和记忆（g = 0.37）；对整体认知、信息处理或注意力没有明确改善；证据确定性为低或极低；在老年人和超重或肥胖者中益处更明显。[^zhu] | 急性交叉试验；确定性低。 |
+| Yin 2024（*Scand J Med Sci Sports*） | 13 项随机交叉试验的系统综述和三水平荟萃分析，211 名 24–66 岁参与者，比较高频（每次间隔不超过 30 分钟）与低频打断长时间久坐 | 高频打断比低频打断更能降低血糖（Hedge's g −0.30，95% CI −0.57 至 −0.03）；胰岛素、甘油三酯、血压或血流介导的舒张无差异；所有结局的证据质量均为低（GRADE）。[^yin] | 急性实验室研究；样本小。 |
 
 [^eke]: Ekelund U 等，BMJ 2019;366:l4570。
 [^loh]: Loh R 等，Sports Med 2020;50:295–330。
@@ -113,3 +118,4 @@ sources:
 [^cha]: Chang Q 等，BMC Med 2024;22:385。
 [^buf]: Buffey AJ 等，Sports Med 2022;52:1765–1787。
 [^zhu]: Zhuang M 等，Int J Behav Nutr Phys Act 2026;23。
+[^yin]: Yin M 等，Scand J Med Sci Sports 2024;34:e14769。

@@ -53,6 +53,10 @@ sources:
     title: "Zhu J et al. (2026). Acute caffeine ingestion and exercise performance in women: a systematic review and meta-analysis of menstrual-cycle phase and hormonal contraceptive status. Front Nutr 13:1876198"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41124973/"
+    title: "Chang YH et al. (2025). Age- and dose-specific effects of caffeine on sleep: A meta-analysis of controlled crossover trials. Sleep Med 136:106874"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 咖啡因是世界上消费最广的精神活性物质，存在于咖啡、茶、可乐、能量饮料和训练前补剂中。人们用它对抗困倦、提高运动表现，它也是睡眠受扰最常见的原因之一。本页概述系统综述和荟萃分析的报告，不是医疗建议。
@@ -80,6 +84,7 @@ sources:
 | Irwin 2020（*Neurosci Biobehav Rev*） | 系统综述和荟萃分析，45 篇文献，327 个效应估计，对象为睡眠剥夺或睡眠受限者 | 急性摄入咖啡因改善了注意力测试的反应时间（g = 0.86）和准确度（g = 0.68）、执行功能（g = 0.35）、反应时、信息处理任务，以及驾驶测试中的车辆控制指标；作者结论是咖啡因是对抗睡眠不足所致认知和身体损害的有效对策。[^irw] | 急性效果；不能弥补失去的睡眠。 |
 | Ding 2014（*Circulation*） | 36 项前瞻性队列的荟萃分析，1,279,804 名参与者 | 与心血管疾病风险呈非线性关联；适量摄入呈负相关，每天 3 至 5 杯时风险最低；大量摄入与风险升高无关。[^din] | 观察性；研究对象是咖啡，不是单独的咖啡因。 |
 | Juliano 2004（*Psychopharmacology*） | 对 57 项实验研究和 9 项调查研究的批判性综述 | 十类症状符合有效性标准，包括头痛、疲劳、警觉性下降和易怒；实验研究中头痛发生率为 50%。[^jul] | 文献较旧。 |
+| Chang 2025（*Sleep Med*） | 22 项有夜间多导睡眠图的对照交叉试验的荟萃分析，956 名健康成人 | 咖啡因减少总睡眠时间（MD −34.67 分钟）、睡眠效率（MD −4.74%）和慢波睡眠比例，并延长入睡潜伏期（MD +8.35 分钟）；对快速眼动睡眠无显著影响；年轻和中年组均有影响；在荟萃回归中与年龄或剂量无显著线性关系。[^cha25] | 实验室急性给药；仅健康成人。 |
 
 [^gar]: Gardiner C 等，Sleep Med Rev 2023;69:101764。
 [^cla]: Clark I、Landolt HP，Sleep Med Rev 2017;31:70–78。
@@ -90,6 +95,7 @@ sources:
 [^gar25]: Gardiner CL 等，Sleep 2025;48:zsae230。
 [^zhu]: Zhu J 等，Front Nutr 2026;13:1876198。
 [^irw]: Irwin C 等，Neurosci Biobehav Rev 2020;108:877–888。
+[^cha25]: Chang YH 等，Sleep Med 2025;136:106874。
 
 ## 争议与悬而未决的问题
 

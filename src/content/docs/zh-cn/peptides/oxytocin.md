@@ -59,6 +59,14 @@ sources:
     title: "Guastella AJ et al. (2023). The effect of oxytocin nasal spray on social interaction in young children with autism: a randomized clinical trial. Mol Psychiatry 28:834-842"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42694606/"
+    title: "Fang G et al. (2026). The Effect of Intranasal Oxytocin on Social Interaction in Adults and Children With Autism Spectrum Disorders: A Systematic Review and Meta-analysis of Randomized Controlled Trials. Alpha Psychiatry 27:45322"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39366103/"
+    title: "Pérez-Arqueros V et al. (2025). Could intranasal oxytocin enhance the effects of psychotherapy in individuals with mental disorders? A systematic review and meta-analysis. Psychoneuroendocrinology 171:107206"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 38
 ---
@@ -86,6 +94,8 @@ sidebar:
 | Van IJzendoorn 2012（*Psychoneuroendocrinology*） | 实验的荟萃分析 | 增强面部情绪表情的识别，提高对内群体的信任；关于降低对外群体信任的假设未得到支持。[^van] | 早期小型研究。 |
 | Cai 2018（*Psychiatry Clin Neurosci*） | 不良事件的系统综述和荟萃分析，5 项试验，223 名参与者 | 最常见的不良事件：鼻部不适 14.3%、易激惹 9.0%、疲倦 7.2%；均与治疗分组无统计学关联。[^cai] | 试验少且小。 |
 | Guastella 2023（*Mol Psychiatry*） | 双盲、随机、安慰剂对照试验，之前有 3 周安慰剂导入期；87 名 3–12 岁自闭症儿童（催产素组 45 人，安慰剂组 42 人）；鼻喷催产素 12 周 | 对照料者评定的社交反应能力总体上无影响（p = 0.686）；显著的年龄交互作用提示在 3–5 岁儿童中可能有一定效果；临床医生评定的改善或次要指标上无益处；导入期已出现安慰剂效应；催产素耐受性良好，安慰剂组报告的不良影响更多。[^gua] | 样本小；此处不重复剂量和给药安排。 |
+| Fang 2026（*Alpha Psychiatry*） | 12 项随机试验的系统综述和荟萃分析，733 名患有自闭症谱系障碍的成人和儿童 | 鼻内催产素对社会功能结局无显著效果（SMD −0.05，95% CI −0.20 至 0.10）；异质性低；各亚组调节因素之间无显著差异。[^fan] | 作者指出纳入试验存在方法学局限。 |
+| Pérez-Arqueros 2025（*Psychoneuroendocrinology*） | 13 项在精神障碍中将鼻内催产素与心理治疗结合的随机试验的系统综述（518 名参与者）；其中 4 项纳入荟萃分析 | 各试验提示联合治疗减少了负面心理表征和压力，并增强了治疗联盟；荟萃分析：抑郁症状减轻（d = −1.58，95% CI −3.15 至 −0.01），对精神症状或社会功能无显著效果。[^par] | 荟萃分析中的试验很少；疾病种类和心理治疗方法不一。 |
 
 [^sik]: Sikich L 等，N Engl J Med 2021;385:1462–1473。
 [^bon]: Bonnieux J 等，Neurosci Biobehav Rev 2026;187:106749。
@@ -94,6 +104,8 @@ sidebar:
 [^van]: Van IJzendoorn MH、Bakermans-Kranenburg MJ，Psychoneuroendocrinology 2012;37:438–443。
 [^cai]: Cai Q 等，Psychiatry Clin Neurosci 2018;72:140–151。
 [^gua]: Guastella AJ 等，Mol Psychiatry 2023;28:834–842。
+[^fan]: Fang G 等，Alpha Psychiatry 2026;27:45322。
+[^par]: Pérez-Arqueros V 等，Psychoneuroendocrinology 2025;171:107206。
 
 ## 监管
 
