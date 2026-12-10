@@ -158,3 +158,14 @@ FTC and justice.gov, Fierce Pharma, Boehringer, the Federal Register request-acc
   - COVID-RED (Zwiers 2025): the abstract's phrase "median of 0 versus 7 days before a positive SARS-CoV-2 test" is quoted as-is, because the order of the two numbers is ambiguous.
   - Water volumes in Zhang J 2021 and doses in Guastella 2023 are not repeated on the pages.
 - en/zh number comparison: only format differences (date forms such as "October 8" vs "10 月 8 日"; currency units such as $900 million vs 9 亿美元).
+
+## Rerun at `1f5605b` (adds yoga and tai chi; deepens about 20 existing pages)
+
+- Scope now 83 pages, 931 source entries, 809 unique URLs.
+- PubMed: 665 PMIDs, all resolved (exist). The automated title/author/year match flagged the same 27 rows as before (abbreviation differences), with no new mismatches.
+- DOI: 604 PMIDs carry a DOI; 550 resolved through Crossref, 54 got HTTP 429 or SSL errors; all 54 redirect on doi.org (HTTP 302).
+- Other URLs: 144; 114 returned 200. Non-200: 403 x19, 401 x5, 404 x4, 405 x2 (bot-blocked or archived sites).
+- New pages, checked against the PubMed abstracts: yoga (Rhoads 2025 g = 0.48; Schleinzer 2024; Martínez-Calderon 2023; Moosburner 2024; Wang 2020; Cochrane Wieland 2022; Wu 2019; Sharma 2026) and tai chi (Chen 2023 RR 0.76; Cui 2024; Lyu 2024; Cheng 2026; Pillay 2024; Zhang 2024) match.
+- Deepened pages: added rows were written from the PubMed abstracts of the cited papers (Cao 2020, Weng 2026, Teece 2023, Galante 2023, Cacheda 2026, Karaa 2018/2020, Reid Thompson 2021, Dominikowski 2026, Tan 2023, You 2025, Gold 2025, Sun 2025, Wang Y 2026, Brickwood 2019, Franssen 2020, Drozdowska 2020, Nishi 2023, Biolcati 2015, Wensink 2020, Homey 2025, Fang 2026, Pérez-Arqueros 2025, Chang 2025, Yin 2024, Meksukree 2025, Gao 2026, Esmaeilpour 2024, Lee 2025, O'Brien-Venus 2024, Zheng 2026, Kim 2025).
+- No drug doses or dosing volumes were added. The Drozdowska 2020 water-volume figure is not repeated on the hydration page.
+- en/zh number comparison: only format differences (e.g. "43 million" vs "4,300 万"; "at least ten" vs "至少 10").

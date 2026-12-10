@@ -1,7 +1,7 @@
 # Integration notes — peptides, quantified-self, lifestyle
 
 Branch: `enrich/peptides-qs-lifestyle` (writer: peptides / quantified-self / lifestyle).
-Updated 2026-12-10 (UTC+7), at branch head `2dc94cf`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
+Updated 2026-12-10 (UTC+7), at branch head `1f5605b`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
 All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Thai pages were created. `npm run check` and `SITE_URL=https://biohack-wiki.pages.dev npm run build` both pass. Nothing was deployed.
 
 ---
@@ -40,6 +40,8 @@ All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Tha
 | Wearable illness detection | quantified-self | 5 | New: Mishra 2020, Alavi 2022, Mitratza 2022 systematic review, Temple 2023 influenza challenge, Phipps 2024 Oura-ring algorithms; alerts not specific to infection. Needs the proposed sidebar link below |
 | Gratitude practices and journaling | lifestyle | 6 | New: Choi 2025 PNAS cross-cultural meta-analysis (g = 0.19), Davis 2016 comparison-group meta-analysis (no better than psychologically active comparisons), Diniz 2023 (64 RCTs), Boggiss 2020 physical health, Jackowska 2016, Tolcher 2024 |
 | Wearable activity-tracker interventions | quantified-self | 6 | New: Tang 2020 healthy adults, Li 2025 older adults, Fawcett 2020 long-term weight, McDonough 2021, Gong 2024 cardiac telerehabilitation, Ballavenuto 2025 ischemic heart disease. Needs the proposed sidebar link below |
+| Yoga: stress, mood, sleep, back pain and blood pressure | lifestyle | 8 | New: Rhoads 2025 and Schleinzer 2024 stress meta-analyses (moderate effect vs passive controls), Martínez-Calderon 2023 and Moosburner 2024 depression (effect smaller or absent vs active controls), Wang 2020 sleep in women (mixed), Cochrane Wieland 2022 chronic low back pain (small gains vs no exercise; more adverse events than no exercise), Wu 2019 blood pressure, Sharma 2026 adverse-event case reports (headstand, forceful breathing). Cross-linked from meditation and breathwork |
+| Tai chi: falls, balance, sleep and blood pressure | lifestyle | 6 | New: Chen 2023 falls and balance meta-analysis (RR 0.76), Cui 2024 balance in healthy older adults, Lyu 2024 sleep quality, Cheng 2026 network meta-analysis (FaME and Otago ranked above tai chi), Pillay 2024 Canadian task-force review, Zhang 2024 hypertension. Cross-linked from yoga and resistance training |
 
 Each has an en and a zh-cn version.
 
@@ -89,6 +91,22 @@ Each has an en and a zh-cn version.
 | `lifestyle/napping` | 6 | Added Li P 2023 actigraphy cohort (napping and Alzheimer's dementia, bidirectional) |
 | `lifestyle/sedentary-behaviour` | 8 | Added Buffey 2022 (standing vs walking breaks) and Zhuang 2026 cognition meta-analysis |
 | `quantified-self/consumer-wearables` | 14 | Added Doherty 2024 living umbrella review of wearable accuracy |
+| `lifestyle/nature-exposure` | 11 | Added Cao 2020 outdoor-time myopia meta-analysis of RCTs and Weng 2026 network meta-analysis |
+| `lifestyle/napping` | 9 | Added Teece 2023 rugby crossover trial, Gao 2026 actigraphy napping and mortality cohort, Zheng 2026 athlete nap meta-analysis |
+| `lifestyle/meditation-mindfulness` | 9 | Added Galante 2023 IPD meta-analysis, Lee 2025 digital mindfulness sleep meta-analysis, O'Brien-Venus 2024 safety review (psychosis); See-also link to yoga |
+| `quantified-self/wearable-illness-detection` | 8 | Added Cacheda 2026 Fitbit baseline-deviation study and Esmaeilpour 2024 prospective smartwatch validation (positive predictive value 4–10%) |
+| `peptides/elamipretide-ss-31` | 9 | Added MMPOWER Karaa 2018, MMPOWER-2 Karaa 2020 and TAZPOWER randomised period (Reid Thompson 2021; randomised part negative) |
+| `peptides/sermorelin`, `peptides/cjc-1295`, `peptides/ipamorelin` | 8, 9, 9 | Added Dominikowski 2026 narrative review of GH–IGF-1 axis performance peptides |
+| `lifestyle/gratitude-practices` | 9 | Added Tan 2023 mindful gratitude journaling RCT (advanced cancer), You 2025 breast-cancer journaling RCT, Gold 2025 workplace Three Good Things content analysis |
+| `lifestyle/social-connection` | 9 | Added Sun 2025 loneliness-intervention network meta-analysis and Wang Y 2026 social-prescribing meta-analysis |
+| `quantified-self/wearable-activity-interventions` | 9 | Added Brickwood 2019, Franssen 2020 meta-analyses and Kim 2025 tracker-plus-home-exercise trial in fallers |
+| `lifestyle/hydration` | 9 | Added Drozdowska 2020 CogniDROP school trial and Nishi 2023 PREDIMED-Plus cohort |
+| `peptides/afamelanotide` | 10 | Added Biolcati 2015, Wensink 2020 and Homey 2025 real-world EPP cohorts |
+| `peptides/oxytocin` | 11 | Added Fang 2026 autism meta-analysis (no significant effect) and Pérez-Arqueros 2025 oxytocin-plus-psychotherapy review |
+| `lifestyle/caffeine-and-sleep` | 9 | Added Chang 2025 polysomnography crossover meta-analysis |
+| `lifestyle/sedentary-behaviour` | 9 | Added Yin 2024 interruption-frequency meta-analysis |
+| `lifestyle/mouth-taping` | 8 | Added Meksukree 2025 randomised crossover of mouth tape with CPAP |
+| `lifestyle/breathwork`, `lifestyle/resistance-training` | 10, 10 | See-also link to yoga / tai chi only |
 | `regulation/pcac-2026-07-23`, `regulation/fda-503a-category-2` | — | Only a See-also link to emideltide (DSIP) added; vote tallies not touched |
 
 Other pages touched on this branch since round 1 (earlier sessions or other writers' merges): `peptides/bpc-157`, `cagrilintide`, `epitalon`, `ghk-cu`, `glp-1-agonists`, `mazdutide`, `mots-c`, `retatrutide`, `semaglutide`, `semax-selank`, `survodutide`, `tb-500`, `tirzepatide`, `index.mdx`; `lifestyle/resistance-training`, `time-restricted-eating`; `quantified-self/consumer-wearables`, `cuffless-blood-pressure`, `cycle-tracking`, `hrv`, `pulse-oximetry`, `sleep-tracking`, `step-counting`, `wearable-ecg-afib`, `wearable-health-data-privacy`.
@@ -158,6 +176,9 @@ Proposed new top-level groups: none required. Optional later split: "Environment
 | Wearable illness detection | 可穿戴设备疾病检测 | Use of wearable signals (heart rate, temperature, activity) to flag possible infection, sometimes before symptoms. | see `quantified-self/wearable-illness-detection` |
 | Gratitude intervention | 感恩干预 | Deliberate practice such as gratitude lists, journals or letters, studied for well-being. | see `lifestyle/gratitude-practices` |
 | Wearable activity-tracker intervention | 可穿戴活动追踪器干预 | Use of a fitness tracker or smartwatch as a tool intended to change physical-activity behaviour. | see `quantified-self/wearable-activity-interventions` |
+| Yoga | 瑜伽 | Mind-body practice combining postures, breathing and relaxation; moderate effect on perceived stress, small or control-dependent effects on depression. | see `lifestyle/yoga` |
+| Tai chi | 太极 | Slow, flowing Chinese mind-body exercise; meta-analyses find fewer falls and better balance in older adults. | see `lifestyle/tai-chi` |
+| Social prescribing | 社会处方 | Referral by a clinician or link worker to community activities (arts, exercise, social groups), studied for loneliness and quality of life. | see `lifestyle/social-connection` |
 
 Earlier glossary suggestions (pulse oximetry, occult hypoxemia, HRV, VO2max, zone 2, time-restricted eating, circadian rhythm, brown adipose tissue, peptide, SPPS, GLP-1 agonist, kisspeptin, 503A compounding, evidence level, maturity, CoA, De Novo) are unchanged.
 
@@ -174,3 +195,5 @@ The six suggested company pages were written earlier: Oura, WHOOP, AliveCor, Nat
 - **`regulation/pcac-2026-07-23.md`** deliberately omits vote tallies. It could now be updated by its owner with the MedPage Today / RAPS-reported votes (KPV committee vote reported as 8–6 with 1 abstention). This writer did not touch it.
 - No edits to `quantified-self/cgm.md`, `studies/`, `trials/`, `astro.config.mjs`, glossary, layout, components or menus.
 - Source verification results: `integration-notes/peptides-qs-lifestyle-SOURCES_CHECK.md`.
+
+- Later update (at `1f5605b`): two new lifestyle entries, yoga (8 sources) and tai chi (6). Still below 10 sources: mouth taping (8), sermorelin (8), wearable illness detection (8), caffeine, gratitude, hydration, meditation, napping, sedentary behaviour, social connection, CJC-1295, elamipretide, ipamorelin, larazotide and wearable activity-tracker interventions (9 each). Human trial evidence for sermorelin, CJC-1295 and ipamorelin in PubMed is largely exhausted; only narrative reviews remain.
