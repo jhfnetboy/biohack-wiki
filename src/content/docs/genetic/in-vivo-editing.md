@@ -93,6 +93,9 @@ Gillmore et al. (*NEJM* 2021): small Phase 1 hereditary ATTR polyneuropathy coho
 
 Gillmore et al. (*NEJM* 2025): 36 patients, mean follow-up 27 months; deep durable TTR reduction; infusion-related reactions in 21; neuropathy scores mostly stable or improved; one death from cardiac amyloidosis and one withdrawal for progressive motor decline reported in that paper’s results section.
 
+
+Fontana et al. (*NEJM* 2024): **36** ATTR-CM patients; mean TTR **−89%** (day 28) and **−90%** (12 months); adverse events in 34; **five** transient infusion-related reactions; **two** transient treatment-related liver-enzyme elevations.
+
 **Phase 3 interruption.** CGTLive (27–28 Oct 2025) reported Intellia paused MAGNITUDE (ATTR-CM, NCT06128629) and MAGNITUDE-2 after a patient dosed 30 Sep 2025 developed grade 4 liver transaminases and elevated bilirubin and was hospitalised. GEN (7 Nov 2025) reported the patient’s death, FDA clinical holds, enrollment &gt;650 in MAGNITUDE, and company statements that grade 4 elevations were &lt;1% of enrolled MAGNITUDE patients. Causality and comorbidities remain under evaluation in those reports.
 
 ### Neonatal base editing
@@ -124,7 +127,7 @@ Company PR dated **17 Jun 2025**: Lilly to acquire Verve; lead VERVE-102 in vivo
 | --- | --- | --- | --- |
 | NTLA-2001 Phase 1 ATTR-PN (NCT04601051) | Single IV LNP CRISPR | Day-28 TTR −52% / −87% by dose | Gillmore *NEJM* 2021 |
 | nex-z ATTR-PN longer follow-up | n=36; mean FU ~27 mo | TTR −90% day 28; −92% month 24 | Gillmore *NEJM* 2025 |
-| nex-z ATTR-CM Phase 1 (same NCT) | n=36; ≥12 mo FU | TTR −89% day 28; −90% month 12; 92% NYHA improved or stable | Fontana *NEJM* 2024 |
+| nex-z ATTR-CM Phase 1 (same NCT) | n=36; ≥12 mo FU | TTR −89% day 28; −90% month 12; 92% NYHA improved or stable; 5 infusion reactions; 2 transient liver-enzyme elevations | Fontana *NEJM* 2024 |
 | MAGNITUDE Phase 3 ATTR-CM (NCT06128629) | Pivotal | Paused Oct 2025 after grade 4 liver AE; later death / FDA hold (press) | CGTLive; GEN |
 | Custom neonatal CPS1 base edit | n-of-1 | Short-term metabolic improvement reported | Musunuru *NEJM* 2025 |
 | VERVE-102 PCSK9 | Phase 1b | In-vivo base editor; Lilly acquisition PR 17 Jun 2025 | Company PR; Musunuru primate Nature 2021 (preclinical bridge) |
