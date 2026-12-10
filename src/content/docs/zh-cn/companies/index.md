@@ -62,6 +62,8 @@ sidebar:
 - [Adverum Biotechnologies](/zh-cn/companies/adverum-biotechnologies/)
 - [Ocugen](/zh-cn/companies/ocugen/)
 
+- [Astellas Gene Therapies（AT132）](/zh-cn/companies/astellas-at132/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

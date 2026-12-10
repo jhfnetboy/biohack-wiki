@@ -71,6 +71,10 @@ sources:
     title: "Assaf BT (2024). Systemic Toxicity of Recombinant Adeno-Associated Virus Gene Therapy Vectors. Toxicol Pathol 52(8):523-530"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37977713/"
+    title: "Shieh PB et al. (2023). Safety and efficacy of gene replacement therapy for XLMTM (ASPIRO). Lancet Neurol 22(12):1125-1139"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -105,6 +109,11 @@ Mendell 等（*NEJM* 2017）：15 例 SMA1 婴儿接受静脉 AAV9-*SMN*；截�
 ### Hemgenix（etranacogene dezaparvovec）
 
 FDA 于 **2022-11-22** 批准 Hemgenix 用于成人血友病 B（产品页列有该日批准信）。EMA 维护 Hemgenix（etranacogene dezaparvovec）已授权 EPAR。与眼部、SMA 产品一起，血友病 AAV 疗法展示了 CRISPR 编辑之外的全身肝靶向基因替代。本页不引用价格或剂量。
+
+
+### ASPIRO / AT132（XLMTM）——高剂量 AAV8 警示
+
+Shieh 等（*Lancet Neurol* 2023；NCT03199469）报告在依赖呼吸机男孩中使用 AAV8-*MTM1*（resamirigene bilparvovec / AT132）。在**三例意外死亡**后，更高剂量（**3.5×10¹⁴** vg/kg）给药停止；试验在调查期间**暂停**（2022-02 截止）。四名治疗参与者（较低剂量 1、较高剂量 3）在基因治疗后死于**胆汁淤积性肝衰竭**。探索性疗效信号（呼吸机小时减少）不能取消该致命肝毒性教训。见[Astellas Gene Therapies（AT132）](/zh-cn/companies/astellas-at132/)。
 
 ### Elevidys（delandistrogene moxeparvovec）——安全课
 

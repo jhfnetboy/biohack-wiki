@@ -62,6 +62,8 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 - [Adverum Biotechnologies](/companies/adverum-biotechnologies/)
 - [Ocugen](/companies/ocugen/)
 
+- [Astellas Gene Therapies (AT132)](/companies/astellas-at132/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)

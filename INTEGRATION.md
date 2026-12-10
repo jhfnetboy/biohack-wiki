@@ -86,6 +86,8 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | Ocugen | OCU400 RP / OCU410 GA | `companies/ocugen.md` (**written**) |
 
+| Astellas / AT132 / ASPIRO | XLMTM AAV8-MTM1 cautionary trial | `companies/astellas-at132.md` (**written**) |
+
 ## Glossary terms (for later glossary page — do not edit glossary here)
 
 | en | zh | one-line definition | source |
@@ -163,6 +165,8 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | Nex-z / NTLA-2001 | nex-z / NTLA-2001 | In-vivo CRISPR targeting TTR | Fontana 2024; Gillmore 2021 |
 
+| ASPIRO / AT132 | ASPIRO / AT132 | AAV8-MTM1 XLMTM trial with fatal cholestatic liver failure | Shieh 2023 |
+
 ## Proposed new groups (owner approval needed)
 
 None required for these pages. Optional future subsection under Cyborg: “Medical ID & payments” vs “Grinder culture” — propose only.
@@ -177,6 +181,6 @@ None required for these pages. Optional future subsection under Cyborg: “Medic
 
 ## Overnight company tally (enrich/cyborg-genetic)
 
-Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou, Allogene, Tessera, Krystal Biotech, Precision BioSciences, MeiraGTx, 4DMT, Rocket, Abeona, Ultragenyx, Ascidian, REGENXBIO, Solid, Passage Bio, Capsida, Voyager, Adverum, Ocugen.
+Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou, Allogene, Tessera, Krystal Biotech, Precision BioSciences, MeiraGTx, 4DMT, Rocket, Abeona, Ultragenyx, Ascidian, REGENXBIO, Solid, Passage Bio, Capsida, Voyager, Adverum, Ocugen, Astellas AT132.
 
 Neuro stubs unchanged: Neuralink, Precision Neuroscience, Blackrock.

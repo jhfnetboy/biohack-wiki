@@ -71,6 +71,10 @@ sources:
     title: "Assaf BT (2024). Systemic Toxicity of Recombinant Adeno-Associated Virus Gene Therapy Vectors. Toxicol Pathol 52(8):523-530"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37977713/"
+    title: "Shieh PB et al. (2023). Safety and efficacy of gene replacement therapy for XLMTM (ASPIRO). Lancet Neurol 22(12):1125-1139"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -106,6 +110,11 @@ Mendell et al. (*NEJM* 2017): 15 SMA1 infants received intravenous AAV9-*SMN*; a
 ### Hemgenix (etranacogene dezaparvovec)
 
 FDA approved Hemgenix on **22 Nov 2022** for adults with hemophilia B (product page lists the approval letter of that date). EMA maintains an authorised EPAR for Hemgenix (etranacogene dezaparvovec). Together with ocular and SMA products, hemophilia AAV therapies illustrate systemic liver-targeted gene replacement outside CRISPR editing. This page does not quote prices or dosing.
+
+
+### ASPIRO / AT132 (XLMTM) — high-dose AAV8 caution
+
+Shieh et al. (*Lancet Neurol* 2023; NCT03199469) reported AAV8-*MTM1* (resamirigene bilparvovec / AT132) in ventilator-dependent boys. After **three unexpected deaths**, higher-dose (**3.5×10¹⁴** vg/kg) dosing stopped; the trial was **paused** pending investigation (Feb 2022 cut). Four treated participants (1 lower-dose, 3 higher-dose) died with **cholestatic liver failure** after gene therapy. Exploratory efficacy signals (ventilator-hour reductions) do not cancel that fatal hepatotoxicity lesson. See [Astellas Gene Therapies (AT132)](/companies/astellas-at132/).
 
 ### Elevidys (delandistrogene moxeparvovec) — safety lesson
 
@@ -143,6 +152,7 @@ AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscula
 | Hemgenix authorised as adult hemophilia B AAV gene therapy | A (regulatory) | FDA 22 Nov 2022; EMA EPAR |
 | High-dose systemic AAV associated with hepatotoxicity/TMA risk themes | B (review) | Assaf 2024 |
 | AAV gene therapy can cause fatal acute liver failure in some settings | Regulatory + case reports | FDA Elevidys 2025 |
+| High-dose AAV8-MTM1 associated with fatal cholestatic liver failure in ASPIRO | A (trial safety) | Shieh 2023 |
 
 ## Open questions
 
