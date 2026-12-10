@@ -148,6 +148,8 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Gene therapy safety history](/genetic/gene-therapy-safety-history/)
+
 - [Intellia](/companies/intellia/)
 - [Regeneron](/companies/regeneron/)
 - [Verve Therapeutics](/companies/verve-therapeutics/)

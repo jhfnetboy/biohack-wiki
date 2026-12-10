@@ -16,7 +16,7 @@ evidenceLevel: "B"
 layer: "intervene"
 goals:
   - restore
-maturity: "early-clinical"
+maturity: "clinical-partial"
 regulatoryStatus: "UK: HFEA case-by-case mitochondrial donation. US: FDA states clinical MRT research cannot legally proceed because annual appropriations since Dec 2015 bar FDA from accepting MRT clinical-research applications. Not DIY; not nuclear CRISPR germline editing."
 lastReviewed: "2026-12-10"
 status: "reviewed"
@@ -39,6 +39,14 @@ sources:
     type: "primary"
   - url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/advisory-legal-restrictions-use-mitochondrial-replacement-techniques-introduce-donor-mitochondria"
     title: "FDA. Advisory on Legal Restrictions on the Use of Mitochondrial Replacement Techniques…"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40689593/"
+    title: "McFarland R et al. (2025). Mitochondrial Donation in a Reproductive Care Pathway for mtDNA Disease. N Engl J Med 393(5):461-468"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40673696/"
+    title: "Hyslop LA et al. (2025). Mitochondrial Donation and Preimplantation Genetic Testing for mtDNA Disease. N Engl J Med"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.who.int/publications/i/item/9789240030381"
@@ -69,7 +77,8 @@ sidebar:
 | --- | --- | --- |
 | Hyslop PNT（2016） | 优化早期 PNT：多数（**79%**）PNT 囊胚 mtDNA 残留 **&lt;2%**；来自 **4%** 残留囊胚的干细胞系显示异质性逐步升高 | *Nature* |
 | Zhang 纺锤体移植（2017） | Leigh 综合征携带者（mtDNA **8993T&gt;G**）；整倍体男性囊胚突变负荷 **5.7%**；活产；新生儿各组织 **2.36–9.23%**；报告称 7 个月时健康 | *RBM Online* |
-| 英国 HFEA | 首个**监管**线粒体捐献的国家；仅限极高风险严重 mtDNA 病；每例需 HFEA 批准；风险/成功率证据有限 | HFEA 页 |
+| 英国 HFEA | 首个**监管**线粒体捐献的国家；仅限极高风险严重 mtDNA 病；每例需 HFEA 批准 | HFEA 页 |
+| 英国 PNT 系列（2025） | 22 名妇女路径中 **8** 活产；血异质性不可检出–16%；报告时发育正常 | NEJM McFarland/Hyslop |
 | 相对核基因组 CRISPR | MRT 置换细胞质/线粒体，而非像贺建奎案那样 CRISPR 编辑核基因组 | 对照页 |
 | 美国 | FDA：临床 MRT 研究不能合法推进（自 2015-12 拨款附加条款） | FDA 咨询 |
 
@@ -90,6 +99,25 @@ Zhang 等（《Reproductive BioMedicine Online》2017）描述一名携带 Leigh
 HFEA 患者页写明：线粒体捐献可用于**极高风险**将**严重**线粒体病传给子女者；较轻类型可能不符合。英国被描述为**世界上首个监管**线粒体捐献的国家；风险与成功率证据仍有限；儿童随访可增进理解；**所有申请需 HFEA 批准**。本维基不就个人资格提供建议。
 
 
+
+
+
+## 英国临床结局（NEJM 2025）
+
+McFarland 等与 Hyslop 等（2025 年 7 月；PMID 40689593 / 40673696）报告英国受监管路径下的原核移植（PNT）与 PGT 整合项目：
+
+| 指标 | 数字 | 来源 |
+| --- | --- | --- |
+| 已开始/完成 PNT 的致病 mtDNA 变异携带者 | **22** | McFarland 2025 |
+| PNT 后活产 | **8**（另有 1 例持续妊娠，配对生殖结局文） | 两文 |
+| PNT 临床妊娠 | 22 例中 **8** 例（**36%**）经 ICSI/PNT | Hyslop 2025 |
+| PGT 对照臂 | 39 例中 16 例临床妊娠（**41%**）；**18** 活产 | Hyslop 2025 |
+| 8 名 PNT 婴儿血异质性 | 不可检出至 **16%** | Hyslop 2025 |
+| 相对去核合子的母系致病变异降幅 | 6 名新生儿 **95–100%** 更低；2 名 **77–88%** 更低 | Hyslop 2025 |
+| 出生时健康 | 8 名均健康；无或低血异质性 | McFarland 2025 |
+| 随访事件 | 1 例高脂血症+心律失常（母孕期亦有高脂；治疗有效）；1 例婴儿肌阵挛癫痫后自发缓解；报告时发育正常 | McFarland 2025 |
+
+这把 MRT 从「临床前 + 单例报告」推进到**受监管国家路径的系列活产证据**——仍非零风险保证，且与美国拨款附加条款下的临床研究禁令形成对照。
 
 ## 美国——拨款附加条款禁止临床 MRT 研究受理
 
@@ -113,6 +141,7 @@ MRT 常因线粒体 DNA 来自供体而被贴上“三人”标签。它**不是
 | 优化 PNT 可使多数所研究囊胚残留 &lt;2% | B | Hyslop 2016 |
 | 低残留仍可能在衍生干细胞中上漂 | B | Hyslop 2016 |
 | 纺锤体移植已有临床活产报告且新生儿负荷为低至中等 | C/B（单报告） | Zhang 2017 |
+| 英国受监管 PNT 路径产生 8 例活产且出生时健康/低异质性 | A/B（系列） | McFarland/Hyslop 2025 |
 | 英国经 HFEA 个案批准监管高风险严重疾病的 MRT | 监管 | HFEA |
 | 美国自 2015-12 拨款措辞起禁止 FDA 受理临床 MRT 研究申请 | 监管 | FDA 咨询 |
 | MRT 保证零 mtDNA 病风险 | 不支持 | Hyslop 保留 |

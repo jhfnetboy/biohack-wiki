@@ -16,7 +16,7 @@ evidenceLevel: "B"
 layer: "intervene"
 goals:
   - restore
-maturity: "early-clinical"
+maturity: "clinical-partial"
 regulatoryStatus: "UK: HFEA case-by-case mitochondrial donation. US: FDA states clinical MRT research cannot legally proceed because annual appropriations since Dec 2015 bar FDA from accepting MRT clinical-research applications. Not DIY; not nuclear CRISPR germline editing."
 lastReviewed: "2026-12-10"
 status: "reviewed"
@@ -39,6 +39,14 @@ sources:
     type: "primary"
   - url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/advisory-legal-restrictions-use-mitochondrial-replacement-techniques-introduce-donor-mitochondria"
     title: "FDA. Advisory on Legal Restrictions on the Use of Mitochondrial Replacement Techniques…"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40689593/"
+    title: "McFarland R et al. (2025). Mitochondrial Donation in a Reproductive Care Pathway for mtDNA Disease. N Engl J Med 393(5):461-468"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40673696/"
+    title: "Hyslop LA et al. (2025). Mitochondrial Donation and Preimplantation Genetic Testing for mtDNA Disease. N Engl J Med"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.who.int/publications/i/item/9789240030381"
@@ -69,7 +77,8 @@ Mitochondrial replacement therapy (MRT), also called **mitochondrial donation**,
 | --- | --- | --- |
 | Hyslop PNT (2016) | Optimised early PNT: mtDNA carryover **&lt;2%** in **79%** of PNT blastocysts; a stem-cell line from a blastocyst with **4%** carryover showed progressive heteroplasmy increase | *Nature* |
 | Zhang spindle transfer (2017) | Leigh syndrome carrier (mtDNA **8993T&gt;G**); euploid male blastocyst with **5.7%** mutation load; live birth; neonatal loads **2.36–9.23%** across tested tissues; healthy at **7 months** (report) | *RBM Online* |
-| UK HFEA | First country to **regulate** mitochondrial donation; only very high-risk serious mtDNA disease; each request needs HFEA approval; limited evidence on risks/success | HFEA page |
+| UK HFEA | First country to **regulate** mitochondrial donation; only very high-risk serious mtDNA disease; each request needs HFEA approval | HFEA page |
+| UK PNT series (2025) | **8** live births from 22-woman PNT pathway; blood heteroplasmy undetectable–16%; normal development at report | NEJM McFarland/Hyslop |
 | Vs nuclear germline CRISPR | MRT replaces cytoplasm/mitochondria, not CRISPR-editing the nuclear genome à la He Jiankui | Contrast pages |
 | United States | FDA: clinical MRT research cannot legally proceed (appropriations rider since Dec 2015) | FDA advisory |
 
@@ -90,6 +99,25 @@ Zhang et al. (*Reproductive BioMedicine Online* 2017) described a woman carrying
 The HFEA patient page states that mitochondrial donation can help people at **very high risk** of passing a **serious** mitochondrial disease to children; less serious disease may not qualify. The UK is described as the **first country in the world to regulate** mitochondrial donation; evidence on risks and success rates remains limited; follow-up of children can improve understanding; **all requests need HFEA approval**. This wiki does not advise individuals on eligibility.
 
 
+
+
+
+## UK clinical outcomes (NEJM 2025)
+
+McFarland et al. and Hyslop et al. (July 2025; PMID 40689593 / 40673696) reported the UK licensed pathway integrating pronuclear transfer (PNT) with PGT:
+
+| Metric | Number | Source |
+| --- | --- | --- |
+| Women who commenced/completed PNT | **22** | McFarland 2025 |
+| Live births after PNT | **8** (plus 1 ongoing pregnancy in the paired reproductive paper) | Both |
+| Clinical pregnancy after PNT | **8/22 (36%)** after ICSI for PNT | Hyslop 2025 |
+| PGT arm | **16/39 (41%)** clinical pregnancies; **18** live births | Hyslop 2025 |
+| Blood heteroplasmy in 8 PNT infants | Undetectable to **16%** | Hyslop 2025 |
+| Drop vs enucleated zygotes | **95–100%** lower maternal pathogenic variant in 6 newborns; **77–88%** lower in 2 | Hyslop 2025 |
+| Health at birth | All 8 healthy; no or low blood heteroplasmy | McFarland 2025 |
+| Follow-up events | One child: hyperlipidemia + arrhythmia (mother had gestational hyperlipidemia; both responded to treatment); one: infant myoclonic epilepsy with spontaneous remission; normal developmental progress at report | McFarland 2025 |
+
+That moves MRT from “preclinical + single case report” to **series live-birth evidence under a national licence**—still not a zero-risk guarantee, and still contrasting with the US appropriations bar on clinical MRT research.
 
 ## United States — clinical MRT research barred by appropriations rider
 
@@ -113,6 +141,7 @@ MRT is often labelled a “three-person” technique because mitochondrial DNA c
 | Optimised PNT can achieve &lt;2% carryover in most blastocysts studied | B | Hyslop 2016 |
 | Low carryover may still drift upward in derived stem cells | B | Hyslop 2016 |
 | Spindle transfer used clinically with reported live birth and low-to-moderate neonatal loads | C/B (single report) | Zhang 2017 |
+| UK licensed PNT pathway produced 8 live births healthy/low-heteroplasmy at birth | A/B (series) | McFarland/Hyslop 2025 |
 | UK regulates MRT via HFEA case approval for high-risk serious disease | Regulatory | HFEA |
 | US clinical MRT research blocked from FDA acceptance of applications since Dec 2015 appropriations language | Regulatory | FDA advisory |
 | MRT guarantees zero mtDNA disease risk | Not supported | Hyslop caveat |

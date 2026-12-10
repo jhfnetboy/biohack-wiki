@@ -146,6 +146,8 @@ Musunuru 等（*NEJM* 2025；PMID 40373211）在新生儿被诊断为重度氨�
 
 ## 另见
 
+- [基因治疗安全史](/zh-cn/genetic/gene-therapy-safety-history/)
+
 - [Intellia](/zh-cn/companies/intellia/)
 - [Regeneron](/zh-cn/companies/regeneron/)
 - [Verve Therapeutics](/zh-cn/companies/verve-therapeutics/)

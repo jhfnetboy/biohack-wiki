@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 18:38:18  (wave3 MRT US FDA)
+Generated: 2026-12-10 18:39:37  (wave4 UK NEJM MRT births)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1403,4 +1403,10 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - `genetic/mitochondrial-replacement-therapy` (+zh): FDA advisory — clinical MRT research cannot legally proceed in US (appropriations since Dec 2015). HTTP 200 on advisory URL.
 - MRI/sensory cross-links; in-vivo → safety-history links.
+
+
+
+## Wave4 append — UK NEJM 2025 MRT births
+
+- `genetic/mitochondrial-replacement-therapy` (+zh): McFarland PMID 40689593 + Hyslop PMID 40673696 — 22 PNT pathway, 8 live births, heteroplasmy undetectable–16%; US FDA bar retained. PubMed HTTP 203.
 
