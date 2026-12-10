@@ -80,6 +80,12 @@ On 10 December 2026, ClinicalTrials.gov listed 136 records for "berberine".
 
 In the United States berberine is marketed as a dietary supplement, not as an FDA-approved drug to treat diabetes. Supplement claims are not the same as drug approval. Other countries' traditional-medicine listings were not fully audited.
 
+## Open questions
+
+- Formulation and bioavailability differences across products
+- Drug–herb interactions (CYP/P-gp) in polypharmacy older adults
+- Head-to-head with metformin for glycemic endpoints in modern RCTs
+
 ## Controversies and risks
 
 - **Trial quality and publication geography.** Many included trials are small and from single regions; residual bias is a concern in herbal meta-analyses.

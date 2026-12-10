@@ -75,6 +75,11 @@ Ketosis is a metabolic state with elevated ketone bodies (mainly β-hydroxybutyr
 
 On 10 December 2026, ClinicalTrials.gov listed 114 records for "ketone ester".
 
+## Open questions
+
+- Cognitive vs athletic vs epilepsy evidence lanes should not be conflated
+- Long-term CVD and lipid effects of sustained exogenous ketones vs nutritional ketosis
+
 ## Controversies
 
 - **Exogenous ketones ≠ therapeutic ketogenic diet.** Raising blood ketones with a drink is not the same as the multi-week medical diet used in epilepsy.

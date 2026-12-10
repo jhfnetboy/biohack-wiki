@@ -53,6 +53,10 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging (mitochondrial dysfunction context). PMID 36599349"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42559151/"
+    title: "Dao T et al. (2026). Urolithin A supplementation and muscle health outcomes: systematic review of RCTs. Front Nutr 13:1834344"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---

@@ -79,6 +79,10 @@ sidebar:
 | 加 TRE 优于单纯热量限制 | A，不支持 | Liu 2022 |
 | IF 与体重/代谢变化相关 | A/B，常为低质量证据 | Patikorn 2021 |
 
+## 未决问题
+
+无热量赤字的 TRE 与 CR 样摄入减少——谁驱动代谢标志？性别与轮班、减重中的肌肉保留。
+
 ## 另见
 
 - [酮症与酮酯](/zh-cn/biochemical/metabolic/ketosis-ketone-esters/)

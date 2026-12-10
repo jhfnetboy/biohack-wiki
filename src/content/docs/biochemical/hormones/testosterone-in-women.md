@@ -78,6 +78,11 @@ Testosterone is sometimes prescribed to women for low sexual desire after menopa
 - In the US, testosterone products for men are prescription Schedule III controlled substances (DEA; FDA testosterone information page). Female use of male products is off-label when done.
 - On 10 December 2026, ClinicalTrials.gov listed 31 records for "testosterone women hypoactive sexual desire".
 
+## Open questions
+
+- Long-term CV and cancer surveillance standards for labeled hypoactive sexual desire disorder use vs compounding
+- Measurement timing and assay variability in women
+
 ## Controversies and risks
 
 - **Male-trial marketing.** TRAVERSE and the T Trials enrolled men; they are not evidence for women (see [Testosterone therapy](/biochemical/hormones/testosterone/)).

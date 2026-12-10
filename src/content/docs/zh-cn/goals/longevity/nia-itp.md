@@ -46,6 +46,14 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging. PMID 36599349"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24245565/"
+    title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30688027/"
+    title: "Harrison DE et al. (2019). Acarbose improves health and lifespan in aging HET3 mice. Aging Cell 18(2):e12898"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
 ---
@@ -65,6 +73,11 @@ sidebar:
 - **雷帕霉素（Harrison 2009）。** 自 600 日龄起喂饲，在三个位点延长两性中位与最大寿命；按 90% 死亡年龄，雌性 +14%，雄性 +9%。见[雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/)。
 - **阿卡波糖等（Strong 2016）。** 雄性小鼠在多种药物下寿命更长，包括 α-葡萄糖苷酶抑制剂（阿卡波糖）。
 - **雷帕霉素 + 阿卡波糖；卡托普利（Strong 2022）。** 9 月龄起联合使雄性寿命长于既往单用雷帕霉素队列。
+
+## 补充要点（本站化合物页）
+
+- Harrison 2014：阿卡波糖雄性中位寿命 +22%、雌性 +5%；17α-雌二醇雄性中位 +12%、雌性无寿命效应。见 [阿卡波糖](/zh-cn/biochemical/longevity-compounds/acarbose/)、[17α-雌二醇](/zh-cn/biochemical/longevity-compounds/17a-estradiol/)。
+- Harrison 2019：阿卡波糖剂量随访，雄性效应大于雌性的模式重复。
 
 ## 另见
 - [阿卡波糖（ITP）](/zh-cn/biochemical/longevity-compounds/acarbose/)

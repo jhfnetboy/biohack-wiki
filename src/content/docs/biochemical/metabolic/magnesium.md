@@ -74,6 +74,11 @@ Magnesium is an essential mineral involved in insulin signalling and hundreds of
 - **Simental-Mendía et al. (2016).** Earlier meta-analysis of RCTs on insulin sensitivity and glucose control — supports a signal on those biomarkers.
 - **Askari et al. (2021).** Dose-response meta-analysis on obesity measures — opened for completeness; not a substitute for diabetes outcome trials.
 
+## Open questions
+
+- Which salts and which serum/RBC markers best track repletion for cramp/sleep claims?
+- Confounding by diet quality in observational longevity links
+
 ## Controversies
 
 - **Biomarker ≠ outcome.** Lower fasting glucose in a meta-analysis is not proof of fewer heart attacks.

@@ -80,6 +80,12 @@ Mills et al. (2016) and Yoshino et al. (2011) report NMN effects on age- and die
 
 On 10 December 2026, ClinicalTrials.gov listed 133 records for "nicotinamide riboside".
 
+## Open questions
+
+- NR vs NMN human head-to-heads with functional outcomes
+- Cancer biology theoretical concerns vs observed trial AEs
+- Whether blood NAD+ rises predict clinical benefit
+
 ## Controversies
 
 - **Supplement marketing** often jumps from NAD+ blood rises to "reversed aging."

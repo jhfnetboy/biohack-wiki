@@ -79,6 +79,12 @@ Vitamin D is both a nutrient and a hormone precursor. Deficiency causes rickets 
 
 Prescription vitamin D analogues and deficiency treatment are separate from the prevention trials above. Supplement status and upper intake levels were not audited from ODS fact sheets on this pass (fetch blocked). Country-by-country rules were not fully checked.
 
+## Open questions
+
+- Do deficient subgroups still benefit when trials enrol mostly replete adults?
+- Cancer-death secondary signals — hypothesis-generating, not primary wins
+- Practical testing intervals vs population supplementation policies
+
 ## Controversies
 
 - **"Optimise your 25-OH-D" marketing** for cancer or heart prevention is not supported by VITAL primary results.

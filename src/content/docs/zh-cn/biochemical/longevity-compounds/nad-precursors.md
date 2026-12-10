@@ -101,6 +101,10 @@ On 10 December 2026, ClinicalTrials.gov listed 133 records for "nicotinamide rib
 
 No doses, brands or IV NAD protocols.
 
+## 未决问题
+
+NR vs NMN 功能结局头对头；肿瘤生物学理论担忧 vs 试验 AE；血 NAD+ 升高是否预测临床获益。
+
 ## 另见
 
 - [Metformin](/zh-cn/biochemical/longevity-compounds/metformin/)

@@ -46,6 +46,14 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging. PMID 36599349"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24245565/"
+    title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30688027/"
+    title: "Harrison DE et al. (2019). Acarbose improves health and lifespan in aging HET3 mice. Aging Cell 18(2):e12898"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
 ---
@@ -67,7 +75,9 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 ## Published highlights (not a full inventory)
 
 - **Rapamycin (Harrison 2009).** Fed from 600 days of age, rapamycin extended median and maximal lifespan in both sexes at three sites; +14% (females) and +9% (males) based on age at 90% mortality. See [rapamycin](/biochemical/longevity-compounds/rapamycin/).
-- **Acarbose and other agents (Strong 2016).** Male mice lived longer with several agents including an α-glucosidase inhibitor (acarbose) among the tested set.
+- **Acarbose / 17α-estradiol / NDGA (Harrison 2014).** Acarbose: male median lifespan +22%, female +5%; 17α-estradiol: male median +12%, no female lifespan effect. Dedicated pages: [acarbose](/biochemical/longevity-compounds/acarbose/), [17α-estradiol](/biochemical/longevity-compounds/17a-estradiol/).
+- **Acarbose dose follow-up (Harrison 2019).** Three dietary concentrations; larger male than female effects replicated (~16–17% vs ~4–5% median at higher doses).
+- **Acarbose and other agents (Strong 2016).** Higher 17α-estradiol dose robustly extended male median and maximal lifespan; still male-only. Male mice also lived longer with several other agents in that cohort.
 - **Rapamycin + acarbose; captopril (Strong 2022).** Combination started at 9 months produced longer male lifespan than prior rapamycin-only cohorts; female combination similar to prior rapamycin-only. Captopril gave a small (~4–5%) female lifespan increase.
 
 ## How to use ITP results on this wiki
@@ -89,6 +99,7 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 No human doses, no complete list of every ITP agent ever tested, no claim that ITP positives work in people.
 
 ## See also
+
 - [Acarbose (ITP)](/biochemical/longevity-compounds/acarbose/)
 - [17α-Estradiol (ITP)](/biochemical/longevity-compounds/17a-estradiol/)
 

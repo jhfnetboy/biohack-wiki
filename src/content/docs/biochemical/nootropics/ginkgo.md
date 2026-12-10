@@ -74,6 +74,15 @@ sidebar:
 
 On 10 December 2026, ClinicalTrials.gov listed 20 records for "ginkgo biloba dementia".
 
+## History
+
+Ginkgo biloba extracts entered Western dementia prevention research with large trials (GEM, GuidAge). Consumer "brain health" marketing often outruns those null prevention results.
+
+## Open questions
+
+- Is there any residual cognitive niche after GEM/GuidAge nulls?
+- Bleeding risk with anticoagulants in real-world supplement use
+
 ## Controversies
 
 - **Persistent consumer use** despite null prevention trials.

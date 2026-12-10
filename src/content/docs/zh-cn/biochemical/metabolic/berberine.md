@@ -82,6 +82,10 @@ sidebar:
 | 改善部分 MetS 血脂/血糖指标 | A | Liu 2025 |
 | 美国获批糖尿病药 | 不支持 | FDA 补充剂背景 |
 
+## 未决问题
+
+产品生物利用度差异；多重用药老年人的药物–草药相互作用；与二甲双胍的现代头对头降糖 RCT。
+
 ## 另见
 
 - [SGLT2 抑制剂](/zh-cn/biochemical/metabolic/sglt2-inhibitors/)

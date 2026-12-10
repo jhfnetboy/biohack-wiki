@@ -74,6 +74,11 @@ Intermittent fasting (IF) and time-restricted eating (TRE) limit *when* food is 
 
 On 10 December 2026, ClinicalTrials.gov listed 1,064 records for "time-restricted eating".
 
+## Open questions
+
+- TRE without calorie deficit vs CR-like intake reduction — which drives metabolic markers?
+- Sex and shift-work interactions; muscle retention during weight loss
+
 ## Controversies
 
 - **Calories still count.** When intake is matched, timing alone has not clearly outperformed ordinary restriction in the trials above.

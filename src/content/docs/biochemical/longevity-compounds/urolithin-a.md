@@ -53,6 +53,10 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging (mitochondrial dysfunction context). PMID 36599349"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42559151/"
+    title: "Dao T et al. (2026). Urolithin A supplementation and muscle health outcomes: systematic review of RCTs. Front Nutr 13:1834344"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -74,6 +78,14 @@ Urolithin A is a metabolite produced by some gut microbiomes from ellagitannins 
 - **Denk et al. (2025).** Randomised, placebo-controlled trial on age-related immune decline — cited for expanding endpoints beyond muscle.
 
 On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
+
+## Trial snapshot
+
+| Study | Population | Headline (as reported) |
+| --- | --- | --- |
+| Liu et al. 2022 | Older adults (n=66 randomised), JAMA Netw Open | Improved muscle endurance (contractions to fatigue) in FDI and TA at 2 months vs placebo; acylcarnitine/ceramide shifts |
+| Singh et al. 2022 (NCT03464500) | Middle-aged adults, ~4 months | ~12% muscle strength improvement; aerobic endurance and 6-min walk signals reported |
+| Dao et al. 2026 systematic review | 5 RCTs (n=236) | 6MWT pooled MD not significant; GRADE low; other outcomes too heterogeneous to pool |
 
 ## Open questions
 

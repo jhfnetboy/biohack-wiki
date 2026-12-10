@@ -95,6 +95,11 @@ Lelak et al. (2022, CDC MMWR) reported 260,435 paediatric melatonin ingestions t
 - **European Union.** EMA's Circadin page states it is used "on its own for the short-term treatment of primary insomnia ... in patients aged 55 years or over" and "can only be obtained with a prescription".
 - Thai, Chinese and Australian status was not checked for this page.
 
+## Open questions
+
+- Jet-lag vs chronic insomnia vs circadian disorder — different evidence
+- Supplement dose heterogeneity and next-day sedation in older adults (no regimens here)
+
 ## Controversies and risks
 
 - **Small effect, big market.** Average gains are minutes, not hours.

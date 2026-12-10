@@ -73,6 +73,11 @@ Apolipoprotein B (apoB) sits on atherogenic lipoprotein particles (LDL, VLDL, re
 - **Sehayek et al. (2025).** Systematic review of apoB, LDL-C and non-HDL-C as CV risk markers — cited for contemporary synthesis.
 - Outcome context: [icosapent ethyl](/biochemical/metabolic/omega-3/) reduced events in REDUCE-IT; mixed high-dose omega-3 CA did not in STRENGTH — triglyceride-related strategies are agent-specific.
 
+## Open questions
+
+- Implementation: ApoB vs LDL-C first-line targets in guidelines adoption
+- Residual risk after ApoB goal achievement — inflammation, Lp(a)
+
 ## Controversies
 
 - **Guideline adoption** of apoB vs non-HDL-C varies by country and was not fully mapped here.

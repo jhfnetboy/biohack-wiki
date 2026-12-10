@@ -78,6 +78,11 @@ sidebar:
 
 Akturk et al. (2018) tested US over-the-counter "adrenal support" supplements. All contained detectable triiodothyronine (T3, a thyroid hormone); 42% contained pregnenolone, 25% budesonide (a prescription corticosteroid), 17% androstenedione, and 8% each 17-hydroxyprogesterone, cortisone and cortisol. The authors warn of hidden ingredients.
 
+## Open questions / teaching point
+
+- How to communicate "adrenal fatigue" as a non-diagnosis without dismissing real fatigue workups (sleep apnea, depression, anemia, hypothyroidism)
+- Direct-to-consumer cortisol kit validity
+
 ## Controversies and risks
 
 - **Missed diagnoses.** The Endocrine Society urges people not to accept an unproven "adrenal fatigue" label when tired, weak or depressed, because the real cause may be adrenal insufficiency, depression, obstructive sleep apnea or another health problem. It also states there is no test that can detect adrenal fatigue; saliva or blood tests offered for it are "not based on scientific facts".
