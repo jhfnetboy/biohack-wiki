@@ -63,6 +63,10 @@ sidebar:
 
 Thyroid hormone is essential medicine for overt hypothyroidism. Biohacking content often goes further, promoting "optimal" TSH targets or thyroid hormone for energy and weight. This page focuses on the grey zone, subclinical hypothyroidism (raised TSH with normal free T4), where randomised trials are strong, and on the label warning against weight-loss use. It gives no doses and no TSH targets.
 
+## History
+
+Levothyroxine transformed myxoedema care; "optimise TSH" wellness culture later expanded treatment into mild subclinical ranges where TRUST and related RCTs found little symptom benefit.
+
 ## At a glance
 
 | Question | Short answer | Evidence |
