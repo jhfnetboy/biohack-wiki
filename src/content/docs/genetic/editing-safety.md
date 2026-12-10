@@ -51,6 +51,10 @@ sources:
     title: "Zettler PJ et al. (2019). Regulating genetic biohacking. Science 365(6448):34-36"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39576022/"
+    title: "Assaf BT (2024). Systemic Toxicity of Recombinant Adeno-Associated Virus Gene Therapy Vectors. Toxicol Pathol 52(8):523-530"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 21
 ---
@@ -76,7 +80,10 @@ Kosicki et al. (2018) showed that Cas9-induced DSB repair can produce **large de
 
 ## Delivery and systemic safety
 
-Even perfect on-target edits fail if the vector harms the patient. FDA’s **14 Nov 2025** Elevidys action (boxed warning; ambulatory-only) followed fatal acute liver failure reports. GEN (Nov 2025) reported a death after Intellia’s in-vivo CRISPR nex-z amid Phase 3 holds—delivery/toxicity investigation ongoing in those reports. Ex vivo medicines such as Casgevy shift risk toward myeloablation and engraftment rather than systemic LNP/AAV exposure.
+Even perfect on-target edits fail if the vector harms the patient. FDA’s **14 Nov 2025** Elevidys action (boxed warning; ambulatory-only) followed fatal acute liver failure reports. GEN (Nov 2025) reported a death after Intellia’s in-vivo CRISPR nex-z amid Phase 3 holds—delivery/toxicity investigation ongoing in those reports. 
+Assaf (2024) reviews systemic rAAV toxicities that can present acutely or delayed at high vector doses (**>1×10¹⁴ vg/kg** themes), including hepatotoxicity, thrombotic microangiopathy linked to complement/endothelial injury, and incomplete human–NHP concordance—useful context when interpreting liver warnings on AAV products and delivery-related holds on in-vivo editors.
+
+Ex vivo medicines such as Casgevy shift risk toward myeloablation and engraftment rather than systemic LNP/AAV exposure.
 
 ## DIY angle
 
@@ -98,12 +105,15 @@ Zettler et al. (2019) and FDA consumer pages stress that genetic biohacking sits
 | --- | --- | --- |
 | Cas9 off-targets can be mapped genome-wide | A (methods) | Tsai 2015 |
 | CRISPR DSBs can cause large deletions | A (cells) | Kosicki 2018 |
+| High-dose systemic AAV associated with hepatotoxicity/TMA themes | B (review) | Assaf 2024 |
 | Gene-therapy delivery can cause fatal liver injury | Regulatory + cases | FDA 2025; 2025 trial reports |
 
 ## Open questions
 
 - What minimal off-target panel should IND packages require for base versus nuclease editors?
 - How should n-of-1 neonatal editors document germline risk exclusion before dosing?
+- Can empty/full capsid manufacturing gains cut systemic AAV TMA/hepatotoxicity rates enough to reopen high-dose indications?
+- How should sponsors communicate GUIDE-seq-negative guides that still show structural variants at the on-target locus (Kosicki-type events)?
 
 
 ## Limits

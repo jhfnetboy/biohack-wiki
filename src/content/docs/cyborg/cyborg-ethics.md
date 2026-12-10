@@ -97,6 +97,11 @@ Non-neural implants raise familiar bioethics questions with a cybernetic twist: 
 | Consent does not always legalise serious DIY surgery (E&W) | Legal fact | R v BM |
 | Public fully accepts grinder implants | Contested | Heffernan 2022 |
 
+
+## Medical vs lifestyle boundary
+
+Ethicists repeatedly note that **cochlear implants** and other labelled sensory prostheses sit in a different moral and legal bucket from elective RFID grinders: clinical indication, device standards (e.g. ISO 10993 biocompatibility themes), and MRI labelling expectations. Collapsing both into one “cyborg” storyline risks either over-medicalising lifestyle mods or under-regulating serious elective surgery. Heffernan et al. (2022) document public ambivalence toward “insertables”; Foster & Jaeger (2008) flagged RFID coercion/privacy early.
+
 ## Controversies
 
 - Soft coercion via career incentives versus formal bans on forced chips.
@@ -107,6 +112,8 @@ Non-neural implants raise familiar bioethics questions with a cybernetic twist: 
 
 - Where should law draw the line between protected bodily autonomy and criminalisation of serious elective mods?
 - What labour standards make “voluntary” workplace implants meaningfully non-coercive?
+- Should insurers treat complications from elective NFC/magnet implants differently from labelled medical devices?
+- How should consent forms disclose MRI-access loss as a foreseeable lifestyle cost?
 
 
 ## Limits

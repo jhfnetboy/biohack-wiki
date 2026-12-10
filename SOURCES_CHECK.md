@@ -1003,3 +1003,12 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
 ### Flakes
 - FDA Elevidys press URL intermittent 401 (documented earlier).
 - sangamo.com 403 — registry/PubMed primary.
+
+## 2026-12-10 ~17:53 UTC+7 — Ionis + editing-safety/diy/ethics deepen
+
+| Page | Sources checked | Result |
+| --- | --- | --- |
+| companies/ionis | Finkel 29091570 (41% interim 21/51; final 51% 37/73; HR 0.53); EMA Spinraza 200; ionis.com 200 | OK |
+| genetic/editing-safety | Tsai GUIDE-seq 25513782 title/year OK; Kosicki 30010673 title/year OK; Assaf 39576022 added | OK |
+| genetic/diy-gene-therapy | OQ deepen only (Zettler 31273115 already on page) | editorial |
+| cyborg/cyborg-ethics | Medical vs lifestyle boundary; Heffernan/Foster already sourced | editorial |

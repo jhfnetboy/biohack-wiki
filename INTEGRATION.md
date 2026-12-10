@@ -38,6 +38,7 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Senseonics | Eversense | `companies/senseonics.md` (**written**) |
 | Prime Medicine | PM359 p47-CGD Gori 2026 | `companies/prime-medicine.md` (**written**) |
 | Alnylam | Onpattro / patisiran | `companies/alnylam.md` (**written**) |
+| Ionis | Spinraza / nusinersen ENDEAR | `companies/ionis.md` (**written**) |
 | Sangamo Therapeutics | Tebas CCR5 ZFN | `companies/sangamo-therapeutics.md` (**written**) |
 | Sarepta Therapeutics | Elevidys 2025 liver label | `companies/sarepta-therapeutics.md` (**written**) |
 | Editas Medicine | EDIT-101 LCA10 Pierce 2024 | `companies/editas-medicine.md` (**written**) |
@@ -81,6 +82,10 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Class II RF transponder | II 类射频应答器 | US device category for implantable patient-ID chips | 21 CFR 880.6300 |
 
 | Myeloablation | 清髓 | Conditioning that wipes marrow before autologous edited infusion | Casgevy labels |
+
+| Nusinersen / Spinraza | nusinersen / Spinraza | ASO for SMA | Finkel 2017 |
+
+| Patisiran / Onpattro | patisiran / Onpattro | RNAi for hATTR | Adams 2018 |
 
 ## Proposed new groups (owner approval needed)
 

@@ -51,6 +51,10 @@ sources:
     title: "Zettler PJ et al. (2019). Regulating genetic biohacking. Science 365(6448):34-36"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39576022/"
+    title: "Assaf BT (2024). Systemic Toxicity of Recombinant Adeno-Associated Virus Gene Therapy Vectors. Toxicol Pathol 52(8):523-530"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 21
 ---
@@ -102,7 +106,10 @@ sidebar:
 ## 未决问题
 
 - IND 资料对碱基编辑器与核酸酶编辑器应要求怎样的最低脱靶检测组合？
-- n-of-1 新生儿编辑器在给药前应如何记录排除生殖系风险？
+- n-of-1 新生儿编辑器给药前应如何记录排除生殖系风险？
+- 空/满衣壳工艺改进能否把全身 AAV 的 TMA/肝毒性降到足以重开高剂量适应证？
+- 申办方应如何沟通 GUIDE-seq 阴性但仍出现靶点结构变异（Kosicki 类事件）的向导？
+
 
 ## 边界
 

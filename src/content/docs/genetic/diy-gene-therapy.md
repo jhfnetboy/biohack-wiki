@@ -107,8 +107,9 @@ On 4 Feb 2018 Traywick injected an untested herpes treatment on Facebook Live at
 
 ## Open questions
 
-- Which platform liability rules best deter kit sellers without chilling legitimate DIY biology education?
-- How should clinicians document care for patients who present after unsupervised genetic self-experiments?
+- How should platforms police kit marketing that blurs research reagents and implied human use?
+- What surveillance can detect clandestine self-administration without chilling legitimate DIY biology education?
+- Do state unlicensed-practice actions (e.g. 2019 California letter reported by MIT TR) change kit vendor behaviour in measurable ways?
 
 
 ## Limits
