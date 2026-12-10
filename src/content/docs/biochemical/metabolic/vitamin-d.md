@@ -26,6 +26,10 @@ sources:
     title: "Manson JE et al. (2019). Vitamin D supplements and prevention of cancer and cardiovascular disease (VITAL). N Engl J Med 380(1):33-44"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40096917/"
+    title: "Neale RE et al. (2025). Vitamin D and cancer incidence in the D-Health Trial. J Steroid Biochem Mol Biol 250:106738"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31733345/"
     title: "Manson JE et al. (2020). Principal results of VITAL and updated meta-analyses of relevant vitamin D trials. J Steroid Biochem Mol Biol 198:105522"
     accessed: "2026-12-10"
@@ -78,6 +82,7 @@ Vitamin D shifted from rickets prevention to a "panacea" narrative in the 2000s�
 - **VITAL vitamin D arm (Manson et al. 2019).** 25,871 US adults (including 5,106 Black participants), median 5.3 years. Vitamin D vs placebo: invasive cancer HR 0.96 (0.88–1.06); major cardiovascular events HR 0.97 (0.85–1.12). All-cause mortality HR 0.99 (0.87–1.12). Secondary cancer-death HR 0.83 (0.67–1.02) was not statistically significant for the primary design. No excess serious adverse events were highlighted for the primary comparisons summarised here.
 - **Manson et al. (2020).** Principal-results paper plus updated vitamin D metas including VITAL: primary cancer incidence and major CVD remain null; authors highlight a **cancer-mortality signal** that strengthens when early follow-up is excluded (latency analyses) and in updated metas of recent vitamin D trials — still not a primary-endpoint win for incidence or CVD, and not a regimen prescription.
 - **D-Health mortality (Neale et al. 2022).** 21,315 Australian adults; 5 years of intervention, median follow-up 5.7 years. All-cause mortality HR 1.04 (0.93–1.18); CVD mortality HR 0.96 (0.72–1.28); cancer mortality HR 1.15 (0.96–1.39).
+- **D-Health cancer incidence (Neale et al. 2025).** Registry-linked analysis (n=21,308): no difference in incidence of ≥1 cancer excluding keratinocyte cancers (HR 1.02, 0.95–1.10); similar null when melanoma excluded; site-specific analyses (prostate, breast, colorectal, lung, melanoma) did not show an effect. Authors frame this as confirming lack of effect on **incidence**, leaving any mortality/survival questions open — **not** a regimen recommendation.
 - **D-Health major CVD (Thompson et al. 2023).** Among 21,302 analysed, major CVD events: placebo 6.6%, vitamin D 6.0% (HR 0.91, 0.81–1.01). The authors conclude supplementation might reduce events but the absolute risk difference is small (about −5.8 per 1,000 at five years; NNT ≈ 172 in their standardised estimate). Myocardial infarction HR 0.81 (0.67–0.98); stroke HR 0.99 (0.80–1.23).
 
 ## Regulation and use context
@@ -101,6 +106,7 @@ Prescription vitamin D analogues and deficiency treatment are separate from the 
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Supplemental vitamin D prevents cancer in generally healthy adults | A, not supported | VITAL 2019 |
+| D-Health: vitamin D prevents cancer incidence | A, not supported | Neale 2025 |
 | Cancer mortality reduced in updated metas / latency analyses | A (secondary/meta; not primary incidence) | Manson 2020 |
 | Supplemental vitamin D prevents major CVD (VITAL primary) | A, not supported | VITAL 2019 |
 | Supplemental vitamin D reduces all-cause mortality | A, not supported | D-Health 2022 |

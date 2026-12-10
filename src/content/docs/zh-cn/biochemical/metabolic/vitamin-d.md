@@ -26,6 +26,10 @@ sources:
     title: "Manson JE et al. (2019). Vitamin D supplements and prevention of cancer and cardiovascular disease (VITAL). N Engl J Med 380(1):33-44"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40096917/"
+    title: "Neale RE et al. (2025). Vitamin D and cancer incidence in the D-Health Trial. J Steroid Biochem Mol Biol 250:106738"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31733345/"
     title: "Manson JE et al. (2020). Principal results of VITAL and updated meta-analyses of relevant vitamin D trials. J Steroid Biochem Mol Biol 198:105522"
     accessed: "2026-12-10"
@@ -77,6 +81,7 @@ sidebar:
 - **VITAL 维生素 D 组（Manson 等 2019）。** 25,871 名美国成人（含 5,106 名黑人参与者），中位 5.3 年。维生素 D vs 安慰剂：浸润性癌症 HR 0.96（0.88–1.06）；主要心血管事件 HR 0.97（0.85–1.12）。全因死亡率 HR 0.99（0.87–1.12）。次要癌症死亡 HR 0.83（0.67–1.02）对主要设计未达统计显著。此处汇总的主要比较未强调严重不良事件过多。
 - **Manson 等（2020）。** 含 VITAL 的维生素 D 主要结果与更新荟萃：癌症发病率与重大 CVD 主终点仍阴性；作者强调在排除早期随访（潜伏期分析）及纳入近期试验的更新荟萃中**癌症死亡信号**增强——仍非发病率或 CVD 主终点胜利，也非方案处方。
 - **D-Health 死亡率（Neale 等 2022）。** 21,315 名澳大利亚成人；干预 5 年，中位随访 5.7 年。全因死亡率 HR 1.04（0.93–1.18）；CVD 死亡 HR 0.96（0.72–1.28）；癌症死亡 HR 1.15（0.96–1.39）。
+- **D-Health 癌症发病率（Neale 等 2025）。** 登记联动分析（n=21,308）：排除角质形成细胞癌后 ≥1 种癌症发病率无差异（HR 1.02，0.95–1.10）；排除黑色素瘤后类似阴性；部位特异分析未见效应。作者框为确认对**发病率**无效，死亡/生存问题仍开放——**不是**方案建议。
 - **D-Health 主要 CVD（Thompson 等 2023）。** 21,302 人分析中，主要 CVD：安慰剂 6.6%，维生素 D 6.0%（HR 0.91，0.81–1.01）。作者认为可能降低事件，但绝对风险差小（约 −5.8/1000；其标准化估计 NNT≈172）。心梗 HR 0.81（0.67–0.98）；卒中 HR 0.99（0.80–1.23）。
 
 ## 监管与使用语境
