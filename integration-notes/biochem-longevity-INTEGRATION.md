@@ -286,3 +286,5 @@ Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, li
 - 2026-12-10 19:39 Asia/Bangkok: Berberine Zhao 2023 sex-specific meta (PMID 37598753); acarbose Strong 2022 rapamycin+acarbose ITP combo (PMID 36179270); ZH metformin/rapamycin/urolithin limits polish.
 
 - 2026-12-10 19:39 Asia/Bangkok: Lions mane Menon 2025 SR (PMID 40959699); acarbose EN Combination ITP Strong 2022 section fixed.
+
+- 2026-12-10 19:40 Asia/Bangkok: Taurine Nie 2026 cardiometabolic meta (PMID 41275513), Guan 2020, Acharjee 2023 commentary; no dose ranges.

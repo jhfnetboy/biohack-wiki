@@ -25,6 +25,18 @@ sources:
     title: "Singh P et al. (2023). Taurine deficiency as a driver of aging. Science 380(6649):eabn9257"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41275513/"
+    title: "Nie Z et al. (2026). Oral taurine and cardiometabolic risk factors: meta-analysis of RCTs. Nutr Rev 84(10):2028-2051"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32871172/"
+    title: "Guan L et al. (2020). Taurine supplementation, obesity, BP and lipids: meta-analysis of RCTs. Eur J Pharmacol 885:173533"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38435677/"
+    title: "Acharjee A (2023). Taurine as a biomarker for aging: commentary on translational research. Adv Biomark Sci Technol 5:86-88"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/37289872/"
     title: "McGaunn J, Baur JA (2023). Taurine linked with healthy aging. Science 380(6649):1010-1011"
     accessed: "2026-12-10"
@@ -81,6 +93,9 @@ Singh 等（2023）跨年龄测量循环牛磺酸，再在小鼠与猴中测试�
 论文把牛磺酸恢复与实验系统中细胞衰老信号减少、端粒酶缺乏情境保护、线粒体读数改善、DNA 损伤减少与炎症衰老减弱相联系。这些是实验系统内的机制相关——不是口服牛磺酸即人体老年治疗药的证明。
 
 ## 人体证据
+- **Nie 等（2026）。** 34 项口服牛磺酸 RCT 荟萃：相对对照，空腹血糖、HbA1c、空腹胰岛素、HOMA-IR、甘油三酯、总胆固醇与 LDL、收缩压与舒张压、部分肝酶与 CRP 见汇总降低。中间风险标志证据——**不是**长寿或硬结局巨型试验，也不能替代已标签心脏代谢药物。
+- **Guan 等（2020）。** 较早关注肥胖、血压与血脂的 RCT 荟萃（12 项；多为代谢/肝脏人群）。人体疗效相对动物数据描述为不一致；Nie 之前的有用综合。
+- **Acharjee（2023）。** 短评将牛磺酸框为 Singh 2023 之后的候选衰老生物标志——转化讨论，非新的一级 RCT 数据。
 
 - **观察性：** Singh 等汇总的人体数据中，较低牛磺酸浓度与若干年龄相关疾病相关；急性耐力运动升高浓度。
 - **干预：** 以临床衰老结局（功能、共病、死亡）为终点、效力足够的阳性 RCT 在本页打开的来源中未确立。ClinicalTrials.gov 列有衰老相关牛磺酸研究——在声称关键试验前请查当前状态。
