@@ -70,6 +70,10 @@ sources:
     title: "Herxheimer A, Petrie KJ (2002). Melatonin for preventing and treating jet lag. Cochrane Database Syst Rev (1):CD001520"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29939763/"
+    title: "Maruani J et al. (2018). Neurobiology of adaptation to seasons: relevance in bipolar disorders. Chronobiol Int 35(10):1335-1353"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -88,6 +92,7 @@ sidebar:
 ## 人体证据
 
 - **Ferracioli-Oda、Qawasmi 与 Bloch（2013）。** 19 项 RCT，1,683 名原发性睡眠障碍者：褪黑素缩短入睡潜伏期 7.06 分钟，增加总睡眠时间 8.25 分钟，改善睡眠质量（SMD 0.22）。作者称效应“温和”但持续使用未消退，绝对获益小于其他失眠药，副作用相对温和。
+- **Maruani 等（2018）。** 叙事综述：季节/昼夜适应生物学与双相障碍病程（相当比例发作呈季节模式）。将褪黑素/昼夜系统框为疾病相关生理——**不是** OTC 褪黑素治疗双相障碍的证据；与同第一作者 2023 失眠 SR/MA 并列。
 - **Fatemeh 等（2022）。** 23 项 RCT 荟萃：成人（多种疾病）中褪黑素对匹兹堡睡眠质量指数（PSQI）WMD −1.24（95% CI −1.77 至 −0.71），异质性大（I² ~81%）。补充 Ferracioli-Oda 原发性失眠潜伏期荟萃——绝对效应仍温和；非剂量指南。
 - **AASM 指南（Sateia 等 2017）。** 推荐 12：“我们建议临床医生不要把褪黑素用作成人入睡或维持失眠的治疗（相对不治疗）”（弱）。备注称基于某一低暴露试验。
 

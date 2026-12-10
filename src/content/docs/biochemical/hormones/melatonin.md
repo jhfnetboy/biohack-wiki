@@ -70,6 +70,10 @@ sources:
     title: "Herxheimer A, Petrie KJ (2002). Melatonin for preventing and treating jet lag. Cochrane Database Syst Rev (1):CD001520"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29939763/"
+    title: "Maruani J et al. (2018). Neurobiology of adaptation to seasons: relevance in bipolar disorders. Chronobiol Int 35(10):1335-1353"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -87,6 +91,7 @@ Melatonin is a hormone made by the pineal gland at night that helps time the sle
 | Any safety signal? | US paediatric ingestions reported to poison centres rose 530% from 2012 to 2021. | CDC MMWR |
 
 ## Human evidence
+- **Maruani et al. (2018).** Narrative review linking seasonal/circadian adaptation biology to bipolar-disorder course (seasonal pattern in a substantial minority of mood episodes). Frames melatonin/circadian systems as disease-relevant physiology — **not** evidence that OTC melatonin treats bipolar disorder; pairs with the 2023 insomnia SR/MA from the same first author.
 - **Maruani et al. (2023).** Systematic review/meta-analysis of melatonin and ramelteon vs placebo for insomnia disorder (22 studies, 4 875 participants). Prolonged-release melatonin showed small-to-medium effects on subjective and objective sleep-onset latency and a small objective sleep-efficiency gain vs placebo; in the subgroup with mean age ≥55, objective sleep-efficiency effect was larger. Ramelteon showed larger short-term total-sleep-time and SOL signals in pooled analyses. Complements Fatemeh PSQI meta — still modest absolute latency shifts; **no regimen amounts reproduced.**
 
 

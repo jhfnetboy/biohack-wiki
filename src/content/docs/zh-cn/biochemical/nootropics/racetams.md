@@ -69,6 +69,10 @@ sources:
     title: "ClinicalTrials.gov search: piracetam (20 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20166767/"
+    title: "Malykh AG, Sadaie MR (2010). Piracetam and piracetam-like drugs: basic science to clinical CNS applications. Drugs 70(3):287-312"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -92,6 +96,7 @@ Giurgea 1972 年的论文《脑整合活动的药理学：精神药理学中益�
 ## 人体证据
 
 - **Cochrane 综述（Flicker 和 Grimley Evans 2001）。** 许多试验是交叉设计，数据无法使用。只有“总体变化印象”有足够的汇总数据：固定效应模型下改善的比值比为 3.55（95% CI 2.45–5.16），随机效应模型下为 3.47（1.29–9.30），存在异质性。对认知和其他指标的作用不确定。综述作者结论是已发表证据“不支持在痴呆或认知障碍中使用吡拉西坦”。生产商提供了未发表研究的清单。
+- **Malykh 与 Sadaie（2010）。** 吡拉西坦类化合物在认知、癫痫、神经退行、卒中与焦虑文献中的广泛梳理。指出所审时段内吡拉西坦对轻度认知损害的长期获益信号有限，并讨论其他利基临床场景。历史图景论文——认知汇总已被 Gouhie 2024 / Waegemans 2002 荟萃更新；对化学亚组仍有用。
 - **Waegemans 等（2002）**对 19 项老年认知障碍双盲试验做荟萃分析，报告总体印象有显著获益。其第一作者供职于主要的吡拉西坦销售商 UCB。
 - **Gouhie 等（2024）**汇总了 18 项研究（886 名患者）中认知障碍成人的记忆结局，未发现显著差异（SMD 0.75，95% CI −0.19 至 1.69，I² = 96%）。
 - **健康使用者。** 本页没有找到 racetam 改善健康成人认知的随机试验。

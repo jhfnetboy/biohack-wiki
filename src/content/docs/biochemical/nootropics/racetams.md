@@ -68,6 +68,10 @@ sources:
     title: "ClinicalTrials.gov search: piracetam (20 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20166767/"
+    title: "Malykh AG, Sadaie MR (2010). Piracetam and piracetam-like drugs: basic science to clinical CNS applications. Drugs 70(3):287-312"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -91,6 +95,7 @@ Giurgea's 1972 paper, *Pharmacology of integrative activity of the brain: attemp
 ## Human evidence
 
 - **Cochrane review (Flicker and Grimley Evans 2001).** Many trials were crossovers with unusable data. Only "global impression of change" had enough pooled data: odds ratio for improvement 3.55 (95% CI 2.45 to 5.16) with fixed effects, or 3.47 (1.29 to 9.30) with random effects, with heterogeneity. Effects on cognition and other measures were inconclusive. The reviewers concluded the published evidence "does not support the use of piracetam" in dementia or cognitive impairment. The manufacturer supplied lists of unpublished studies.
+- **Malykh and Sadaie (2010).** Broad survey of piracetam-like compounds across cognition, epilepsy, neurodegeneration, stroke and anxiety literature. Notes limited long-term benefit signals for mild cognitive impairment for piracetam in the period reviewed, with other niche clinical contexts discussed. Historical landscape paper — superseded for cognition pooling by Gouhie 2024 / Waegemans 2002 metas; still useful for class chemistry subgroups.
 - **Waegemans et al. (2002)**, a meta-analysis of 19 double-blind trials in older people with cognitive impairment, reported a significant global-impression benefit. Its first author worked at UCB, the main piracetam marketer.
 - **Gouhie et al. (2024)** pooled 18 studies (886 patients) on memory in adults with impairment and found no significant difference (SMD 0.75, 95% CI −0.19 to 1.69, I² = 96%).
 - **Healthy users.** No randomised trial of a racetam for cognition in healthy adults was opened for this page.
