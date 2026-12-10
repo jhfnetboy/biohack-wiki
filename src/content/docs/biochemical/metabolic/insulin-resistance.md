@@ -64,6 +64,10 @@ sources:
     title: "ClinicalTrials.gov search: HOMA-IR (checked 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37974258/"
+    title: "Deng M et al. (2023). Treatment regimens for NAFLD with T2DM: Bayesian network meta-analysis of RCTs. BMC Med 21(1):447"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 18
 ---
@@ -85,6 +89,7 @@ Insulin resistance means tissues respond less well to insulin, often with higher
 Matthews et al. (1985) introduced homeostasis model assessment (HOMA): fasting glucose and insulin (or C-peptide) plugged into a feedback model yield estimates of insulin resistance and β-cell function. Against clamp methods, HOMA-IR correlated with euglycaemic-clamp estimates (Rs ≈ 0.88 in that paper) but with substantial imprecision (coefficients of variation around 30%). Wallace, Levy and Matthews (2004) later reviewed “use and abuse”: HOMA suits cohort and epidemiology work when insulin assays are robust; it is a poor substitute for isolating β-cell function alone or for individual clinical “optimisation” without context. Approximate formulae circulate more widely than the computer model.
 
 ## Evidence
+- **Deng et al. (2023).** Bayesian network meta-analysis of 24 RCTs (1 589 participants) treating NAFLD with T2DM across multiple drug classes. GLP-1 receptor agonists ranked strongly for liver-fat, glycaemia, weight and insulin-resistance markers; authors judged higher-confidence support especially for dapagliflozin and pioglitazone on glycaemic control and liraglutide for weight loss in abdominal obesity within this NMA. Complements Yan 2022’s GLP-1 vs SGLT2 IR-focused network — labelled metabolic-drug evidence, **not** a longevity stack. **No regimen amounts reproduced.**
 - **Yan et al. (2022).** Network meta-analysis of 25 RCTs (1 595 NAFLD patients) comparing GLP-1 receptor agonists and SGLT-2 inhibitors vs control for insulin-resistance and metabolic markers. After mean ~29 weeks, GLP-1 RAs improved HOMA-IR, visceral fat, weight, fasting glucose and triglycerides vs control; SGLT-2 inhibitors showed no statistically significant improvement on those IR-focused markers in the included NAFLD set; GLP-1 RAs beat SGLT-2 on visceral fat and triglycerides in head-to-head network contrasts. IR-as-endpoint framing for labelled metabolic drugs — not a longevity claim.
 
 
