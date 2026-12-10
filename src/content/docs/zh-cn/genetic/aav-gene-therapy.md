@@ -75,6 +75,10 @@ sources:
     title: "EMA EPAR: Hemgenix (etranacogene dezaparvovec)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38327046/"
+    title: "Hordeaux J et al. (2024). High-dose systemic AAV causes liver and sinusoidal endothelial cell injury. Mol Ther 32(4):952-968"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/39576022/"
     title: "Assaf BT (2024). Systemic Toxicity of Recombinant Adeno-Associated Virus Gene Therapy Vectors. Toxicol Pathol 52(8):523-530"
     accessed: "2026-12-10"
@@ -147,6 +151,8 @@ AAV 载体通常改造成**复制缺陷**颗粒，以治疗表达盒取代病毒
 
 Assaf（2024）综述全身 rAAV 毒性可急性或延迟出现，强调肝毒性、与补体/内皮损伤相关的血栓性微血管病，以及人与非人灵长类安全谱不完全一致；特别关注剂量 **>1×10¹⁴ vg/kg**。这些主题与 Zolgensma 的肝警告及 2025 年 Elevidys 在致命急性肝衰竭报告后的限制一致。
 
+Hordeaux 等（《Molecular Therapy》2024；PMID 38327046）分析猕猴高剂量静脉 AAV 毒理（回顾性治疗转基因队列 + 前瞻 EGFP AAV）。毒性表现为**转氨酶升高**、**血小板减少**与**旁路补体途径**激活，约在给药后**第 3 天**达峰；部分动物进展为腹水、水肿、高胆红素血症或凝血病而需计划外安乐死。组织学/单核 RNA-seq 将血小板减少与**肝窦血小板微血栓**及**肝窦内皮损伤**联系起来。治疗载荷与 EGFP 在剂量 **≥1×10¹⁴ GC/kg** 时出现相似急性模式，提示是**高剂量全身 AAV 本身**而非单一报告蛋白假象——为 Elevidys 量级标签讨论提供机制背景，仍非操作指南。
+
 ## 产业图景
 
 AAV 仍是视网膜、神经肌肉及其他罕见适应证中占主导的体内基因治疗模态。2026-12-10 ClinicalTrials.gov 列出 **330** 项。产能、空/满衣壳与免疫反应塑造商业可行性。本页不列价格。
@@ -166,6 +172,7 @@ AAV 仍是视网膜、神经肌肉及其他罕见适应证中占主导的体内�
 | 全身 AAV9-SMN1 相对自然史改善 SMA1 生存/里程碑 | A | Mendell 2017；FDA 2019 |
 | Hemgenix 作为成人血友病 B AAV 基因治疗获授权 | A（监管） | FDA 2022-11-22；EMA EPAR |
 | 高剂量全身 AAV 与肝毒性/TMA 风险主题相关 | B（综述） | Assaf 2024 |
+| NHP 高剂量静脉 AAV（≥1×10¹⁴ GC/kg）损伤肝窦，伴第 3 日补体/血小板信号 | A（毒理） | Hordeaux 2024 |
 | AAV 基因治疗在某些情形可致致命急性肝衰竭 | 监管 + 病例报告 | FDA Elevidys 2025 |
 
 ## 未决问题

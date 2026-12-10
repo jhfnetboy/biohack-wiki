@@ -75,6 +75,10 @@ sources:
     title: "EMA EPAR: Hemgenix (etranacogene dezaparvovec)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38327046/"
+    title: "Hordeaux J et al. (2024). High-dose systemic AAV causes liver and sinusoidal endothelial cell injury. Mol Ther 32(4):952-968"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/39576022/"
     title: "Assaf BT (2024). Systemic Toxicity of Recombinant Adeno-Associated Virus Gene Therapy Vectors. Toxicol Pathol 52(8):523-530"
     accessed: "2026-12-10"
@@ -148,6 +152,8 @@ AAV vectors are typically engineered as **replication-defective** particles carr
 
 Assaf (2024) reviews systemic rAAV toxicities that can appear acutely or in a delayed fashion at high vector doses, highlighting hepatotoxicity, thrombotic microangiopathy linked to complement/endothelial injury, and incomplete concordance between human and nonhuman-primate safety profiles. The review flags particular concern for dose levels **>1×10¹⁴ vg/kg**. Those themes align with labeled liver warnings on Zolgensma and the 2025 Elevidys restriction after fatal acute liver failure reports.
 
+Hordeaux et al. (*Molecular Therapy* 2024; PMID 38327046) analysed high-dose IV AAV toxicology in macaques (retrospective therapeutic-transgene cohorts plus prospective EGFP AAV). Toxicity featured **transaminitis**, **thrombocytopenia**, and **alternative complement pathway** activation peaking around **day 3**; some animals progressed to ascites, oedema, hyperbilirubinemia, or coagulopathy requiring unscheduled euthanasia. Histology/snRNA-seq linked thrombocytopenia to **sinusoidal platelet microthrombi** and **sinusoidal endothelial injury**. Similar acute patterns appeared with therapeutic and EGFP payloads at doses **≥1×10¹⁴ GC/kg**, implicating **high-dose systemic AAV itself** rather than a single reporter-protein artefact—useful mechanistic context for Elevidys-range labelling debates, still not a how-to.
+
 ## Industry picture
 
 AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscular disease, and other rare indications. On 10 Dec 2026 ClinicalTrials.gov listed **330** studies for “adeno-associated virus”. Manufacturing capacity, empty/full capsids, and immune responses shape commercial viability. This page lists no prices.
@@ -168,6 +174,7 @@ AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscula
 | Systemic AAV9-SMN1 improves SMA1 survival/milestones vs natural history | A | Mendell 2017; FDA 2019 |
 | Hemgenix authorised as adult hemophilia B AAV gene therapy | A (regulatory) | FDA 22 Nov 2022; EMA EPAR |
 | High-dose systemic AAV associated with hepatotoxicity/TMA risk themes | B (review) | Assaf 2024 |
+| NHP high-dose IV AAV (≥1×10¹⁴ GC/kg) injures liver sinusoids with day-3 complement/platelet signals | A (tox) | Hordeaux 2024 |
 | AAV gene therapy can cause fatal acute liver failure in some settings | Regulatory + case reports | FDA Elevidys 2025 |
 | High-dose AAV8-MTM1 associated with fatal cholestatic liver failure in ASPIRO | A (trial safety) | Shieh 2023 |
 

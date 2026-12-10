@@ -1478,3 +1478,8 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 - `genetic/polygenic-scores` (+zh): Turley *NEJM* 2021 PMID 34192436 — ESPS predictive limits + unintended consequences (PubMed 203).
 - `cyborg/sensory-augmentation` (+zh): New Atlas 11 Jan 2017 verified detail — USB, bar piercings, no GPS/network, Haworth ~6 mo adaptation as press claim (HTTP 200; no prices listed).
 - `cyborg/magnet-implants` (+zh): Wishnitzer/Hameed/Harrison lineage framed as engineering/cultural not medical clearance.
+
+
+## Wave15 append — Hordeaux high-dose AAV NHP sinusoid injury (2026-12-10 ~19:35 +07)
+
+- `genetic/aav-gene-therapy` (+zh): Hordeaux *Mol Ther* 2024 PMID 38327046 — macaque ≥1×10¹⁴ GC/kg IV AAV: day-3 transaminitis/thrombocytopenia/complement; sinusoidal endothelial injury (PubMed 203).
