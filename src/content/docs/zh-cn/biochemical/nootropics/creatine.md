@@ -63,6 +63,10 @@ sources:
     title: "Kreider RB et al. (2017). ISSN position stand: safety and efficacy of creatine in exercise, sport, and medicine. J Int Soc Sports Nutr 14:18"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35267907/"
+    title: "Forbes SC et al. (2022). Effects of creatine supplementation on brain function and health. Nutrients 14(5):921"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -86,6 +90,7 @@ Rae 等（2003）把肌酸描述为胞质和线粒体中 ATP 与 ADP 的时间�
 
 - **Rae 等（2003）**在 45 名年轻素食成人中做了双盲、安慰剂对照交叉试验，发现倒背数字（工作记忆）和瑞文高级推理测验成绩显著提高（p < 0.0001）。
 - **Avgerinos 等（2018）**系统综述了 6 项 RCT（281 人）：短期记忆和智力/推理可能改善；其他领域结果矛盾；年轻人无变化；素食者在记忆任务上反应更好。
+- **Forbes 等（2022）。** 肌酸补充对脑功能与健康影响的叙事综述（合著者含 Prokopidis/Candow 等）。梳理生物能量学理由及随后由 Prokopidis 2023 荟萃的人体认知文献——有用的机制/背景伴侣，非独立合并估计。
 - **Prokopidis 等（2023）**汇总了健康人群的 8 项 RCT：记忆 SMD 0.29（95% CI 0.04–0.53；I² = 66%）。66–76 岁人群 SMD 为 0.88（0.22–1.55）；11–31 岁人群为 0.03（−0.14 至 0.20）。
 - **Xu 等（2024）**汇总了 16 项 RCT（492 名受试者，20.8–76.4 岁，含健康人和患者）：记忆 SMD 0.31（0.18–0.44），注意时间 SMD −0.31，处理速度时间 SMD −0.51，但对整体认知或执行功能无显著作用。GRADE 证据确定性：记忆为中等，其他结局为低。2025 年发表了一则更正。
 - **EFSA（2024）**为申请方的声称评估了 21 项加 2 项干预研究。急性工作记忆效应只在两项短期高摄入研究中出现，在较低摄入或持续服用时未见；反应抑制的发现是孤立的；三项患者研究不支持有作用。专家组结论是“因果关系尚未确立”。
