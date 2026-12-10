@@ -26,6 +26,10 @@ sources:
     title: "Manson JE et al. (2019). Vitamin D supplements and prevention of cancer and cardiovascular disease (VITAL). N Engl J Med 380(1):33-44"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35939577/"
+    title: "LeBoff MS et al. (2022). Supplemental vitamin D and incident fractures (VITAL ancillary). N Engl J Med 387(4):299-309"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/40096917/"
     title: "Neale RE et al. (2025). Vitamin D and cancer incidence in the D-Health Trial. J Steroid Biochem Mol Biol 250:106738"
     accessed: "2026-12-10"
@@ -78,6 +82,8 @@ Vitamin D is both a nutrient and a hormone precursor. Deficiency causes rickets 
 Vitamin D shifted from rickets prevention to a "panacea" narrative in the 2000s–2010s. Large outcome RCTs (VITAL, D-Health) tested cancer and CVD prevention claims in generally replete adults — and largely disappointed for those primary endpoints.
 
 ## Human evidence
+- **LeBoff et al. (2022; VITAL ancillary).** Among 25 871 generally healthy midlife/older adults not selected for vitamin D deficiency, low bone mass or osteoporosis, supplemental vitamin D3 vs placebo over median 5.3 years did **not** reduce total fractures (HR 0.98, 0.89–1.08), nonvertebral fractures (HR 0.97) or hip fractures (HR 1.01). No effect modification by baseline 25(OH)D or major demographics. Complements VITAL’s null cancer/CVD primary results — bone-fracture null in unselected adults. **No regimen amounts reproduced.**
+
 
 - **VITAL vitamin D arm (Manson et al. 2019).** 25,871 US adults (including 5,106 Black participants), median 5.3 years. Vitamin D vs placebo: invasive cancer HR 0.96 (0.88–1.06); major cardiovascular events HR 0.97 (0.85–1.12). All-cause mortality HR 0.99 (0.87–1.12). Secondary cancer-death HR 0.83 (0.67–1.02) was not statistically significant for the primary design. No excess serious adverse events were highlighted for the primary comparisons summarised here.
 - **Manson et al. (2020).** Principal-results paper plus updated vitamin D metas including VITAL: primary cancer incidence and major CVD remain null; authors highlight a **cancer-mortality signal** that strengthens when early follow-up is excluded (latency analyses) and in updated metas of recent vitamin D trials — still not a primary-endpoint win for incidence or CVD, and not a regimen prescription.
