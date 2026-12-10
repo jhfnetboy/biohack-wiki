@@ -39,6 +39,14 @@ sources:
     title: "Neurorights Foundation (Genser, Damianos, Yuste), Safeguarding Brain Data: privacy practices of consumer neurotechnology companies (1 Apr 2024)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38754209/"
+    title: "de Gans CJ et al. (2024). Sleep assessment using EEG-based wearables - A systematic review. Sleep Med Rev 76:101951 doi:10.1016/j.smrv.2024.101951"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38259629/"
+    title: "Huang S et al. (2024). U.S. public perceptions of the sensitivity of brain data. J Law Biosci 11(1):lsad032 doi:10.1093/jlb/lsad032"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -73,6 +81,8 @@ regulatoryStatus: "取决于宣称：FDA 的一般健康指导文件（2026 年 
 | Sabio 2024，*PLoS One* | 范围综述 | 916 项研究使用了消费级脑电（531 篇期刊文章，385 篇会议论文）；Emotiv 设备使用最多，其次是 NeuroSky MindWave、OpenBCI、Muse 和 MyndPlay；脑机接口是最常见的应用。 |
 | Mikhaylov 2024，*Sensors* | 三款消费级设备与研究级放大器对比，静息状态 | 所有设备的低频功率都更高，这是干电极的特点；一款消费级头环与研究级放大器最接近；Muse 的一致性最差。 |
 | Markov 2025，*npj Biomed Innov* | 43 项可穿戴脑电睡眠监测设备与多导睡眠图对比的验证研究荟萃分析 | 总体一致性为中等到较强；浅睡 N1 期最难分类；深睡（N3）最可靠；电极更多可改善 N3 分类。 |
+| de Gans 2024，*Sleep Med Rev* | 系统综述，60 篇论文，34 种用于睡眠的脑电可穿戴设备 | 覆盖不同人群的 42 项验证研究显示睡眠分期检测的准确度一直较高；可行性研究表明耐受性好、依从性高。 |
+| Huang 2024，*J Law Biosci* | 美国全国性调查，公众对脑数据的看法 | 脑数据可能被认为不如社会安全号码敏感，但比媒体偏好等敏感；并非所有关于心理体验的推断都被视为同样敏感。 |
 
 ## 监管
 

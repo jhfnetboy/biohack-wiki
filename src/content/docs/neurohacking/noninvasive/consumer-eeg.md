@@ -39,6 +39,14 @@ sources:
     title: "Neurorights Foundation (Genser, Damianos, Yuste), Safeguarding Brain Data: privacy practices of consumer neurotechnology companies (1 Apr 2024)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38754209/"
+    title: "de Gans CJ et al. (2024). Sleep assessment using EEG-based wearables - A systematic review. Sleep Med Rev 76:101951 doi:10.1016/j.smrv.2024.101951"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38259629/"
+    title: "Huang S et al. (2024). U.S. public perceptions of the sensitivity of brain data. J Law Biosci 11(1):lsad032 doi:10.1093/jlb/lsad032"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -73,6 +81,8 @@ EEG measures voltage changes on the scalp caused by synchronised activity of lar
 | Sabio 2024, *PLoS One* | Scoping review | 916 studies used consumer-grade EEG (531 journal articles, 385 conference papers); Emotiv devices were used most, followed by NeuroSky MindWave, OpenBCI, Muse and MyndPlay; BCI was the most common application. |
 | Mikhaylov 2024, *Sensors* | Three consumer devices versus a research-grade amplifier, resting state | All devices showed higher low-frequency power, characteristic of dry electrodes; one consumer headband matched the research amplifier most closely; Muse showed the poorest alignment. |
 | Markov 2025, *npj Biomed Innov* | Meta-analysis of 43 validation studies of wearable EEG sleep monitors against polysomnography | Moderate to substantial agreement overall; the light-sleep N1 stage was hardest to classify; deep sleep (N3) was most reliably detected; more electrodes improved N3 classification. |
+| de Gans 2024, *Sleep Med Rev* | Systematic review, 60 papers, 34 unique EEG-based wearables for sleep | 42 validation studies across diverse populations showed consistently high accuracy in sleep staging; feasibility studies indicated good tolerance and compliance. |
+| Huang 2024, *J Law Biosci* | Nationwide US survey of public perceptions of brain data | Brain data may be perceived as less sensitive than social security numbers but more sensitive than media preferences; not all inferences about mental experiences are seen as equally sensitive. |
 
 ## Regulation
 

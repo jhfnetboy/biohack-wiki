@@ -51,6 +51,10 @@ sources:
     title: "Antal A et al. (2022). Non-invasive brain stimulation and neuroenhancement. Clin Neurophysiol Pract 7:146-165 doi:10.1016/j.cnp.2022.05.002"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27372845/"
+    title: "Bikson M et al. (2016). Safety of Transcranial Direct Current Stimulation: Evidence Based Update 2016. Brain Stimul 9(5):641-661 doi:10.1016/j.brs.2016.06.004"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -93,6 +97,10 @@ regulatoryStatus: "在已查阅的 openFDA 记录中未发现 tDCS 作为治疗�
 ## 监管
 
 在 openFDA 中按设备名称检索，未发现 tDCS 设备的 510(k)、De Novo 或 PMA 记录。FDA 的一般健康指导文件（2026 年 1 月）解释，仅用于维持或促进健康生活方式、而非诊断、治疗或预防疾病的产品，与医疗器械的对待方式不同。因此，以增强为卖点销售的消费级脑刺激设备处于健康产品和医疗器械之间的灰色地带（Antal 2022）。
+
+## 安全性
+
+2016 年的一篇循证安全性综述（Bikson 2016）把安全定义为没有严重不良效应。它报告，在人体试验中，常规 tDCS 方案在超过 33,200 次疗程和 1000 名受试者中没有产生严重不良效应或不可逆损伤的报告，其中包括潜在易受影响人群。它还指出，动物数据表明只有在电流密度比常规 tDCS 高一个数量级以上时才会出现脑损伤。这些数据描述的是所研究的方案，不涵盖其之外的设备或用途。
 
 ## 争议与风险
 

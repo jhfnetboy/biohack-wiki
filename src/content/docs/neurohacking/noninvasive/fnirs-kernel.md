@@ -35,6 +35,10 @@ sources:
     title: "Kernel: Flow 2 technical specifications (\"For research use only\")"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40796273/"
+    title: "Chu M et al. (2025). Advances in Functional Near-Infrared Spectroscopy: Physical Principles and Expanding Applications in Neuroscience. J Biophotonics 18(11):e202500147 doi:10.1002/jbio.202500147"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -72,6 +76,7 @@ The 2022 paper by Kernel authors describes Flow as a time-domain fNIRS system de
 | Brain-computer interfaces | fNIRS BCIs mainly use motor cortex (motor imagery) and prefrontal cortex (mental tasks); band-pass filtering is common for removing physiological noise (Naseer 2015). |
 | Neurorehabilitation | NIRS can monitor recovery mechanisms and be used in BCI and neurofeedback approaches (Mihara 2016). |
 | Communication for locked-in syndrome | fNIRS is one of several noninvasive signal sources reviewed for communication BCIs (Vansteensel 2020). |
+| Principles and applications | A 2025 review (Chu) describes continuous-wave, frequency-domain, time-domain and diffuse optical tomography fNIRS and its applications in psychiatry, neurology, education and multimodal imaging. |
 
 ## Controversies and risks
 

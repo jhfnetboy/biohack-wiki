@@ -43,6 +43,14 @@ sources:
     title: "Tan C et al. (2023). The efficacy and safety of transcutaneous auricular vagus nerve stimulation in the treatment of depressive disorder: A systematic review and meta-analysis. J Affect Disord 337:37-49 doi:10.1016/j.jad.2023.05.048"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35352349/"
+    title: "Touma L et al. (2022). Neurostimulation in people with drug-resistant epilepsy: Systematic review and meta-analysis from the ILAE Surgical Therapies Commission. Epilepsia 63(6):1314-1329 doi:10.1111/epi.17243"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38471473/"
+    title: "Kalagara R et al. (2025). Complications of Implanted Vagus Nerve Stimulation: A Systematic Review and Meta-Analysis. Cerebrovasc Dis 54(1):112-120 doi:10.1159/000536362"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -82,6 +90,8 @@ The vagus nerve carries signals between the brainstem and organs in the chest an
 | Dawson 2021, *Lancet* (VNS-REHAB) | 108 participants at least 9 months after ischaemic stroke; pivotal, triple-blind, sham-controlled | Arm-impairment score improved by 5.0 points with VNS paired with rehabilitation versus 2.4 with sham (difference 2.6); clinically meaningful response at 90 days in 47% versus 24%. |
 | Conway 2025, *Brain Stimul* | 493 adults with marked treatment-resistant depression; 12-month randomised, sham-controlled | Primary outcome (percent time in response on the MADRS) did not distinguish active from sham; several secondary measures favoured active VNS; more shortness of breath with active VNS. |
 | Tan 2023, *J Affect Disord* | Meta-analysis, 12 studies, 838 participants, transcutaneous auricular VNS for depression | Reduced depression scores versus sham; evidence quality low to very low. |
+| Touma 2022, *Epilepsia* | ILAE systematic review and meta-analysis, 30 studies (6 RCTs), drug-resistant epilepsy | VNS: pooled mean seizure-frequency decrease 34.7% at long-term follow-up (five observational studies); most common VNS complications were hoarseness, cough and throat pain. |
+| Kalagara 2025, *Cerebrovasc Dis* | Meta-analysis, 21 RCTs, 1474 implanted patients | Most common adverse events: voice alteration or hoarseness (45.5%), paresthesia (15.8%), cough (15.0%), dyspnea (14.3%), pain (11.5%); complications described as mild and transient. |
 
 ## Controversies and risks
 
@@ -99,7 +109,7 @@ The vagus nerve carries signals between the brainstem and organs in the chest an
 
 ## Not verified for this page
 
-Epilepsy efficacy data, complication rates, non-invasive device regulation, and regulatory status outside the US.
+Non-invasive device regulation, and regulatory status outside the US.
 
 ## Limits
 

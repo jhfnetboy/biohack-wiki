@@ -43,6 +43,14 @@ sources:
     title: "Tan C et al. (2023). The efficacy and safety of transcutaneous auricular vagus nerve stimulation in the treatment of depressive disorder: A systematic review and meta-analysis. J Affect Disord 337:37-49 doi:10.1016/j.jad.2023.05.048"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35352349/"
+    title: "Touma L et al. (2022). Neurostimulation in people with drug-resistant epilepsy: Systematic review and meta-analysis from the ILAE Surgical Therapies Commission. Epilepsia 63(6):1314-1329 doi:10.1111/epi.17243"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38471473/"
+    title: "Kalagara R et al. (2025). Complications of Implanted Vagus Nerve Stimulation: A Systematic Review and Meta-Analysis. Cerebrovasc Dis 54(1):112-120 doi:10.1159/000536362"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -82,6 +90,8 @@ regulatoryStatus: "美国：植入式迷走神经刺激获批用于癫痫（PMA 
 | Dawson 2021，*Lancet*（VNS-REHAB） | 108 名缺血性卒中后至少 9 个月的参与者；关键、三盲、假刺激对照 | 与康复配对的 VNS 使上肢损伤评分改善 5.0 分，假刺激为 2.4 分（差值 2.6）；90 天时有临床意义的应答为 47% 对 24%。 |
 | Conway 2025，*Brain Stimul* | 493 名严重治疗抵抗性抑郁症成人；12 个月随机、假刺激对照 | 主要结局（MADRS 应答时间百分比）未能区分主动与假刺激；多项次要指标有利于主动 VNS；主动 VNS 组呼吸困难更多。 |
 | Tan 2023，*J Affect Disord* | 荟萃分析，12 项研究，838 名参与者，经皮耳部 VNS 治疗抑郁症 | 相比假刺激降低了抑郁评分；证据质量低至极低。 |
+| Touma 2022，*Epilepsia* | ILAE 系统综述和荟萃分析，30 项研究（6 项 RCT），药物难治性癫痫 | VNS：长期随访时合并平均癫痫发作频率下降 34.7%（五项观察性研究）；最常见的 VNS 并发症是声音嘶哑、咳嗽和咽喉痛。 |
+| Kalagara 2025，*Cerebrovasc Dis* | 荟萃分析，21 项 RCT，1474 名植入患者 | 最常见的不良事件：声音改变或嘶哑（45.5%）、感觉异常（15.8%）、咳嗽（15.0%）、呼吸困难（14.3%）、疼痛（11.5%）；并发症被描述为轻微和一过性。 |
 
 ## 争议与风险
 
@@ -99,7 +109,7 @@ regulatoryStatus: "美国：植入式迷走神经刺激获批用于癫痫（PMA 
 
 ## 本页未核实
 
-癫痫疗效数据、并发症发生率、非侵入式设备的监管，以及美国以外的监管状态。
+非侵入式设备的监管，以及美国以外的监管状态。
 
 ## 边界
 

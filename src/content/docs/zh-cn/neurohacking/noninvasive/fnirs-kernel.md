@@ -35,6 +35,10 @@ sources:
     title: "Kernel: Flow 2 technical specifications (\"For research use only\")"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40796273/"
+    title: "Chu M et al. (2025). Advances in Functional Near-Infrared Spectroscopy: Physical Principles and Expanding Applications in Neuroscience. J Biophotonics 18(11):e202500147 doi:10.1002/jbio.202500147"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -72,6 +76,7 @@ Kernel 作者 2022 年的论文把 Flow 描述为一种时域 fNIRS 系统，旨
 | 脑机接口 | fNIRS 脑机接口主要使用运动皮层（运动想象）和前额叶皮层（心理任务）；常用带通滤波去除生理噪声（Naseer 2015）。 |
 | 神经康复 | 近红外光谱可监测恢复机制，并用于脑机接口和神经反馈方法（Mihara 2016）。 |
 | 闭锁综合征的沟通 | fNIRS 是沟通脑机接口综述中的几种非侵入式信号来源之一（Vansteensel 2020）。 |
+| 原理与应用 | 2025 年的一篇综述（Chu）介绍了连续波、频域、时域和漫射光层析 fNIRS，以及其在精神病学、神经病学、教育和多模态成像中的应用。 |
 
 ## 争议与风险
 

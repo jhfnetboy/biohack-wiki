@@ -51,6 +51,10 @@ sources:
     title: "Antal A et al. (2022). Non-invasive brain stimulation and neuroenhancement. Clin Neurophysiol Pract 7:146-165 doi:10.1016/j.cnp.2022.05.002"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27372845/"
+    title: "Bikson M et al. (2016). Safety of Transcranial Direct Current Stimulation: Evidence Based Update 2016. Brain Stimul 9(5):641-661 doi:10.1016/j.brs.2016.06.004"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -93,6 +97,10 @@ Transcranial direct current stimulation (tDCS) passes a weak direct current betw
 ## Regulation
 
 No 510(k), De Novo or PMA record for a tDCS device was found in openFDA searches by device name. FDA's general-wellness guidance (January 2026) explains that products intended only to maintain or encourage a healthy lifestyle, and not to diagnose, treat or prevent disease, are treated differently from medical devices. Consumer brain-stimulation devices marketed for enhancement therefore sit in a grey area between wellness products and medical devices (Antal 2022).
+
+## Safety
+
+A 2016 evidence-based safety review (Bikson 2016) defined safety as the absence of serious adverse effects. It reported that conventional tDCS protocols in human trials had produced no reports of a serious adverse effect or irreversible injury across more than 33,200 sessions and 1000 subjects, including people from potentially vulnerable populations. It also noted that animal data suggest brain injury only at current densities more than an order of magnitude above those of conventional tDCS. These figures describe the protocols studied and do not cover devices or uses outside them.
 
 ## Controversies and risks
 
