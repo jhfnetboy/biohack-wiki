@@ -1,0 +1,94 @@
+---
+title: "间歇性禁食与限时进食"
+titleZh: "间歇性禁食与限时进食"
+description: "TREAT、热量限制对照，以及间歇性禁食荟萃分析的伞状综述：减重真实，但常与热量限制相似，且证据质量不均。本页不是医疗建议。"
+entityType: "topic"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "TRE"
+  - "time-restricted eating"
+  - "alternate-day fasting"
+  - "IF"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Behavioural pattern, not a drug. No medicine approval applies."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32986097/"
+    title: "Lowe DA et al. (2020). TREAT RCT: time-restricted eating and weight loss. JAMA Intern Med 180(11):1491-1499"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35443107/"
+    title: "Liu D et al. (2022). Calorie restriction with or without time-restricted eating in weight loss. N Engl J Med 386(16):1495-1504"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34919135/"
+    title: "Patikorn C et al. (2021). Intermittent fasting umbrella review of meta-analyses of RCTs. JAMA Netw Open 4(12):e2139558"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33616599/"
+    title: "Weiss EJ et al. (2021). Caution against overinterpreting TRE results — reply. JAMA Intern Med 181(6):878"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=time-restricted%20eating"
+    title: "ClinicalTrials.gov search: time-restricted eating (1,064 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39454570/"
+    title: "Li L et al. (2024). Low-carbohydrate diet and TRE feeding RCT. Cell Rep Med 5(11):101801"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42124054/"
+    title: "Couto-Alfonso S et al. (2026). Intermittent fasting and healthy aging in older adults: systematic review. Nutrients 18(9)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26571283/"
+    title: "Jane L et al. (2015). Intermittent fasting interventions for overweight/obesity: systematic review protocol. JBI Database System Rev Implement Rep 13(10):60-8"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36190980/"
+    title: "Liu L et al. (2022). Metabolic efficacy of time-restricted eating in adults: systematic review and meta-analysis of RCTs. J Clin Endocrinol Metab 107(12):3428-3441"
+    accessed: "2026-12-10"
+    type: "primary"
+sidebar:
+  order: 14
+---
+间歇性禁食（IF）与限时进食（TRE）限制*何时*进食。社交媒体常赋予其超越减热量的独特代谢魔力。头对头试验与伞状综述描绘更温和的图景。本页介绍这些结果。不提供禁食时间表。
+
+## 一览
+
+| 问题 | 简短答案 | 证据 |
+| --- | --- | --- |
+| TRE 优于全天进食（TREAT）？ | 组间体重差异不显著。 | RCT |
+| TRE 优于每日热量限制（Liu 2022）？ | 不显著（净差 −1.8 kg，CI 跨 0）。 | RCT |
+| IF 荟萃的伞状综述？ | 有些获益，但多数关联证据质量低。 | 伞状综述 |
+
+## 人体证据
+
+- **TREAT（Lowe 等 2020）。** 116 名超重/肥胖成人。TRE 体重 −0.94 kg；对照 −0.68 kg；组间 −0.26 kg。不比全天进食更有效。
+- **Liu 等（2022）。** 139 名肥胖成人；12 个月完成 118 人。TRE+热量限制 −8.0 kg vs 每日热量限制 −6.3 kg；净差 −1.8 kg（−4.0 至 0.4），不显著。
+- **Patikorn 等（2021）。** 11 项荟萃分析（130 项 RCT）的伞状综述。104 个关联中 28 个统计显著；仅 1 个高质量证据。多数显著发现为低或极低质量。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| TRE 减重优于非限时进食（TREAT） | A，不支持 | Lowe 2020 |
+| 加 TRE 优于单纯热量限制 | A，不支持 | Liu 2022 |
+| IF 与体重/代谢变化相关 | A/B，常为低质量证据 | Patikorn 2021 |
+
+## 未决问题
+
+无热量赤字的 TRE 与 CR 样摄入减少——谁驱动代谢标志？性别与轮班、减重中的肌肉保留。
+
+## 另见
+
+- [酮症与酮酯](/zh-cn/biochemical/metabolic/ketosis-ketone-esters/)
+- [胰岛素抵抗](/zh-cn/biochemical/metabolic/insulin-resistance/)
+- [代谢健康总览](/zh-cn/biochemical/metabolic/)

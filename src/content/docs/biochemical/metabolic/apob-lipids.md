@@ -1,0 +1,106 @@
+---
+title: "ApoB and atherogenic lipoproteins"
+titleZh: "ApoB 与致动脉粥样硬化脂蛋白"
+description: "Why apolipoprotein B is argued to unify LDL-C and non-HDL-C for atherogenic risk, what narrative and systematic reviews conclude, and how this relates to triglyceride-lowering trials."
+entityType: "topic"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "apolipoprotein B"
+  - "non-HDL-C"
+  - "LDL particle number"
+  - "atherogenic lipoproteins"
+evidenceLevel: "B"
+layer: "observe"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Laboratory analyte. Drug therapy targets (statins, icosapent ethyl, etc.) are regulated separately."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31642874/"
+    title: "Sniderman AD et al. (2019). Apolipoprotein B particles and cardiovascular disease: a narrative review. JAMA Cardiol 4(12):1287-1295"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38700053/"
+    title: "Sniderman AD et al. (2024). Discordance among apoB, non-HDL-C and triglycerides. Eur Heart J 45(27):2410-2418"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40681368/"
+    title: "Sehayek D et al. (2025). ApoB, LDL-C and non-HDL-C as markers of cardiovascular risk: systematic review. J Clin Lipidol 19(4):844-859"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+    title: "Bhatt DL et al. (2019). REDUCE-IT (triglycerides and CV outcomes). N Engl J Med 380(1):11-22"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33190147/"
+    title: "Nicholls SJ et al. (2020). STRENGTH omega-3 trial. JAMA 324(22):2268-2280"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c1a2828-1583-4414-ab22-a60480e8e508"
+    title: "DailyMed. VASCEPA (icosapent ethyl) label — triglyceride-related CV risk indication"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415637/"
+    title: "Manson JE et al. (2019). VITAL n-3 arm. N Engl J Med 380(1):23-32"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=apolipoprotein%20B%20cardiovascular"
+    title: "ClinicalTrials.gov search: apolipoprotein B cardiovascular (checked 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28304224/"
+    title: "Sabatine MS et al. (2017). Evolocumab and clinical outcomes in patients with CVD (FOURIER). N Engl J Med 376(18):1713-1722"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 19
+---
+
+Apolipoprotein B (apoB) sits on atherogenic lipoprotein particles (LDL, VLDL, remnant particles). Each particle has one apoB, so the blood apoB concentration tracks particle number. Lipidologists argue this can clarify risk when LDL-C, non-HDL-C and triglycerides disagree. This page summarises recent reviews. It is not a prescribing guide.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| What does apoB add conceptually? | Unifies atherogenic particle burden beyond LDL-C alone. | Narrative review |
+| Discordance with non-HDL-C / TG? | Discussed as clinically meaningful in 2024 analysis. | Review/analysis |
+| Does lowering TG always cut events? | Depends on agent (REDUCE-IT vs STRENGTH). | Large RCTs |
+
+## Evidence
+
+- **FOURIER (Sabatine et al. 2017).** PCSK9 inhibitor evolocumab reduced LDL-C (≈59% vs placebo at 48 weeks) and the primary CV endpoint (9.8% vs 11.3%, HR 0.85, 95% CI 0.79–0.92) — an outcome-trial example of aggressive apoB-particle lowering (LDL-C is the reported lipid metric). Not an "apoB supplement" study.
+- **Sniderman et al. (2019).** Narrative review concludes apoB "unifies, amplifies, and simplifies" information from conventional lipid markers for atherogenic risk attributable to apoB lipoproteins.
+- **Sniderman et al. (2024).** Addresses discordance among apoB, non-HDL-C and triglycerides and implications for prevention.
+- **Sehayek et al. (2025).** Systematic review of apoB, LDL-C and non-HDL-C as CV risk markers — cited for contemporary synthesis.
+- Outcome context: [icosapent ethyl](/biochemical/metabolic/omega-3/) reduced events in REDUCE-IT; mixed high-dose omega-3 CA did not in STRENGTH — triglyceride-related strategies are agent-specific.
+
+## Open questions
+
+- Implementation: ApoB vs LDL-C first-line targets in guidelines adoption
+- Residual risk after ApoB goal achievement — inflammation, Lp(a)
+
+## Controversies
+
+- **Guideline adoption** of apoB vs non-HDL-C varies by country and was not fully mapped here.
+- **Direct-to-consumer "advanced lipid panels"** are not a substitute for risk assessment and proven therapies (statins, labelled agents).
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| ApoB is a coherent marker of atherogenic particle number | B | Sniderman 2019; Sehayek 2025 |
+| Any TG-lowering supplement matches REDUCE-IT | A, not supported | STRENGTH 2020 vs REDUCE-IT 2019 |
+
+## Limits
+
+No lipid targets, drug choices or supplement regimens.
+
+## See also
+
+- [Omega-3 fatty acids](/biochemical/metabolic/omega-3/)
+- [Insulin resistance](/biochemical/metabolic/insulin-resistance/)
+- [Metabolic health overview](/biochemical/metabolic/)

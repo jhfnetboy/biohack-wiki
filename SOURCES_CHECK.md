@@ -1,0 +1,127 @@
+# Sources check — enrich/biochem-longevity
+
+Checked at: 2026-12-10 17:54 +07
+EN pages: 54; ZH mirrors: 54 (sources copied from EN via zhsrc; URLs verified on EN set).
+Unique PMIDs: 208; DOIs: 0; NCTs: 2; source URLs: 295.
+
+## 0. ITP noindex confirmation
+
+Built `dist/goals/longevity/nia-itp/index.html` and zh twin both include `<meta name="robots" content="noindex, nofollow"/>` from the **site-wide** Starlight/astro header (same as other pages e.g. modafinil). Removing stub frontmatter `noindex: true` did **not** make the page indexable. Frontmatter flag not restored.
+
+## PMID results
+
+- OK: 206 / 208
+- First-pass failures (timeouts):
+  - PMID 30289314: timeout in batch
+  - PMID 37068054: timeout in batch
+- After individual retry: **both OK** (see Actions). Hard citation flags from those timeouts are cleared.
+
+## DOI results
+
+- OK: 0 / 0
+
+## NCT results
+
+- NCT01870193: OK {'ok': True, 'status': 200, 'title': 'Glutathione and Fuel Oxidation in Aging'}
+- NCT03464500: OK {'ok': True, 'status': 200, 'title': 'AMAZ-02 Effect on Exercise ToLerance in Healthy, Overweight Middle Aged Subjects (ATLAS Trial)'}
+
+## Non-PubMed URL results
+
+- Checked: 87; hard fail (non-2xx/3xx excluding bot-walls noted below): see list
+- Bot-wall / auth statuses (403/401/405/429): 7 — treated as 'exists but fetch blocked', not automatic removal
+
+### Failures / blocked
+- `401` https://www.fda.gov/drugs/postmarket-drug-safety-information-patients-and-providers/prescription-stimulant-medications — 
+- `403` https://apnews.com/article/menopause-hormones-warning-fda-drugs-pills-women-f26a8208fd3f5174ec96d61140439561 — 
+- `403` https://www.cdc.gov/tobacco/ — 
+- `403` https://www.dea.gov/drug-information/drug-scheduling — 
+- `403` https://www.tandfonline.com/doi/full/10.1080/13697137.2019.1637079 — 
+- `404` https://api.fda.gov/drug/drugsfda.json?search=products.active_ingredients.name:ENCLOMIPHENE&limit=1 — 
+- `405` https://www.nia.nih.gov/research/dab/interventions-testing-program-itp — 
+- `405` https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/about-itp — 
+- `None` https://www.tga.gov.au/news/media-releases/change-classification-psilocybin-and-mdma-enable-prescribing-authorised-psychiatrists — 
+
+## Citation title/year/author mismatches
+
+- Hard flags after retry: **0** (batch timeouts on 30289314 / 37068054 cleared)
+- Soft (author string): 0
+
+## Per-page source URL counts (EN)
+
+- biochemical/nootropics/bacopa.md: 8 urls, 6 pmids
+- biochemical/nootropics/caffeine-l-theanine.md: 9 urls, 7 pmids
+- biochemical/nootropics/citicoline.md: 8 urls, 6 pmids
+- biochemical/nootropics/creatine.md: 9 urls, 8 pmids
+- biochemical/nootropics/ginkgo.md: 8 urls, 6 pmids
+- biochemical/nootropics/index.md: 3 urls, 15 pmids
+- biochemical/nootropics/lions-mane.md: 8 urls, 6 pmids
+- biochemical/nootropics/modafinil.md: 9 urls, 6 pmids
+- biochemical/nootropics/nicotine.md: 8 urls, 5 pmids
+- biochemical/nootropics/prescription-stimulants.md: 9 urls, 6 pmids
+- biochemical/nootropics/psychedelic-microdosing.md: 10 urls, 7 pmids
+- biochemical/nootropics/racetams.md: 10 urls, 7 pmids
+- biochemical/nootropics/rhodiola.md: 8 urls, 6 pmids
+- biochemical/hormones/adrenal-fatigue.md: 8 urls, 7 pmids
+- biochemical/hormones/anabolic-steroids-sarms.md: 10 urls, 6 pmids
+- biochemical/hormones/clomiphene-enclomiphene.md: 9 urls, 5 pmids
+- biochemical/hormones/dhea.md: 8 urls, 5 pmids
+- biochemical/hormones/growth-hormone-axis.md: 9 urls, 6 pmids
+- biochemical/hormones/index.md: 5 urls, 15 pmids
+- biochemical/hormones/melatonin.md: 8 urls, 5 pmids
+- biochemical/hormones/menopausal-hormone-therapy.md: 9 urls, 5 pmids
+- biochemical/hormones/testosterone-in-women.md: 8 urls, 4 pmids
+- biochemical/hormones/testosterone.md: 9 urls, 5 pmids
+- biochemical/hormones/thyroid.md: 9 urls, 7 pmids
+- biochemical/metabolic/alpha-lipoic-acid.md: 8 urls, 6 pmids
+- biochemical/metabolic/apob-lipids.md: 8 urls, 6 pmids
+- biochemical/metabolic/berberine.md: 8 urls, 6 pmids
+- biochemical/metabolic/glp1-metabolic-overview.md: 8 urls, 4 pmids
+- biochemical/metabolic/index.md: 5 urls, 15 pmids
+- biochemical/metabolic/insulin-resistance.md: 8 urls, 7 pmids
+- biochemical/metabolic/intermittent-fasting.md: 8 urls, 7 pmids
+- biochemical/metabolic/ketosis-ketone-esters.md: 8 urls, 7 pmids
+- biochemical/metabolic/magnesium.md: 8 urls, 6 pmids
+- biochemical/metabolic/omega-3.md: 8 urls, 6 pmids
+- biochemical/metabolic/sglt2-inhibitors.md: 8 urls, 6 pmids
+- biochemical/metabolic/vitamin-d.md: 8 urls, 7 pmids
+- biochemical/longevity-compounds/17a-estradiol.md: 8 urls, 6 pmids
+- biochemical/longevity-compounds/acarbose.md: 8 urls, 5 pmids
+- biochemical/longevity-compounds/alpha-ketoglutarate.md: 8 urls, 5 pmids
+- biochemical/longevity-compounds/glynac.md: 8 urls, 6 pmids
+- biochemical/longevity-compounds/index.md: 5 urls, 12 pmids
+- biochemical/longevity-compounds/lithium.md: 8 urls, 6 pmids
+- biochemical/longevity-compounds/metformin.md: 8 urls, 5 pmids
+- biochemical/longevity-compounds/nad-precursors.md: 8 urls, 6 pmids
+- biochemical/longevity-compounds/rapamycin.md: 9 urls, 6 pmids
+- biochemical/longevity-compounds/senolytics.md: 8 urls, 6 pmids
+- biochemical/longevity-compounds/spermidine.md: 10 urls, 8 pmids
+- biochemical/longevity-compounds/taurine.md: 9 urls, 6 pmids
+- biochemical/longevity-compounds/urolithin-a.md: 9 urls, 7 pmids
+- goals/longevity/blueprint-bryan-johnson.md: 8 urls, 5 pmids
+- goals/longevity/calorie-restriction.md: 8 urls, 7 pmids
+- goals/longevity/hallmarks-of-aging.md: 8 urls, 7 pmids
+- goals/longevity/index.mdx: 5 urls, 4 pmids
+- goals/longevity/nia-itp.md: 10 urls, 8 pmids
+
+## Actions taken
+
+1. **ITP noindex:** Confirmed site-wide meta + `_headers` (`noindex, nofollow`). Frontmatter stub flag not restored.
+2. **Round 1 (earlier):** PMID 11741647 timeout cleared on retry (Shorvon 2001). Metformin FDA hub 404 → DailyMed setid `356b02d0-d239-4441-bb33-c4c54166fcd7`. FDA caffeine OK with UA. openFDA enclomiphene 404 kept as negative evidence.
+3. **Round 2 (17:54 +07):** Full re-scan after gap pages — EN/ZH 54/54; 208 PMIDs; 2 NCTs OK.
+4. **Round 2 timeouts (retry):** PMID 30289314 and 37068054 timed out in batch; rechecked individually via E-utilities (see below) — **OK**, not content errors.
+5. **Bot-walls / 405 NIA / TGA None / openFDA 404:** Retained; primary PubMed/NCT evidence carries claims.
+6. **Gap pages added and PMID-spot-checked:** citicoline, lions-mane, rhodiola, acarbose, 17α-estradiol, lithium, Blueprint (+ clock critique PMIDs 37657418, 36277076). Landmark numbers matched abstracts (ICTUS OR 1.03; Harrison 2014 +22%/+12%; Kessing IRR 0.83; Kongkeaw Trail B −17.9 ms).
+
+## Method
+
+- Script: `/workspace/biohack-enrich/notes-biochem/verify_sources.py`
+- PMID: NCBI E-utilities esummary; DOI: Crossref (unused — citations are PubMed URLs); NCT: clinicaltrials.gov API v2
+- Abstract match: spot-check landmark numbers when writing/editing
+
+## Follow-up PMIDs (~18:01 +07)
+
+Batch-checked OK via esummary: 28615996, 33865376, 38016844, 36190980, 35029144, 11279722, 32990681, 42559151.
+
+## Reconfirm ITP noindex (2026-12-10 18:30 +07)
+
+Re-checked built `dist/goals/longevity/nia-itp/index.html` and zh twin: both still `<meta name="robots" content="noindex, nofollow"/>`. `dist/_headers` still `X-Robots-Tag: noindex, nofollow`. `src/lib/indexing.ts` still hard-returns noindex. Gap pages EN+ZH present (citicoline, lions-mane, rhodiola, blueprint, 17a-estradiol, acarbose, lithium).

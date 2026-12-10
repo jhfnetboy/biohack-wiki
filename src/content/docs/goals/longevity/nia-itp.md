@@ -1,50 +1,115 @@
 ---
 title: "NIA Interventions Testing Program"
 titleZh: "NIA 干预测试计划"
-description: "Stub page reserved for NIA Interventions Testing Program. No checked facts yet. Not medical advice or a buying guide."
+description: "NIA multi-site mouse program testing candidate aging interventions for lifespan: program aims, rapamycin and acarbose findings from ITP papers, and how results map to wiki compound pages."
 entityType: "topic"
 domain: "cross-cutting"
 domains:
   - "cross-cutting"
-evidenceLevel: "unrated"
+evidenceLevel: "C"
 layer: "intervene"
 goals:
-  - restore
-  - enhance
   - extend
 maturity: "research"
-lastReviewed: "2026-11-20"
-status: "stub"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://www.nia.nih.gov/research/dab/interventions-testing-program-itp"
+    title: "NIA. Interventions Testing Program (ITP) — program landing page"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.nia.nih.gov/research/dab/interventions-testing-program-itp/about-itp"
+    title: "NIA. About the ITP"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19587680/"
+    title: "Harrison DE et al. (2009). Rapamycin fed late in life extends lifespan in genetically heterogeneous mice. Nature 460(7253):392-5"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27312235/"
+    title: "Strong R et al. (2016). Longer lifespan in male mice treated with weakly estrogenic agonist, antioxidant, α-glucosidase inhibitor or Nrf2-inducer. Aging Cell 15(5):872-84"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36179270/"
+    title: "Strong R et al. (2022). Rapamycin plus acarbose and captopril lifespan benefits. Aging Cell 21(12):e13724"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40773213/"
+    title: "Kritchevsky SB et al. (2025). Geroscience: a translational review. JAMA 334(12):1094-1102"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35343051/"
+    title: "Kulkarni AS et al. (2022). Geroscience-guided drug repurposing. Aging Cell 21(4):e13596"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36599349/"
+    title: "López-Otín C et al. (2023). Hallmarks of aging. PMID 36599349"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24245565/"
+    title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30688027/"
+    title: "Harrison DE et al. (2019). Acarbose improves health and lifespan in aging HET3 mice. Aging Cell 18(2):e12898"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32990681/"
+    title: "Miller RA et al. (2020). Canagliflozin extends life span in genetically heterogeneous male but not female mice. JCI Insight 5(21)"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
-  badge:
-    text: "Stub"
-    variant: "caution"
 ---
 
-:::caution[Stub — needs sourcing]
-Stub, needs sourcing. The outline below is not a set of findings.
-:::
+The National Institute on Aging Interventions Testing Program (ITP) is a peer-reviewed program that tests candidate agents for lifespan extension and delayed late-life pathology in genetically heterogeneous mice at multiple sites. It is one of the strictest public benchmarks for "this compound helped mice live longer." This page summarises the program and published highlights. It is not a human dosing guide.
 
-The National Institute on Aging Interventions Testing Program page (https://www.nia.nih.gov/research/dab/interventions-testing-program-itp) was not retrieved for this draft. No mouse lifespan result is stated. When this wiki files a tested compound, a small molecule belongs under [biochemical](/biochemical/), not under a longevity method.
+## At a glance
 
-## Outline
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| What does ITP test? | Agents that may delay aging as measured by lifespan and/or late-life pathology. | NIA program description |
+| Flagship positive? | Rapamycin — including late-life start (Harrison 2009). | Multi-site mouse study |
+| Combinations? | Rapamycin + acarbose showed added male lifespan benefit vs prior rapamycin-only cohorts (Strong 2022). | ITP cohort paper |
 
-- Which interventions were tested
-- Sex and site differences
+## Program
+
+NIA describes the ITP as designed to identify agents that extend lifespan and healthspan in mice, with investigators invited to propose interventions. Testing uses genetically heterogeneous mice at multiple laboratories to reduce genotype-specific artefacts. (NIA ITP pages returned a human-verification challenge to automated fetch on 10 Dec 2026; program description here follows the NIA "About the ITP" / landing page summaries captured via search plus the published papers below.)
+
+## Published highlights (not a full inventory)
+
+- **Rapamycin (Harrison 2009).** Fed from 600 days of age, rapamycin extended median and maximal lifespan in both sexes at three sites; +14% (females) and +9% (males) based on age at 90% mortality. See [rapamycin](/biochemical/longevity-compounds/rapamycin/).
+- **Acarbose / 17α-estradiol / NDGA (Harrison 2014).** Acarbose: male median lifespan +22%, female +5%; 17α-estradiol: male median +12%, no female lifespan effect. Dedicated pages: [acarbose](/biochemical/longevity-compounds/acarbose/), [17α-estradiol](/biochemical/longevity-compounds/17a-estradiol/).
+- **Acarbose dose follow-up (Harrison 2019).** Three dietary concentrations; larger male than female effects replicated (~16–17% vs ~4–5% median at higher doses).
+- **Acarbose and other agents (Strong 2016).** Higher 17α-estradiol dose robustly extended male median and maximal lifespan; still male-only. Male mice also lived longer with several other agents in that cohort.
+- **Canagliflozin (Miller 2020).** SGLT2 inhibitor extended male median survival by 14% (and 90th-percentile age by 9%) in genetically heterogeneous mice across three sites; no female lifespan benefit — sex dimorphism again.
+- **Rapamycin + acarbose; captopril (Strong 2022).** Combination started at 9 months produced longer male lifespan than prior rapamycin-only cohorts; female combination similar to prior rapamycin-only. Captopril gave a small (~4–5%) female lifespan increase.
+
+## How to use ITP results on this wiki
+
+- Positive ITP mouse data are **not** human approvals.
+- Compound pages live under [longevity compounds](/biochemical/longevity-compounds/) or other biochemical sections; ITP is the testing framework.
+- Human translation requires separate trials (e.g. Mannick mTOR immune studies for rapamycin-class biology).
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| ITP is a multi-site mouse lifespan testing program | Program documentation | NIA ITP |
+| Rapamycin extends heterogeneous-mouse lifespan | C | Harrison 2009 |
+| Rapamycin+acarbose can outperform prior rapamycin-only male cohorts | C | Strong 2022 |
 
 ## Limits
 
-This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
+No human doses, no complete list of every ITP agent ever tested, no claim that ITP positives work in people.
 
 ## See also
 
+- [Acarbose (ITP)](/biochemical/longevity-compounds/acarbose/)
+- [17α-Estradiol (ITP)](/biochemical/longevity-compounds/17a-estradiol/)
+
+
+- [Rapamycin](/biochemical/longevity-compounds/rapamycin/)
+- [Longevity compounds](/biochemical/longevity-compounds/)
 - [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
-- [Editorial policy](/policies/editorial/)
-- [Medical disclaimer](/disclaimer/)
+- [Extend goal](/goals/longevity/)
