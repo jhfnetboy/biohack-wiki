@@ -121,6 +121,17 @@ Human editing remains gene therapy under FDA CBER. No marketed base- or prime-ed
 | Prime-edited autologous HSCs can restore oxidase activity in p47-CGD | A (n=2, early) | Gori 2026 |
 | In vivo base editing can be customised for a neonatal metabolic emergency | E→early A | Musunuru 2025 case |
 
+
+## Early clinical anchors (human)
+
+| Programme | Modality | Snapshot | Source |
+| --- | --- | --- | --- |
+| BEAM-101 / BEACON | Base edit HSPCs (SCD) | Registry ACTIVE_NOT_RECRUITING (NCT05456880); peer-reviewed efficacy TBD here | CT.gov; [Beam](/companies/beam-therapeutics/) |
+| EDIT-101 / BRILLIANCE | In-vivo CRISPR (CEP290) | 14 dosed; 9/14 (64%) meaningful vision-related improvement; no DLT | Pierce 2024; [Editas](/companies/editas-medicine/) |
+| PM359 | Prime edit HSPCs (p47-CGD) | n=2; NADPH oxidase by 1 month; NCT06559176 | Gori 2026; [Prime](/companies/prime-medicine/) |
+
+These are not interchangeable with nuclease CRISPR products such as [Casgevy](/genetic/casgevy/).
+
 ## Open questions
 
 - Will BEAM-101 and PM359 readouts show durable clinical benefit without myeloablation-dominant toxicity?

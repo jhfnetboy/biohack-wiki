@@ -105,6 +105,17 @@ sidebar:
 | 先导编辑可在人类细胞中安装多样编辑 | A（细胞） | Anzalone 2019 |
 | 先导编辑自体造血干细胞可恢复 p47-CGD 氧化酶活性 | A（n=2，早期） | Gori 2026 |
 
+
+## 早期临床锚点（人体）
+
+| 项目 | 模态 | 快照 | 来源 |
+| --- | --- | --- | --- |
+| BEAM-101 / BEACON | 碱基编辑 HSPC（SCD） | 登记 ACTIVE_NOT_RECRUITING（NCT05456880）；本站待同行评审疗效 | CT.gov；[Beam](/zh-cn/companies/beam-therapeutics/) |
+| EDIT-101 / BRILLIANCE | 体内 CRISPR（CEP290） | 14 例给药；9/14（64%）有意义视力相关改善；无 DLT | Pierce 2024；[Editas](/zh-cn/companies/editas-medicine/) |
+| PM359 | 先导编辑 HSPC（p47-CGD） | n=2；1 个月内 NADPH 氧化酶；NCT06559176 | Gori 2026；[Prime](/zh-cn/companies/prime-medicine/) |
+
+这些与 [Casgevy](/zh-cn/genetic/casgevy/) 等核酸酶 CRISPR 产品不可互换。
+
 ## 未决问题
 
 - BEAM-101 与 PM359 读出能否在不以清髓毒性为主的前提下显示持久临床获益？

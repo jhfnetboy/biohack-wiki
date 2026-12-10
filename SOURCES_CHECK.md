@@ -1079,3 +1079,10 @@ Spot-checked page numbers against previously fetched abstracts / known sources:
 
 - OK except: EMA EPAR hemgenix/libmeldy/roctavian/spinraza/zolgensma **429** (rate limit); FDA SCD press **401** flake (content previously retrieved 8 Dec 2023 Casgevy+Lyfgenia).
 - No link removals; product pages/PubMed remain primary where press flakes.
+
+## 2026-12-10 ~18:08 UTC+7 — company URL sweep (122 unique)
+
+- OK: **113**
+- Flakes (**9**): beamtx.com / editasmedicine.com / intelliatx.com / primemedicine.com **403** (Cloudflare/bot); EMA EPAR libmeldy/onpattro/roctavian/spinraza/zolgensma **429** rate-limit.
+- Policy: keep registry + PubMed/EMA when previously verified 200; corporate sites remain secondary.
+- Artifact: `notes-cyborg-genetic/urlcheck_companies_1807.json`
