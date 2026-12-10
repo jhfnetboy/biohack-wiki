@@ -236,3 +236,7 @@ Unique PubMed IDs cited under biochemical + goals/longevity (EN+ZH): **346**.
 ## Recount 2026-12-10 20:20 Asia/Bangkok
 
 Unique PubMed IDs (biochemical + goals/longevity EN+ZH): **354**.
+
+## Recount 2026-12-10 20:24 Asia/Bangkok
+
+Unique PubMed IDs under biochemical + goals/longevity (EN+ZH): **360**. EN topic pages (excl. index): **49**.

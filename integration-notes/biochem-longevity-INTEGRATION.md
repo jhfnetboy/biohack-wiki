@@ -314,3 +314,11 @@ Priority gaps citicoline / lion's mane / rhodiola already present and further de
 ### Continue session note (2026-12-10 20:17 +07)
 
 Deepened EN+ZH with verified PubMed only (GlyNAC Lizzo/Sekhar parity; Madeo 2018 spermidine; Chen Mg cognition; Baicus ALA Cochrane; PEARL body; Deanfield SELECT HF; lions-mane Saitsu/Li/ALSUntangled; UKPDS 91; Meta-hallmarks; Sherratt omega-3; Kasper rhodiola; IDEALE citicoline; Mau 17α; Prokopidis NAD muscle null; Yousefzadeh fisetin; Wanner SGLT2 safety; Richardson apoB MR; Petersen TRE; Forbes creatine; Lindson nicotine cessation). No dosing/prices; cgm/glossary/astro/layout untouched. `npm run check` passed before pushes.
+
+### Session continue (2026-12-10 20:24 +07)
+
+Deepened many biochem/longevity EN+ZH pages with verified PubMed only; `npm run check` before each push; MAIN_OK maintained; no cgm/glossary/astro/layout/dosing/prices.
+
+Notable restores/adds this leg: GlyNAC Lizzo/Sekhar EN parity; Madeo 2018 spermidine; Chen Mg cognition U-shape; Baicus ALA Cochrane; PEARL rapamycin body; Deanfield SELECT HF; lions-mane Saitsu/Li/ALSUntangled; UKPDS 91 metformin; Meta-hallmarks; Sherratt/RESPECT-EPA/Sheppard omega-3; Kasper rhodiola; IDEALE citicoline; Mau 17α; Prokopidis NAD muscle null; Yousefzadeh fisetin; Wanner SGLT2 safety; Richardson apoB MR; Petersen TRE; Forbes creatine; Lindson nicotine; Pencina TRAVERSE sexual; Chlebowski MHT estrogen-alone BC; T-women Islam/Sultana; Giesbrecht caffeine; Malykh racetams; Maruani melatonin; van Vliet thyroid; Saffati clomiphene; Dutta/Mekala GH; Deng IR NMA; Huffman CR; Khan SARM; STOP-NIDDM restore on acarbose; Elraiyah DHEA; Repantis moda.
+
+Integrator: no new glossary term requests identified this leg (used existing TRAVERSE/VITAL/ITP/etc.).
