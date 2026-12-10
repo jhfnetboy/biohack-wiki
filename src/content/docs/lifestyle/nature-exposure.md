@@ -44,6 +44,18 @@ sources:
     title: "Antonelli M et al. (2022). Effects of forest bathing (shinrin-yoku) on individual well-being: an umbrella review. Int J Environ Health Res 32:1842-1867"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26372583/"
+    title: "He M et al. (2015). Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial. JAMA 314:1142-8"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35779695/"
+    title: "He X et al. (2022). Time Outdoors in Reducing Myopia: A School-Based Cluster Randomized Trial with Objective Monitoring of Outdoor Time and Light Intensity. Ophthalmology 129:1245-1254"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38864362/"
+    title: "Kido A et al. (2024). Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children. Cochrane Database Syst Rev 6:CD013549"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Spending time in parks, forests and other green spaces — including "forest bathing" (shinrin-yoku), the Japanese practice of spending unhurried time in a forest — is widely promoted for stress and well-being. This page summarises systematic reviews of greenspace exposure, residential greenness and forest bathing. It does not set targets for how much time to spend outdoors and is not medical advice.
@@ -67,6 +79,9 @@ Spending time in parks, forests and other green spaces — including "forest bat
 | Ideno 2017 (*BMC Complement Altern Med*) | Systematic review and meta-analysis, 20 trials, 732 participants | Systolic and diastolic blood pressure significantly lower in forest than non-forest environments.[^ide] | Short-term comparisons. |
 | Antonelli 2019 (*Int J Biometeorol*) | Systematic review and meta-analysis of cortisol | Forest bathing can significantly influence cortisol in the short term; anticipated placebo effects can play an important role.[^ant] | Limited available data. |
 | Antonelli 2022 (*Int J Environ Health Res*) | Umbrella review, 16 systematic reviews | Best available evidence supports forest bathing as a complementary practice for psychophysical well-being; evidence for treating organic diseases needs to grow.[^ant2] | Review of reviews. |
+| He 2015 (*JAMA*) | Cluster-randomised trial, grade 1 children in 12 primary schools in Guangzhou, China (952 intervention, 951 control) | An additional outdoor-activity class each school day: cumulative incidence of myopia 30.4% vs 39.5% (difference −9.1%, 95% CI −14.1% to −4.1%); 3-year change in refraction −1.42 D vs −1.59 D; axial length elongation not significantly different.[^he15] | One region; children only. |
+| He 2022 (*Ophthalmology*) | School-based cluster-randomised trial with objective monitoring of outdoor time and light intensity | Adjusted incidence of myopia decreased by 16% and 11% in the two test groups versus control; protective effect related to duration of exposure and light intensity.[^he22] | Outdoor time achieved was lower than planned. |
+| Kido 2024 (Cochrane) | Systematic review of 5 RCTs (4 cluster-RCTs), 10,733 primary school children | Intervention groups had less myopic change in refraction; confidence intervals included no benefit at years 1 and 3; incidence of myopia lower in intervention groups but confidence intervals included no change.[^kid] | Low to moderate certainty. |
 
 [^two]: Twohig-Bennett C, Jones A, Environ Res 2018;166:628–637.
 [^gas]: Gascon M et al., Environ Int 2016;86:60–67.
@@ -74,6 +89,9 @@ Spending time in parks, forests and other green spaces — including "forest bat
 [^ide]: Ideno Y et al., BMC Complement Altern Med 2017;17:409.
 [^ant]: Antonelli M et al., Int J Biometeorol 2019;63:1117–1134.
 [^ant2]: Antonelli M et al., Int J Environ Health Res 2022;32:1842–1867.
+[^he15]: He M et al., JAMA 2015;314:1142–1148.
+[^he22]: He X et al., Ophthalmology 2022;129:1245–1254.
+[^kid]: Kido A, Miyake M, Watanabe N, Cochrane Database Syst Rev 2024;6:CD013549.
 
 ## Controversies and open questions
 
@@ -81,6 +99,7 @@ Spending time in parks, forests and other green spaces — including "forest bat
 - **Confounding.** People living in greener areas may differ in income, air pollution and physical activity.
 - **Placebo and expectation.** Antonelli 2019 noted that anticipated placebo effects can play an important role in cortisol changes.
 - **Psychological versus physiological effects.** Siah 2023 found clearer benefits for depression and anxiety than for physiological measures.
+- **Children and vision.** Randomised school trials suggest more outdoor time lowers the onset of myopia in children, but the Cochrane review rated the certainty low to moderate and confidence intervals sometimes included no benefit.
 
 ## Evidence summary
 
@@ -90,6 +109,7 @@ Spending time in parks, forests and other green spaces — including "forest bat
 | Forest bathing reduces depression and anxiety symptoms | C | Meta-analysis of mostly small studies |
 | Forest bathing lowers blood pressure in the short term | C | Meta-analysis of short-term trials |
 | Nature exposure treats disease | Not established | Umbrella review says evidence needs to grow |
+| More outdoor time reduces onset of myopia in children | C | School cluster-RCTs; Cochrane review low-to-moderate certainty |
 
 Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
 

@@ -44,6 +44,18 @@ sources:
     title: "Antonelli M et al. (2022). Effects of forest bathing (shinrin-yoku) on individual well-being: an umbrella review. Int J Environ Health Res 32:1842-1867"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26372583/"
+    title: "He M et al. (2015). Effect of Time Spent Outdoors at School on the Development of Myopia Among Children in China: A Randomized Clinical Trial. JAMA 314:1142-8"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35779695/"
+    title: "He X et al. (2022). Time Outdoors in Reducing Myopia: A School-Based Cluster Randomized Trial with Objective Monitoring of Outdoor Time and Light Intensity. Ophthalmology 129:1245-1254"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38864362/"
+    title: "Kido A et al. (2024). Interventions to increase time spent outdoors for preventing incidence and progression of myopia in children. Cochrane Database Syst Rev 6:CD013549"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 在公园、森林和其他绿地中度过时间——包括"森林浴"（shinrin-yoku），即日本的在森林中从容度过时间的做法——被广泛宣传有助于缓解压力和促进健康。本页概述关于绿地暴露、居住地绿化程度和森林浴的系统综述。本页不设定户外时间目标，也不是医疗建议。
@@ -67,6 +79,9 @@ sources:
 | Ideno 2017（*BMC Complement Altern Med*） | 系统综述和荟萃分析，20 项试验，732 名参与者 | 森林环境中的收缩压和舒张压显著低于非森林环境。[^ide] | 短期比较。 |
 | Antonelli 2019（*Int J Biometeorol*） | 关于皮质醇的系统综述和荟萃分析 | 森林浴可在短期内显著影响皮质醇；预期的安慰剂效应可能起重要作用。[^ant] | 可用数据有限。 |
 | Antonelli 2022（*Int J Environ Health Res*） | 伞形综述，16 项系统综述 | 现有最佳证据支持将森林浴作为促进身心健康的辅助做法；用于治疗器质性疾病的证据仍需增加。[^ant2] | 综述的综述。 |
+| He 2015（*JAMA*） | 整群随机试验，中国广州 12 所小学的一年级儿童（干预组 952 人，对照组 951 人） | 每个上学日增加一节户外活动课：近视累积发生率 30.4% 对 39.5%（差异 −9.1%，95% CI −14.1% 至 −4.1%）；3 年屈光度变化 −1.42 D 对 −1.59 D；眼轴延长无显著差异。[^he15] | 单一地区；仅儿童。 |
+| He 2022（*Ophthalmology*） | 基于学校的整群随机试验，客观监测户外时间和光照强度 | 两个试验组的校正后近视发生率分别比对照组降低 16% 和 11%；保护作用与暴露时长和光照强度有关。[^he22] | 实际达到的户外时间低于计划。 |
+| Kido 2024（Cochrane） | 5 项随机试验（4 项整群随机）的系统综述，10,733 名小学生 | 干预组屈光度向近视方向的变化较小；第 1 年和第 3 年的置信区间包含无获益；干预组近视发生率较低，但置信区间包含无变化。[^kid] | 低至中等确定性。 |
 
 [^two]: Twohig-Bennett C、Jones A，Environ Res 2018;166:628–637。
 [^gas]: Gascon M 等，Environ Int 2016;86:60–67。
@@ -74,6 +89,9 @@ sources:
 [^ide]: Ideno Y 等，BMC Complement Altern Med 2017;17:409。
 [^ant]: Antonelli M 等，Int J Biometeorol 2019;63:1117–1134。
 [^ant2]: Antonelli M 等，Int J Environ Health Res 2022;32:1842–1867。
+[^he15]: He M 等，JAMA 2015;314:1142–1148。
+[^he22]: He X 等，Ophthalmology 2022;129:1245–1254。
+[^kid]: Kido A、Miyake M、Watanabe N，Cochrane Database Syst Rev 2024;6:CD013549。
 
 ## 争议与悬而未决的问题
 
@@ -81,6 +99,7 @@ sources:
 - **混杂因素。** 居住在绿化较好地区的人在收入、空气污染和体力活动方面可能存在差异。
 - **安慰剂与预期。** Antonelli 2019 指出，预期的安慰剂效应可能在皮质醇变化中起重要作用。
 - **心理效应与生理效应。** Siah 2023 发现对抑郁和焦虑的获益比对生理指标更明确。
+- **儿童与视力。** 随机的学校试验提示更多户外时间可降低儿童近视的发生，但 Cochrane 综述将确定性评为低至中等，置信区间有时包含无获益。
 
 ## 证据小结
 
@@ -90,6 +109,7 @@ sources:
 | 森林浴减轻抑郁和焦虑症状 | C | 多为小型研究的荟萃分析 |
 | 森林浴短期内降低血压 | C | 短期试验的荟萃分析 |
 | 接触自然可治疗疾病 | 未确立 | 伞形综述称证据仍需增加 |
+| 更多户外时间减少儿童近视的发生 | C | 学校整群随机试验；Cochrane 综述确定性低至中等 |
 
 等级遵循本维基的[证据等级](/zh-cn/overview/evidence-and-safety/)。
 
