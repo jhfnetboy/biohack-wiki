@@ -71,6 +71,8 @@ sidebar:
 - [SparingVision](/zh-cn/companies/sparingvision/)
 - [AviadoBio](/zh-cn/companies/aviadobio/)
 
+- [Neurogene](/zh-cn/companies/neurogene/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

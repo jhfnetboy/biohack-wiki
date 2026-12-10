@@ -1239,3 +1239,11 @@ Summary: `notes-cyborg-genetic/urlcheck_domain_sweep_summary.md`
 ### Batch — Taysha / Atsena / SparingVision / AviadoBio
 
 Registry-only company pages (en+zh). Primary anchors: NCT06152237, NCT05878860, NCT05748873, NCT06064890 (+ companion NCTs). No efficacy invented.
+
+### Neurogene + Russell/Mendell recheck
+
+| Item | Result |
+| --- | --- |
+| companies/neurogene (+zh) | NCT05898620 NGN-401; NCT05228145 CLN5 — registry-only |
+| Russell 28712537 MLMT 1.8 | see abs fetch in notes |
+| Mendell 29091557 15 infants / 8% historical | see abs fetch |

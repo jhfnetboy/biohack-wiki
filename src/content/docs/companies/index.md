@@ -71,6 +71,8 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 - [SparingVision](/companies/sparingvision/)
 - [AviadoBio](/companies/aviadobio/)
 
+- [Neurogene](/companies/neurogene/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)
