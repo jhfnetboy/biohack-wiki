@@ -1,7 +1,7 @@
 # Integration notes — peptides, quantified-self, lifestyle
 
 Branch: `enrich/peptides-qs-lifestyle` (writer: peptides / quantified-self / lifestyle).
-Updated 2026-12-10 (UTC+7), at branch head `fd3f355`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
+Updated 2026-12-10 (UTC+7), at branch head `f17dc89`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
 All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Thai pages were created. `npm run check` and `SITE_URL=https://biohack-wiki.pages.dev npm run build` both pass. Nothing was deployed.
 
 ---
@@ -62,6 +62,10 @@ Each has an en and a zh-cn version.
 | `quantified-self/continuous-ketone-monitoring` | 12 | Dhatariya 2026 international expert recommendations row (thresholds not settled; industry ties) and a controversies bullet |
 | `quantified-self/vo2max-estimation` | 12 | Carrier 2025 Garmin fēnix 6 validation row (VO2max met criteria; blood-oxygen saturation did not) |
 | `peptides/elamipretide-ss-31` | 5 | Added Hornby 2022 retrospective natural-history comparison (favoured elamipretide; not randomised) |
+| `lifestyle/nature-exposure` | 9 | Added outdoor time and childhood myopia (He 2015, He 2022, Cochrane Kido 2024) |
+| `lifestyle/social-connection` | 5 | Added Duffner 2024 meta-analysis of loneliness interventions |
+| `lifestyle/meditation-mindfulness` | 5 | Added Lee 2026 umbrella review of mindfulness for blood pressure |
+| `lifestyle/sedentary-behaviour` | 6 | Added Gale 2026 activity-break meta-analysis and Chang 2024 substitution cohorts |
 | `peptides/ll-37` | 10 | Added Miranda 2023 randomised trial of LL-37 cream in diabetic foot ulcers |
 | `regulation/pcac-2026-07-23`, `regulation/fda-503a-category-2` | — | Only a See-also link to emideltide (DSIP) added; vote tallies not touched |
 
