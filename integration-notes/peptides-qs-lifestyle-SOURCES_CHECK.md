@@ -105,3 +105,12 @@ FTC and justice.gov, Fierce Pharma, Boehringer, the Federal Register request-acc
 - `quantified-self/continuous-ketone-monitoring`: Dhatariya 2026 (41381175) abstract matches: no substantial evidence yet for CKM ketone thresholds; endorsed by ISPAD; author ties to device makers.
 - `quantified-self/vo2max-estimation`: Carrier 2025 (39797066) abstract matches: 19 adults; VO2max MAPE 7.05% and concordance 0.73; blood-oxygen concordance 0.10.
 - No doses or prices on the new peptide pages.
+
+## Rerun at `c6af10b` (adds mouth taping and caffeine)
+
+- Scope now 68 pages, 758 source entries, 645 unique URLs.
+- PubMed: 505 unique PMIDs, all exist; automated title/author/year match flagged the same 25 rows (abbreviation/accent differences).
+- DOI: 490 PMIDs carry a DOI; 441 resolved through Crossref, 49 got HTTP 429 and all 49 redirect on doi.org (HTTP 302).
+- Other URLs: 140; 100 returned 200. Non-200: 403 x19, 400 x11 (accessdata.fda.gov), 404 x4, 401 x3, 405 x2, 000 x1.
+- `lifestyle/mouth-taping`: Lee 2022 (20 patients; median AHI 8.3 to 4.7 events/h), Rhee 2025 (10 studies, 213 patients; asphyxiation risk with nasal obstruction), Fangmeyer 2025 (9 studies; little consensus) and Alshehri 2026 (nasal obstruction +13.78 events/h AHI) checked against abstracts; all match. Chadwick 2024 is a viewpoint with no abstract; cited by title only.
+- `lifestyle/caffeine-and-sleep`: Gardiner 2023 (−45 min total sleep, −7% efficiency, +9 min latency, +12 min wake after sleep onset), Ding 2014 (36 cohorts, 1,279,804 participants, lowest CVD risk at 3 to 5 cups/day), Grgic 2020 and Juliano 2004 (headache incidence 50%) match their abstracts. The page gives no intake limits or timing rules.

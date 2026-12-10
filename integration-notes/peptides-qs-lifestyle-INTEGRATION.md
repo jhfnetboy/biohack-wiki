@@ -1,7 +1,7 @@
 # Integration notes — peptides, quantified-self, lifestyle
 
 Branch: `enrich/peptides-qs-lifestyle` (writer: peptides / quantified-self / lifestyle).
-Updated 2026-12-10 (UTC+7), at branch head `ef80e13`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
+Updated 2026-12-10 (UTC+7), at branch head `c6af10b`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
 All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Thai pages were created. `npm run check` and `SITE_URL=https://biohack-wiki.pages.dev npm run build` both pass. Nothing was deployed.
 
 ---
@@ -26,6 +26,8 @@ All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Tha
 | Sermorelin | peptides | 6 | New: Geref regulatory history from 78 FR 14095 (2013), key studies (children's growth, older-men GH/IGF-I, Khorram 1997 analogue trial), controversies; no doses |
 | Larazotide (AT-1001) | peptides | 8 | New: three randomised celiac trials, Hoilat 2022 meta-analysis, phase 3 CedLara terminated by sponsor (ClinicalTrials.gov NCT03569007; Celiac Disease Foundation 2022), new phase 3 registered Nov 2026 (NCT07944625) |
 | Elamipretide (SS-31) | peptides | 4 | New: FDA accelerated approval for Barth syndrome (19 Sept 2025), MMPOWER-3 phase 3 negative, TAZPOWER open-label extension; no doses, no prices. Only 4 sources because few primary sources were verified |
+| Mouth taping during sleep | lifestyle | 5 | New: Lee 2022 small mild-OSA study, Rhee 2025 and Fangmeyer 2025 reviews, Alshehri 2026 nasal-obstruction meta-analysis; safety concern when nose is blocked |
+| Caffeine: sleep, performance and health | lifestyle | 5 | New: Gardiner 2023 sleep meta-analysis, Clark 2017 review, Grgic 2020 umbrella review, Ding 2014 coffee/CVD cohorts, Juliano 2004 withdrawal; no intake limits or timing rules |
 
 Each has an en and a zh-cn version.
 
