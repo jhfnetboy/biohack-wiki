@@ -66,6 +66,10 @@ sources:
     title: "Shcherbina A et al. (2017). Accuracy in Wrist-Worn, Sensor-Based Measurements of Heart Rate and Energy Expenditure in a Diverse Cohort. J Pers Med 7(2):3"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39797066/"
+    title: "Carrier B et al. (2025). Validation of Aerobic Capacity (VO2max) and Pulse Oximetry in Wearable Technology. Sensors (Basel) 25:"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 6
 ---
@@ -113,6 +117,7 @@ Apple's 2021 white paper describes an algorithm that estimates VO2max from outdo
 | Molina-Garcia et al. 2022, *Sports Med* | Meta-analysis of 14 validation studies, plus INTERLIVE expert recommendations | Resting-based algorithms overestimated VO2max (bias 2.17 ml/kg/min; limits of agreement −13.07 to 17.41). Exercise-based algorithms had near-zero bias (−0.09) but limits of agreement of −9.92 to 9.74. The authors call exercise-based estimates suitable at population level, but say individual error is large. |
 | Passler et al. 2019 | 24 healthy adults, five wrist devices, indirect calorimetry reference | All but one VO2max estimate had a mean absolute percentage error over 10%. Garmin Forerunner 920XT was best at 7.3% but underestimated. The authors judged the devices not valid for sport or clinical use. |
 | Caserman et al. 2024, *JMIR Biomed Eng* | 19 adults, Apple Watch Series 7 against lab cycle-ergometer CPET | The watch underestimated (41.4 versus 45.9 ml/kg/min). Mean absolute percentage error was 15.8%; ICC 0.47, which the authors rate as poor reliability. Less-fit people tended to be overestimated and very fit people underestimated. |
+| Carrier et al. 2025, *Sensors* | 19 healthy adults for VO2max (graded exercise test and outdoor run), Garmin fēnix 6 against a metabolic-system reference | VO2max estimates met the authors' validation criteria (MAPE 7.05%, Lin's concordance correlation 0.73 against 30-second averaged laboratory data), but the same watch failed its criteria for blood-oxygen saturation in any condition (concordance 0.10).[^carr] |
 
 For scale: limits of agreement of about ±10 ml/kg/min are roughly the size of the drop FRIEND reports across two to three decades of ageing. A single watch reading can therefore misplace a person by several fitness categories, while the trend in one person on one device may be more stable.
 
@@ -157,3 +162,5 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Heart-rate variability](/quantified-self/hrv/)
 - [Consumer wearables: Oura, WHOOP, Apple Watch](/quantified-self/consumer-wearables/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+
+[^carr]: Carrier B et al., Sensors 2025;25:275.
