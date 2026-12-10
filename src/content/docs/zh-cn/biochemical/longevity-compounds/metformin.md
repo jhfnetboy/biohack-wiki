@@ -65,6 +65,10 @@ sidebar:
 
 Metformin is a first-line drug for type 2 diabetes. Geroscience researchers proposed it as a tool to target aging biology itself, culminating in the TAME (Targeting Aging with Metformin) trial concept. As of the sources opened for this page, metformin remains labelled for glycemic control, not for aging. This page covers that distinction. 本页不提供剂量.
 
+## 机制笔记
+
+标签作用集中于 2 型糖尿病的肝糖输出与胰岛素敏感性。老年科学综述（Kulkarni 2020）把假定效应映射到衰老标志——有用框架，不是人体寿命延长证明。
+
 ## 简史
 
 从双胍类糖尿病用药到老年科学候选（观察性死亡信号与 TAME 提案，Barzilai 2016）。标签适应症仍是血糖控制；衰老在结局试验报告前仍是研究框架。
@@ -78,7 +82,7 @@ Metformin is a first-line drug for type 2 diabetes. Geroscience researchers prop
 | What is TAME? | Proposed outcomes trial to test metformin against aging-related multimorbidity (Barzilai 2016). | Concept paper |
 | Major labelled risk? | Lactic acidosis boxed warning. | FDA metformin information |
 
-## Human / conceptual evidence
+## 人体 / 概念证据
 
 - **Barzilai et al. (2016).** Argues metformin has protective effects against several age-related diseases in humans and "will be tested in the TAME trial" as a step toward next-generation aging drugs. This is a programmatic paper, not TAME results.
 - **Kulkarni et al. (2020).** Reviews how metformin may attenuate hallmarks of aging — mechanistic synthesis.

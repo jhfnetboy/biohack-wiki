@@ -75,6 +75,14 @@ From biguanide diabetes care to geroscience candidate via observational mortalit
 | What is TAME? | Proposed outcomes trial to test metformin against aging-related multimorbidity (Barzilai 2016). | Concept paper |
 | Major labelled risk? | Lactic acidosis boxed warning. | FDA metformin information |
 
+## Mechanism notes
+
+Labeled action centres on hepatic glucose production and insulin sensitivity in type 2 diabetes. Geroscience reviews (Kulkarni 2020) map putative effects onto aging hallmarks — useful framing, not proof of human lifespan extension.
+
+## Brief history
+
+Metformin descended from herbal guanidine chemistry into a foundational oral antidiabetic. Longevity interest grew from observational associations and hallmark-attenuation reviews, culminating in the proposed TAME multimorbidity outcomes concept (Barzilai 2016) — still a plan rather than published primary results in sources opened here.
+
 ## Human / conceptual evidence
 
 - **Barzilai et al. (2016).** Argues metformin has protective effects against several age-related diseases in humans and "will be tested in the TAME trial" as a step toward next-generation aging drugs. This is a programmatic paper, not TAME results.
