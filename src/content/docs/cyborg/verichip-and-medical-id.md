@@ -93,6 +93,11 @@ Foster & Jaeger (2008) reviewed medical and proposed nonmedical uses, urging a n
 
 Hand surgeons still meet patients with web-space chips (Fram 2020). Lifestyle NFC products inherit the same physics and many of the same privacy questions without VeriMed’s clinical framing.
 
+
+## Identification vs authentication
+
+Halamka et al. (2006) separated **identification** (looking up a record from a static ID) from **authentication** (proving the bearer is who they claim). A cloneable implant ID fails authentication. Modern payment and access products that still rely on static UIDs inherit that critique unless they add cryptographic challenge–response or network-side tokenisation documented by the vendor.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |
