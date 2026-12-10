@@ -90,7 +90,7 @@ Surendran et al. (2025) found **no significant effect** on composite global cogn
 
 ## Controversies and open questions
 
-- **Species/part/extract standardisation** (fruiting body vs mycelium; solvent; erinacine content) is rarely comparable across products or trials.
+- **Species/part/extract standardisation** (fruiting body vs mycelium; solvent; erinacine content) is rarely comparable across products or trials — Mori used dry powder; Surendran 2025 used standardised fruiting-body extract; Docherty 2023 used a commercial supplement format.
 - **Marketing vs evidence:** consumer claims often cite cell/animal NGF stories rather than the mixed human RCTs above.
 - **Replication:** Mori's MCI signal has not been confirmed in a large multicentre RCT in sources here.
 - **Safety reporting** in small trials is insufficient to map rare adverse events.

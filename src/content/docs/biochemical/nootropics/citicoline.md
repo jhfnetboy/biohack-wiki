@@ -61,6 +61,10 @@ sidebar:
 
 Citicoline (CDP-choline) is a choline-containing compound used in membrane phospholipid synthesis. It is sold as a cognitive supplement and has been tested in stroke, dementia, Parkinson's disease and ophthalmology. This page summarises systematic reviews and the large ICTUS stroke trial. It gives no amounts or regimens.
 
+## History
+
+Citicoline moved from hospital stroke wards (prescription markets in some countries) into consumer nootropic shelves. ICTUS 2012 is the modern large-trial anchor that separates marketing from acute-stroke evidence.
+
 ## At a glance
 
 | Question | Short answer | Evidence |

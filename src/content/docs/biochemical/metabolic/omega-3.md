@@ -57,6 +57,10 @@ sources:
     title: "Verma S et al. (2021). REDUCE-IT CABG subgroup. Circulation 144(23):1845-1855"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33993205/"
+    title: "Nissen SE et al. (2021). Achieved ω-3 levels and MACE in STRENGTH: secondary analysis. JAMA Cardiol 6(8):910-917"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 11
 ---
@@ -77,6 +81,7 @@ Omega-3 fatty acids from fish oil (EPA and DHA) are among the most studied suppl
 - **VITAL n-3 arm (Manson et al. 2019).** 25,871 adults, median 5.3 years. Major CVD: 386 vs 419 events (HR 0.92, 0.80–1.06). Invasive cancer HR 1.03 (0.93–1.13). Total myocardial infarction was lower as a secondary end point (HR 0.72, 0.59–0.90). All-cause mortality HR 1.02 (0.90–1.15). No excess bleeding or other serious adverse events were observed in the abstract summary.
 - **REDUCE-IT (Bhatt et al. 2019).** 8,179 statin-treated patients with elevated triglycerides, median 4.9 years. Primary end point 17.2% vs 22.0% (HR 0.75, 0.68–0.83). Cardiovascular death 4.3% vs 5.2% (HR 0.80, 0.66–0.98). More hospitalisation for atrial fibrillation or flutter (3.1% vs 2.1%). Serious bleeding 2.7% vs 2.1% (P=0.06).
 - **STRENGTH (Nicholls et al. 2020).** 13,078 high-risk statin-treated patients. Omega-3 carboxylic acids vs corn oil: primary events 12.0% vs 12.2% (HR 0.99, 0.90–1.09). Stopped early for low probability of benefit. More gastrointestinal adverse events with omega-3 CA (24.7% vs 14.7%).
+- **Nissen et al. (2021).** STRENGTH secondary analysis relating achieved ω-3 levels to MACE — explores whether attained fatty-acid exposure explains the null primary result; does not convert STRENGTH into a positive outcome trial.
 
 ## Regulation
 

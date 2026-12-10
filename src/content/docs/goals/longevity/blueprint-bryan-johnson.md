@@ -115,6 +115,7 @@ Technical noise in DNA methylation data can produce **deviations up to 9 years**
 | Bundled protocol proven to extend human lifespan | Not supported | No RCT of the bundle |
 | Epigenetic clocks alone prove individual rejuvenation | Not established; noise caveats | Higgins-Chen 2022; Moqri 2023 |
 | Measurement + sleep/exercise/nutrition deserve attention | Plausible / partial | Lifestyle evidence outside Blueprint; CALERIE for CR |
+| Public n-of-1 replaces outcome RCTs (e.g. SELECT, EMPA-REG) | Not supported | Contrast standards above |
 
 ## Limits
 
