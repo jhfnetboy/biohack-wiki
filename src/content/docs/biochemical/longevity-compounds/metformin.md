@@ -62,6 +62,10 @@ sidebar:
 
 Metformin is a first-line drug for type 2 diabetes. Geroscience researchers proposed it as a tool to target aging biology itself, culminating in the TAME (Targeting Aging with Metformin) trial concept. As of the sources opened for this page, metformin remains labelled for glycemic control, not for aging. This page covers that distinction. It gives no doses.
 
+## History
+
+From biguanide diabetes care to geroscience candidate via observational mortality signals and the TAME proposal (Barzilai 2016). Labelled indication remains glycemic control; aging remains a research framing until outcomes trials report.
+
 ## At a glance
 
 | Question | Short answer | Evidence |

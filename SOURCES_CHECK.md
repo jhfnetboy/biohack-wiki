@@ -133,3 +133,7 @@ E-utilities OK: 37952131 (SELECT), 22232050 (Newhouse), 22747190 (Pase), 3561694
 ## Follow-up (18:40 +07)
 
 Added/verified Whitfield 2025 urolithin runners (PMID 40839339) — TT null; RPE/CK signals.
+
+## Follow-up (19:04 +07)
+
+Drucker 2025 GLP-1 review (PMID 40281304) added to metabolic bridge; ZH thin-twin expansions.
