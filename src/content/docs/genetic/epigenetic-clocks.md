@@ -129,6 +129,8 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Epigenome editing](/genetic/epigenome-editing/)
+
 - [Polygenic scores](/genetic/polygenic-scores/)
 - [Genetic overview](/genetic/)
 - [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)

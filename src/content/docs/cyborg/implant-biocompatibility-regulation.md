@@ -146,6 +146,8 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Sensory augmentation](/cyborg/sensory-augmentation/)
+
 - [RFID and NFC implants](/cyborg/rfid-nfc-implants/)
 - [Grinder implants](/cyborg/grinder-implants/)
 - [Cyborg overview](/cyborg/)

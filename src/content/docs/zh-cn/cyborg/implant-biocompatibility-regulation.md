@@ -139,6 +139,8 @@ R v BM 确认某些严重身体改造即使有同意也可起诉——对非临�
 
 ## 另见
 
+- [感官增强](/zh-cn/cyborg/sensory-augmentation/)
+
 - [赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)
 - [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
 - [医疗免责声明](/zh-cn/disclaimer/)

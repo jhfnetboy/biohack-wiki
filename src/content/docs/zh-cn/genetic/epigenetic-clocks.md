@@ -129,6 +129,8 @@ Lu 等（2020）在小鼠用部分 OSK 重编程恢复年轻表观遗传信息�
 
 ## 另见
 
+- [表观基因组编辑](/zh-cn/genetic/epigenome-editing/)
+
 - [多基因评分](/zh-cn/genetic/polygenic-scores/)
 - [基因概览](/zh-cn/genetic/)
 - [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
