@@ -55,6 +55,11 @@ pmid: "36599349"
 
 PubMed record 36599349 is the review titled “Hallmarks of aging: An expanding universe.” The twelve names below are copied from that abstract. They are a proposed framework, not a menu of treatments.
 
+
+## How to read the framework
+
+López-Otín et al. (2023) state three premises for calling something a hallmark: age-associated manifestation; experimentally accentuating it accelerates aging; intervening on it can decelerate, stop, or reverse aging. The twelve named processes are **interconnected** with each other and with proposed “hallmarks of health” (spatial compartmentalization, maintenance of homeostasis, adequate stress responses). Disabled macroautophagy and chronic inflammation/dysbiosis are among the expansions relative to the 2013 nine-hallmark framing — but this page stays with the 2023 abstract’s names rather than reconstructing full-text taxonomies.
+
 ## What the opened sources say
 
 - The abstract says a hallmark should show an age-associated manifestation, should accelerate aging when accentuated experimentally, and should offer a chance to slow, stop, or reverse aging when intervened on.
@@ -88,6 +93,10 @@ The rows below are an editorial map for navigation. The 2023 paper does not sort
 | Cellular senescence | [Senolytics](/biochemical/longevity-compounds/senolytics/) |
 | Autophagy | [Spermidine](/biochemical/longevity-compounds/spermidine/), [Intermittent fasting](/biochemical/metabolic/intermittent-fasting/) |
 | Framework limits | Mapping is pedagogical — one drug ≠ one hallmark |
+
+## Limits of hallmark-to-pill mapping
+
+Wiki compound pages (rapamycin, senolytics, NAD precursors, etc.) illustrate **possible** experimental touchpoints. They are not proof that taking a named compound “fixes” the matching hallmark in humans. Geroscience translational reviews (e.g. Kritchevsky 2025) stress hard clinical endpoints over biomarker scoreboards.
 
 ## Controversies
 

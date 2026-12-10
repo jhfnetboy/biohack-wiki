@@ -1,4 +1,5 @@
 ---
+
 title: "α-硫辛酸"
 titleZh: "α-硫辛酸"
 description: "ALA 用于糖尿病多发神经病变症状：口服治疗荟萃分析、改善什么（症状评分）与不改善什么（许多神经传导指标），以及补充剂与药物背景。本页不是医疗建议。"
@@ -25,6 +26,14 @@ sources:
     title: "Hsieh RY et al. (2023). Oral alpha-lipoic acid for diabetic polyneuropathy: meta-analysis and systematic review. Nutrients 15(16)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17065669/"
+    title: "Ziegler D et al. (2006). Oral ALA improves symptomatic diabetic polyneuropathy: SYDNEY 2 trial. Diabetes Care 29(11):2365-70"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/14984445/"
+    title: "Ziegler D et al. (2004). ALA for symptomatic diabetic polyneuropathy: meta-analysis. Diabet Med 21(2):114-21"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/41619689/"
     title: "Salinas AV et al. (2026). ALA supplementation on biochemical, clinical and inflammatory parameters in diabetic polyneuropathy: systematic review and meta-analysis. Diabetes Metab Syndr 20(2):103374"
     accessed: "2026-12-10"
@@ -56,7 +65,7 @@ sources:
 sidebar:
   order: 17
 ---
-α-硫辛酸（ALA，硫辛酸）是抗氧化剂，销售用于糖尿病神经症状及一般“线粒体”补充。研究最多的临床用途是糖尿病感觉运动多发神经病变症状评分。本页介绍口服治疗荟萃分析。不提供剂量。
+α-硫辛酸（ALA，硫辛酸）是抗氧化剂，销售用于糖尿病神经症状及一般“线粒体”补充。研究最多的临床用途是糖尿病感觉运动多发神经病变症状评分。本页介绍口服治疗荟萃分析与关键 RCT。不提供剂量。
 
 ## 一览
 
@@ -64,6 +73,8 @@ sidebar:
 | --- | --- | --- |
 | 改善神经病变症状评分？ | 2023 荟萃分析对总症状评分与总体满意度有利。 | RCT 荟萃分析 |
 | 改善神经传导/振动阈？ | 该分析中往往不利。 | 荟萃分析 |
+| 硬结局（溃疡、截肢）？ | 这些症状荟萃未确立。 | — |
+| SYDNEY 2 口服 RCT？ | 5 周 TSS 优于安慰剂；胃肠不良事件随暴露升高。 | RCT |
 
 ## 简史
 
@@ -71,14 +82,36 @@ ALA 以抗氧化/微循环叙事进入神经病变照护；口服荟萃（如 Hs
 
 ## 人体证据
 
-- **Hsieh 等（2023）。** 10 项 RCT（1,242 人）口服 ALA vs 安慰剂。总症状评分（作者报告剂量相关趋势）、神经功能残疾评分与总体满意度结果有利。VAS、振动觉阈、NIS-LL 与神经传导结果不利。
+- **Hsieh 等（2023）。** 10 项 RCT（1,242 人）口服 ALA vs 安慰剂。总症状评分（作者报告剂量相关趋势）、神经功能残疾评分与总体满意度结果有利。VAS、振动觉阈、NIS-LL 与神经传导结果不利。作者呼吁更多预防神经症状的研究。
+- **Ziegler 等（2006）— SYDNEY 2。** 多中心随机双盲安慰剂对照口服 ALA 试验（糖尿病远端对称性多发神经病变，181 人随机）。5 周内 ALA 组 Total Symptom Score 降幅大于安慰剂；刺痛/灼痛与总体疗效亦偏向 ALA。神经损害评分数值改善。胃肠不良事件随更高口服暴露带增加。**本站不复述方案用量。**
+- **Ziegler 等（2004）。** 较早的 ALA 症状性糖尿病多发神经病变荟萃——后续口服荟萃（Hsieh 2023）的更新基础。
+- **Salinas 等（2026）。** 系统评价/荟萃（15 篇；12 篇进入结局分析）覆盖生化、临床、炎症与功能参数；摘要强调尚无根治，管理仍以血糖控制与症状缓解为中心。
+
+## 机制笔记
+
+ALA 被表述为抗氧化/氧化还原辅因子，影响糖尿病神经损伤相关的微循环与氧化应激通路。短期口服 RCT 的症状评分获益本身并不证明结构性神经修复。
+
+## 未决问题
+
+- 神经病变终点 vs 消费端“抗衰老抗氧化”声称——证据门槛不同
+- 静脉 vs 口服生物利用度，哪些试验适用于补充剂
+
+## 争议
+
+- **症状缓解 ≠ 疾病修饰。** 评分改善不等于溃疡或截肢更少。
+- **静脉 vs 口服。** 部分较早文献用静脉 ALA；本页聚焦口服荟萃与口服 RCT。
+- **补充剂质量** 参差，本页未检测。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| 口服 ALA 降低 DSPN 感觉症状评分 | A | Hsieh 2023 |
+| 口服 ALA 降低 DSPN 感觉症状评分 | A | Hsieh 2023；SYDNEY 2 |
 | 口服 ALA 一致改善神经传导 | A，该荟萃不支持 | Hsieh 2023 |
+
+## 限度
+
+不提供剂量、静脉方案或品牌建议。
 
 ## 另见
 

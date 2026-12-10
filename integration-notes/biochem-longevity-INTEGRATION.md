@@ -245,3 +245,7 @@ Propose (do not create layout changes without permission). Sourced anchors only:
 ## Evening deepen continues (past 18:30 +07)
 
 SELECT, Newhouse, SmartAge null, Whitfield runners, Martin Cochrane KD, etc. See git log on enrich/biochem-longevity.
+
+## Evening note 19:23 +07
+
+Merged `origin/main` (integrator maturity/type/description fixes). Deepened thin pages: HOMA history, GuidAge numbers, SYDNEY 2 ALA (no regimen amounts), nicotine framing, Bacopa Brimson critique, hallmarks reading guide. Gap pages (citicoline, lion’s mane, rhodiola) already on branch. Continue deepen; no `astro.config` / studies / trials / deploy.

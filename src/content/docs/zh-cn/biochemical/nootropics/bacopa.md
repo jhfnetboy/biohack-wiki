@@ -1,4 +1,5 @@
 ---
+
 title: "假马齿苋（Bacopa）"
 titleZh: "假马齿苋（Bacopa）"
 description: "阿育吠陀记忆草药：老年 RCT 与 2014 年认知效应荟萃分析，以及小型植物药试验与产品变异的常见局限。本页不是医疗建议。"
@@ -25,6 +26,10 @@ sources:
     title: "Kongkeaw C et al. (2014). Meta-analysis of RCTs on cognitive effects of Bacopa monnieri extract. J Ethnopharmacol 151(1):528-35"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33436817/"
+    title: "Brimson JM et al. (2021). Bacopa as nootropic/neuroprotective/antidepressant: clinical data analysis. Sci Rep 11(1):596"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/18611150/"
     title: "Calabrese C et al. (2008). Standardized Bacopa extract on cognition, anxiety and depression in the elderly: RCT. J Altern Complement Med 14(6):707-13"
     accessed: "2026-12-10"
@@ -68,24 +73,47 @@ sidebar:
 | --- | --- | --- |
 | 认知 RCT 荟萃分析？ | Kongkeaw 2014 汇总 Bacopa 提取物 RCT。 | 荟萃分析 |
 | 老年 RCT（Calabrese 2008）？ | 相对安慰剂改善延迟词回忆与 Stroop；不良事件多为胃肠不适。 | RCT |
+| FDA 批准的认知药物？ | 否（补充剂）。 | 监管背景 |
 
 ## 人体证据
 
-- **Kongkeaw 等（2014）。** 9 项 RCT（518 人；荟萃 437 人）。Bacopa 缩短 Trail Making B（−17.9 ms）并降低选择反应时（−10.6 ms）。
-- **Calabrese 等（2008）。** 老年双盲安慰剂对照试验：延迟词回忆与 Stroop 改善。
+- **Pase 等（2012）。** Bacopa 认知随机试验的系统评价——Kongkeaw 荟萃之前的定性综合。
+- **Kongkeaw 等（2014）。** 9 项 RCT（518 人；荟萃 437 人）。Bacopa 缩短 Trail Making B（−17.9 ms，−24.6 至 −11.2）并降低选择反应时（−10.6 ms）。作者认为有改善认知（尤其注意速度）的潜力，但呼吁大型头对头标准化试验。
+- **Calabrese 等（2008）。** 老年双盲安慰剂对照试验：AVLT 延迟词回忆与 Stroop 改善；抑郁与焦虑评分有利移动；数字任务与血压无变化。不良事件多为胃部不适。
+- **Brimson 等（2021）。** 更宽的临床数据分析（PRISMA 导向）：健康受试者在 AVLT、逆向数字广度、inspection time 与工作记忆上有些报告改善，但**没有两项研究在相同两项测验上同时达到统计显著**；记忆减退队列仅有少量神经心理测验显著；复方与一项西酞普兰增效研究不能单独归功于 Bacopa。作者认为证据仍有限，需与标准药物头对头。
 
-## 简史与未决问题
+截至 2026-12-10，ClinicalTrials.gov 检索 “bacopa” 列出 18 条记录。
 
-假马齿苋是阿育吠陀记忆草药；现代 RCT 多用标准化提取物。Kongkeaw 2014 荟萃显示注意速度信号，但提取物与量表异质。需要头对头标准化试验与停药后持久性数据。
+## 简史与制剂问题
+
+假马齿苋是阿育吠陀记忆草药；现代 RCT 多用标准化提取物（部分试验为 CDRI-08 / KeenMind 类）。荟萃注意速度信号（Kongkeaw 2014）与提取物、疗程、量表异质并存。
+
+## 未决问题
+
+- 标准化提取物彼此头对头试验
+- 停药后获益是否持续
+- 大型西方多中心队列的独立重复
+
+## 争议
+
+- **提取物标准化** 因产品而异。
+- **效应量** 相对营销声称通常偏小。
+- **结局异质性**（Brimson 2021）：阳性测验很少跨研究重复，削弱“记忆草药”口号。
 
 ## 证据摘要
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
 | Bacopa 提取物可改善选定记忆/注意指标 | A | Kongkeaw 2014；Calabrese 2008 |
-| 已标准化、可互换的消费产品效应 | 未确立 | 提取物异质 |
+| Bacopa 治疗痴呆 | 此处未确立 | — |
+| 跨试验认知终点一致重复 | 不支持 | Brimson 2021 |
+
+## 限度
+
+不提供剂量、品牌或叠加建议。
 
 ## 另见
 
 - [认知增强总览](/zh-cn/biochemical/nootropics/)
 - [银杏](/zh-cn/biochemical/nootropics/ginkgo/)
+- [肌酸与认知](/zh-cn/biochemical/nootropics/creatine/)

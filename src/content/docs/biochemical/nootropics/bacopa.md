@@ -25,6 +25,10 @@ sources:
     title: "Kongkeaw C et al. (2014). Meta-analysis of RCTs on cognitive effects of Bacopa monnieri extract. J Ethnopharmacol 151(1):528-35"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33436817/"
+    title: "Brimson JM et al. (2021). Bacopa as nootropic/neuroprotective/antidepressant: clinical data analysis. Sci Rep 11(1):596"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/18611150/"
     title: "Calabrese C et al. (2008). Standardized Bacopa extract on cognition, anxiety and depression in the elderly: RCT. J Altern Complement Med 14(6):707-13"
     accessed: "2026-12-10"
@@ -77,6 +81,8 @@ sidebar:
 - **Kongkeaw et al. (2014).** Nine RCTs (518 subjects; 437 in meta-analysis). Bacopa shortened Trail Making B (−17.9 ms, −24.6 to −11.2) and reduced choice reaction time (−10.6 ms, −12.1 to −9.2). Authors conclude potential to improve cognition, particularly speed of attention, but call for large head-to-head trials with standardised preparations.
 - **Calabrese et al. (2008).** Randomised, double-blind, placebo-controlled trial in elderly adults: Bacopa improved AVLT delayed word recall and Stroop performance vs placebo; depression and anxiety scores moved favourably; digit tasks and blood pressure unchanged. Adverse events were mainly stomach upset.
 
+- **Brimson et al. (2021).** Broader clinical-data analysis (PRISMA-informed): healthy-subject improvements on AVLT, reverse digit span, inspection time and working memory were reported in some trials, but **no two studies shared the same statistically significant tests**; memory-loss cohorts showed only modest, sparsely significant neuropsychological gains; cocktail formulas and one citalopram-potentiation study cannot isolate Bacopa alone. Authors conclude evidence remains limited pending head-to-head trials vs standard drugs.
+
 On 10 December 2026, ClinicalTrials.gov listed 18 records for "bacopa".
 
 ## History and preparation issues
@@ -93,6 +99,7 @@ Bacopa (*Bacopa monnieri*) is an Ayurvedic memory herb. Modern RCTs usually test
 
 - **Extract standardisation** varies across products.
 - **Effect sizes** are typically modest relative to marketing claims.
+- **Outcome heterogeneity** (Brimson 2021): positive tests rarely replicate across studies, which weakens “memory herb” slogans.
 
 ## Evidence summary
 
@@ -100,6 +107,7 @@ Bacopa (*Bacopa monnieri*) is an Ayurvedic memory herb. Modern RCTs usually test
 | --- | --- | --- |
 | Bacopa extract can improve selected memory/attention measures | A | Kongkeaw 2014; Calabrese 2008 |
 | Bacopa treats dementia | Not established here | — |
+| Cross-trial cognitive endpoints consistently replicate | Not supported | Brimson 2021 |
 
 ## Limits
 

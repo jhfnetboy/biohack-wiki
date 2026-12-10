@@ -1,4 +1,5 @@
 ---
+
 title: "胰岛素抵抗与 HOMA-IR"
 titleZh: "胰岛素抵抗与 HOMA-IR"
 description: "胰岛素抵抗意味着什么、荟萃分析中 HOMA-IR 预测什么（糖尿病、高血压、非致命 MACE），以及为何实验室指数不是独立诊断或治疗目标。本页不是医疗建议。"
@@ -24,6 +25,14 @@ sources:
     title: "González-González JG et al. (2022). HOMA-IR as a predictor of health outcomes: systematic review and meta-analysis. High Blood Press Cardiovasc Prev 29(6):547-564"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/3899825/"
+    title: "Matthews DR et al. (1985). Homeostasis model assessment: insulin resistance and beta-cell function from fasting plasma glucose and insulin. Diabetologia 28(7):412-9"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15161807/"
+    title: "Wallace TM et al. (2004). Use and abuse of HOMA modeling. Diabetes Care 27(6):1487-95"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/35777578/"
     title: "Fernandes BS et al. (2022). Insulin resistance in depression: large meta-analysis of metabolic parameters. Neurosci Biobehav Rev 139:104758"
     accessed: "2026-12-10"
@@ -64,21 +73,49 @@ sidebar:
 | 更高 HOMA-IR 预测糖尿病吗？ | 是（一项荟萃分析 HR 1.87）。 | 荟萃分析 |
 | 预测高血压/非致命 MACE？ | 是（HR 1.35 与 1.46）。 | 荟萃分析 |
 | 预测心血管或癌症死亡？ | 该荟萃分析未显示。 | 荟萃分析 |
+| HOMA 历史上是什么？ | 1985 年由空腹血糖+胰岛素反馈模型提出；相对钳夹验证但精度有限。 | 方法学论文 |
+
+## HOMA 简史
+
+Matthews 等（1985）提出稳态模型评估（HOMA）：空腹血糖与胰岛素（或 C 肽）代入反馈模型，得到胰岛素抵抗与 β 细胞功能估计。相对钳夹，HOMA-IR 与正糖钳夹估计相关（该文 Rs ≈ 0.88），但变异系数约 30%。Wallace、Levy 与 Matthews（2004）综述“使用与滥用”：在胰岛素检测稳健时，HOMA 适合队列与流行病学；不宜孤立当作 β 细胞功能替代，也不宜作为个体“优化”目标而脱离临床语境。近似公式比计算机模型更常用。
 
 ## 证据
 
-- **González-González 等（2022）。** 38 项研究，215,878 人。更高 HOMA-IR 与新发 T2DM（HR 1.87）、非致命 MACE（HR 1.46）与高血压（HR 1.35）相关。癌症死亡与致命 MACE 无关联。
+- **González-González 等（2022）。** 38 项研究，215,878 人。更高 HOMA-IR 与新发 T2DM（HR 1.87）、非致命 MACE（HR 1.46）与高血压（HR 1.35）相关。癌症死亡与致命 MACE 无关联；癌症发病、血脂异常与 NASH 数据不足。
+- 相关文献把胰岛素抵抗指标与抑郁代谢谱联系（Fernandes 2022），生活方式荟萃亦常把 HOMA-IR 当结局（Patikorn 2021）。
+- **方法学注释。** 钳夹仍是研究金标准；HOMA 用单次空腹样本换取可操作性。空腹胰岛素检测方法不同，切点并不通用——Wallace 2004 强调这一点。
+
+## 机制笔记
+
+胰岛素抵抗是组织水平反应低下、在给定血糖下代偿性升高胰岛素。HOMA 把空腹稳态压成指数；它不能区分肝与肌抵抗，也不能像 OGTT/钳夹那样追踪餐后动态。
+
+## 未决问题
+
+- 非专科随访的实用标记（HOMA-IR、OGTT、CGM 模式）何者更合适
+- SGLT2/GLP-1 硬结局获益与胰岛素抵抗构念、体重与血糖本身的关系
+
+## 争议
+
+- **不是诊断。** 胰岛素抵抗综合征与糖尿病需要临床标准；HOMA-IR 是研究/临床辅助。
+- **“优化 HOMA”补充剂** 往往缺少 EMPA-REG 或 REDUCE-IT 类硬结局试验。
+- **检测变异。** 空腹胰岛素检测方法不同；切点并不通用。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
 | 更高 HOMA-IR 预测 T2DM、HTN、非致命 MACE | B | González-González 2022 |
+| HOMA 与钳夹 IR 相关（但不精确） | B | Matthews 1985；Wallace 2004 |
 | HOMA-IR 是可用补充剂“优化”以改善生存的治疗目标 | 不支持 | — |
+
+## 限度
+
+不提供切点、补充剂堆叠或胰岛素增敏方案。
 
 ## 另见
 
 - [SGLT2 抑制剂](/zh-cn/biochemical/metabolic/sglt2-inhibitors/)
+- [GLP-1 代谢概览](/zh-cn/biochemical/metabolic/glp1-metabolic-overview/)
 - [ApoB 与血脂](/zh-cn/biochemical/metabolic/apob-lipids/)
 - [代谢健康总览](/zh-cn/biochemical/metabolic/)
 - [糖尿病预防计划（DPP）：生活方式对比二甲双胍，15 年随访](/zh-cn/trials/diabetes-prevention-program/)

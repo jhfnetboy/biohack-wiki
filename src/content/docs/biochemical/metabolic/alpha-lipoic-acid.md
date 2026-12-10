@@ -25,6 +25,14 @@ sources:
     title: "Hsieh RY et al. (2023). Oral alpha-lipoic acid for diabetic polyneuropathy: meta-analysis and systematic review. Nutrients 15(16)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17065669/"
+    title: "Ziegler D et al. (2006). Oral ALA improves symptomatic diabetic polyneuropathy: SYDNEY 2 trial. Diabetes Care 29(11):2365-70"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/14984445/"
+    title: "Ziegler D et al. (2004). ALA for symptomatic diabetic polyneuropathy: meta-analysis. Diabet Med 21(2):114-21"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/41619689/"
     title: "Salinas AV et al. (2026). ALA supplementation on biochemical, clinical and inflammatory parameters in diabetic polyneuropathy: systematic review and meta-analysis. Diabetes Metab Syndr 20(2):103374"
     accessed: "2026-12-10"
@@ -75,6 +83,10 @@ ALA entered neuropathy care as an antioxidant/microcirculation story; oral meta-
 
 - **Hsieh et al. (2023).** 10 RCTs (1,242 patients) of oral ALA vs placebo in diabetic polyneuropathy. Favourable results for total symptoms score (with a dose-related trend reported by the authors), neurological disability score and global satisfaction. Results for visual analogue scale, vibration perception threshold, NIS-LL and nerve conduction studies were not favourable. The authors call for more research on preventing neurological symptoms.
 - **Salinas et al. (2026).** Broader systematic review/meta-analysis on biochemical, clinical and inflammatory parameters in diabetic polyneuropathy — cited for newer pooled evidence (full numeric extraction limited on this pass).
+
+## Mechanism notes
+
+ALA is framed as an antioxidant / redox cofactor affecting microcirculation and oxidative stress pathways implicated in diabetic nerve injury. Symptom-score gains in short oral RCTs do not by themselves prove structural nerve repair.
 
 ## Open questions
 

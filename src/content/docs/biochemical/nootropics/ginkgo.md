@@ -57,6 +57,10 @@ sources:
     title: "Vellas B et al. (2012). GuidAge: long-term standardised Ginkgo for Alzheimer prevention. Lancet Neurol 11(10):851-9"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18165850/"
+    title: "Williamson JD et al. (2008). Design differences between GEM and GuidAge. J Nutr Health Aging 12(1):73S-9S"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 17
 ---
@@ -70,19 +74,19 @@ sidebar:
 | Prevent all-cause dementia (GEM)? | No (HR 1.12, 0.94–1.33). | Large RCT |
 | Prevent Alzheimer's dementia? | No (HR 1.16, 0.97–1.39). | Large RCT |
 | Slow cognitive decline? | No domain showed a treatment difference. | Large RCT |
-| GuidAge Alzheimer prevention? | Null prevention trial (Vellas 2012). | Large RCT |
+| GuidAge Alzheimer prevention? | HR 0.84 (0.60–1.18); not significant over 5 years. | Large RCT |
 
 ## Human evidence
 
 - **DeKosky et al. (2008).** GEM dementia-prevention RCT: 523 incident dementia cases. Dementia rates 3.3 vs 2.9 per 100 person-years (ginkgo vs placebo). HR for all-cause dementia 1.12 (0.94–1.33); for AD 1.16 (0.97–1.39). No effect on progression from MCI. Dropout low; adverse-effect profiles similar.
 - **Snitz et al. (2009).** GEM cognitive-decline analysis: annual decline rates did not differ between ginkgo and placebo in memory, attention, visuospatial, language or executive domains.
-- **GuidAge (Vellas et al. 2012).** Long-term standardised Ginkgo for Alzheimer prevention in a randomised placebo-controlled trial — another large prevention null contemporary with GEM.
+- **GuidAge (Vellas et al. 2012).** French primary-care RCT: 2 854 adults ≥70 with spontaneous memory complaints randomised to standardised *Ginkgo biloba* extract (EGb761) or placebo and followed for 5 years. Probable Alzheimer diagnoses: 61 vs 73 (1.2 vs 1.4 per 100 person-years; HR 0.84, 0.60–1.18; p=0.306) — **not** a significant prevention effect. Deaths and stroke counts were similar between arms. Schneider’s accompanying *Lancet Neurology* comment framed GuidAge among key negative prevention lessons for botanical dementia claims.
 
 On 10 December 2026, ClinicalTrials.gov listed 20 records for "ginkgo biloba dementia".
 
 ## History
 
-Ginkgo biloba extracts entered Western dementia prevention research with large trials (GEM, GuidAge). Consumer "brain health" marketing often outruns those null prevention results.
+Ginkgo biloba extracts entered Western dementia prevention research with large trials (GEM in the US; GuidAge in France). Both tested long-term standardised extract against incident dementia/Alzheimer endpoints and cognitive slopes. Consumer "brain health" marketing often outruns those null prevention results. Design differences between GEM and GuidAge (populations, endpoints, follow-up) are discussed by Williamson et al. (2008) without changing the prevention-null takeaway.
 
 ## Open questions
 

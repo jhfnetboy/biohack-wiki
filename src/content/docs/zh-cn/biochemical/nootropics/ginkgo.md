@@ -1,4 +1,5 @@
 ---
+
 title: "银杏（GEM 试验）"
 titleZh: "银杏（GEM 试验）"
 description: "银杏记忆评估（GEM）：大型 RCT 发现不能预防老年痴呆或减缓认知下降——植物益智药的警示性里程碑。本页不是医疗建议。"
@@ -57,28 +58,60 @@ sources:
     title: "Vellas B et al. (2012). GuidAge: long-term standardised Ginkgo for Alzheimer prevention. Lancet Neurol 11(10):851-9"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18165850/"
+    title: "Williamson JD et al. (2008). Design differences between GEM and GuidAge. J Nutr Health Aging 12(1):73S-9S"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 17
 ---
-*Ginkgo biloba* 提取物是营销最广的植物益智药之一。GEM 项目检验银杏能否预防痴呆或减缓认知下降。结果是否定的。本页介绍这些里程碑阴性结果。不提供剂量。
+*Ginkgo biloba* 提取物是营销最广的植物益智药之一。银杏记忆评估（GEM）项目检验银杏能否预防痴呆或减缓认知下降。结果是否定的。本页介绍这些里程碑阴性结果。不提供剂量。
 
 ## 一览
 
 | 问题 | 简短答案 | 证据 |
 | --- | --- | --- |
 | 预防全因痴呆（GEM）？ | 否（HR 1.12，0.94–1.33）。 | 大型 RCT |
+| 预防阿尔茨海默痴呆？ | 否（HR 1.16，0.97–1.39）。 | 大型 RCT |
 | 减缓认知下降？ | 各认知域均无治疗组差异。 | 大型 RCT |
+| GuidAge 阿尔茨海默预防？ | HR 0.84（0.60–1.18）；5 年未达显著。 | 大型 RCT |
 
 ## 人体证据
 
-- **DeKosky 等（2008）。** 全因痴呆 HR 1.12；阿尔茨海默病 HR 1.16。
-- **Snitz 等（2009）。** 记忆、注意、视空间、语言与执行功能年下降率组间无差异。
+- **DeKosky 等（2008）。** GEM 痴呆预防 RCT：523 例新发痴呆。痴呆率 3.3 vs 2.9 /100 人年（银杏 vs 安慰剂）。全因痴呆 HR 1.12（0.94–1.33）；AD HR 1.16（0.97–1.39）。对 MCI 进展无效应。
+- **Snitz 等（2009）。** GEM 认知下降分析：记忆、注意、视空间、语言与执行功能年下降率组间无差异。
+- **GuidAge（Vellas 等 2012）。** 法国基层 RCT：2 854 名 ≥70 岁自诉记忆主诉者随机至标准化银杏提取物（EGb761）或安慰剂，随访 5 年。很可能阿尔茨海默：61 vs 73（1.2 vs 1.4 /100 人年；HR 0.84，0.60–1.18；p=0.306）——**不是**显著预防效应。死亡与卒中计数相近。Schneider 同期评论将 GuidAge 列为植物痴呆预防的关键阴性教训。
 
-## 简史与未决问题
+截至 2026-12-10，ClinicalTrials.gov 检索 “ginkgo biloba dementia” 列出 20 条记录。
 
-银杏提取物进入西方痴呆预防研究（GEM、GuidAge）。消费端“脑健康”营销常超过这些阴性预防结果。残留认知 niche 与抗凝联用出血风险仍是开放问题。
+## 简史
+
+银杏提取物进入西方痴呆预防研究（美国 GEM；法国 GuidAge）。二者均以长期标准化提取物对照新发痴呆/阿尔茨海默终点与认知斜率。消费端“脑健康”营销常超过这些阴性预防结果。Williamson 等（2008）讨论 GEM 与 GuidAge 设计差异，但不改变预防阴性的结论。
+
+## 未决问题
+
+- GEM/GuidAge 阴性之后是否还存在残留认知 niche？
+- 真实世界补充剂与抗凝联用的出血风险
+
+## 争议
+
+- **消费端持续使用** 与阴性预防试验并存。
+- **出血风险讨论** 见于临床文献；本页未用新的一手来源重审。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| 银杏预防老年人痴呆 | A，不支持 | DeKosky 2008 |
+| 银杏减缓认知下降 | A，不支持 | Snitz 2009 |
+| GuidAge：预防阿尔茨海默病 | A，不支持 | Vellas 2012 |
+
+## 限度
+
+不提供剂量或产品建议。
 
 ## 另见
 
 - [认知增强总览](/zh-cn/biochemical/nootropics/)
 - [假马齿苋](/zh-cn/biochemical/nootropics/bacopa/)
+- [迷幻药微剂量](/zh-cn/biochemical/nootropics/psychedelic-microdosing/)

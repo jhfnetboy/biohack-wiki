@@ -141,3 +141,15 @@ Drucker 2025 GLP-1 review (PMID 40281304) added to metabolic bridge; ZH thin-twi
 ## Follow-up (19:17 +07)
 
 PMID OK: 30947755 Forlenza lithium MCI RCT; 37217632 ABLE protocol; 34847066 Demidenko Rejuvant clocks (cited with critique, no dose from ABLE abstract).
+
+## Deepen batch ~19:23 +07 (10 Dec 2026)
+
+Added/expanded citations (EN+ZH mirrors):
+- insulin-resistance: Matthews 1985 (PMID 3899825), Wallace 2004 (15161807)
+- alpha-lipoic-acid: SYDNEY 2 Ziegler 2006 (17065669), Ziegler 2004 meta (14984445)
+- ginkgo: GuidAge numeric expansion; Williamson 2008 design note (18165850)
+- bacopa: Brimson 2021 clinical-data analysis (33436817)
+- nicotine: mechanism/history + CTG 254; Newhouse detail
+- hallmarks: framework-reading + hallmark-to-pill limits
+
+No dosing amounts added from SYDNEY 2 / GuidAge abstracts. `npm run check` passed before push.

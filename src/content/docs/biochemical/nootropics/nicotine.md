@@ -69,11 +69,22 @@ Nicotine stimulates nicotinic acetylcholine receptors and is sometimes discussed
 | --- | --- | --- |
 | Transdermal nicotine and cognition (meta)? | Positive overall SMD 0.233; attention SMD 0.231; memory NS. | Meta-analysis |
 | Approved as a nootropic? | No — NRT labelled for smoking cessation. | Regulator context |
+| MCI pilot (Newhouse 2012)? | CPT improved; clinician global NS; secondary attention/memory signals; pilot only. | Pilot RCT |
 
 ## Human evidence
 
 - **Newhouse et al. (2012).** Six-month double-blind pilot RCT in MCI (74 enrolled; 67 completed). Primary CPT improved with nicotine; clinician-rated global improvement was not significant; secondary attention, memory and psychomotor speed improved; patient/informant ratings improved; tolerability in nonsmokers described as excellent. Pilot only — not a consumer "focus" protocol.
 - **Majdi et al. (2021).** Meta-analysis of 31 publications (978 subjects): nicotine patches boosted cognitive function in healthy adults (SMD 0.233, 0.111–0.355) and improved attention (SMD 0.231, 0.106–0.356); memory enhancement was not statistically significant (SMD 0.270, −0.293–0.833). Heterogeneity was modest overall and higher for memory.
+
+On 10 December 2026, ClinicalTrials.gov listed **254** records for "nicotine cognition" (broad search; most are smoking-cessation or disease-context trials, not consumer nootropic protocols).
+
+## Mechanism notes
+
+Nicotine is an agonist at nicotinic acetylcholine receptors (nAChRs). Cholinergic attention circuitry motivates cognitive research; the same receptor biology underpins reinforcing properties that drive dependence across delivery forms.
+
+## History and framing
+
+NRT products were developed for smoking cessation. Separate "cognitive enhancement" interest grew around patches in never-smokers and in MCI (Newhouse 2012). Public-health agencies still centre tobacco and youth nicotine-product harms (FDA tobacco / CDC tobacco pages) — a different evidence lane from short cognition metas.
 
 ## Open questions
 
@@ -86,12 +97,15 @@ Nicotine stimulates nicotinic acetylcholine receptors and is sometimes discussed
 - **Dependence.** Nicotine is addictive regardless of delivery form.
 - **Youth and pouch marketing** are active public-health concerns (FDA/CDC tobacco pages).
 - **Combustion vs patch** — smoking harms are not erased by cognitive curiosity.
+- **Cardiovascular stimulation** remains relevant for nicotine products even without smoke.
+- **Never-smoker exposure** for "focus" lacks long-term outcome trials commensurate with marketing.
 
 ## Evidence summary
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Transdermal nicotine can improve attention in studied samples | A | Majdi 2021 |
+| MCI pilot cognitive signals | B/C | Newhouse 2012 |
 | Nicotine is a safe general cognitive enhancer | Not supported | Dependence/harm context |
 
 ## Limits

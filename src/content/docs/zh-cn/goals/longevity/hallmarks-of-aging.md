@@ -1,4 +1,5 @@
 ---
+
 title: "衰老的十二个标志（2023）"
 titleZh: "衰老的十二个标志（2023）"
 description: "López-Otín 2023 的十二个衰老标志——从基因组不稳定到生态失调——作为导航化合物与目标页面的框架，而非治疗菜单。本页不是医疗建议。"
@@ -55,6 +56,10 @@ pmid: "36599349"
 
 PubMed 记录 36599349 是题为“Hallmarks of aging: An expanding universe”的综述。下列十二个名称来自该摘要。它们是提出的框架，不是治疗菜单。本页不是医疗建议。
 
+## 如何阅读该框架
+
+López-Otín 等（2023）提出成为标志的三前提：与年龄相关的表现；实验上强化会加速衰老；干预可减缓、停止或逆转衰老。十二个命名过程彼此**相互关联**，并与提出的“健康标志”（空间区隔、稳态维持、充分应激反应）相连。相对 2013 年九标志框架，巨自噬失能与慢性炎症/生态失调等是扩展——但本页停留在 2023 摘要列出的名称，不重建全文分类。
+
 ## 打开的来源怎么说
 
 - 摘要称一个标志应显示与年龄相关的表现，实验上强化时应加速衰老，干预时应有机会减缓、停止或逆转衰老。
@@ -81,6 +86,10 @@ PubMed 记录 36599349 是题为“Hallmarks of aging: An expanding universe”�
 | 线粒体 / NAD | [NAD+ 前体](/zh-cn/biochemical/longevity-compounds/nad-precursors/)、[尿石素 A](/zh-cn/biochemical/longevity-compounds/urolithin-a/)、[GlyNAC](/zh-cn/biochemical/longevity-compounds/glynac/) |
 | 细胞衰老 | [衰老细胞清除剂](/zh-cn/biochemical/longevity-compounds/senolytics/) |
 | 自噬 | [亚精胺](/zh-cn/biochemical/longevity-compounds/spermidine/)、[间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/) |
+
+## 标志到药丸映射的限度
+
+本站化合物页（雷帕霉素、衰老细胞清除剂、NAD 前体等）说明**可能的**实验接触点。它们不能证明服用某化合物就在人体中“修好”对应标志。转化老年科学综述（如 Kritchevsky 2025）强调硬临床终点优于生物标志物记分板。
 
 ## 争议
 
