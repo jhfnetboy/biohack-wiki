@@ -46,6 +46,9 @@ sidebar:
 | [假马齿苋](/zh-cn/biochemical/nootropics/bacopa/) | 阿育吠陀记忆草药 | A：荟萃分析显示注意/速度信号 |
 | [银杏（GEM）](/zh-cn/biochemical/nootropics/ginkgo/) | 里程碑预防试验 | A：不能预防痴呆或减缓下降 |
 | [尼古丁（非吸烟）](/zh-cn/biochemical/nootropics/nicotine/) | 透皮尼古丁认知荟萃 | A：注意力提升；成瘾风险 |
+| [胞磷胆碱（CDP-胆碱）](/zh-cn/biochemical/nootropics/citicoline/) | 痴呆荟萃 + ICTUS 卒中无效 | B：认知荟萃质量低；卒中 RCT 阴性 |
+| [猴头菇](/zh-cn/biochemical/nootropics/lions-mane/) | Mori MCI；年轻成人预试验 | C：小型 RCT 结果混杂 |
+| [红景天](/zh-cn/biochemical/nootropics/rhodiola/) | 疲劳适应原综述 | C：混杂；Punja 2014 疲劳恶化 |
 
 ## 起源：简要时间线
 

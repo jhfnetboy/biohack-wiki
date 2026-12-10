@@ -1,7 +1,7 @@
 ---
 title: "长寿化合物"
 titleZh: "长寿化合物"
-description: "长寿小分子索引：雷帕霉素、NAD+ 前体、二甲双胍/TAME、衰老细胞清除剂、尿石素 A、亚精胺、GlyNAC、AKG 与牛磺酸，并链接 ITP 与衰老标志。本页不是医疗建议。"
+description: "长寿小分子索引：雷帕霉素、NAD+、二甲双胍、衰老细胞清除剂、尿石素 A、亚精胺、GlyNAC、AKG、牛磺酸，以及 ITP 阿卡波糖/17α-雌二醇与锂–痴呆假说。本页不是医疗建议。"
 entityType: "navigation"
 domain: "biochemical"
 domains:
@@ -52,6 +52,9 @@ sidebar:
 | [GlyNAC](/zh-cn/biochemical/longevity-compounds/glynac/) | 甘氨酸 + NAC | A：老年 RCT |
 | [α-酮戊二酸](/zh-cn/biochemical/longevity-compounds/alpha-ketoglutarate/) | CaAKG 小鼠 | C：小鼠 |
 | [牛磺酸](/zh-cn/biochemical/longevity-compounds/taurine/) | 2023 Science 述评 | C/E |
+| [阿卡波糖（ITP）](/zh-cn/biochemical/longevity-compounds/acarbose/) | α-葡萄糖苷酶抑制剂；小鼠寿命 | D→C ITP；A 作为 T2D 药 |
+| [17α-雌二醇（ITP）](/zh-cn/biochemical/longevity-compounds/17a-estradiol/) | 雄性偏倚小鼠寿命 | D ITP |
+| [锂（痴呆 / 衰老假说）](/zh-cn/biochemical/longevity-compounds/lithium/) | 痕量水流行病学 + 微剂量预试验 | C 流行病学；非长寿处方 |
 
 ## 其他链接
 

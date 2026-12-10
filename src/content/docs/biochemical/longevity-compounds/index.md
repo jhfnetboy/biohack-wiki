@@ -1,7 +1,7 @@
 ---
 title: "Longevity compounds"
 titleZh: "长寿化合物"
-description: "Index of small molecules studied for aging: rapamycin, NAD+ precursors, metformin/TAME, senolytics, urolithin A, spermidine, GlyNAC, AKG and taurine — with ITP and hallmarks links."
+description: "Index of small molecules studied for aging: rapamycin, NAD+, metformin, senolytics, urolithin A, spermidine, GlyNAC, AKG, taurine, plus ITP acarbose/17α-estradiol and lithium dementia hypotheses."
 entityType: "navigation"
 domain: "biochemical"
 domains:
@@ -53,12 +53,17 @@ Small molecules studied for slowing aging — that are not peptides — are file
 | [GlyNAC](/biochemical/longevity-compounds/glynac/) | Glycine + NAC | A: OA RCT |
 | [Alpha-ketoglutarate](/biochemical/longevity-compounds/alpha-ketoglutarate/) | CaAKG mice | C: mouse |
 | [Taurine](/biochemical/longevity-compounds/taurine/) | 2023 Science perspective | C/E |
+| [Acarbose (ITP)](/biochemical/longevity-compounds/acarbose/) | α-glucosidase inhibitor; mouse lifespan | D→C ITP; A as T2D drug |
+| [17α-Estradiol (ITP)](/biochemical/longevity-compounds/17a-estradiol/) | Male-biased mouse lifespan | D ITP |
+| [Lithium (dementia / aging hypotheses)](/biochemical/longevity-compounds/lithium/) | Trace water epi + microdose pilots | C epi; not a longevity Rx |
 
 ## Origins: a short timeline
 
 | Year | Event | Source |
 | --- | --- | --- |
 | 2009 | ITP: rapamycin extends lifespan when started late in life. | Harrison 2009 |
+| 2014 | ITP: acarbose and 17α-estradiol extend male mouse lifespan. | Harrison 2014 |
+| 2017 | Drinking-water lithium and dementia incidence (Denmark). | Kessing 2017 |
 | 2014–2018 | Mannick trials: mTOR/TORC1 inhibition and elderly immune function. | Mannick 2014, 2018 |
 | 2016 | Barzilai et al. propose metformin / TAME framing. | Barzilai 2016 |
 | 2018 | Martens: NR elevates NAD+ in older adults. | Martens 2018 |

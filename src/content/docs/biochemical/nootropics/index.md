@@ -1,7 +1,7 @@
 ---
 title: "Nootropics"
 titleZh: "认知增强"
-description: "Index of cognitive-enhancement pages: where the word came from, landmark trials and meta-analyses, regulator actions, and links to each compound page. No stacks or doses."
+description: "Index of cognitive-enhancement pages: history, landmark trials and meta-analyses, regulator actions, and compound pages including citicoline, lion's mane and rhodiola. No stacks or doses."
 entityType: "navigation"
 domain: "biochemical"
 domains:
@@ -46,6 +46,9 @@ sidebar:
 | [Bacopa monnieri](/biochemical/nootropics/bacopa/) | Ayurvedic memory herb | A: attention/speed signals in meta-analysis |
 | [Ginkgo biloba (GEM)](/biochemical/nootropics/ginkgo/) | Landmark prevention trials | A: does not prevent dementia or slow decline |
 | [Nicotine (non-smoking)](/biochemical/nootropics/nicotine/) | Transdermal nicotine cognition meta | A: attention gain; addiction risk |
+| [Citicoline (CDP-choline)](/biochemical/nootropics/citicoline/) | Dementia metas + ICTUS stroke futility | B: cognition metas low-quality; stroke RCT negative |
+| [Lion's mane](/biochemical/nootropics/lions-mane/) | Mori MCI trial; young-adult pilots | C: mixed small RCTs |
+| [Rhodiola rosea](/biochemical/nootropics/rhodiola/) | Fatigue adaptogen reviews | C: mixed; Punja 2014 worsened fatigue |
 
 ## Origins: a short timeline
 

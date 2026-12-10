@@ -69,6 +69,9 @@ link('Spermidine', '亚精胺', 'สเปอร์มิดีน', 'biochemica
 link('GlyNAC', 'GlyNAC', 'GlyNAC', 'biochemical/longevity-compounds/glynac'),
 link('Alpha-ketoglutarate', 'α-酮戊二酸', 'อัลฟาคีโตกลูตาเรต', 'biochemical/longevity-compounds/alpha-ketoglutarate'),
 link('Taurine', '牛磺酸', 'ทอรีน', 'biochemical/longevity-compounds/taurine'),
+link('Acarbose (ITP)', '阿卡波糖', 'อะคาร์โบส', 'biochemical/longevity-compounds/acarbose'),
+link('17α-Estradiol (ITP)', '17α-雌二醇', '17α-เอสตราไดออล', 'biochemical/longevity-compounds/17a-estradiol'),
+link('Lithium (hypotheses)', '锂假说', 'ลิเธียม', 'biochemical/longevity-compounds/lithium'),
 ```
 
 ### Goals / longevity (`goals/longevity`)
@@ -76,6 +79,7 @@ link('Taurine', '牛磺酸', 'ทอรีน', 'biochemical/longevity-compounds
 ```js
 link('Overview', '概览', 'ภาพรวม', 'goals/longevity'),
 link('Hallmarks of aging', '衰老标志', 'เครื่องหมายของความชรา', 'goals/longevity/hallmarks-of-aging'),
+link('Blueprint case study', 'Blueprint 案例', 'Blueprint', 'goals/longevity/blueprint-bryan-johnson'),
 link('NIA ITP', 'NIA 干预测试计划', 'โครงการทดสอบ NIA', 'goals/longevity/nia-itp'),
 link('Calorie restriction (CALERIE)', '热量限制（CALERIE）', 'การจำกัดแคลอรี', 'goals/longevity/calorie-restriction'),
 ```
