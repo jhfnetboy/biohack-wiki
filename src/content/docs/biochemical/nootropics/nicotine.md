@@ -1,0 +1,105 @@
+---
+title: "Nicotine (non-smoking cognitive use)"
+titleZh: "尼古丁（非吸烟认知用途）"
+description: "Transdermal nicotine and cognition in non-clinical use: a meta-analysis reports attention gains with non-significant memory effects — alongside addiction and cardiovascular risks of nicotine products."
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "nicotine patch cognition"
+  - "transdermal nicotine"
+  - "nicotinic acetylcholine"
+compoundClass:
+  - "nicotinic acetylcholine receptor agonist"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - enhance
+maturity: "commercial"
+regulatoryStatus: "Nicotine replacement products are regulated for smoking cessation. Recreational pouches/vapes have separate rules. Not approved as a general cognitive enhancer."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33899218/"
+    title: "Majdi A et al. (2021). Transdermal nicotine delivery on cognitive outcomes: a meta-analysis. Acta Neurol Scand 144(2):179-191"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26187342/"
+    title: "Fond G et al. (2015). Innovative mechanisms for pharmaceutical cognitive enhancement: systematic review. Psychiatry Res 229(1-2):12-20"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32709551/"
+    title: "Roberts CA et al. (2020). Pharmaceuticals for cognitive enhancement meta-analyses. Eur Neuropsychopharmacol 38:40-62"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.fda.gov/tobacco-products"
+    title: "FDA. Tobacco Products (regulatory context for nicotine delivery products)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.cdc.gov/tobacco/"
+    title: "CDC. Tobacco (harm context for nicotine/tobacco products)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/search?term=nicotine%20cognition"
+    title: "ClinicalTrials.gov search: nicotine cognition (checked 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25591060/"
+    title: "Ilieva IP et al. (2015). Prescription stimulants' effects on healthy cognition (PCE context). J Cogn Neurosci"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31326580/"
+    title: "Faraone SV et al. (2020). Nonmedical use of prescription stimulants (PCE/diversion context). Neurosci Biobehav Rev"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22232050/"
+    title: "Newhouse P et al. (2012). Nicotine treatment of mild cognitive impairment: 6-month double-blind pilot RCT. Neurology 78(2):91-101"
+    accessed: "2026-12-10"
+    type: "primary"
+sidebar:
+  order: 18
+---
+
+Nicotine stimulates nicotinic acetylcholine receptors and is sometimes discussed as a "smart drug" when delivered by patch rather than smoke. A 2021 meta-analysis of transdermal nicotine finds attention benefits with unclear memory effects. Addiction and cardiovascular harms remain central. This page is not cessation advice and gives no doses.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| Transdermal nicotine and cognition (meta)? | Positive overall SMD 0.233; attention SMD 0.231; memory NS. | Meta-analysis |
+| Approved as a nootropic? | No — NRT labelled for smoking cessation. | Regulator context |
+
+## Human evidence
+
+- **Newhouse et al. (2012).** Six-month double-blind pilot RCT in MCI (74 enrolled; 67 completed). Primary CPT improved with nicotine; clinician-rated global improvement was not significant; secondary attention, memory and psychomotor speed improved; patient/informant ratings improved; tolerability in nonsmokers described as excellent. Pilot only — not a consumer "focus" protocol.
+- **Majdi et al. (2021).** Meta-analysis of 31 publications (978 subjects): nicotine patches boosted cognitive function in healthy adults (SMD 0.233, 0.111–0.355) and improved attention (SMD 0.231, 0.106–0.356); memory enhancement was not statistically significant (SMD 0.270, −0.293–0.833). Heterogeneity was modest overall and higher for memory.
+
+## Open questions
+
+- Can cognitive benefits be separated from addiction liability in never-smokers?
+- Patch vs gum vs pouch delivery — pharmacokinetics differ; this page does not rank consumer products.
+- Long-term neuropsychiatric outcomes of non-smoking nicotine for "focus" are poorly mapped.
+
+## Controversies and risks
+
+- **Dependence.** Nicotine is addictive regardless of delivery form.
+- **Youth and pouch marketing** are active public-health concerns (FDA/CDC tobacco pages).
+- **Combustion vs patch** — smoking harms are not erased by cognitive curiosity.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Transdermal nicotine can improve attention in studied samples | A | Majdi 2021 |
+| Nicotine is a safe general cognitive enhancer | Not supported | Dependence/harm context |
+
+## Limits
+
+No patch strengths, titration, pouch brands or "stack" advice.
+
+## See also
+
+- [Prescription stimulants](/biochemical/nootropics/prescription-stimulants/)
+- [Modafinil](/biochemical/nootropics/modafinil/)
+- [Nootropics overview](/biochemical/nootropics/)

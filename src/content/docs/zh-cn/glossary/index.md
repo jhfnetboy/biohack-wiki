@@ -1,13 +1,13 @@
 ---
 title: "术语表"
 titleZh: "术语表"
-description: "本维基首批 100 个白话术语。释义是临时的导航说明，不是有引文的定义。本页不是医疗建议，也不能代替原始文件。"
+description: "本维基的 224 个白话术语。前 100 个是临时导航释义，之后新增的术语附有来源。"
 entityType: "glossary"
 domain: "cross-cutting"
 domains:
   - "cross-cutting"
 evidenceLevel: "unrated"
-lastReviewed: "2026-11-20"
+lastReviewed: "2026-12-10"
 status: "stub"
 noindex: true
 head:
@@ -27,7 +27,7 @@ term: "glossary"
 存根，需要来源。下面的释义是便于导航的白话，不是引文，也不是审阅过的定义。不要把它们当证据引用。
 :::
 
-十二个领域里用到的一百个词。如果释义指向另一页，有来源的句子在那一页。
+十二个领域里用到的 224 个词。前一百个是临时释义；2026 年 12 月新增的 124 个词各附来源。如果释义指向另一页，有来源的句子在那一页。
 
 ## Active pharmaceutical ingredient
 
@@ -428,3 +428,501 @@ FDA 接收不良事件和产品问题报告的项目。GLP-1 页面把读者指�
 ## Salt form
 
 与原料药结合的抗衡离子。FDA 说某些司美格鲁肽盐不是已批准的活性成分。
+
+<!-- integrated-round1 -->
+
+## AAV
+
+腺相关病毒：常用的基因治疗递送载体。 来源：Luxturna/Zolgensma approvals。
+
+## Adaptive (closed-loop) DBS
+
+自适应 DBS：根据感知到的脑信号调整刺激的 DBS。 来源：<https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm?id=P960009S478>。
+
+## Adrenal fatigue
+
+肾上腺疲劳：未经验证的保健标签，内分泌学综述和学会不认可。 来源：Cadegiani 2016; Endocrine Society。
+
+## Agonist-antagonist myoneural interface (AMI)
+
+主动肌-拮抗肌肌神经接口：连接成对肌肉以保留本体感觉的截肢手术。 来源：<https://pubmed.ncbi.nlm.nih.gov/29848665/>。
+
+## Annex XVI
+
+附件 XVI：欧盟 MDR 中列出的某些类医疗器械的非医疗产品清单。 来源：MDR 2017/745。
+
+## ApoB
+
+载脂蛋白 B：致动脉粥样硬化脂蛋白颗粒上的蛋白；反映颗粒数量。 来源：Sniderman 2019。
+
+## Arsa-cel / Libmeldy / Lenmeldy
+
+arsa-cel / Libmeldy / Lenmeldy：用于异染性脑白质营养不良（MLD）的慢病毒造血干/祖细胞基因疗法。 来源：Fumagalli 2022; FDA 2024。
+
+## ASO
+
+反义寡核苷酸：与 RNA 结合以改变其加工或降解的寡核苷酸。 来源：Finkel 2017。
+
+## ASPIRO / AT132
+
+AAV8-MTM1 治疗 X 连锁肌管性肌病的试验，出现致命的胆汁淤积性肝衰竭。 来源：Shieh 2023。
+
+## Atrial fibrillation (AF)
+
+心房颤动（房颤）：最常见的心律失常，是缺血性卒中的主要危险因素。 来源：USPSTF 2022, <https://pubmed.ncbi.nlm.nih.gov/35076659/>。
+
+## Base editing
+
+碱基编辑：不产生双链断裂、也不需要供体模板的核苷酸转换。 来源：Komor 2016; Gaudelli 2017; Komor 2016。
+
+## Beremagene / Vyjuvek
+
+beremagene / Vyjuvek：用于营养不良型大疱性表皮松解症（DEB）的局部 COL7A1 基因疗法。 来源：Guide 2022; FDA 19 May 2023。
+
+## Brain-spine interface
+
+脑-脊髓接口：与脊髓刺激相连的皮层植入物，用于恢复行走。 来源：<https://doi.org/10.1038/s41586-023-06094-5>; Lorach 2023, <https://pubmed.ncbi.nlm.nih.gov/37225984/>。
+
+## Brown adipose tissue
+
+褐色脂肪组织：受寒冷激活的产热脂肪；成人体内存在且有活性。 来源：<https://pubmed.ncbi.nlm.nih.gov/19357406/>; van Marken Lichtenbelt 2009, <https://pubmed.ncbi.nlm.nih.gov/19357405/>。
+
+## CALERIE
+
+“减少能量摄入长期效应综合评估”，一项人体热量限制随机对照试验。 来源：Kraus 2019。
+
+## Calorie restriction (CR)
+
+热量限制：在不造成营养不良的前提下，持续将能量摄入降至平常水平以下。 来源：Ravussin 2015 (CALERIE 2), <https://pubmed.ncbi.nlm.nih.gov/26187233/>。
+
+## CAR-T
+
+嵌合抗原受体 T 细胞：患者自身的 T 细胞经改造带上合成受体，用于攻击特定靶点。 来源：Gross/Eshhar 1989 ([PMID 2513569](https://pubmed.ncbi.nlm.nih.gov/2513569/)); Neelapu 2017, <https://pubmed.ncbi.nlm.nih.gov/29226797/>。
+
+## Cas9
+
+来自 CRISPR 系统、由 RNA 引导的 DNA 内切酶。 来源：Jinek 2012。
+
+## Cholestatic liver failure
+
+胆汁淤积性肝衰竭：ASPIRO 试验中受治疗参与者的死亡模式。 来源：Shieh 2023。
+
+## CHOP INTEND
+
+SMA 试验中使用的婴儿运动量表。 来源：Mendell 2017。
+
+## Circadian rhythm
+
+昼夜节律：由分子时钟调控的约 24 小时内在周期（2017 年诺贝尔奖）。 来源：<https://pubmed.ncbi.nlm.nih.gov/29673553/>。
+
+## Class II RF transponder
+
+II 类射频应答器：美国用于植入式患者身份识别芯片的器械类别。 来源：21 CFR 880.6300。
+
+## Closed-loop insulin delivery
+
+闭环胰岛素输注：连续血糖监测仪和算法自动调节胰岛素泵给药的系统。 来源：Brown 2019, <https://pubmed.ncbi.nlm.nih.gov/31618560/>。
+
+## Colonisation resistance
+
+定植抵抗：肠道菌群抵抗新引入微生物（如益生菌）定植的能力。 来源：Zmora 2018, <https://pubmed.ncbi.nlm.nih.gov/30193112/>。
+
+## Continuous interleaved sampling (CIS)
+
+连续交错采样：人工耳蜗编码策略，每个电极发出短暂且互不重叠的脉冲。 来源：<https://doi.org/10.1038/352236a0>。
+
+## CRISPR
+
+细菌的适应性免疫重复序列，被用作基因组编辑工具。 来源：Barrangou 2007; Jinek 2012。
+
+## Cyborg
+
+赛博格：1960 年创造的术语，指经人工改造以适应环境的人。 来源：Clynes & Kline 1960。
+
+## Cytokine release syndrome (CRS)
+
+细胞因子释放综合征：CAR-T 细胞输注后的全身性炎症反应，用托珠单抗治疗。 来源：Maude 2014, <https://pubmed.ncbi.nlm.nih.gov/25317870/>。
+
+## Delandistrogene / Elevidys
+
+delandistrogene / Elevidys：用于杜氏肌营养不良（DMD）的 AAV 基因疗法。 来源：FDA 2025 label revision。
+
+## Dose-response meta-analysis
+
+剂量反应荟萃分析：估计风险如何随暴露水平（例如每日步数）变化的汇总分析。 来源：Ding 2025, <https://pubmed.ncbi.nlm.nih.gov/40713949/>。
+
+## DunedinPACE
+
+DNA 甲基化生物标志物，衡量每个日历年的衰老速度。 来源：Belsky 2022 ([PMID 35029144](https://pubmed.ncbi.nlm.nih.gov/35029144/)); Belsky 2022, <https://pubmed.ncbi.nlm.nih.gov/35029144/>。
+
+## Epidural electrical stimulation (EES)
+
+硬膜外电刺激：通过脊髓上方电极施加刺激，使损伤后能够运动。 来源：<https://doi.org/10.1038/s41586-018-0649-2>。
+
+## Etranacogene / Hemgenix
+
+etranacogene / Hemgenix：用于血友病 B 的 AAV 基因疗法。 来源：FDA 22 Nov 2022。
+
+## Eversense
+
+完全植入式的连续血糖监测传感器系统。 来源：FDA 2018。
+
+## Exa-cel / Casgevy
+
+Casgevy：自体 CRISPR 编辑造血干/祖细胞疗法，用于提高胎儿血红蛋白。 来源：FDA 2023。
+
+## Exosome / extracellular vesicle
+
+外泌体 / 细胞外囊泡：细胞分泌的小囊泡，在细胞之间携带 RNA 和蛋白质。 来源：Valadi 2007 ([PMID 17486113](https://pubmed.ncbi.nlm.nih.gov/17486113/))。
+
+## Faecal microbiota transplantation (FMT)
+
+粪菌移植：将供者粪便输入患者肠道，主要研究用于复发性艰难梭菌感染。 来源：van Nood 2013, <https://pubmed.ncbi.nlm.nih.gov/23323867/>; van Nood 2013 ([PMID 23323867](https://pubmed.ncbi.nlm.nih.gov/23323867/))。
+
+## Fetal haemoglobin (HbF)
+
+胎儿血红蛋白：出生前产生的血红蛋白形式；在成人中提高其水平是 exa-cel 治疗镰状细胞病和 β 地中海贫血的目标。 来源：Frangoul 2021, <https://pubmed.ncbi.nlm.nih.gov/33283989/>。
+
+## Focused ultrasound thalamotomy
+
+聚焦超声丘脑切开术：MRI 引导的超声，无需切口即可消融丘脑中的小靶点。 来源：<https://doi.org/10.1056/NEJMoa1600159>。
+
+## Germline editing
+
+生殖系编辑：在胚胎或配子中进行的可遗传基因组编辑。 来源：Lander 2019; WHO 2021。
+
+## Geroscience-guided trial
+
+老年科学导向试验：测试针对生物学衰老而非单一疾病的药物的试验；TAME 是拟议的例子。 来源：Justice 2018, <https://pubmed.ncbi.nlm.nih.gov/30151729/>。
+
+## GLP-1 receptor agonist
+
+GLP-1 受体激动剂：模拟肠促胰素 GLP-1 的肽类药物类别；用于糖尿病和肥胖。 来源：<https://pubmed.ncbi.nlm.nih.gov/33567185/>。
+
+## GlyNAC
+
+甘氨酸加 N-乙酰半胱氨酸的组合，在老年人中研究其对谷胱甘肽的作用。 来源：Kumar 2023。
+
+## Grinder
+
+DIY 电子身体改造社群的成员。 来源：WIRED 2012。
+
+## GVHD
+
+移植物抗宿主病：异基因移植后，供者免疫细胞攻击受者组织。 来源：Zeiser & Blazar 2017 ([PMID 29171820](https://pubmed.ncbi.nlm.nih.gov/29171820/))。
+
+## HOMA-IR
+
+用空腹血糖和胰岛素计算的胰岛素抵抗稳态模型评估指数。 来源：González-González 2022。
+
+## HSCT
+
+造血干细胞移植：用来自骨髓、外周血或脐带血的健康造血干细胞替换原有造血干细胞。 来源：Copelan 2006 ([PMID 16641398](https://pubmed.ncbi.nlm.nih.gov/16641398/))。
+
+## HSV-1 vector (topical)
+
+局部 HSV-1 载体：用于局部基因递送的非复制型疱疹病毒载体（B-VEC）。 来源：Guide 2022; Gurevich 2022。
+
+## Hyperbaric oxygen therapy
+
+高压氧治疗：在高于大气压的舱内呼吸约 100% 的氧气。 来源：<https://pubmed.ncbi.nlm.nih.gov/26740639/>。
+
+## Hypogonadism
+
+性腺功能减退：伴有症状的睾酮分泌不足；TRAVERSE 研究的人群。 来源：Lincoff 2023, <https://pubmed.ncbi.nlm.nih.gov/37326322/>。
+
+## Icosapent ethyl
+
+二十碳五烯酸乙酯：纯化的 EPA 乙酯药物（Vascepa），有降低心血管风险的适应证。 来源：REDUCE-IT; DailyMed。
+
+## In vivo gene editing
+
+体内基因编辑：给予递送载体后在体内进行的编辑，而不是在体外编辑细胞后再回输。 来源：Gillmore 2021, <https://pubmed.ncbi.nlm.nih.gov/34215024/>; Gillmore 2021。
+
+## Inclisiran / Leqvio
+
+inclisiran / Leqvio：用于降低 LDL-C 的 GalNAc 偶联 siRNA。 来源：Ray 2020。
+
+## Incretin agonist (GLP-1, GIP)
+
+肠促胰素激动剂（GLP-1、GIP）：激活肠促胰素激素受体的药物，用于 2 型糖尿病和体重管理；瑞他鲁肽还作用于胰高血糖素受体。 来源：Coskun 2022, <https://pubmed.ncbi.nlm.nih.gov/35985340/>。
+
+## Induced pluripotent stem (iPS) cell
+
+诱导多能干细胞（iPS 细胞）：由成年细胞经一组特定因子重编程为多能状态的细胞。 来源：Takahashi & Yamanaka 2006, <https://pubmed.ncbi.nlm.nih.gov/16904174/>; Takahashi & Yamanaka 2006 ([PMID 16904174](https://pubmed.ncbi.nlm.nih.gov/16904174/))。
+
+## Insertable
+
+插入式装置：自愿植入的非医疗用途装置。 来源：Heffernan 2022。
+
+## Intermittent hypoxia
+
+间歇性低氧：交替暴露于低氧与正常氧，作为训练或治疗刺激。 来源：<https://pubmed.ncbi.nlm.nih.gov/36843041/>。
+
+## Intracortical microstimulation (ICMS)
+
+皮层内微刺激：通过穿透式电极施加微小电流以诱发感觉。 来源：<https://pubmed.ncbi.nlm.nih.gov/27738096/>。
+
+## ISO 10993
+
+生物相容性评价框架。 来源：ISO 10993-1。
+
+## Kisspeptin
+
+吻素：触发 GnRH 释放和生殖激素信号的下丘脑肽。 来源：<https://pubmed.ncbi.nlm.nih.gov/8944003/>。
+
+## Lovotibeglogene / Lyfgenia
+
+lovotibeglogene / Lyfgenia：用于镰状细胞病的慢病毒基因疗法。 来源：Kanter 2022; FDA 2023。
+
+## Major adverse cardiovascular events (MACE)
+
+主要不良心血管事件：由心血管死亡、非致死性心肌梗死和非致死性卒中组成的复合终点。 来源：Lincoff 2023 (TRAVERSE), <https://pubmed.ncbi.nlm.nih.gov/37326322/>。
+
+## Maturity label
+
+成熟度标签：干预距离获批使用有多近：已商用 → 研究中 → 高度实验性。 来源：internal schema。
+
+## Mesenchymal stromal cell (MSC)
+
+间充质基质细胞：具有免疫调节作用的结缔组织细胞；按 ISCT 标准定义。 来源：Dominici 2006 ([PMID 16923606](https://pubmed.ncbi.nlm.nih.gov/16923606/))。
+
+## Metabolic cost of walking
+
+步行代谢成本：步行消耗的能量，以耗氧量测量；用于测试外骨骼。 来源：Collins 2015, <https://pubmed.ncbi.nlm.nih.gov/25830889/>。
+
+## Microbiome
+
+微生物组：生活在人体表面和体内的微生物及其基因。 来源：HMP Consortium 2012 ([PMID 22699609](https://pubmed.ncbi.nlm.nih.gov/22699609/))。
+
+## Microprocessor knee (MPK)
+
+微处理器膝关节：由内置传感器和软件调节阻尼的假肢膝关节。 来源：<https://pubmed.ncbi.nlm.nih.gov/23881757/>。
+
+## MLMT
+
+多亮度行动能力测试（Luxturna 的终点）。 来源：Russell 2017。
+
+## MR Conditional
+
+MR 条件安全：器械标签上注明的 MRI 安全使用条件。 来源：FDA device labelling practice。
+
+## MR Unsafe
+
+MR 不安全：在 MRI 环境中存在不可接受危险的器械。 来源：ASTM labelling。
+
+## mTOR
+
+雷帕霉素机制靶点；一种感知营养的激酶，可被雷帕霉素（西罗莫司）抑制。 来源：Harrison 2009; sirolimus label。
+
+## Multidomain intervention
+
+多领域干预：同时实施的一组生活方式干预（饮食、运动、认知训练、血管风险监测）。 来源：Ngandu 2015 (FINGER), <https://pubmed.ncbi.nlm.nih.gov/25771249/>。
+
+## Myeloablative conditioning
+
+清髓预处理：为造血干/祖细胞移植准备骨髓的高强度化疗。 来源：Casgevy / transplant practice; Casgevy labels。
+
+## NAD+ precursor
+
+NAD+ 前体：用于提高 NAD+ 相关代谢物的化合物，例如 NR 或 NMN。 来源：Martens 2018; Freeberg 2023。
+
+## NIA ITP
+
+NIA 干预测试计划：美国国家衰老研究所（NIA）的多中心项目，测试候选药物能否延长小鼠寿命。 来源：nia.nih.gov ITP; Harrison 2009, <https://pubmed.ncbi.nlm.nih.gov/19587680/>。
+
+## Noninferiority trial
+
+非劣效性试验：旨在证明某治疗不比对照差、且差距不超过预设界值的试验。 来源：Lincoff 2023 (TRAVERSE), <https://pubmed.ncbi.nlm.nih.gov/37326322/>。
+
+## NTLA-2001 / nex-z
+
+用于 ATTR 的体内 CRISPR 疗法。 来源：Gillmore 2021; Fontana 2024; Gillmore 2021。
+
+## Nusinersen / Spinraza
+
+nusinersen / Spinraza：用于脊髓性肌萎缩症（SMA）的反义寡核苷酸。 来源：Finkel 2017。
+
+## Occult hypoxemia
+
+隐匿性低氧血症：脉搏血氧仪读数正常却漏掉的真实低血氧；在肤色较深者中更常见。 来源：<https://pubmed.ncbi.nlm.nih.gov/33326721/>。
+
+## Off-target
+
+脱靶：在非预期的基因组位点发生切割。 来源：Tsai GUIDE-seq 2015。
+
+## Onasemnogene / Zolgensma
+
+onasemnogene / Zolgensma：用于 SMA 的 AAV9 SMN1 基因疗法。 来源：Mendell 2017; FDA 2019。
+
+## Organoid
+
+类器官：由干细胞自组织形成、用于研究的微型器官。 来源：Lancaster 2013 ([PMID 23995685](https://pubmed.ncbi.nlm.nih.gov/23995685/))。
+
+## Parabiosis
+
+异体共生：通过手术连接两个个体的血液循环，用于研究年轻/年老血液的作用。 来源：Conboy 2005 ([PMID 15716955](https://pubmed.ncbi.nlm.nih.gov/15716955/))。
+
+## Partial reprogramming
+
+部分重编程：短暂表达山中因子，以重置细胞年龄标记而不抹去细胞身份。 来源：Ocampo 2016 ([PMID 27984723](https://pubmed.ncbi.nlm.nih.gov/27984723/)); Ocampo 2016, <https://pubmed.ncbi.nlm.nih.gov/27984723/>。
+
+## Patisiran / Onpattro
+
+patisiran / Onpattro：用于遗传性转甲状腺素蛋白淀粉样变性（hATTR）的 RNAi 药物。 来源：Adams 2018。
+
+## Phosphene
+
+光幻视：刺激视觉系统时感知到的光点。 来源：<https://doi.org/10.1113/jphysiol.1968.sp008519>。
+
+## Photobiomodulation
+
+光生物调节：用红光/近红外光影响细胞功能，推测机制涉及细胞色素 c 氧化酶。 来源：<https://pubmed.ncbi.nlm.nih.gov/28070154/>。
+
+## Photoplethysmography (PPG)
+
+光电容积脉搏波描记：可穿戴设备上检测脉搏间期不规则的光学脉搏传感器。 来源：Perez 2019, <https://pubmed.ncbi.nlm.nih.gov/31722151/>。
+
+## Polygenic risk score
+
+多基因风险评分：常见变异的加权总和，用于估计性状风险。 来源：Khera 2018。
+
+## Positive predictive value (PPV)
+
+阳性预测值：阳性提示或检测中真正阳性所占的比例。 来源：Perez 2019, <https://pubmed.ncbi.nlm.nih.gov/31722151/>。
+
+## Postprandial glycaemic response
+
+餐后血糖反应：餐后血糖的上升；不同的人吃同样的食物，反应也不同。 来源：Berry 2020 (PREDICT 1), <https://pubmed.ncbi.nlm.nih.gov/32528151/>。
+
+## Prademagene / EB-101
+
+prademagene / EB-101：用于隐性营养不良型大疱性表皮松解症（RDEB）的自体 COL7A1 校正表皮移植物。 来源：Lesiak 2026; NCT04227106。
+
+## Prebiotic
+
+益生元：被宿主微生物选择性利用、从而带来益处的底物。 来源：Gibson 2017 ([PMID 28611480](https://pubmed.ncbi.nlm.nih.gov/28611480/))。
+
+## Prime editing
+
+先导编辑：由 pegRNA 编程的逆转录酶编辑器。 来源：Anzalone 2019。
+
+## Proprioception
+
+本体感觉：对肢体位置和运动的感觉。 来源：<https://pubmed.ncbi.nlm.nih.gov/29848665/>。
+
+## Pulse oximetry
+
+脉搏血氧测定：根据组织对光的吸收，以光学方式估计动脉血氧饱和度（SpO2）。 来源：<https://pubmed.ncbi.nlm.nih.gov/18048890/>。
+
+## Responsive neurostimulation (RNS)
+
+响应式神经刺激：检测癫痫发作活动并以刺激作出响应的植入物。 来源：<https://doi.org/10.1212/WNL.0b013e3182302056>。
+
+## Retinal prosthesis
+
+视网膜假体：在感光细胞丧失时以电刺激视网膜、提供一定视觉感知的植入物。 来源：Ho 2015, <https://pubmed.ncbi.nlm.nih.gov/26162233/>。
+
+## RNAi / siRNA
+
+RNA 干扰：序列特异性的 mRNA 敲低。 来源：Adams 2018。
+
+## SARM
+
+选择性雄激素受体调节剂：实验性的非甾体雄激素受体配体；没有任何一种被 FDA 批准为药物或膳食补充剂。 来源：FDA; Van Wagoner 2017。
+
+## Sensorimotor rhythm (SMR)
+
+感觉运动节律：感觉运动皮层上方的一种脑电节律，用于早期神经反馈研究。 来源：<https://pubmed.ncbi.nlm.nih.gov/4187331/>。
+
+## SERM
+
+选择性雌激素受体调节剂：包括克罗米芬/恩克罗米芬在内的药物类别，可升高 LH、FSH 和睾酮。 来源：Huijben 2022。
+
+## SGLT2 inhibitor
+
+SGLT2 抑制剂：增加尿糖排泄的药物类别；在 2 型糖尿病和心力衰竭中有结局获益。 来源：Zinman 2015。
+
+## Short-chain fatty acids (SCFA)
+
+短链脂肪酸：细菌发酵膳食纤维产生的丁酸、乙酸和丙酸。 来源：Koh 2016 ([PMID 27259147](https://pubmed.ncbi.nlm.nih.gov/27259147/))。
+
+## Solid-phase peptide synthesis (SPPS)
+
+固相肽合成：Merrifield 提出的在不溶性树脂载体上合成肽的方法。 来源：<https://pubmed.ncbi.nlm.nih.gov/4307033/>。
+
+## TALEN
+
+TALE 蛋白与 FokI 融合的基因编辑器。 来源：Miller 2011。
+
+## TAME
+
+“以二甲双胍靶向衰老”（Targeting Aging with Metformin）的拟议结局试验构想。 来源：Barzilai 2016。
+
+## Telomerase
+
+端粒酶：添加端粒重复序列的酶；在大多数成年细胞中水平很低。 来源：Nobel 2009。
+
+## Telomere
+
+端粒：染色体末端的重复 DNA 帽，随细胞分裂而缩短。 来源：Harley 1990 ([PMID 2342578](https://pubmed.ncbi.nlm.nih.gov/2342578/))。
+
+## Temporal interference stimulation
+
+时间干涉刺激：两个高频电场，利用其差频刺激更深部组织。 来源：<https://pubmed.ncbi.nlm.nih.gov/28575667/>。
+
+## Teratoma
+
+畸胎瘤：含多个胚层组织的肿瘤，在体内表达重编程因子时可见。 来源：Abad 2013, <https://pubmed.ncbi.nlm.nih.gov/24025773/>。
+
+## Thymosin alpha-1
+
+胸腺素 α1：在部分国家获批的免疫调节肽；在其他地方证据不一。 来源：<https://pubmed.ncbi.nlm.nih.gov/17567941/>。
+
+## Time in range
+
+目标范围内时间：传感器血糖处于目标区间（通常 70–180 mg/dL）的时间百分比。 来源：Breton 2020, <https://pubmed.ncbi.nlm.nih.gov/32846062/>。
+
+## Time-restricted eating
+
+限时进食：把进食限制在每天固定的时间窗内，不一定等同于热量限制。 来源：Lowe 2020; Liu 2022; <https://pubmed.ncbi.nlm.nih.gov/31813824/>; Lowe 2020 (TREAT), <https://pubmed.ncbi.nlm.nih.gov/32986097/>。
+
+## Transfusion independence (TI)
+
+输血独立：持续不需要红细胞输注（按试验定义）。 来源：Locatelli 2024。
+
+## TRAVERSE
+
+睾酮替代治疗用于性腺功能减退男性的大型心血管结局随机对照试验。 来源：Lincoff 2023。
+
+## Urolithin A
+
+尿石素 A：由鞣花单宁衍生的后生元，研究其对线粒体自噬和肌肉指标的作用。 来源：Singh 2022。
+
+## Valoctocogene / Roctavian
+
+valoctocogene / Roctavian：用于血友病 A 的 AAV 基因疗法。 来源：Ozelo 2022。
+
+## VeriChip
+
+早期用于医疗身份识别的 RFID 植入产品。 来源：Halamka 2006。
+
+## VOC-free
+
+无血管闭塞危象：不发生血管闭塞危象（镰状细胞病终点）。 来源：Frangoul 2024。
+
+## WHI
+
+妇女健康倡议：妇女健康倡议（Women's Health Initiative）中的绝经激素治疗试验。 来源：Rossouw 2002。
+
+## Yamanaka factors (OSKM)
+
+山中因子：Oct4、Sox2、Klf4、c-Myc 四个转录因子，可诱导细胞获得多能性。 来源：Takahashi & Yamanaka 2006。
+
+## ZFN
+
+锌指核酸酶：锌指蛋白与 FokI 融合的基因编辑器。 来源：Urnov 2005。
+
+## Zone 2 training
+
+Zone 2 训练：在低至中等强度、接近第一乳酸阈的持续运动。 来源：[/lifestyle/zone-2-training/](/zh-cn/lifestyle/zone-2-training/)。

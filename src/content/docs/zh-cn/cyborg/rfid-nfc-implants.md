@@ -80,7 +80,7 @@ RFID 与 NFC 植入物是米粒大小的被动应答器，置于皮下——通�
 | 早期人体演示 | Kevin Warwick 于 1998-08 在 Reading 植入 RFID 类芯片（CNN）。 | CNN 1998 |
 | 美国器械类别 | 用于患者身份识别的植入式射频应答器系统为 II 类（21 CFR 880.6300）。 | eCFR |
 | VeriChip 安全性 | Halamka 等（2006）：可欺骗；宜作识别而非认证。 | JAMIA |
-| 职场试验 | Three Square Market（2017）：逾 50 名员工（AP）自愿；芯片约 300 美元；BioHax 合作。 | AP |
+| 职场试验 | Three Square Market（2017）：逾 50 名员工（AP）自愿；BioHax 合作。 | AP |
 | 瑞典规模 | Biohax 称至 2018-10 逾 4,000 例植入（Independent）。 | Independent |
 | 支付植入 | Walletmor 向 BBC 称售出逾 500 枚支付芯片（2022 文）。 | BBC |
 

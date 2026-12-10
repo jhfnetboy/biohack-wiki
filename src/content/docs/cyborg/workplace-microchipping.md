@@ -20,7 +20,7 @@ lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
   - url: "https://web.archive.org/web/20170811064350/http://www.pressherald.com/2017/07/25/companys-new-perk-for-employees-microchip-implants/"
-    title: "AP via Portland Press Herald / Wayback (25 Jul 2017 archived). Three Square Market >50 volunteers; ~$300; BioHax"
+    title: "AP via Portland Press Herald / Wayback (25 Jul 2017 archived). Three Square Market >50 volunteers; BioHax"
     accessed: "2026-12-10"
     type: "secondary"
   - url: "https://www.networkworld.com/article/839113/network-security-wisconsin-law-bars-forced-rfid-implants.html"
@@ -61,8 +61,8 @@ Workplace microchipping means employers offering (or hypothetically requiring) s
 
 | Fact | Detail | Source |
 | --- | --- | --- |
-| Three Square Market | River Falls, WI; “chip party” 1 Aug 2017; **>50** of about **85** staff volunteered; ~$300 chips; BioHax partner | AP |
-| Partner / cost | BioHax; company-paid chips reported at about **$300** | AP |
+| Three Square Market | River Falls, WI; “chip party” 1 Aug 2017; **>50** of about **85** staff volunteered; BioHax partner | AP |
+| Partner / cost | BioHax; company-paid chips (AP) | AP |
 | Stated uses | Doors, computers, break-room purchases; no GPS per company | AP |
 | Forced implants | Wisconsin 2006 ban; **$10,000/day** fines until removal | Network World |
 | Security | Static RFID IDs can be spoofed | Halamka 2006 |
@@ -79,7 +79,7 @@ From the 25 Jul 2017 Associated Press piece preserved in the Portland Press Hera
 - Event framing: “chip party” on **1 Aug 2017**
 - Volunteers: **more than 50** employees
 - Workforce size stated: about **85** people at 32M
-- Chip cost framed as about **$300**; company paying for employee chips
+- The company paid for employee chips
 - Partner: BioHax International (Sweden)
 - Use cases named: doors, computers, break-room snacks
 

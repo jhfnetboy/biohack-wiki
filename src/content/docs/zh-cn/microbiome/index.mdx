@@ -1,27 +1,111 @@
 ---
 title: "微生物组"
 titleZh: "微生物组"
-description: "肠道微生物、饮食和粪菌移植监管的存根索引。没有饮食方案或操作步骤，也不是医疗建议。"
+description: "生活在人体内外的微生物——肠道、口腔与皮肤——它们与健康和疾病的关联，以及益生菌、饮食与粪菌移植的证据。科普内容，不含操作方案。"
 entityType: "navigation"
 domain: "microbiome"
 domains:
   - "microbiome"
 evidenceLevel: "unrated"
-lastReviewed: "2026-11-20"
-status: "stub"
-noindex: true
-head:
-  - tag: meta
-    attrs:
-      name: robots
-      content: noindex, follow
+lastReviewed: "2026-12-10"
+status: "reviewed"
+goals:
+  - restore
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15831718/"
+    title: "Eckburg PB et al. (2005). Diversity of the human intestinal microbial flora. Science 308:1635-8"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20203603/"
+    title: "Qin J et al. (2010). A human gut microbial gene catalogue established by metagenomic sequencing (MetaHIT). Nature 464:59-65"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22699609/"
+    title: "Human Microbiome Project Consortium (2012). Structure, function and diversity of the healthy human microbiome. Nature 486:207-14"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17183312/"
+    title: "Turnbaugh PJ et al. (2006). An obesity-associated gut microbiome with increased capacity for energy harvest. Nature 444:1027-31"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23323867/"
+    title: "van Nood E et al. (2013). Duodenal infusion of donor feces for recurrent Clostridium difficile. N Engl J Med 368:407-15"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26590418/"
+    title: "Zeevi D et al. (2015). Personalized nutrition by prediction of glycemic responses. Cell 163:1079-94"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28611480/"
+    title: "Gibson GR et al. (2017). ISAPP consensus statement on the definition and scope of prebiotics. Nat Rev Gastroenterol Hepatol 14:491-502"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29634682/"
+    title: "Gilbert JA et al. (2018). Current understanding of the human microbiome. Nat Med 24:392-400"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 0
-  badge:
-    text: "存根"
-    variant: caution
 ---
 
 import DomainLanding from '../../../../components/landing/DomainLanding.astro';
 
 <DomainLanding slug="microbiome" />
+
+## 学术源流
+
+人类微生物组是一个年轻的领域：只有当 DNA 测序让研究者不必培养即可研究微生物后，它才真正变得可研究。
+
+- **2005 年** —— Eckburg 等用 16S rRNA 测序揭示肠道菌群实际有多丰富，其中大部分此前无法培养（Eckburg 等，2005）。
+- **2006 年** —— Turnbaugh 等在小鼠中把肠道细菌与能量摄取和肥胖联系起来，提示微生物组在代谢上是活跃的，而非被动的（Turnbaugh 等，2006）。
+- **2010 年** —— 欧洲 MetaHIT 项目建立首个大型肠道微生物基因目录（Qin 等，2010）。
+- **2012 年** —— 美国[人类微生物组计划](/zh-cn/microbiome/human-microbiome-project/)绘制了健康人各身体部位的微生物图谱，显示出巨大的个体间差异（HMP 联盟，2012）。
+- **2013 年** —— 一项随机试验显示[粪菌移植](/zh-cn/microbiome/fmt/)治愈复发性*艰难梭菌*感染远优于抗生素（van Nood 等，2013）——这是该领域最明确的治疗胜利。
+- **2015 年** —— Zeevi 等显示人对食物的血糖反应因人而异，且部分由微生物组驱动，开启[个性化营养](/zh-cn/microbiome/personalized-nutrition/)。
+- **2017 年** —— ISAPP 共识声明统一了益生菌与[益生元](/zh-cn/microbiome/prebiotics-fiber/)的定义（Gibson 等，2017）。
+
+## 里程碑论文
+
+| 年份 | 贡献 | 文献 |
+| --- | --- | --- |
+| 2005 | 肠道菌群远比培养显示的更丰富 | Eckburg 等，Science |
+| 2006 | 肥胖相关微生物组（小鼠） | Turnbaugh 等，Nature |
+| 2010 | 首个大型肠道基因目录（MetaHIT） | Qin 等，Nature |
+| 2012 | 绘制健康人微生物组（HMP） | HMP 联盟，Nature |
+| 2013 | FMT 治愈复发性艰难梭菌（RCT） | van Nood 等，NEJM |
+| 2015 | 个性化血糖反应 | Zeevi 等，Cell |
+| 2017 | ISAPP 益生元定义 | Gibson 等，Nat Rev Gastro |
+
+每个条目页均列出各自完整、已核验的来源。
+
+## 里程碑与批准（均有出处）
+
+- **2012 年** —— 人类微生物组计划第一阶段结果发表。
+- **2022 年** —— FDA 批准 Rebyota，首个用于复发性*艰难梭菌*的粪菌产品；见[FMT](/zh-cn/microbiome/fmt/)。
+- **2022 年** —— 欧盟授权巴氏灭活的*嗜黏蛋白阿克曼氏菌*作为新型食品；见[阿克曼氏菌](/zh-cn/microbiome/akkermansia/)。
+- **2023 年** —— FDA 批准 Vowst，首个*口服*粪菌产品；见[FMT](/zh-cn/microbiome/fmt/)。
+
+日期与批准均记录在相应条目页上。
+
+## 本组关键概念
+
+- [人类微生物组与 HMP](/zh-cn/microbiome/human-microbiome-project/)
+- [粪菌移植（FMT）](/zh-cn/microbiome/fmt/)
+- [益生菌：证据](/zh-cn/microbiome/probiotics/)
+- [益生元、膳食纤维与短链脂肪酸](/zh-cn/microbiome/prebiotics-fiber/)
+- [肠-脑轴](/zh-cn/microbiome/gut-brain-axis/)
+- [嗜黏蛋白阿克曼氏菌](/zh-cn/microbiome/akkermansia/)
+- [消费级微生物组检测](/zh-cn/microbiome/microbiome-testing/)
+- [个性化营养与血糖反应](/zh-cn/microbiome/personalized-nutrition/)
+- [人工甜味剂与微生物组](/zh-cn/microbiome/artificial-sweeteners/)
+- [口腔微生物组](/zh-cn/microbiome/oral-microbiome/)
+- [皮肤微生物组](/zh-cn/microbiome/skin-microbiome/)
+- [微生物组与疾病](/zh-cn/microbiome/microbiome-and-disease/)
+- [噬菌体疗法](/zh-cn/microbiome/phage-therapy/)
+- [后生元与灭活益生菌](/zh-cn/microbiome/postbiotics/)
+- [阴道微生物组](/zh-cn/microbiome/vaginal-microbiome/)
+- [婴儿肠道微生物组](/zh-cn/microbiome/infant-microbiome/)
+- [微生物组与衰老](/zh-cn/microbiome/microbiome-and-aging/)
+- [发酵食品](/zh-cn/microbiome/fermented-foods/)
+
+另见[证据与安全](/zh-cn/overview/evidence-and-safety/)，了解本站如何给证据分级。

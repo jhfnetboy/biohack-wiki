@@ -146,3 +146,5 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Bionics overview](/bionic/)
 - [Cyborg overview](/cyborg/)
 - [Medical disclaimer](/disclaimer/)
+- [Cochlear implants: the most successful neural prosthesis](/studies/cochlear-implants/)
+- [Cochlear implants](/bionic/cochlear-implants/)

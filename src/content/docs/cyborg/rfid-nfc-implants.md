@@ -81,7 +81,7 @@ RFID and NFC implants are rice-grain passive transponders placed under the skinâ
 | Early human demo | Kevin Warwick had an RFID-style chip implanted Aug 1998 at Reading (CNN). | CNN 1998 |
 | US device class | Implantable RF transponder systems for patient ID are Class II (21 CFR 880.6300). | eCFR |
 | VeriChip security | Halamka et al. (2006): spoofable; use for identification not authentication. | JAMIA |
-| Workplace trial | Three Square Market (2017): &gt;50 of ~85 staff volunteered; ~$300 chips; BioHax partner. | AP |
+| Workplace trial | Three Square Market (2017): &gt;50 of ~85 staff volunteered; BioHax partner. | AP |
 | Sweden scale | Biohax reported &gt;4,000 installs by Oct 2018 (Independent). | Independent |
 | Payment implants | Walletmor told BBC it sold &gt;500 payment chips (2022 article). | BBC |
 

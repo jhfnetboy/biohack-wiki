@@ -1,11 +1,11 @@
 ---
 title: "Companies"
 titleZh: "公司"
-description: "Company profiles for genetic medicines and selected implant firms: regulatory and peer-reviewed anchors only; no prices or investment advice."
+description: "Company profiles that separate regulatory and peer-reviewed records from company claims. No prices, purchase links or investment advice."
 entityType: "navigation"
 domain: "cross-cutting"
 domains:
-  - "cross-cutting"
+- cross-cutting
 evidenceLevel: "unrated"
 lastReviewed: "2026-12-10"
 status: "reviewed"
@@ -13,74 +13,99 @@ sidebar:
   order: 0
 ---
 
-Company pages separate peer-reviewed and regulatory records from corporate marketing. Genetic-medicine profiles below were written on the `enrich/cyborg-genetic` branch with source checks. Neurotech stubs remain thin.
+This page lists all **72 company profiles**, grouped by domain. Each profile separates what a company says about itself from independent regulatory and peer-reviewed records. Entries marked 'draft' are not yet fully reviewed.
 
-## Genetic medicines (written this wave)
+## Quantified self and wearables
 
-- [Vertex / CRISPR Casgevy](/companies/vertex-crispr-casgevy/)
-- [CRISPR Therapeutics](/companies/crispr-therapeutics/)
-- [Intellia](/companies/intellia/)
-- [Verve Therapeutics](/companies/verve-therapeutics/)
-- [Beam Therapeutics](/companies/beam-therapeutics/)
-- [Editas Medicine](/companies/editas-medicine/)
-- [Prime Medicine](/companies/prime-medicine/)
-- [Sangamo Therapeutics](/companies/sangamo-therapeutics/)
-- [bluebird bio](/companies/bluebird-bio/)
-- [Spark Therapeutics](/companies/spark-therapeutics/)
-- [uniQure](/companies/uniqure/)
-- [BioMarin (Roctavian)](/companies/biomarin/)
-- [Sarepta Therapeutics](/companies/sarepta-therapeutics/)
-- [Novartis (Zolgensma)](/companies/novartis-zolgensma/)
-- [Novartis (Leqvio)](/companies/novartis-leqvio/)
-- [Alnylam](/companies/alnylam/)
-- [Ionis](/companies/ionis/)
-- [Senseonics](/companies/senseonics/)
-- [Regeneron](/companies/regeneron/)
-- [Orchard Therapeutics](/companies/orchard-therapeutics/)
-- [PTC Therapeutics](/companies/ptc-therapeutics/)
-- [Caribou Biosciences](/companies/caribou-biosciences/)
-- [Allogene Therapeutics](/companies/allogene-therapeutics/)
-- [Tessera Therapeutics](/companies/tessera-therapeutics/)
-- [Krystal Biotech](/companies/krystal-biotech/)
-- [Precision BioSciences](/companies/precision-biosciences/)
-- [MeiraGTx](/companies/meiragtx/)
+- [Abbott (FreeStyle Libre, Lingo)](/companies/abbott-diabetes-care/)
+- [AliveCor](/companies/alivecor/)
+- [Dexcom](/companies/dexcom/)
+- [Natural Cycles](/companies/natural-cycles/)
+- [Oura](/companies/oura/)
+- [WHOOP](/companies/whoop/)
+
+## Neurotechnology and brain-computer interfaces
+
+- [Blackrock Neurotech](/companies/blackrock-neurotech/) (draft)
+- [Medtronic neuromodulation (DBS)](/companies/medtronic-neuromodulation/)
+- [Neuralink](/companies/neuralink/) (draft)
+- [NeuroPace](/companies/neuropace/)
+- [Paradromics](/companies/paradromics/)
+- [Precision Neuroscience](/companies/precision-neuroscience/) (draft)
+- [Synchron](/companies/synchron/)
+
+## Implants and cyborg technology
+
+- [Senseonics (Eversense)](/companies/senseonics/)
+
+## Genetic medicines
+
 - [4D Molecular Therapeutics](/companies/four-d-mt/)
-
-- [Rocket Pharmaceuticals](/companies/rocket-pharmaceuticals/)
 - [Abeona Therapeutics](/companies/abeona-therapeutics/)
-- [Ultragenyx](/companies/ultragenyx/)
-
+- [Adverum Biotechnologies](/companies/adverum-biotechnologies/)
+- [Allogene Therapeutics](/companies/allogene-therapeutics/)
+- [Alnylam Pharmaceuticals](/companies/alnylam/)
 - [Ascidian Therapeutics](/companies/ascidian-therapeutics/)
-- [REGENXBIO](/companies/regenxbio/)
-- [Solid Biosciences](/companies/solid-biosciences/)
-
-- [Passage Bio](/companies/passage-bio/)
-
+- [Astellas Gene Therapies (AT132)](/companies/astellas-at132/)
+- [Atsena Therapeutics](/companies/atsena-therapeutics/)
+- [AviadoBio](/companies/aviadobio/)
+- [Beam Therapeutics](/companies/beam-therapeutics/)
+- [BioMarin (Roctavian)](/companies/biomarin/)
+- [bluebird bio](/companies/bluebird-bio/)
 - [Capsida Biotherapeutics](/companies/capsida-biotherapeutics/)
+- [Caribou Biosciences](/companies/caribou-biosciences/)
+- [CRISPR Therapeutics](/companies/crispr-therapeutics/)
+- [Editas Medicine](/companies/editas-medicine/)
+- [Encoded Therapeutics](/companies/encoded-therapeutics/)
+- [GenSight Biologics](/companies/gensight-biologics/)
+- [Intellia Therapeutics](/companies/intellia/)
+- [Ionis Pharmaceuticals](/companies/ionis/)
+- [Jaguar Gene Therapy](/companies/jaguar-gene-therapy/)
+- [Krystal Biotech](/companies/krystal-biotech/)
+- [MeiraGTx](/companies/meiragtx/)
+- [Neurogene](/companies/neurogene/)
+- [Novartis (Leqvio / inclisiran)](/companies/novartis-leqvio/)
+- [Novartis (Zolgensma)](/companies/novartis-zolgensma/)
+- [Ocugen](/companies/ocugen/)
+- [Orchard Therapeutics](/companies/orchard-therapeutics/)
+- [Passage Bio](/companies/passage-bio/)
+- [Precision BioSciences](/companies/precision-biosciences/)
+- [Prime Medicine](/companies/prime-medicine/)
+- [PTC Therapeutics](/companies/ptc-therapeutics/)
+- [Regeneron](/companies/regeneron/)
+- [REGENXBIO](/companies/regenxbio/)
+- [Rocket Pharmaceuticals](/companies/rocket-pharmaceuticals/)
+- [Sangamo Therapeutics](/companies/sangamo-therapeutics/)
+- [Sarepta Therapeutics](/companies/sarepta-therapeutics/)
+- [Solid Biosciences](/companies/solid-biosciences/)
+- [SparingVision](/companies/sparingvision/)
+- [Spark Therapeutics](/companies/spark-therapeutics/)
+- [Taysha Gene Therapies](/companies/taysha-gene-therapies/)
+- [Tessera Therapeutics](/companies/tessera-therapeutics/)
+- [Ultragenyx](/companies/ultragenyx/)
+- [uniQure](/companies/uniqure/)
+- [Vertex / CRISPR Therapeutics (Casgevy)](/companies/vertex-crispr-casgevy/)
+- [Verve Therapeutics (Lilly)](/companies/verve-therapeutics/)
 - [Voyager Therapeutics](/companies/voyager-therapeutics/)
 
-- [Adverum Biotechnologies](/companies/adverum-biotechnologies/)
-- [Ocugen](/companies/ocugen/)
+## Cellular and regenerative medicine
 
-- [Astellas Gene Therapies (AT132)](/companies/astellas-at132/)
+- [Altos Labs](/companies/altos-labs/)
+- [Humacyte](/companies/humacyte/)
+- [Life Biosciences](/companies/life-biosciences/)
+- [Mesoblast](/companies/mesoblast/)
+- [NewLimit](/companies/newlimit/)
+- [Retro Biosciences](/companies/retro-biosciences/)
+- [Sumitomo Pharma (AMCHEPRY)](/companies/sumitomo-pharma/)
 
-- [GenSight Biologics](/companies/gensight-biologics/)
+## Microbiome
 
-- [Taysha Gene Therapies](/companies/taysha-gene-therapies/)
-- [Atsena Therapeutics](/companies/atsena-therapeutics/)
-- [SparingVision](/companies/sparingvision/)
-- [AviadoBio](/companies/aviadobio/)
+- [Seres Therapeutics and Ferring (microbiome drugs)](/companies/seres-therapeutics/)
+- [The Akkermansia Company (formerly A-Mansia Biotech)](/companies/akkermansia-company/)
 
-- [Neurogene](/companies/neurogene/)
+## Peptide and incretin drug makers
 
-- [Encoded Therapeutics](/companies/encoded-therapeutics/)
-
-- [Jaguar Gene Therapy](/companies/jaguar-gene-therapy/)
-
-## Neurotech stubs (pre-existing)
-
-- [Neuralink](/companies/neuralink/)
-- [Precision Neuroscience](/companies/precision-neuroscience/)
-- [Blackrock Neurotech](/companies/blackrock-neurotech/)
+- [Eli Lilly](/companies/eli-lilly/)
+- [Novo Nordisk](/companies/novo-nordisk/)
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

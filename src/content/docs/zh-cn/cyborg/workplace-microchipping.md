@@ -20,7 +20,7 @@ lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
   - url: "https://web.archive.org/web/20170811064350/http://www.pressherald.com/2017/07/25/companys-new-perk-for-employees-microchip-implants/"
-    title: "AP via Portland Press Herald / Wayback (25 Jul 2017 archived). Three Square Market >50 volunteers; ~$300; BioHax"
+    title: "AP via Portland Press Herald / Wayback (25 Jul 2017 archived). Three Square Market >50 volunteers; BioHax"
     accessed: "2026-12-10"
     type: "secondary"
   - url: "https://www.networkworld.com/article/839113/network-security-wisconsin-law-bars-forced-rfid-implants.html"
@@ -60,7 +60,7 @@ sidebar:
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| 2017 事件 | 威斯康星 Three Square Market：约 **85** 名员工中逾 **50** 人自愿植入；芯片约 300 美元；BioHax 合作。 | AP |
+| 2017 事件 | 威斯康星 Three Square Market：约 **85** 名员工中逾 **50** 人自愿植入；BioHax 合作。 | AP |
 | 强制植入法 | 威斯康星 2006 年禁止强制微芯片，罚款每日 10,000 美元。 | Network World |
 | 伦理主题 | 同意质量、功能蔓延、监控。 | Foster 2008；新闻评论 |
 
@@ -76,7 +76,7 @@ AP 报道公司“芯片派对”，与 BioHax 合作，芯片用于开门、电
 - 活动：“芯片派对”，定于 **2017-08-01**
 - 自愿者：**逾 50** 名员工
 - 公司规模表述：约 **85** 人
-- 芯片费用约 **300 美元**；公司为员工支付
+- 公司为员工支付芯片费用
 - 合作方：瑞典 BioHax International
 - 点名用途：门禁、电脑、休息室零食
 
