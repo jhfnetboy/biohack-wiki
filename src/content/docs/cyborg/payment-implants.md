@@ -91,6 +91,10 @@ Payment implants inherit the **cloneability lesson** from medical RFID IDs (Hala
 
 Payment networks may tokenise card credentials after an implant tap, but that does not automatically make the implant’s local UID uncloneable. Security claims need vendor documentation that separates (1) local NFC UID behaviour from (2) network payment authorisation. Halamka’s identification-vs-authentication distinction still applies to door-access style uses.
 
+## What “works in shops” does not prove
+
+BBC (2022) documented users completing contactless purchases with implanted chips and cited vendor sale figures in the hundreds. That is **existence proof of a payment path**, not evidence of superior security, medical safety, or consumer protection versus phones/cards. Without published independent audits of local UID behaviour versus network tokenisation, convenience journalism should not be read as a security certification.
+
 ## Controversies
 
 - Revocation after relationship or account changes.

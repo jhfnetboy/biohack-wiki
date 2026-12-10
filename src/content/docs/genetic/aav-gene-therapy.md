@@ -177,6 +177,8 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Krystal Biotech](/companies/krystal-biotech/) (HSV topical contrast)
 - [MeiraGTx](/companies/meiragtx/)
 - [4D Molecular Therapeutics](/companies/four-d-mt/)
+- [Gene therapy safety history](/genetic/gene-therapy-safety-history/)
+- [Gene doping in sport](/genetic/gene-doping/)
 - [In-vivo gene editing](/genetic/in-vivo-editing/)
 - [Casgevy](/genetic/casgevy/)
 - [Genetic overview](/genetic/)

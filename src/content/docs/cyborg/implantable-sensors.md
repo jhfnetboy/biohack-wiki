@@ -105,6 +105,12 @@ Grindhouse’s Circadia 1.0 (2013) was an open-source temperature/Bluetooth expe
 | Wiki stance | Clinical contrast case | Risk/culture only, no how-to |
 
 
+
+
+## Boundary with sensory augmentation
+
+Regulated implantable sensors (for example continuous glucose monitors) aim at **clinical measurement**. North Sense / Eyeborg-class devices aim at **new perceptual channels**, with a different evidence base. See [Sensory augmentation](/cyborg/sensory-augmentation/) and the [cochlear implants](/cyborg/cochlear-implants/) boundary page so art/consumer devices are not misread as medical sensors.
+
 ## Evidence summary
 
 | Claim | Grade | Basis |

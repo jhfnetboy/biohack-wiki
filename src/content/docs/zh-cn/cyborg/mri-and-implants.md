@@ -115,5 +115,6 @@ Fram 等（2020）列出微芯片患者的 MRI 不相容为临床关切。受控
 
 - [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
 - [磁体植入](/zh-cn/cyborg/magnet-implants/)
+- [感官增强](/zh-cn/cyborg/sensory-augmentation/)
 - [人工耳蜗](/zh-cn/cyborg/cochlear-implants/)
 - [医疗免责声明](/zh-cn/disclaimer/)

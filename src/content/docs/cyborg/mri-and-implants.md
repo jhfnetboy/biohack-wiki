@@ -111,6 +111,10 @@ Medical implant MRI discussions commonly use:
 
 Lifestyle NFC chips and fingertip magnets usually **lack** these labelled pathways. Baker (2011) veterinary RFID data at ~1 T is **not** a human 3 T clearance. See FDA cochlear MRI materials for what a labelled medical pathway looks like—and do not copy those assumptions onto grinder hardware.
 
+
+
+North Sense–class **titanium piercing anchors** can also conflict with MRI even if the compass module is removable. See [Sensory augmentation](/cyborg/sensory-augmentation/).
+
 ## Screening themes (non-protocol)
 
 Radiology intake that only asks about “pacemakers and aneurysm clips” can miss hand NFC chips and fingertip magnets. Themes that appear in clinician commentary and device labelling practice include: declare all implants; distinguish labelled MR Conditional medical devices from unlabelled lifestyle hardware; expect possible exam cancellation when composition is unknown. This page does not provide scanner parameters or clearance algorithms.
@@ -131,5 +135,6 @@ This page does not give doses, titration schedules, injection or implantation te
 
 - [RFID and NFC implants](/cyborg/rfid-nfc-implants/)
 - [Magnet implants](/cyborg/magnet-implants/)
+- [Sensory augmentation](/cyborg/sensory-augmentation/)
 - [Implant biocompatibility and regulation](/cyborg/implant-biocompatibility-regulation/)
 - [Medical disclaimer](/disclaimer/)

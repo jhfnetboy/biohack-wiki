@@ -1,0 +1,117 @@
+---
+title: "Epigenome editing"
+titleZh: "表观基因组编辑"
+description: "Programmable control of gene expression without cutting DNA: dCas9-p300 histone acetylation, CRISPRoff heritable silencing, and why this is not DIY gene therapy."
+entityType: "topic"
+domain: "genetic"
+domains:
+  - "genetic"
+aliases:
+  - "epigenetic editing"
+  - "dCas9-p300"
+  - "CRISPRoff"
+  - "CRISPRa"
+  - "CRISPRi"
+evidenceLevel: "B"
+layer: "intervene"
+goals:
+  - restore
+  - enhance
+maturity: "research"
+regulatoryStatus: "No FDA-approved human epigenome-editing medicine was identified for this page as of last review. Tools remain largely preclinical/research. Distinct from nuclease CRISPR drug products (e.g. Casgevy) and from illegal DIY gene-therapy kits."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25849900/"
+    title: "Hilton IB et al. (2015). Epigenome editing by a CRISPR-Cas9-based acetyltransferase… Nat Biotechnol 33(5):510-517"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://doi.org/10.1038/nbt.3199"
+    title: "DOI 10.1038/nbt.3199 — Hilton et al. Nat Biotechnol epigenome editing"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33838111/"
+    title: "Nuñez JK et al. (2021). Genome-wide programmable transcriptional memory by CRISPR-based epigenome editing. Cell 184(9):2503-2519.e17"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31273115/"
+    title: "Zettler PJ et al. (2019). Regulating genetic biohacking. Science 365(6448):34-36"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/information-about-self-administration-gene-therapy"
+    title: "FDA. Information About Self-Administration of Gene Therapy"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34048692/"
+    title: "Lovell-Badge R et al. (2021). ISSCR Guidelines update — stem-cell / genome research norms context"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/api/v2/studies?query.term=epigenome%20editing%20OR%20CRISPRoff%20OR%20dCas9-KRAB&countTotal=true&pageSize=1"
+    title: "ClinicalTrials.gov API v2 totalCount=3 for epigenome editing OR CRISPRoff OR dCas9-KRAB (10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28712537/"
+    title: "Russell S et al. (2017). Luxturna AAV gene replacement — contrast modality (DNA delivery, not epigenome edit)"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 18
+---
+
+Epigenome editing uses programmable DNA-binding proteins (usually nuclease-dead Cas9, **dCas9**) fused to chromatin-modifying domains to turn genes up or down **without cutting the DNA double helix**. Landmark tool papers include Hilton et al. (2015) dCas9-p300 activation and Nuñez et al. (2021) CRISPRoff heritable silencing. **This is research technology—not a consumer kit category.**
+
+## At a glance
+
+| Tool / paper | What it does | Source |
+| --- | --- | --- |
+| dCas9-p300 (Hilton 2015) | dCas9 fused to p300 acetyltransferase core; deposits H3K27ac; activates from promoters and proximal/distal enhancers; works with a single gRNA | *Nat Biotechnol* |
+| CRISPRoff (Nuñez 2021) | Transient dCas9 fusion writer establishes DNA methylation + repressive histone marks; silencing maintained through cell division and stem-cell→neuron differentiation | *Cell* |
+| Vs nuclease CRISPR | No intentional DSB; different off-target and durability profile than Cas9 cutting medicines | Tool papers |
+| Regulatory contrast | FDA treats human CRISPR gene therapy as IND/BLA-class; sale of DIY gene-therapy kits for self-administration is illegal | FDA self-admin page |
+| Clinical approvals | No approved human epigenome-editing drug identified for this page | — |
+| Registry volume | **3** ClinicalTrials.gov studies for epigenome editing / CRISPRoff / dCas9-KRAB terms (10 Dec 2026) | API |
+
+## What “epigenome editing” means
+
+Classical CRISPR-Cas9 medicines (for example [Casgevy](/genetic/casgevy/)) create targeted DNA breaks or rely on editing outcomes at the sequence level. Epigenome editors instead recruit writers or erasers of chromatin marks:
+
+- **Activation (CRISPRa-class):** Hilton’s dCas9-p300 catalyses acetylation of histone H3 lysine 27 at target sites, producing robust transcriptional activation from promoters and enhancers, with high genome-wide specificity in the reported assays. Unlike earlier activator fusions, the acetyltransferase activated from enhancer regions with an individual guide RNA.
+- **Repression / memory (CRISPRi / CRISPRoff-class):** Nuñez et al. describe CRISPRoff as a programmable epigenetic memory writer. Transient expression initiated highly specific DNA methylation and gene repression that persisted through mitosis and neuronal differentiation. Screens showed silencing was possible for a large majority of genes, including many lacking canonical CpG islands, expanding the classical CGI-centric silencing model.
+
+Neither paper is a clinical trial. They establish **capability in cells**, not approved therapies.
+
+## Why it matters for biohack readers
+
+Marketing sometimes blurs “CRISPR” into a single DIY promise. Epigenome editing sharpens three distinctions:
+
+1. **Cut vs modulate.** Sequence-preserving control may reduce some genotoxic risks of DSBs—but introduces durable epigenetic off-target and heritability questions of its own (especially CRISPRoff-style memory).
+2. **Lab tool ≠ medicine.** Delivery, immunogenicity, specificity, and long-term chromatin stability still need IND-grade packages.
+3. **Illegal kits.** FDA’s self-administration page and Zettler et al. (2019) on genetic biohacking apply whenever someone sells “CRISPR for humans” outside regulated pathways—including kits that claim epigenetic rather than cutting mechanisms. See [DIY gene therapy claims](/genetic/diy-gene-therapy/).
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| dCas9-p300 can activate genes from promoters/enhancers via H3K27ac | B (tool) | Hilton 2015 |
+| CRISPRoff can initiate heritable gene silencing maintained through differentiation | B (tool) | Nuñez 2021 |
+| Epigenome editing is an FDA-approved human therapy class | No evidence found | — |
+| DIY gene-therapy kit sales for self-administration are illegal in the US framing cited | Regulatory | FDA page |
+
+## Open questions
+
+- Which diseases need durable epigenetic silencing versus reversible CRISPRi?
+- How stable are CRISPRoff marks in primary human tissues over years?
+- Will clinical epigenome editors face the same delivery bottlenecks as nuclease CRISPR (LNP, AAV tropism, redosing)?
+
+## Limits
+
+This page does not give doses, titration schedules, injection or implantation technique, preparation steps, guide-RNA recipes, or places to purchase a product.
+
+## See also
+
+- [CRISPR-Cas9](/genetic/crispr-cas9/)
+- [Base and prime editing](/genetic/base-and-prime-editing/)
+- [Editing safety](/genetic/editing-safety/)
+- [DIY gene therapy claims](/genetic/diy-gene-therapy/)
+- [Epigenetic clocks](/genetic/epigenetic-clocks/)
+- [Medical disclaimer](/disclaimer/)

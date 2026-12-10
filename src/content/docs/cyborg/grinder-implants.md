@@ -97,7 +97,8 @@ Heffernan et al. (2022) analyse why insertables provoke social pushback. Gangadh
 ## Typical device classes (descriptive only)
 
 - [RFID/NFC chips](/cyborg/rfid-nfc-implants/) for access or payment.
-- [Magnet implants](/cyborg/magnet-implants/) for EM sensation.
+- [Magnet implants](/cyborg/magnet-implants/)
+- [Sensory augmentation](/cyborg/sensory-augmentation/) for EM sensation.
 - Experimental sensors (Circadia) versus regulated [implantable sensors](/cyborg/implantable-sensors/).
 
 Neural interfaces such as Neuralink are **not** grinder toys; see [neurotech](/neurohacking/).
@@ -106,6 +107,9 @@ Neural interfaces such as Neuralink are **not** grinder toys; see [neurotech](/n
 
 Infection, migration, coating failure, burns from batteries, and MRI incompatibility dominate clinician comments (ABC 2025; Fram 2020 for chips). [Biocompatibility and regulation](/cyborg/implant-biocompatibility-regulation/) summarises ISO 10993, EU Annex XVI, and R v BM. This wiki’s hard rule: **no how-to**.
 
+
+
+Grinder magnet/NFC practice shares body-mod culture with [Sensory augmentation](/cyborg/sensory-augmentation/) (North Sense, Eyeborg) but sits on different evidence and regulatory paths: community implants versus piercing-anchored or artistic devices.
 ## Evidence summary
 
 | Claim | Grade | Basis |
@@ -130,6 +134,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Cyborg ethics](/cyborg/cyborg-ethics/)
 - [RFID and NFC implants](/cyborg/rfid-nfc-implants/)
 - [Magnet implants](/cyborg/magnet-implants/)
+- [Sensory augmentation](/cyborg/sensory-augmentation/)
 - [Cyborg history](/cyborg/cyborg-history/)
 - [Implant biocompatibility and regulation](/cyborg/implant-biocompatibility-regulation/)
 - [DIY gene therapy claims](/genetic/diy-gene-therapy/)

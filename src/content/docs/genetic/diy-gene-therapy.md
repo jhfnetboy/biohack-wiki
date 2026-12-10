@@ -13,6 +13,8 @@ aliases:
   - "Liz Parrish"
   - "Aaron Traywick"
   - "Ascendance Biomedical"
+  - "DIY CRISPR kit"
+  - "The Odin"
 evidenceLevel: "E"
 layer: "intervene"
 goals:
@@ -102,6 +104,23 @@ The educational takeaway is capability ≠ therapy. See [Editing safety](/geneti
 
 [Casgevy](/genetic/casgevy/) required multi-centre trials, myeloablative protocols, and regulator review before CRISPR editing became an approved medicine. That contrast is the educational point: **editing capability ≠ safe therapy**.
 
+
+
+## DIY CRISPR / gene-therapy kits — safety critique
+
+Public reporting and FDA consumer materials converge on a hard distinction:
+
+| Marketing claim (typical) | What evidence/regulation actually say |
+| --- | --- |
+| “Learn CRISPR at home” / plasmid kits | Educational reagents are not authorised human gene therapies; human use crosses into gene-therapy regulation (FDA self-admin page). |
+| Celebrity self-injection proves safety | Spectacle ≠ pharmacokinetics, biodistribution, or controlled outcomes (Zayner / Traywick coverage). |
+| Anti-aging overseas infusion | Unverified details; no peer-reviewed efficacy package found for BioViva-style self-experiment claims (Regalado 2015; Knoepfler). |
+| “Same as Casgevy” | Casgevy required multi-centre trials, conditioning, and BLA review — see contrast table above. |
+
+**Safety themes (non-instructional):** infection; immune reactions to viral or bacterial proteins; insertional or off-target genomic harm if functional editors reach human cells; unknown biodistribution; secondary harm when desperate patients skip regulated care. Zettler, Guerrini & Sherkow (2019) note that genetic biohacking sits awkwardly across drug, device, and practice-of-medicine regimes—**existing rules already make selling DIY gene-therapy products for self-administration unlawful**, even when labels say “not for human use” while marketing implies otherwise.
+
+This wiki’s rule is absolute: **no plasmid maps, no kit shopping lists, no injection technique.** Critique ≠ recipe.
+
 ## Controversies and risks
 
 - Infection, insertional mutagenesis, immune reactions, and unknown biodistribution.
@@ -145,6 +164,9 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Gene therapy safety history](/genetic/gene-therapy-safety-history/)
+- [Epigenome editing](/genetic/epigenome-editing/)
+- [Gene doping in sport](/genetic/gene-doping/)
 - [Editing safety](/genetic/editing-safety/)
 - [Germline editing ethics](/genetic/germline-editing-ethics/)
 - [CRISPR-Cas9](/genetic/crispr-cas9/)

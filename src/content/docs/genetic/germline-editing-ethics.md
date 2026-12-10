@@ -61,6 +61,10 @@ sources:
     title: "WHO (12 Jul 2021). Human genome editing: recommendations (ISBN 9789240030381)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.who.int/publications/i/item/9789240030404"
+    title: "WHO (12 Jul 2021). Human genome editing: position paper (ISBN 9789240030404)"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://www.nature.com/articles/d41586-019-00726-5"
     title: "Nature (2019). Lander et al. moratorium comment (HTML)"
     accessed: "2026-12-10"
@@ -112,6 +116,26 @@ The **ISSCR 2021** guidelines update (Lovell-Badge et al., *Stem Cell Reports*; 
 
 National laws differ; many jurisdictions ban reproductive germline editing outright. This wiki does not provide jurisdiction-by-jurisdiction legal advice.
 
+
+
+## WHO recommendations — nine areas (2021)
+
+WHO’s recommendations landing page (ISBN **9789240030381**) states that the Expert Advisory Committee (established **December 2018**) examined scientific, ethical, social and legal challenges of human genome editing spanning **somatic, germline and heritable** uses. The Committee’s recommendations cover **nine discrete areas**:
+
+1. Leadership by WHO and its Director-General  
+2. International collaboration for effective governance and oversight  
+3. Human genome editing registries  
+4. International research and medical travel  
+5. Illegal, unregistered, unethical or unsafe research and other activities  
+6. Intellectual property  
+7. Education, engagement and empowerment  
+8. Ethical values and principles for use by WHO  
+9. Review of the recommendations  
+
+A companion **position paper** summarises the governance framework plus these recommendations. The framework document (ISBN **9789240030060**, 87 pages per WHO listing) is described as drawing good practices from emerging-technology governance, identifying values/principles, reviewing tools/institutions/processes, and presenting **seven scenarios** for how components work in practice. This wiki cites the WHO publication pages’ overviews—not a full PDF paraphrase of every scenario.
+
+Those nine areas are the practical checklist Member States and institutions are meant to operationalise after He Jiankui: registries, travel, illegal activity, IP, and public engagement sit beside high-level leadership.
+
 ## Key documents table
 
 | Document | Date | Role |
@@ -119,8 +143,13 @@ National laws differ; many jurisdictions ban reproductive germline editing outri
 | Lander et al. moratorium comment | Mar 2019 | Scientist-led call to pause clinical heritable editing |
 | WHO governance framework | 12 Jul 2021 | Institutional stewardship framework (ISBN 9789240030060) |
 | WHO recommendations | 12 Jul 2021 | Companion recommendations (ISBN 9789240030381) |
+| WHO position paper | 12 Jul 2021 | Summary of framework + recommendations (ISBN 9789240030404) |
 | ISSCR guidelines update | 2021 | Scientific-society stem-cell / clinical-translation norms (Lovell-Badge et al.) |
 | Casgevy approvals | 2023–2024 | Somatic CRISPR path under drug/device regulation — not germline |
+
+## Adjacent: mitochondrial donation is not nuclear CRISPR
+
+UK-regulated [mitochondrial replacement therapy](/genetic/mitochondrial-replacement-therapy/) (HFEA mitochondrial donation) replaces cytoplasm/mtDNA rather than CRISPR-editing the nuclear genome. WHO’s 2021 genome-editing framework and recommendations primarily address **human genome editing** stewardship; MRT is a related reproductive-genetics pathway with its own national licence model. Public debate that collapses MRT and He Jiankui–style nuclear edits into one “designer baby” slogan obscures both science and law.
 
 ## Controversies
 

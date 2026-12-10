@@ -87,6 +87,12 @@ AP 报道公司“芯片派对”，与 BioHax 合作，芯片用于开门、电
 即使在自愿试点出现之前，州法已针对强制植入。英国等司法辖区的身体改性判例（R v BM）提醒：同意并不自动使非医疗严重身体干预合法。详见[植入生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)与[赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)。
 
 
+
+
+## VeriChip 到职场的延续
+
+2000 年代初医用身份 RFID（[VeriChip 与医用身份植入](/zh-cn/cyborg/verichip-and-medical-id/)）在临床叙事下让人体可植入应答器变得「正常」。Foster & Jaeger（2008）已警告同类标签会滑向非医疗任务蔓延。Three Square Market 2017 年的零食与门禁芯片是组织版续集：厂商不同（BioHax），同意与功能蔓延问题却仍是 Halamka 克隆论文对认证用途提出的同一套作业。
+
 ## 软胁迫
 
 即便禁止强制植入，“自愿”项目仍可能因职业激励显得必须。伦理与劳工倡导者视此缺口为现实政策问题：只禁止物理强制的法规可能漏掉与芯片挂钩的晋升、排班或门禁特权。已记录的 Three Square Market 报道强调自愿与零食/门禁便利——并非关于拒绝成本的受控劳动研究。

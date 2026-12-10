@@ -90,6 +90,10 @@ Those figures are journalism, not a clinical trial.
 Wisconsin’s early ban on forced implantation shows legislatures separated **voluntary** from **compelled** chipping. Foster & Jaeger (2008) flagged coercion and privacy for VeriChip-era tags. Gangadharbatla (2020) found age, gender, usefulness, ease, self-efficacy, risk and privacy all predicted embedded-tech adoption intent.
 
 
+## VeriChip-to-workplace arc
+
+Early-2000s medical ID RFID ([VeriChip and medical ID](/cyborg/verichip-and-medical-id/)) normalised implantable human transponders under a clinical story. Foster & Jaeger (2008) already warned that the same tags invite nonmedical mission creep. Three Square Market’s 2017 snack-and-door chips are the organisational sequel: different vendor (BioHax), same consent and function-creep questions Halamka’s cloning paper raised for authentication use.
+
 ## Soft coercion
 
 Even where forced implantation is banned, career incentives can make “voluntary” programmes feel mandatory. Ethicists and labour advocates treat that gap as the live policy problem: statutes that only forbid physical force may miss promotion, scheduling, or access privileges tied to chips. Documented Three Square Market coverage emphasised voluntariness and snack/door convenience—not a controlled labour study of refusal costs.

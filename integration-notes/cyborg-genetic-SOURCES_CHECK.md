@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 17:45:52 +0700
+Generated: 2026-12-10 18:39:37  (wave4 UK NEJM MRT births)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1260,3 +1260,153 @@ Registry-only company pages (en+zh). Primary anchors: NCT06152237, NCT05878860, 
 | Citation | Claim on casgevy | Abstract | Result |
 | --- | --- | --- | --- |
 | PMID 38661449 | 44 received; median FU 19.3 mo; 29/30 (97%) VOC-free ≥12 mo; 30/30 free VOC hospitalisations; safety like busulfan auto-HSCT; no cancers | Exact match; NCT03745287 | **Match** |
+
+
+## High-value wave append (2026-12-10 evening)
+New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-editing, mitochondrial-replacement-therapy, gene-doping, sensory-augmentation; deepens on diy/polygenic/magnet/payment/workplace/verichip/germline/aav.
+
+### `genetic/gene-therapy-safety-history.md` — 9 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 203 | PMID ok | Raper SE et al. (2003). Fatal systemic inflammatory response syndrome  | https://pubmed.ncbi.nlm.nih.gov/14567964/ |
+| 203 | PMID ok | Raper SE et al. (2002). A pilot study of in vivo liver-directed gene t | https://pubmed.ncbi.nlm.nih.gov/11779420/ |
+| 203 | PMID ok | Smith L, Byers JF (2002). Gene therapy in the post-Gelsinger era. JONA | https://pubmed.ncbi.nlm.nih.gov/12476067/ |
+| 203 | PMID ok | Carmen IH (2001). A death in the laboratory: the politics of the Gelsi | https://pubmed.ncbi.nlm.nih.gov/11319902/ |
+| 203 | PMID ok | Baker AH, Herzog RW (2020). Did dendritic cell activation… play a role | https://pubmed.ncbi.nlm.nih.gov/32061269/ |
+| 203 | PMID ok | Hacein-Bey-Abina S et al. (2003). LMO2-associated clonal T cell prolif | https://pubmed.ncbi.nlm.nih.gov/14564000/ |
+| 203 | PMID ok | Hacein-Bey-Abina S et al. (2003). A serious adverse event after succes | https://pubmed.ncbi.nlm.nih.gov/12529469/ |
+| 200 | — | FDA. Approved Cellular and Gene Therapy Products (modern contrast) | https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-ce... |
+| 203 | PMID ok | Shieh PB et al. (2023). ASPIRO XLMTM AAV8 deaths — modern high-dose AA | https://pubmed.ncbi.nlm.nih.gov/37977713/ |
+
+### `genetic/epigenome-editing.md` — 8 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 203 | PMID ok | Hilton IB et al. (2015). Epigenome editing by a CRISPR-Cas9-based acet | https://pubmed.ncbi.nlm.nih.gov/25849900/ |
+| 200 | — | DOI 10.1038/nbt.3199 — Hilton et al. Nat Biotechnol epigenome editing | https://doi.org/10.1038/nbt.3199 |
+| 203 | PMID ok | Nuñez JK et al. (2021). Genome-wide programmable transcriptional memor | https://pubmed.ncbi.nlm.nih.gov/33838111/ |
+| 203 | PMID ok | Zettler PJ et al. (2019). Regulating genetic biohacking. Science 365(6 | https://pubmed.ncbi.nlm.nih.gov/31273115/ |
+| 200 | — | FDA. Information About Self-Administration of Gene Therapy | https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/information... |
+| 203 | PMID ok | Lovell-Badge R et al. (2021). ISSCR Guidelines update — stem-cell / ge | https://pubmed.ncbi.nlm.nih.gov/34048692/ |
+| 200 | CT API | ClinicalTrials.gov API v2 totalCount=3 for epigenome editing OR CRISPR | https://clinicaltrials.gov/api/v2/studies?query.term=epigenome%20editing%20OR%20CRISPRo... |
+| 203 | PMID ok | Russell S et al. (2017). Luxturna AAV gene replacement — contrast moda | https://pubmed.ncbi.nlm.nih.gov/28712537/ |
+
+### `genetic/mitochondrial-replacement-therapy.md` — 8 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 203 | PMID ok | Hyslop LA et al. (2016). Towards clinical application of pronuclear tr | https://pubmed.ncbi.nlm.nih.gov/27281217/ |
+| 200 | — | Crossref metadata doi:10.1038/nature18300 (Hyslop Nature 2016) | https://api.crossref.org/works/10.1038/nature18300 |
+| 203 | PMID ok | Zhang J et al. (2017). Live birth derived from oocyte spindle transfer | https://pubmed.ncbi.nlm.nih.gov/28385334/ |
+| 200 | — | HFEA. Mitochondrial donation treatment — patient/clinic overview | https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondr... |
+| 200 | — | WHO (2021). Human genome editing: recommendations — related governance | https://www.who.int/publications/i/item/9789240030381 |
+| 200 | — | WHO (2021). Human genome editing: a framework for governance | https://www.who.int/publications/i/item/9789240030060 |
+| 203 | PMID ok | Lovell-Badge R et al. (2021). ISSCR Guidelines 2021 update | https://pubmed.ncbi.nlm.nih.gov/34048692/ |
+| 203 | PMID ok | Lander ES et al. (2019). Moratorium on heritable genome editing — cont | https://pubmed.ncbi.nlm.nih.gov/30867611/ |
+
+### `genetic/gene-doping.md` — 8 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 202 | — | WADA. The Prohibited List (includes M3 Gene and Cell Doping) | https://www.wada-ama.org/en/prohibited-list |
+| 202 | — | WADA. Gene doping resource page | https://www.wada-ama.org/en/resources/science-medicine/gene-doping |
+| 202 | — | WADA gene doping brochure (PDF) | https://www.wada-ama.org/sites/default/files/resources/files/wada-gene-doping-brochure.... |
+| 203 | PMID ok | Mesonzhnik E et al. (2026). Recombinant Adeno-Associated Viral Therape | https://pubmed.ncbi.nlm.nih.gov/42438284/ |
+| 203 | PMID ok | Mendell JR et al. (2017). Zolgensma-era AAV9 SMN therapy — illustrates | https://pubmed.ncbi.nlm.nih.gov/29091557/ |
+| 200 | — | FDA. Self-administration of gene therapy — illegal kit sales contrast | https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/information... |
+| 203 | PMID ok | Zettler PJ et al. (2019). Regulating genetic biohacking | https://pubmed.ncbi.nlm.nih.gov/31273115/ |
+| 203 | PMID ok | Raper SE et al. (2003). Gelsinger fatal adenovirus response — safety c | https://pubmed.ncbi.nlm.nih.gov/14567964/ |
+
+### `cyborg/sensory-augmentation.md` — 8 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 200 | — | New Atlas (11 Jan 2017). Cyborg Nest North Sense — magnetic north vibr | https://newatlas.com/cyborg-nest-north-sense/47282/ |
+| 200 | — | WIRED (15 Mar 2017). Cyborg Nest / Moon Ribas earthquake sensor and No | https://www.wired.com/story/cyborg-moon-ribas-implants/ |
+| 200 | — | Cyborg Arts / Harbisson–Ribas project site | https://www.cyborgarts.com/ |
+| 203 | PMID ok | Alfaro A et al. (2015). Hearing colors: an example of brain plasticity | https://pubmed.ncbi.nlm.nih.gov/25926778/ |
+| 203 | PMID ok | Heffernan KJ et al. (2022). Insertables socio-technical context. Front | https://pubmed.ncbi.nlm.nih.gov/36478943/ |
+| 203 | PMID ok | Wishnitzer R et al. (1981). Subcutaneous fingertip magnets — related m | https://pubmed.ncbi.nlm.nih.gov/7276478/ |
+| 200 | — | Harrison, Warwick & Ruiz (2018). Subdermal Magnetic Implants experimen | https://api.crossref.org/works/10.1080/01969722.2018.1448223 |
+| 200 | — | ABC News (2025). Grindfest — DIY implant culture / MRI caution context | https://abcnews.com/US/diy-biohacker-community-gathers-compare-implants-seek-cybernetic... |
+
+### `zh-cn/genetic/gene-therapy-safety-history.md` — 9 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 203 | PMID ok | Raper SE et al. (2003). Fatal systemic inflammatory response syndrome  | https://pubmed.ncbi.nlm.nih.gov/14567964/ |
+| 203 | PMID ok | Raper SE et al. (2002). A pilot study of in vivo liver-directed gene t | https://pubmed.ncbi.nlm.nih.gov/11779420/ |
+| 203 | PMID ok | Smith L, Byers JF (2002). Gene therapy in the post-Gelsinger era. JONA | https://pubmed.ncbi.nlm.nih.gov/12476067/ |
+| 203 | PMID ok | Carmen IH (2001). A death in the laboratory: the politics of the Gelsi | https://pubmed.ncbi.nlm.nih.gov/11319902/ |
+| 203 | PMID ok | Baker AH, Herzog RW (2020). Did dendritic cell activation… play a role | https://pubmed.ncbi.nlm.nih.gov/32061269/ |
+| 203 | PMID ok | Hacein-Bey-Abina S et al. (2003). LMO2-associated clonal T cell prolif | https://pubmed.ncbi.nlm.nih.gov/14564000/ |
+| 203 | PMID ok | Hacein-Bey-Abina S et al. (2003). A serious adverse event after succes | https://pubmed.ncbi.nlm.nih.gov/12529469/ |
+| 200 | — | FDA. Approved Cellular and Gene Therapy Products (modern contrast) | https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-ce... |
+| 203 | PMID ok | Shieh PB et al. (2023). ASPIRO XLMTM AAV8 deaths — modern high-dose AA | https://pubmed.ncbi.nlm.nih.gov/37977713/ |
+
+### `zh-cn/genetic/epigenome-editing.md` — 8 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 203 | PMID ok | Hilton IB et al. (2015). Epigenome editing by a CRISPR-Cas9-based acet | https://pubmed.ncbi.nlm.nih.gov/25849900/ |
+| 200 | — | DOI 10.1038/nbt.3199 — Hilton et al. Nat Biotechnol epigenome editing | https://doi.org/10.1038/nbt.3199 |
+| 203 | PMID ok | Nuñez JK et al. (2021). Genome-wide programmable transcriptional memor | https://pubmed.ncbi.nlm.nih.gov/33838111/ |
+| 203 | PMID ok | Zettler PJ et al. (2019). Regulating genetic biohacking. Science 365(6 | https://pubmed.ncbi.nlm.nih.gov/31273115/ |
+| 200 | — | FDA. Information About Self-Administration of Gene Therapy | https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/information... |
+| 203 | PMID ok | Lovell-Badge R et al. (2021). ISSCR Guidelines update — stem-cell / ge | https://pubmed.ncbi.nlm.nih.gov/34048692/ |
+| 200 | CT API | ClinicalTrials.gov API v2 totalCount=3 for epigenome editing OR CRISPR | https://clinicaltrials.gov/api/v2/studies?query.term=epigenome%20editing%20OR%20CRISPRo... |
+| 203 | PMID ok | Russell S et al. (2017). Luxturna AAV gene replacement — contrast moda | https://pubmed.ncbi.nlm.nih.gov/28712537/ |
+
+### `zh-cn/genetic/mitochondrial-replacement-therapy.md` — 8 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 203 | PMID ok | Hyslop LA et al. (2016). Towards clinical application of pronuclear tr | https://pubmed.ncbi.nlm.nih.gov/27281217/ |
+| 200 | — | Crossref metadata doi:10.1038/nature18300 (Hyslop Nature 2016) | https://api.crossref.org/works/10.1038/nature18300 |
+| 203 | PMID ok | Zhang J et al. (2017). Live birth derived from oocyte spindle transfer | https://pubmed.ncbi.nlm.nih.gov/28385334/ |
+| 200 | — | HFEA. Mitochondrial donation treatment — patient/clinic overview | https://www.hfea.gov.uk/treatments/embryo-testing-and-treatments-for-disease/mitochondr... |
+| 200 | — | WHO (2021). Human genome editing: recommendations — related governance | https://www.who.int/publications/i/item/9789240030381 |
+| 200 | — | WHO (2021). Human genome editing: a framework for governance | https://www.who.int/publications/i/item/9789240030060 |
+| 203 | PMID ok | Lovell-Badge R et al. (2021). ISSCR Guidelines 2021 update | https://pubmed.ncbi.nlm.nih.gov/34048692/ |
+| 203 | PMID ok | Lander ES et al. (2019). Moratorium on heritable genome editing — cont | https://pubmed.ncbi.nlm.nih.gov/30867611/ |
+
+### `zh-cn/genetic/gene-doping.md` — 8 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 202 | — | WADA. The Prohibited List (includes M3 Gene and Cell Doping) | https://www.wada-ama.org/en/prohibited-list |
+| 202 | — | WADA. Gene doping resource page | https://www.wada-ama.org/en/resources/science-medicine/gene-doping |
+| 202 | — | WADA gene doping brochure (PDF) | https://www.wada-ama.org/sites/default/files/resources/files/wada-gene-doping-brochure.... |
+| 203 | PMID ok | Mesonzhnik E et al. (2026). Recombinant Adeno-Associated Viral Therape | https://pubmed.ncbi.nlm.nih.gov/42438284/ |
+| 203 | PMID ok | Mendell JR et al. (2017). Zolgensma-era AAV9 SMN therapy — illustrates | https://pubmed.ncbi.nlm.nih.gov/29091557/ |
+| 200 | — | FDA. Self-administration of gene therapy — illegal kit sales contrast | https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/information... |
+| 203 | PMID ok | Zettler PJ et al. (2019). Regulating genetic biohacking | https://pubmed.ncbi.nlm.nih.gov/31273115/ |
+| 203 | PMID ok | Raper SE et al. (2003). Gelsinger fatal adenovirus response — safety c | https://pubmed.ncbi.nlm.nih.gov/14567964/ |
+
+### `zh-cn/cyborg/sensory-augmentation.md` — 8 sources
+| HTTP | Checks | Title (cited) | URL |
+| --- | --- | --- | --- |
+| 200 | — | New Atlas (11 Jan 2017). Cyborg Nest North Sense — magnetic north vibr | https://newatlas.com/cyborg-nest-north-sense/47282/ |
+| 200 | — | WIRED (15 Mar 2017). Cyborg Nest / Moon Ribas earthquake sensor and No | https://www.wired.com/story/cyborg-moon-ribas-implants/ |
+| 200 | — | Cyborg Arts / Harbisson–Ribas project site | https://www.cyborgarts.com/ |
+| 203 | PMID ok | Alfaro A et al. (2015). Hearing colors: an example of brain plasticity | https://pubmed.ncbi.nlm.nih.gov/25926778/ |
+| 203 | PMID ok | Heffernan KJ et al. (2022). Insertables socio-technical context. Front | https://pubmed.ncbi.nlm.nih.gov/36478943/ |
+| 203 | PMID ok | Wishnitzer R et al. (1981). Subcutaneous fingertip magnets — related m | https://pubmed.ncbi.nlm.nih.gov/7276478/ |
+| 200 | — | Harrison, Warwick & Ruiz (2018). Subdermal Magnetic Implants experimen | https://api.crossref.org/works/10.1080/01969722.2018.1448223 |
+| 200 | — | ABC News (2025). Grindfest — DIY implant culture / MRI caution context | https://abcnews.com/US/diy-biohacker-community-gathers-compare-implants-seek-cybernetic... |
+
+**Flags in this wave:** none (FDA 401 treated as known intermittent if present).
+
+
+## Wave2 deepen append (2026-12-10 ~18:37 +07)
+
+- `genetic/germline-editing-ethics` (+zh): WHO recommendations nine areas + position paper ISBN 9789240030404 (HTTP 200)
+- `genetic/editing-safety` (+zh): historical baseline linking Gelsinger/SCID-X1; PMIDs 14567964, 14564000
+- `cyborg/cyborg-history` (+zh): North Sense 2017 timeline + sensory branch
+- `cyborg/implantable-sensors` (+zh): boundary with sensory augmentation
+
+
+
+## Wave3 append — US MRT bar
+
+- `genetic/mitochondrial-replacement-therapy` (+zh): FDA advisory — clinical MRT research cannot legally proceed in US (appropriations since Dec 2015). HTTP 200 on advisory URL.
+- MRI/sensory cross-links; in-vivo → safety-history links.
+
+
+
+## Wave4 append — UK NEJM 2025 MRT births
+
+- `genetic/mitochondrial-replacement-therapy` (+zh): McFarland PMID 40689593 + Hyslop PMID 40673696 — 22 PNT pathway, 8 live births, heteroplasmy undetectable–16%; US FDA bar retained. PubMed HTTP 203.
+

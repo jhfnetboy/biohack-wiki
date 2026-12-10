@@ -55,6 +55,14 @@ sources:
     title: "Assaf BT (2024). Systemic Toxicity of Recombinant Adeno-Associated Virus Gene Therapy Vectors. Toxicol Pathol 52(8):523-530"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/14567964/"
+    title: "Raper SE et al. (2003). Fatal SIRS after adenoviral OTCD gene transfer (Gelsinger)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/14564000/"
+    title: "Hacein-Bey-Abina S et al. (2003). LMO2-associated clonal T cell proliferation after SCID-X1 gene therapy"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 21
 ---
@@ -84,6 +92,12 @@ Even perfect on-target edits fail if the vector harms the patient. FDA’s **14 
 Assaf (2024) reviews systemic rAAV toxicities that can present acutely or delayed at high vector doses (**>1×10¹⁴ vg/kg** themes), including hepatotoxicity, thrombotic microangiopathy linked to complement/endothelial injury, and incomplete human–NHP concordance—useful context when interpreting liver warnings on AAV products and delivery-related holds on in-vivo editors.
 
 Ex vivo medicines such as Casgevy shift risk toward myeloablation and engraftment rather than systemic LNP/AAV exposure.
+
+
+
+## Historical baseline (before CRISPR drugs)
+
+Modern off-target assays sit on top of earlier gene-therapy disasters. The **1999 Gelsinger** adenovirus OTCD death (fatal SIRS after hepatic Ad5 infusion) and **SCID-X1 LMO2-driven leukemias** after γ-retroviral correction taught regulators that delivery immunity and insertional oncogenesis can erase clinical wins. See [Gene therapy safety history](/genetic/gene-therapy-safety-history/) for primary citations (Raper 2002/2003; Hacein-Bey-Abina 2003). CRISPR programmes still inherit the lesson: measure genome-wide collateral damage **and** organ toxicity from the delivery stack.
 
 ## DIY angle
 
