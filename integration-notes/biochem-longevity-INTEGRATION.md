@@ -360,3 +360,11 @@ Post-995bcc1 continue: SGLT2 EMPEROR/DAPA-HF/DAPA-CKD/DELIVER/DECLARE/CANVAS; GL
 
 **Glossary terms for integrator:** none (glossary.md not edited).
 **Unique EN biochemical+longevity PMIDs:** ~441.
+
+## Enrichment progress — 2026-12-10 ~20:58 +07 (head post-urolithin)
+
+Continued deepen through GH Blackman, lion's mane Vigna, citicoline Fioravanti, nicotine Gandelman, modafinil Caldwell 2004, vitamin D Bolland 2014 methods, urolithin Ryu/D'Amico. Unique EN biochemical+longevity PMIDs ~449.
+
+**Glossary terms for integrator:** none new.
+**Forbidden untouched:** cgm.md, glossary, astro.config, layout, studies/, trials/, deploy.
+**Frontmatter preserved:** acarbose/lithium clinical-partial; Blueprint topic/cross-cutting.
