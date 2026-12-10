@@ -70,6 +70,10 @@ sidebar:
 | Mental performance claims? | Some positive older trials exist; methods often weak (Ishaque). | Mixed |
 | Regulator-authorised cognitive claim (EU-style)? | Not established in sources opened here. | — |
 
+## Mechanism notes
+
+Traditional adaptogen framing; proposed HPA-axis and monoaminergic effects remain incompletely mapped in rigorous human pharmacology (Ishaque 2012). Extract standardisation (e.g. SHR-5 in some trials) varies.
+
 ## Human evidence
 
 ### Ishaque 2012 systematic review

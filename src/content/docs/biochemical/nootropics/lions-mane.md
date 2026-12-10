@@ -70,7 +70,7 @@ Lion's mane (*Hericium erinaceus*, Yamabushitake) is an edible mushroom sold for
 | Acute cognition/mood (2025)? | No significant effect on composite cognition or mood; one pegboard subtest improved at 90 min. | RCT |
 | Large definitive healthy-adult trials? | Not in sources opened here (CT.gov: 17 Hericium records). | Gap |
 
-## History and mechanism notes
+## Mechanism and history
 
 Traditional East Asian food use preceded modern supplement branding. Mechanistic claims (nerve-growth-factor–related pathways, erinacines/hericenones) appear in secondary literature; this page privileges human outcome trials over in-vitro storylines.
 

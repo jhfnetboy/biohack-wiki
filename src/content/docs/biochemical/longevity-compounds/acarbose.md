@@ -60,6 +60,10 @@ sidebar:
 
 Acarbose is an α-glucosidase inhibitor approved for type 2 diabetes. Separately, the NIA Interventions Testing Program found that dietary acarbose extends lifespan in genetically heterogeneous mice, with a larger effect in males. This page separates those evidence lanes. It does not give off-label longevity protocols; labeled diabetes use belongs with a clinician and the official label.
 
+## Mechanism
+
+Acarbose slows intestinal carbohydrate digestion via α-glucosidase inhibition, blunting postprandial glucose excursions. ITP papers frame mouse lifespan effects around that metabolic action (Harrison 2014; 2019).
+
 ## At a glance
 
 | Question | Short answer | Evidence |

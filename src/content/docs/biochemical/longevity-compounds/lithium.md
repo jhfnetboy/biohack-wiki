@@ -71,6 +71,10 @@ Lithium is an approved mood stabilizer with a narrow therapeutic index. Separate
 | Microdose AD clinical signal? | Nunes 2013: small study reported cognitive stabilization; not definitive. | Small clinical study |
 | Self-supplement for longevity? | Not supported; toxicity risk at pharmacologic exposure. | Label / safety |
 
+## Mechanism notes
+
+Lithium inhibits GSK-3α/β among other targets; model systems link GSK-3 to APP processing and tau phosphorylation (discussed in Nunes 2013). That mechanistic story motivates dementia research but does not validate consumer supplementation.
+
 ## Drinking-water epidemiology
 
 ### Kessing 2017 (Denmark)
