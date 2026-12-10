@@ -341,3 +341,15 @@ Branch `enrich/biochem-longevity` continues post-995bcc1 deepenings. Recent EN+Z
 Additional EN+ZH deepen pushes since ~20:33 note: AAS Warrier 2024; IR Zhao 2021 PCOS NMA; spermidine Eisenberg 2016; citicoline Prinz 2023 + Icel 2026; T-in-women Sultana/Hemachandra; GH Dutta 2022 long-acting AGHD; clomiphene Habous 2018.
 
 **Glossary for integrator:** still none new (glossary.md not edited).
+
+## Enrichment progress — 2026-12-10 ~20:46 +07 (head bffe14f)
+
+Continued deepen from 995bcc1 with frequent `npm run check` + push. MAIN_OK throughout. EN/ZH PubMed URL parity 0 mismatches. Unique EN biochemical+longevity PMIDs ~410+.
+
+**Pages deepened this evening segment (EN+ZH):** rapamycin (Bitto, Mannick 2023, Blagosklonny), metformin (Bannister, Justice TAME design), senolytics (Zhu), ginkgo (Birks), bacopa (Downey), berberine (Dong, Lan), GLP-1 (Badve, SELECT/FLOW/SOUL pooled, FLOW Tuttle), CR (Ravussin), apoB (Sniderman Circ Res), IF (Trepanowski), ALA (Ziegler), magnesium (Barbagallo/Dominguez), ketones (Myette-Côté/Croteau), creatine (Forbes, Ostojic), nicotine (Hartmann-Boyce), lithium (Forlenza 2011/2016), hallmarks (Chmielewski), taurine (Waldron), urolithin (Andreux), AAS (Warrier), IR (Zhao), spermidine (Eisenberg), citicoline (Prinz, Icel), T-in-women (Sultana/Hemachandra), GH (Dutta), microdosing (Cavanna), stimulants (Cortese, Radonjić), thyroid (Jonklaas), caffeine (Nehlig), ITP (Miller 2007), vitamin D (Bolland), testosterone (Bhasin, Cunningham), DHEA (Genazzani), modafinil (Caldwell), clomiphene (Habous), SGLT2 (Cherney), MHT (Chlebowski 2023).
+
+**Glossary terms for integrator:** none new (glossary.md not edited).
+
+**Frontmatter preserved:** acarbose/lithium clinical-partial; Blueprint topic/cross-cutting.
+
+**Forbidden untouched:** cgm.md, glossary, astro.config, layout, studies/, trials/, deploy.

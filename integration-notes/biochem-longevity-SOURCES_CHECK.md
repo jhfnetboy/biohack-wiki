@@ -252,3 +252,7 @@ EN biochemical+longevity unique PubMed IDs now **~394**. Continued deepen (Eisen
 ## Partial recount — 2026-12-10 20:41 +07
 
 EN biochemical+longevity unique PubMed IDs **~405** at `5cce59b`. Continuous deepen continuing; forbidden paths untouched; no prices/unapproved regimen amounts.
+
+## Partial recount — 2026-12-10 20:46 +07
+
+EN biochemical+longevity unique PubMed IDs **~413** at head `bffe14f`. Continuing.
