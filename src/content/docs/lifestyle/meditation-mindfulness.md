@@ -49,6 +49,10 @@ sources:
     title: "Galante J et al. (2023). Individual participant data systematic review and meta-analysis of randomised controlled trials assessing adult mindfulness-based programmes for mental health promotion in non-clinical settings. Nat Ment Health 1:462-476"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41339476/"
+    title: "Lee SA et al. (2025). Systematic review and meta-analysis of effects of standalone digital mindfulness-based interventions on sleep in adults. NPJ Digit Med 8:742"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Meditation and mindfulness programs are widely used for stress, anxiety, sleep and well-being, and are built into many consumer apps and wearables. The research is large but uneven: benefits are clearest for some psychological outcomes and weaker or absent for others, and adverse effects are reported. This page summarises systematic reviews. It is not medical advice.
@@ -74,6 +78,7 @@ Meditation and mindfulness programs are widely used for stress, anxiety, sleep a
 | Lee 2026 (*J Hum Hypertens*) | Systematic and umbrella review of 11 systematic reviews and meta-analyses of mindfulness-based interventions for blood pressure | Most reviews reported systolic and diastolic reductions, with substantial heterogeneity and wide confidence intervals; all reviews were rated low or critically low quality except a high-quality Cochrane review, which found systolic −6.08 mmHg (95% CI −12.79 to 0.63) versus active controls; adverse-event reporting limited.[^lee] | Review of reviews; heterogeneous populations. |
 | Li 2025 (*Behav Sleep Med*) | Meta-analysis of 11 randomised trials, 1,052 older adults with poor sleep quality | Meditation-based mind-body interventions improved sleep quality versus control (SMD −0.66, 95% CI −0.894 to −0.426), and depression; no significant effect on stress; authors say more evidence is needed.[^liy] | Older adults with poor sleep; confidence intervals for depression and anxiety are very wide. |
 | Galante 2023 (*Nat Ment Health*) | Pre-registered individual-participant-data meta-analysis of randomised trials of in-person, expert-defined mindfulness-based programmes in non-clinical settings versus passive controls; 13 trials shared data, 2,371 participants from 8 countries | Psychological distress 1–6 months after the programme was lower than with passive controls (SMD −0.32, 95% CI −0.41 to −0.24); no clear effect modification by baseline distress, gender, age, education or dispositional mindfulness; authors rate confidence in the primary result as high.[^gal] | Passive controls only; group-based, teacher-led programmes in people who volunteered. |
+| Lee 2025 (*npj Digit Med*) | Systematic review and meta-analysis of 18 randomised trials of standalone digital mindfulness-based interventions in adults; 4,870 participants for sleep outcomes | Moderate improvement in sleep health (Hedges' g 0.38) and mental health (g 0.33); meta-regression showed a dose-response relationship with intervention dose; high heterogeneity and publication bias lowered certainty of evidence to very low.[^lee2] | Very low-certainty evidence; varied apps and programmes. |
 
 [^goy]: Goyal M et al., JAMA Intern Med 2014;174:357–368.
 [^rus]: Rusch HL et al., Ann N Y Acad Sci 2019;1445:5–16.
@@ -82,6 +87,7 @@ Meditation and mindfulness programs are widely used for stress, anxiety, sleep a
 [^lee]: Lee EK et al., J Hum Hypertens 2026;40:689–701.
 [^liy]: Li Y et al., Behav Sleep Med 2025;23:341–359.
 [^gal]: Galante J et al., Nat Ment Health 2023;1:462–476.
+[^lee2]: Lee SA et al., npj Digit Med 2025;8:742.
 
 ## Controversies and open questions
 
