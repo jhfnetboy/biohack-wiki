@@ -80,3 +80,17 @@ FTC and justice.gov, Fierce Pharma, Boehringer, the Federal Register request-acc
 - `quantified-self/body-composition`: "More evidence on agreement" checked against abstracts: Bosy-Westphal 2008 (106 adults; r² 0.92–0.96 and mean bias under 1.5% fat for two bipolar and one tetrapolar device; r² 0.82–0.84 and about 3% fat for another bipolar device; limits of agreement −6.59 to 4.61% fat tetrapolar, up to −14.54 to 8.58% fat bipolar) and Dzator 2023 (8 athlete studies, n = 461; 5 in the meta-analysis; FFM overestimate 2.78 (1.38–4.18)) all match. All 10 PubMed sources on the page resolve.
 - en/zh number comparison rerun for all 61 page pairs: differences are still unit conversions only (亿, 万, 12 月, $11 billion vs 110 亿美元). `peptides/emideltide-dsip` and `quantified-self/body-composition` show no en/zh number differences.
 - No claim or number needed a fix in the rerun.
+
+## Rerun at `5b61ffe` (adds sermorelin and larazotide)
+
+- Scope now 63 pages, 720 source entries, 609 unique URLs.
+- PubMed: 471 unique PMIDs, all exist; the automated title/author/year match flagged the same 23 rows as before (abbreviation/accent differences only).
+- DOI: 456 PMIDs carry a DOI; 419 resolved through Crossref, 37 got HTTP 429 and all 37 redirect on doi.org (HTTP 302).
+- Other URLs: 138; 108 returned 200. Non-200: 403 x19, 401 x4, 404 x4, 405 x2, 000 x1 (same bot-blocked or archived sites as before).
+- `peptides/sermorelin`: 5 PubMed sources and the Federal Register notice 78 FR 14095 (full text fetched, 200) checked:
+  - approval dates (28 December 1990 ampules; 26 September 1997 vials), 2008 discontinuation letters, withdrawal effective 18 June 2009, and the 2013 "not withdrawn for reasons of safety or effectiveness" finding all match;
+  - Smith 1988 (16 children; 73% / 63% growth response; GH better), Corpas 1992 (9 young and 10 old men; high dose only), Khorram 1997 (19 adults aged 55–71; [Nle27] analogue; men-only lean mass) and Prakash 1999 match their abstracts;
+  - the "Orange Book discontinued list" wording matches the notice.
+- `peptides/larazotide`: Leffler 2015 (342 adults; lowest dose group only met the primary endpoint; 26% decrease in symptomatic days), Kelly 2013 (184 patients; no LAMA difference), Leffler 2012 (86 patients) and Hoilat 2022 (4 RCTs, 626 patients) match their abstracts. ClinicalTrials.gov API: NCT03569007 status TERMINATED, "Trial terminated by Sponsor", 307 enrolled; NCT07944625 not yet recruiting, first posted 18 November 2026. Celiac Disease Foundation (200 to curl) wording on the interim analysis matches. Beyond Celiac gave 403 to curl and is not cited.
+- No doses appear on either new page (dose groups described as "lowest dose group" etc.).
+- en/zh number comparison: the only new difference is "November 2026" vs "2026 年 11 月" on larazotide.

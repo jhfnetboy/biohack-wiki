@@ -1,7 +1,7 @@
 # Integration notes — peptides, quantified-self, lifestyle
 
 Branch: `enrich/peptides-qs-lifestyle` (writer: peptides / quantified-self / lifestyle).
-Updated 2026-12-10 (UTC+7), at branch head `126c479`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
+Updated 2026-12-10 (UTC+7), at branch head `5b61ffe`. Round 1 is merged and live from `origin/main`; everything listed below is on this branch, either merged in round 1 or added after it.
 All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Thai pages were created. `npm run check` and `SITE_URL=https://biohack-wiki.pages.dev npm run build` both pass. Nothing was deployed.
 
 ---
@@ -23,6 +23,8 @@ All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Tha
 | LL-37 | peptides | 9 | New, critical framing (topical trials missed main endpoint; FDA lacks human safety data) |
 | Dihexa | peptides | 11 | New, critical framing (retraction, notice of concern) |
 | Emideltide (DSIP) | peptides | 8 | New, critical framing: conflicting old insomnia double-blind studies (Schneider-Helmert 1987 vs Bes 1992); FDA 2026 PCAC briefing found insufficient evidence of effectiveness and proposed not adding emideltide to the 503A Bulks List; no doses |
+| Sermorelin | peptides | 6 | New: Geref regulatory history from 78 FR 14095 (2013), key studies (children's growth, older-men GH/IGF-I, Khorram 1997 analogue trial), controversies; no doses |
+| Larazotide (AT-1001) | peptides | 8 | New: three randomised celiac trials, Hoilat 2022 meta-analysis, phase 3 CedLara terminated by sponsor (ClinicalTrials.gov NCT03569007; Celiac Disease Foundation 2022), new phase 3 registered Nov 2026 (NCT07944625) |
 
 Each has an en and a zh-cn version.
 
@@ -53,10 +55,10 @@ Other pages touched on this branch since round 1 (earlier sessions or other writ
 - `peptides/bremelanotide` (5): label plus the three RECONNECT publications; no other trials found.
 - `peptides/cjc-1295` (5) and `peptides/ipamorelin` (6): only small or negative human studies exist in PubMed; padded nothing.
 - `peptides/melanotan-ii` (8): mostly case reports and small 1990s studies.
-- `peptides/ll-37` (9), `peptides/tesamorelin` (9), `peptides/emideltide-dsip` (8): good sources exhausted for the claims made; for DSIP the older studies (Schneider-Helmert 1981, Backmund 1998, Pollard 2001) have no PubMed abstract, so only the 1981 title is cited and the FDA briefing's summary of the withdrawal literature is used.
+- `peptides/ll-37` (9), `peptides/tesamorelin` (9), `peptides/emideltide-dsip` (8), `peptides/sermorelin` (6), `peptides/larazotide` (8): good sources exhausted for the claims made; for DSIP the older studies (Schneider-Helmert 1981, Backmund 1998, Pollard 2001) have no PubMed abstract, so only the 1981 title is cited and the FDA briefing's summary of the withdrawal literature is used.
 - Peptide stubs `api-cdmo`, `reading-a-coa`, `synthesis-spps-lpps`, `lyophilized-handling`: no sources added; handling/preparation instructions are out of scope.
 
-Cross-links ("See also") were added from existing pages to the new ones: sleep, light-circadian, HRV, sleep-tracking, consumer-wearables, resistance-training, time-restricted-eating, KPV, semax-selank, GHK-Cu; later also from `lifestyle/sleep`, `regulation/pcac-2026-07-23` and `regulation/fda-503a-category-2` to `peptides/emideltide-dsip` (en+zh).
+Cross-links ("See also") were added from existing pages to the new ones: sleep, light-circadian, HRV, sleep-tracking, consumer-wearables, resistance-training, time-restricted-eating, KPV, semax-selank, GHK-Cu; later also from `lifestyle/sleep`, `regulation/pcac-2026-07-23` and `regulation/fda-503a-category-2` to `peptides/emideltide-dsip`, and from `peptides/cjc-1295`, `peptides/ipamorelin` and `peptides/tesamorelin` to `peptides/sermorelin` (en+zh).
 
 ---
 
