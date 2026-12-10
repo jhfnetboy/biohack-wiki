@@ -24,6 +24,10 @@ sources:
     title: "Writing Group for the WHI Investigators; Rossouw JE et al. (2002). Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results from the WHI RCT. JAMA 288(3):321-33"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38691368/"
+    title: "Manson JE et al. (2024). The Women's Health Initiative randomized trials and clinical practice: a review. JAMA 331(20):1748-1760"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/24084921/"
     title: "Manson JE et al. (2013). Menopausal hormone therapy and health outcomes during the intervention and extended poststopping phases of the WHI randomized trials. JAMA 310(13):1353-68"
     accessed: "2026-12-10"
@@ -77,6 +81,8 @@ sidebar:
 | 美国说明书有何变化？ | 2025–2026 删除多数黑框风险表述（CVD、乳腺癌、痴呆）；保留单用雌激素的子宫内膜癌警告。 | FDA |
 
 ## 人体证据
+- **Manson 等（2024）。** JAMA 对 WHI 随机试验的临床实践综述：口服 CEE+MPA（或子宫切除后单用 CEE）**不**支持用于预防 CVD、痴呆或其他慢性病；激素治疗对中重度血管舒缩及其他绝经症状**有效**。早期绝经获益加上相对晚期启动更低的不良事件率，支持无禁忌、有困扰症状者在 60 岁前启动。WHI 亦**不**支持常规向所有绝经后女性推荐钙+维生素 D 防骨折。当代实践框架——非长寿适应证。
+
 
 - **WHI 雌孕激素（2002）。** 平均 5.2 年后，因浸润性乳腺癌越过停止边界且总体指数显示风险超过获益而终止。风险比：CHD 1.29（1.02–1.63）、乳腺癌 1.26（1.00–1.59）、卒中 1.41（1.07–1.85）、肺栓塞 2.13（1.39–3.25）、结直肠癌 0.63（0.43–0.92）、髋部骨折 0.66（0.45–0.98）、总死亡率 0.98（0.82–1.18）。
 - **延长随访（Manson 2013）。** 多数风险与获益在停药后减弱，但雌孕激素组累计随访乳腺癌仍较高（HR 1.28，1.11–1.48）。单用雌激素（无子宫女性）更均衡；累计乳腺癌较低（HR 0.79，0.65–0.97）。两方案均未改变全因死亡率。50–59 岁女性单用雌激素结果更有利。

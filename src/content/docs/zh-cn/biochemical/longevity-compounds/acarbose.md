@@ -26,6 +26,10 @@ sources:
     title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31195972/"
+    title: "Smith BJ et al. (2019). Gut microbiome and fermentation products with enhanced longevity in acarbose-treated mice. BMC Microbiol 19(1):130"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/12086760/"
     title: "Chiasson JL et al. (2002). Acarbose for prevention of type 2 diabetes (STOP-NIDDM). Lancet 359(9323):2072-7"
     accessed: "2026-12-10"
@@ -72,6 +76,8 @@ sidebar:
 阿卡波糖是获批用于 2 型糖尿病的 α-葡萄糖苷酶抑制剂。另方面，NIA 干预测试计划发现膳食阿卡波糖延长遗传异质小鼠寿命，雄性效应更大。本页分开这些证据车道。不提供超适应症长寿方案；标签糖尿病用途应与临床医生及官方说明书进行。
 
 ## 机制
+- **Smith 等（2019）。** 跨 ITP 站点，阿卡波糖处理小鼠粪便微生物组与短链脂肪酸谱不同于对照；Muribaculaceae（Bacteroidales）暴发是最明显的共享反应，且与丙酸强相关。作者将发酵产物变化与寿命表型联系——ITP 寿命数据的**动物**微生物组机制伴侣，非人体益生菌主张。**不复述方案用量。**
+
 
 阿卡波糖经 α-葡萄糖苷酶抑制减慢肠道碳水消化，钝化餐后血糖峰。ITP 论文围绕该代谢作用框定小鼠寿命效应（Harrison 2014；2019）。
 

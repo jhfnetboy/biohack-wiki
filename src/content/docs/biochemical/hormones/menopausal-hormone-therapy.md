@@ -28,6 +28,10 @@ sources:
     title: "Writing Group for the WHI Investigators; Rossouw JE et al. (2002). Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results from the WHI RCT. JAMA 288(3):321-33"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38691368/"
+    title: "Manson JE et al. (2024). The Women's Health Initiative randomized trials and clinical practice: a review. JAMA 331(20):1748-1760"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/24084921/"
     title: "Manson JE et al. (2013). Menopausal hormone therapy and health outcomes during the intervention and extended poststopping phases of the WHI randomized trials. JAMA 310(13):1353-68"
     accessed: "2026-12-10"
@@ -81,6 +85,8 @@ Menopausal hormone therapy (MHT, often called HRT) uses estrogen, with a progest
 | What changed in US labels? | Most boxed-warning risk statements (CVD, breast cancer, dementia) removed from 2025–2026; endometrial cancer warning for estrogen alone kept. | FDA |
 
 ## Human evidence
+- **Manson et al. (2024).** JAMA clinical-practice review of WHI randomised trials: oral CEE+MPA (or CEE alone after hysterectomy) is **not** supported for preventing CVD, dementia or other chronic diseases; hormone therapy **is** effective for moderate-to-severe vasomotor and other menopausal symptoms. Benefits in early menopause plus lower adverse-effect rates vs later start support initiation before age 60 for symptomatic women without contraindications. WHI also does **not** support routinely recommending calcium+vitamin D for fracture prevention in all postmenopausal women. Contemporary practice framing — not a longevity indication.
+
 
 - **ELITE (Hodis et al. 2016).** Early vs late postmenopausal estradiol: CIMT progression slowed vs placebo when started &lt;6 years after menopause (0.0044 vs 0.0078 mm/year, P=0.008); no benefit when started ≥10 years after menopause (interaction P=0.007). Supports the timing hypothesis for a vascular intermediate endpoint — not a WHI-scale clinical-event trial.
 - **WHI estrogen plus progestin (2002).** After a mean 5.2 years, the trial was stopped because invasive breast cancer crossed its stopping boundary and the global index showed risks exceeding benefits. Hazard ratios: CHD 1.29 (1.02–1.63), breast cancer 1.26 (1.00–1.59), stroke 1.41 (1.07–1.85), pulmonary embolism 2.13 (1.39–3.25), colorectal cancer 0.63 (0.43–0.92), hip fracture 0.66 (0.45–0.98), total mortality 0.98 (0.82–1.18).

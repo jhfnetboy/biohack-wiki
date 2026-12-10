@@ -26,6 +26,10 @@ sources:
     title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31195972/"
+    title: "Smith BJ et al. (2019). Gut microbiome and fermentation products with enhanced longevity in acarbose-treated mice. BMC Microbiol 19(1):130"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/12086760/"
     title: "Chiasson JL et al. (2002). Acarbose for prevention of type 2 diabetes (STOP-NIDDM). Lancet 359(9323):2072-7"
     accessed: "2026-12-10"
@@ -73,6 +77,8 @@ sidebar:
 Acarbose is an α-glucosidase inhibitor approved for type 2 diabetes. Separately, the NIA Interventions Testing Program found that dietary acarbose extends lifespan in genetically heterogeneous mice, with a larger effect in males. This page separates those evidence lanes. It does not give off-label longevity protocols; labeled diabetes use belongs with a clinician and the official label.
 
 ## Mechanism
+- **Smith et al. (2019).** Across ITP sites, acarbose-treated mice showed distinct fecal microbiomes and short-chain fatty acid profiles vs controls; a Muribaculaceae (Bacteroidales) bloom was the most obvious shared response, and Muribaculaceae abundance correlated strongly with propionate. Authors link fermentation-product shifts to the longevity phenotype — **animal** microbiome mechanism companion to ITP lifespan data, not a human probiotic claim. **No regimen amounts reproduced.**
+
 
 Acarbose slows intestinal carbohydrate digestion via α-glucosidase inhibition, blunting postprandial glucose excursions. ITP papers frame mouse lifespan effects around that metabolic action (Harrison 2014; 2019).
 
