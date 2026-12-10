@@ -31,6 +31,18 @@ sources:
     title: "Gilbert JA et al. (2018). Current understanding of the human microbiome. Nat Med 24:392-400. doi:10.1038/nm.4517"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22310478/"
+    title: "Kong HH et al. (2012). Temporal shifts in the skin microbiome associated with disease flares and treatment in children with atopic dermatitis. Genome Res 22:850-9"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23337890/"
+    title: "Fitz-Gibbon S et al. (2013). Propionibacterium acnes strain populations in the human skin microbiome associated with acne. J Invest Dermatol 133:2152-60"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28228596/"
+    title: "Nakatsuji T et al. (2017). Antimicrobials from human skin commensal bacteria protect against S. aureus and are deficient in atopic dermatitis. Sci Transl Med 9:eaah4680"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://www.nccih.nih.gov/health/probiotics-what-you-need-to-know"
     title: "NIH NCCIH. Probiotics and prebiotics: what you need to know"
     accessed: "2026-12-10"
@@ -60,8 +72,8 @@ Grice et al. (2009) mapped the skin microbiome across body sites and showed comm
 
 ## Skin conditions
 
-- **Atopic dermatitis (eczema).** Flares are associated with blooms of *Staphylococcus aureus* and reduced diversity; restoring commensal bacteria is an active research area.
-- **Acne.** Long blamed on *Cutibacterium acnes*, acne is now understood as involving the *balance* and strain mix of this normally commensal organism, not simply its presence.
+- **Atopic dermatitis (eczema).** Kong et al. (2012) tracked children's skin over time and found flares are associated with blooms of *Staphylococcus aureus* and reduced diversity. Nakatsuji et al. (2017) showed that commensal skin bacteria make antimicrobials against *S. aureus* and that these are deficient in eczema, so restoring commensals is an active research area.
+- **Acne.** Long blamed on *Cutibacterium acnes*, acne is now understood as involving the *balance* and strain mix of this normally commensal organism, not simply its presence; Fitz-Gibbon et al. (2013) showed specific strain populations track with acne versus healthy skin.
 - These are associations and mechanisms under study; the microbiome is one factor among genetics, immunity and environment.
 
 ## "Probiotic" skincare and live therapies

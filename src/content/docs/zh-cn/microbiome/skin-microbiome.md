@@ -31,6 +31,18 @@ sources:
     title: "Gilbert JA et al. (2018). Current understanding of the human microbiome. Nat Med 24:392-400"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22310478/"
+    title: "Kong HH et al. (2012). Temporal shifts in the skin microbiome associated with disease flares and treatment in children with atopic dermatitis. Genome Res 22:850-9"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23337890/"
+    title: "Fitz-Gibbon S et al. (2013). Propionibacterium acnes strain populations in the human skin microbiome associated with acne. J Invest Dermatol 133:2152-60"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28228596/"
+    title: "Nakatsuji T et al. (2017). Antimicrobials from human skin commensal bacteria protect against S. aureus and are deficient in atopic dermatitis. Sci Transl Med 9:eaah4680"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://www.nccih.nih.gov/health/probiotics-what-you-need-to-know"
     title: "NIH NCCIH. Probiotics and prebiotics: what you need to know"
     accessed: "2026-12-10"
@@ -60,8 +72,8 @@ Grice 等（2009）绘制了各身体部位的皮肤微生物组，显示群落�
 
 ## 皮肤病
 
-- **特应性皮炎（湿疹）。** 发作与*金黄色葡萄球菌*的暴发和多样性下降相关；恢复共生菌是活跃的研究方向。
-- **痤疮。** 长期被归咎于*痤疮丙酸杆菌（Cutibacterium acnes）*，如今痤疮被理解为涉及这种正常共生菌的*平衡*与菌株构成，而非单纯其存在与否。
+- **特应性皮炎（湿疹）。** Kong 等（2012）随时间追踪儿童皮肤，发现发作与*金黄色葡萄球菌*的暴发和多样性下降相关。Nakatsuji 等（2017）显示共生皮肤细菌能产生针对*金黄色葡萄球菌*的抗菌物质，而在湿疹中这些物质不足，因此恢复共生菌是活跃的研究方向。
+- **痤疮。** 长期被归咎于*痤疮丙酸杆菌（Cutibacterium acnes）*，如今痤疮被理解为涉及这种正常共生菌的*平衡*与菌株构成，而非单纯其存在与否；Fitz-Gibbon 等（2013）显示特定菌株群体与痤疮相对于健康皮肤相关。
 - 这些是正在研究的关联与机制；微生物组只是遗传、免疫与环境之外的因素之一。
 
 ## 「益生菌」护肤与活菌疗法
