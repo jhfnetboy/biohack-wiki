@@ -27,6 +27,10 @@ sources:
     title: "Mori K et al. (2009). Improving effects of Yamabushitake (Hericium erinaceus) on mild cognitive impairment: double-blind placebo-controlled trial. Phytother Res 23(3):367-72"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40959699/"
+    title: "Menon A et al. (2025). Benefits, side effects, and uses of Hericium erinaceus as a supplement: systematic review. Front Nutr 12:1641246"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38004235/"
     title: "Docherty S et al. (2023). Acute and chronic effects of lion's mane on cognition, stress and mood in young adults: pilot RCT. Nutrients 15(22):4842"
     accessed: "2026-12-10"
@@ -86,6 +90,10 @@ Docherty 等（2023）在健康年轻成人中测试急性与 28 天效应（平
 ### 急性标准化子实体提取物 — 2025 RCT
 
 Surendran 等（2025）发现急性标准化子实体提取物相对安慰剂对综合整体认知或情绪**无显著效应**。在单项测验上，90 分钟钉板表现改善。作者结论获益可能任务特异，并呼吁慢性试验与更好药代表征。
+
+### 系统评价背景 — Menon 2025
+
+Menon 等（2025）系统评价 *H. erinaceus* 作为补充剂的用途、报告获益与副作用（含稀疏认知 RCT/试点）。有助于梳理文献；**不能**把上述小样本/混杂人体 RCT 升级为决定性健康成人认知声称。
 
 ## 争议与未决问题
 

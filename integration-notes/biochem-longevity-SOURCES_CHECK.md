@@ -195,3 +195,5 @@ esummary OK for new deepen PMIDs: 37994989, 38871717, 19016404, 31542391, 362164
 - 2026-12-10 19:38 Asia/Bangkok: apoB Sniderman 2024 UKB residual detail + Richardson 2020 multivariable MR (PMID 32203549); spermidine/metformin/rapamycin/urolithin ZH English cleanup.
 
 - 2026-12-10 19:39 Asia/Bangkok: Berberine Zhao 2023 sex-specific meta (PMID 37598753); acarbose Strong 2022 rapamycin+acarbose ITP combo (PMID 36179270); ZH metformin/rapamycin/urolithin limits polish.
+
+- 2026-12-10 19:39 Asia/Bangkok: Lions mane Menon 2025 SR (PMID 40959699); acarbose EN Combination ITP Strong 2022 section fixed.

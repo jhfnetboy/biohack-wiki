@@ -86,6 +86,10 @@ Acarbose slows intestinal carbohydrate digestion via α-glucosidase inhibition, 
 
 Herrera et al. (2023) examined early vs late-life acarbose (and rapamycin) on physical performance and cardiac structure — useful for timing hypotheses, still in mice.
 
+## Combination ITP note
+
+- **Strong et al. (2022).** ITP report on lifespan benefits for **rapamycin plus acarbose** (and for captopril) in genetically heterogeneous mice — combination geroscience signal, still animal multi-site work. Does **not** create a human longevity indication or a stacking protocol.
+
 ## Human context
 
 - **Diabetes care:** Acarbose's approved role is glycemic control in type 2 diabetes per labeling (GI side effects are clinically familiar). That indication is unrelated to claiming lifespan extension.
@@ -104,6 +108,7 @@ Herrera et al. (2023) examined early vs late-life acarbose (and rapamycin) on ph
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Extends HET3 mouse lifespan (male &gt; female) | D→C (replicated ITP) | Harrison 2014, 2019 |
+| Rapamycin+acarbose combo lifespan (mice) | D (ITP combo) | Strong 2022 |
 | Approved T2D drug (labeled use) | A (regulatory) | DailyMed / labels |
 | Proven human longevity therapy | Not supported | — |
 

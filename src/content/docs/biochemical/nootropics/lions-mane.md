@@ -27,6 +27,10 @@ sources:
     title: "Mori K et al. (2009). Improving effects of Yamabushitake (Hericium erinaceus) on mild cognitive impairment: double-blind placebo-controlled trial. Phytother Res 23(3):367-72"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40959699/"
+    title: "Menon A et al. (2025). Benefits, side effects, and uses of Hericium erinaceus as a supplement: systematic review. Front Nutr 12:1641246"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38004235/"
     title: "Docherty S et al. (2023). Acute and chronic effects of lion's mane on cognition, stress and mood in young adults: pilot RCT. Nutrients 15(22):4842"
     accessed: "2026-12-10"
@@ -87,6 +91,10 @@ Docherty et al. (2023) tested acute and 28-day effects in healthy young adults (
 ### Acute standardised fruiting-body extract — 2025 RCT
 
 Surendran et al. (2025) found **no significant effect** on composite global cognition or mood versus placebo after acute standardised fruiting-body extract. On individual tests, pegboard performance improved at 90 minutes. Authors conclude benefits may be task-specific and call for chronic trials and better pharmacokinetic characterisation.
+
+### Systematic review context — Menon 2025
+
+Menon et al. (2025) systematically review supplement uses, reported benefits and side effects of *H. erinaceus*, including sparse RCTs/pilots on cognition. Useful map of the literature; does **not** upgrade the small/mixed human RCTs above to definitive healthy-adult cognition claims.
 
 ## Controversies and open questions
 
