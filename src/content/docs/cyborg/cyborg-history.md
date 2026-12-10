@@ -77,6 +77,11 @@ sidebar:
 | Grindhouse Circadia | 2013 | Tim Cannon subdermal biosensor (museum/Guinness) |
 | Grindfest culture | 2010s–2020s | Community meetup coverage (ABC 2025) |
 
+
+## Term origin (1960)
+
+Clynes & Kline coined “cyborg” in 1960 for artificially enhanced humans adapted to extreme environments (spaceflight context). Popular culture later stretched the word to cover consumer implants and medical prostheses. This wiki keeps medical devices, grinders, and speculative futures in separate evidence buckets.
+
 ## Academic and cultural origins
 
 Manfred Clynes and Nathan Kline introduced “cyborg” in 1960 in the astronautics literature as a human augmented for extraterrestrial environments. Later popular culture expanded the word far beyond that paper.
