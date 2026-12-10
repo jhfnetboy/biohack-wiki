@@ -26,6 +26,10 @@ sources:
     title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26809497/"
+    title: "Stout MB et al. (2017). 17α-Estradiol alleviates age-related metabolic and inflammatory dysfunction in male mice without feminization. J Gerontol A 72(1):3-15"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31353414/"
     title: "Mau T et al. (2020). ITP lifespan drugs and adipose tissue inflammation in aging (rapamycin, acarbose, 17α-estradiol). J Gerontol A 75(1):89-98"
     accessed: "2026-12-10"
@@ -90,6 +94,8 @@ Santín-Márquez et al. (2026) review 17α-E2 as a mildly feminising estrogen wi
 
 Site-to-site heterogeneity mattered in 2014 (stronger benefit at one site). Body-weight changes did not fully explain the sex difference.
 
+- **Stout et al. (2017).** Male mice: 17α-E2 reduced body mass, visceral adiposity and ectopic lipid without losing lean mass; improved fasting glucose/insulin/HbA1c and clamp glucose disposal; lowered visceral/circulating inflammatory mediators; activated AMPKα and reduced mTORC1 in visceral fat (not liver/quadriceps) — tissue-selective vs generalised caloric restriction. Authors report **no feminization or cardiac dysfunction** in this model. Mechanistic/metabolic companion to ITP lifespan results — still **animal** evidence, not a human therapeutic.
+
 ## Controversies and open questions
 
 - **Translation:** Mouse ITP wins do not imply safe or effective human use; estrogenic agents carry sex-specific risks.
@@ -102,6 +108,7 @@ Site-to-site heterogeneity mattered in 2014 (stronger benefit at one site). Body
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Extends male HET3 mouse lifespan (ITP) | D (animal multi-site) | Harrison 2014; Strong 2016 |
+| Stout 2017: male metabolic/inflammatory improvements without feminization | C (animal) | Stout 2017 |
 | Extends female mouse lifespan | Not supported in ITP reports above | Harrison 2014 |
 | Proven human longevity drug | Not supported | — |
 
