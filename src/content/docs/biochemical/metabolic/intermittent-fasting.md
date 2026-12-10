@@ -1,0 +1,99 @@
+---
+title: "Intermittent fasting and time-restricted eating"
+titleZh: "间歇性禁食与限时进食"
+description: "TREAT, calorie-restriction comparison, and an umbrella review of intermittent fasting meta-analyses: weight effects are real but often similar to calorie restriction, and evidence quality is uneven."
+entityType: "topic"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "TRE"
+  - "time-restricted eating"
+  - "alternate-day fasting"
+  - "IF"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Behavioural pattern, not a drug. No medicine approval applies."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32986097/"
+    title: "Lowe DA et al. (2020). TREAT RCT: time-restricted eating and weight loss. JAMA Intern Med 180(11):1491-1499"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35443107/"
+    title: "Liu D et al. (2022). Calorie restriction with or without time-restricted eating in weight loss. N Engl J Med 386(16):1495-1504"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34919135/"
+    title: "Patikorn C et al. (2021). Intermittent fasting umbrella review of meta-analyses of RCTs. JAMA Netw Open 4(12):e2139558"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33616599/"
+    title: "Weiss EJ et al. (2021). Caution against overinterpreting TRE results — reply. JAMA Intern Med 181(6):878"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=time-restricted%20eating"
+    title: "ClinicalTrials.gov search: time-restricted eating (1,064 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39454570/"
+    title: "Li L et al. (2024). Low-carbohydrate diet and TRE feeding RCT. Cell Rep Med 5(11):101801"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42124054/"
+    title: "Couto-Alfonso S et al. (2026). Intermittent fasting and healthy aging in older adults: systematic review. Nutrients 18(9)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26571283/"
+    title: "Jane L et al. (2015). Intermittent fasting interventions for overweight/obesity: systematic review protocol. JBI Database System Rev Implement Rep 13(10):60-8"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 14
+---
+
+Intermittent fasting (IF) and time-restricted eating (TRE) limit *when* food is eaten. Social media often credits them with unique metabolic magic beyond calorie cut. Head-to-head trials and an umbrella review paint a more modest picture. This page covers those results. It gives no fasting schedules.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| TRE better than eating across the day (TREAT)? | No significant between-group weight difference. | RCT |
+| TRE better than daily calorie restriction (Liu 2022)? | Not significantly (net −1.8 kg, CI crossed 0). | RCT |
+| Umbrella review of IF metas? | Some benefits, but most associations low-quality evidence. | Umbrella review |
+
+## Human evidence
+
+- **TREAT (Lowe et al. 2020).** 116 adults with overweight/obesity. TRE weight −0.94 kg; consistent meal timing −0.68 kg; between-group difference −0.26 kg (−1.30 to 0.78). Not more effective than eating throughout the day. Appendicular lean mass index fell more with TRE in the in-person subset.
+- **Liu et al. (2022).** 139 adults with obesity randomised to calorie restriction with or without time restriction; 118 completed 12 months. Weight −8.0 kg (TRE+CR) vs −6.3 kg (daily CR); net −1.8 kg (−4.0 to 0.4), not significant. Waist, BMI, fat, lean mass, blood pressure and metabolic risk factors were consistent with the primary result.
+- **Patikorn et al. (2021).** Umbrella of 11 meta-analyses (130 RCTs). 28 of 104 associations were statistically significant for BMI, weight, fat mass, lipids, glucose, insulin, HOMA-IR or blood pressure; IF also associated with reduced fat-free mass. Only one association had high-quality evidence (modified alternate-day fasting for 1–2 months and BMI). Most significant findings were low or very low quality.
+
+On 10 December 2026, ClinicalTrials.gov listed 1,064 records for "time-restricted eating".
+
+## Controversies
+
+- **Calories still count.** When intake is matched, timing alone has not clearly outperformed ordinary restriction in the trials above.
+- **Lean mass.** Some analyses show fat-free mass loss — relevant for older adults.
+- **Religious fasting and clinical eating disorders** are outside this page.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| TRE beats unrestricted timing for weight (TREAT) | A, not supported | Lowe 2020 |
+| Adding TRE beats calorie restriction alone | A, not supported | Liu 2022 |
+| IF associated with weight/metabolic changes in metas | A/B, often low-quality evidence | Patikorn 2021 |
+
+## Limits
+
+No fasting windows, "autophagy protocols", or medical fasting advice.
+
+## See also
+
+- [Ketosis and ketone esters](/biochemical/metabolic/ketosis-ketone-esters/)
+- [Insulin resistance](/biochemical/metabolic/insulin-resistance/)
+- [Metabolic health overview](/biochemical/metabolic/)
