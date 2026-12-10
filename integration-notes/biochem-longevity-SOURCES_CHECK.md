@@ -245,3 +245,6 @@ Unique PubMed IDs under biochemical + goals/longevity (EN+ZH): **360**. EN topic
 
 EN biochemical + goals/longevity unique PubMed IDs now **~383** (up from ~360 earlier this evening) after deepening batches (Bitto/Bannister, Zhu senolytics, Birks/Downey/Dong, Badve/Ravussin/Sniderman Circ Res, Trepanowski/Ziegler, Barbagallo/Dominguez, Myette-Côté/Croteau, Forbes/Hartmann-Boyce, Forlenza 2011/2016, Chmielewski, Waldron, Andreux, and prior session PMIDs). Full eutils re-verify of the new set not re-run in this note; new citations were fetched live via PubMed eutils before insertion. Forbidden paths (cgm.md, glossary, astro.config, layout, studies/, trials/) untouched. No prices; unapproved-use regimen amounts stripped from abstracts.
 
+## Partial recount — 2026-12-10 20:37 +07
+
+EN biochemical+longevity unique PubMed IDs now **~394**. Continued deepen (Eisenberg spermidine, Prinz/Icel citicoline, Habous clomiphene, Sultana/Hemachandra T-women, Dutta GH, Warrier AAS, Zhao IR, etc.). Forbidden paths untouched.

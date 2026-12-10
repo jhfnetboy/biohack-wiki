@@ -336,3 +336,8 @@ Branch `enrich/biochem-longevity` continues post-995bcc1 deepenings. Recent EN+Z
 
 **Frontmatter preserved:** acarbose/lithium `maturity: clinical-partial`; Blueprint topic/cross-cutting untouched this segment.
 
+## Enrichment progress — 2026-12-10 ~20:37 +07
+
+Additional EN+ZH deepen pushes since ~20:33 note: AAS Warrier 2024; IR Zhao 2021 PCOS NMA; spermidine Eisenberg 2016; citicoline Prinz 2023 + Icel 2026; T-in-women Sultana/Hemachandra; GH Dutta 2022 long-acting AGHD; clomiphene Habous 2018.
+
+**Glossary for integrator:** still none new (glossary.md not edited).
