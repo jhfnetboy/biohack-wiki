@@ -1,7 +1,7 @@
 ---
 title: "Longevity compounds"
 titleZh: "长寿化合物"
-description: "Index for small molecules studied for longevity: NAD+ precursors, rapamycin, metformin, senolytics. Planned pages; no doses or outcome claims here."
+description: "Index of small molecules studied for aging: rapamycin, NAD+ precursors, metformin/TAME, senolytics, urolithin A, spermidine, GlyNAC, AKG and taurine — with ITP and hallmarks links."
 entityType: "navigation"
 domain: "biochemical"
 domains:
@@ -13,22 +13,80 @@ goals:
 maturity: "unknown"
 lastReviewed: "2026-12-10"
 status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19587680/"
+    title: "Harrison DE et al. (2009). Rapamycin extends lifespan in heterogeneous mice. Nature 460(7253):392-5"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27304507/"
+    title: "Barzilai N et al. (2016). Metformin as a tool to target aging. Cell Metab 23(6):1060-1065"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30616998/"
+    title: "Justice JN et al. (2019). Senolytics D+Q IPF pilot. EBioMedicine 40:554-563"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37068054/"
+    title: "Freeberg KA et al. (2023). NAD+ boosting compounds in humans. J Gerontol A Biol Sci Med Sci 78(12):2435-2448"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.nia.nih.gov/research/dab/interventions-testing-program-itp"
+    title: "NIA Interventions Testing Program"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
 
-Small molecules that are not peptides and are studied for slowing aging, such as NAD+ precursors, rapamycin, metformin, and senolytics, are filed in the Biochemical domain. Longevity as a goal is covered at [Extend](/goals/longevity/). This index lists the pages planned for the daily deep-dive work. It states no outcomes.
+Small molecules studied for slowing aging — that are not peptides — are filed here. Longevity as a *goal* is at [Extend](/goals/longevity/). Mouse multi-site testing is summarised at the [NIA ITP](/goals/longevity/nia-itp/). This index states no product rankings and gives no doses.
 
-## Planned pages
+## Pages in this section
 
-- NAD+ and its precursors (NR, NMN): not written yet.
-- Rapamycin (sirolimus) for longevity: not written yet. The [NIA ITP](/goals/longevity/nia-itp/) page covers mouse lifespan testing.
-- Metformin for longevity (TAME): not written yet.
-- Senolytics (dasatinib + quercetin, fisetin): not written yet.
+| Page | What it covers | Headline evidence |
+| --- | --- | --- |
+| [Rapamycin](/biochemical/longevity-compounds/rapamycin/) | mTOR inhibitor; ITP mice; Mannick immune trials | C mice / A immune endpoints |
+| [NAD+ precursors](/biochemical/longevity-compounds/nad-precursors/) | NR, NMN | A: NAD rises; clinical benefit unclear |
+| [Metformin / TAME](/biochemical/longevity-compounds/metformin/) | Diabetes drug as geroscience candidate | B: concept; labeled for T2DM |
+| [Senolytics](/biochemical/longevity-compounds/senolytics/) | D+Q pilots | B: IPF pilots |
+| [Urolithin A](/biochemical/longevity-compounds/urolithin-a/) | Mitophagy postbiotic | A: muscle RCTs |
+| [Spermidine](/biochemical/longevity-compounds/spermidine/) | Autophagy polyamine | C: mech / models |
+| [GlyNAC](/biochemical/longevity-compounds/glynac/) | Glycine + NAC | A: OA RCT |
+| [Alpha-ketoglutarate](/biochemical/longevity-compounds/alpha-ketoglutarate/) | CaAKG mice | C: mouse |
+| [Taurine](/biochemical/longevity-compounds/taurine/) | 2023 Science perspective | C/E |
+
+## Origins: a short timeline
+
+| Year | Event | Source |
+| --- | --- | --- |
+| 2009 | ITP: rapamycin extends lifespan when started late in life. | Harrison 2009 |
+| 2014–2018 | Mannick trials: mTOR/TORC1 inhibition and elderly immune function. | Mannick 2014, 2018 |
+| 2016 | Barzilai et al. propose metformin / TAME framing. | Barzilai 2016 |
+| 2018 | Martens: NR elevates NAD+ in older adults. | Martens 2018 |
+| 2019 | First-in-human D+Q senolytic pilot in IPF. | Justice 2019 |
+| 2020 | CaAKG mouse lifespan / morbidity paper. | Asadi Shahmirzadi 2020 |
+| 2021–2023 | NMN clamp study; GlyNAC RCT; Freeberg NAD review. | Yoshino 2021; Kumar 2023; Freeberg 2023 |
+| 2022 | Urolithin A muscle RCTs. | Singh 2022; Liu 2022 |
+
+## Landmark papers
+
+1. Harrison DE et al. (2009). Rapamycin lifespan. [PMID 19587680](https://pubmed.ncbi.nlm.nih.gov/19587680/)
+2. Mannick JB et al. (2014). mTOR and vaccine response. [PMID 25540326](https://pubmed.ncbi.nlm.nih.gov/25540326/)
+3. Barzilai N et al. (2016). Metformin to target aging. [PMID 27304507](https://pubmed.ncbi.nlm.nih.gov/27304507/)
+4. Martens CR et al. (2018). NR elevates NAD+. [PMID 29599478](https://pubmed.ncbi.nlm.nih.gov/29599478/)
+5. Justice JN et al. (2019). D+Q IPF pilot. [PMID 30616998](https://pubmed.ncbi.nlm.nih.gov/30616998/)
+6. Asadi Shahmirzadi A et al. (2020). CaAKG mice. [PMID 32877690](https://pubmed.ncbi.nlm.nih.gov/32877690/)
+7. Yoshino M et al. (2021). NMN insulin sensitivity. [PMID 33888596](https://pubmed.ncbi.nlm.nih.gov/33888596/)
+8. Strong R et al. (2022). Rapamycin + acarbose ITP. [PMID 36179270](https://pubmed.ncbi.nlm.nih.gov/36179270/)
+9. Singh A et al. (2022). Urolithin A RCT. [PMID 35584623](https://pubmed.ncbi.nlm.nih.gov/35584623/)
+10. Freeberg KA et al. (2023). NAD+ boosters review. [PMID 37068054](https://pubmed.ncbi.nlm.nih.gov/37068054/)
+11. Kumar P et al. (2023). GlyNAC RCT. [PMID 35975308](https://pubmed.ncbi.nlm.nih.gov/35975308/)
+12. López-Otín C et al. (2023). Hallmarks of aging. [PMID 36599349](https://pubmed.ncbi.nlm.nih.gov/36599349/)
 
 ## Linked elsewhere
 
 - [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
-- [NIA Interventions Testing Program](/goals/longevity/nia-itp/)
+- [NIA ITP](/goals/longevity/nia-itp/)
+- [Calorie restriction](/goals/longevity/calorie-restriction/)
+- [Peptides](/peptides/)
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

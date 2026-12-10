@@ -1,7 +1,7 @@
 ---
 title: "衰老的十二个标志（2023）"
 titleZh: "衰老的十二个标志（2023）"
-description: "PubMed 摘要“Hallmarks of aging: An expanding universe”（36599349）中列出的十二个衰老标志。"
+description: "López-Otín 2023 的十二个衰老标志——从基因组不稳定到生态失调——作为导航化合物与目标页面的框架，而非治疗菜单。本页不是医疗建议。"
 entityType: "topic"
 domain: "cross-cutting"
 domains:
@@ -13,51 +13,70 @@ goals:
   - enhance
   - extend
 maturity: "research"
-lastReviewed: "2026-11-20"
+lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
   - url: "https://pubmed.ncbi.nlm.nih.gov/36599349/"
-    title: "Hallmarks of aging: An expanding universe. PubMed 36599349"
-    accessed: "2026-11-20"
+    title: "López-Otín C et al. (2023). Hallmarks of aging: An expanding universe. Cell (PMID 36599349)"
+    accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40773213/"
+    title: "Kritchevsky SB et al. (2025). Geroscience: a translational review. JAMA 334(12):1094-1102"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19587680/"
+    title: "Harrison DE et al. (2009). Rapamycin lifespan in mice (nutrient-sensing / mTOR example). Nature 460(7253):392-5"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30616998/"
+    title: "Justice JN et al. (2019). Senolytics D+Q pilot (cellular senescence example). EBioMedicine 40:554-563"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31303390/"
+    title: "Kraus WE et al. (2019). CALERIE (nutrient-sensing / CR example). Lancet Diabetes Endocrinol 7(9):673-683"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37068054/"
+    title: "Freeberg KA et al. (2023). NAD+ precursors review (mitochondrial / metabolic aging). J Gerontol A Biol Sci Med Sci 78(12):2435-2448"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27304507/"
+    title: "Barzilai N et al. (2016). Metformin as a tool to target aging. Cell Metab 23(6):1060-1065"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.nia.nih.gov/research/dab/interventions-testing-program-itp"
+    title: "NIA Interventions Testing Program"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 2
 pmid: "36599349"
 ---
 
-PubMed 记录 36599349 是题为“Hallmarks of aging: An expanding universe”的综述。下面十二个名称抄自该摘要。它们是一套提议的框架，不是治疗菜单。
+PubMed 记录 36599349 是题为“Hallmarks of aging: An expanding universe”的综述。下列十二个名称来自该摘要。它们是提出的框架，不是治疗菜单。本页不是医疗建议。
 
-## 已打开的来源怎么说
+## 打开的来源怎么说
 
-- 摘要说，一个标志应当表现出与年龄相关的变化，在实验中被加强时会加速衰老，并且在加以干预时有机会减缓、停止或逆转衰老。
-- 摘要列出的十二个标志是：基因组不稳定、端粒损耗、表观遗传改变、蛋白稳态丧失、巨自噬受损、营养感知失调、线粒体功能障碍、细胞衰老、干细胞耗竭、细胞间通讯改变、慢性炎症和菌群失调。
-- 摘要说这些标志彼此关联，也与提议中的健康标志相关：空间区室化、稳态维持和对压力的适当反应。
+- 摘要称一个标志应显示与年龄相关的表现，实验上强化时应加速衰老，干预时应有机会减缓、停止或逆转衰老。
+- 摘要中的十二个标志是：基因组不稳定、端粒磨损、表观遗传改变、蛋白稳态丧失、巨自噬失能、营养感知失调、线粒体功能障碍、细胞衰老、干细胞耗竭、细胞间通讯改变、慢性炎症与生态失调。
+- 摘要称各标志相互关联，并与健康标志（空间区隔、稳态维持、充分应激反应）相连。
 
-## 标志与方法领域
+## 按方法域导航（编辑地图）
 
-下表是为了导航做的编辑对应。2023 年那篇论文并没有按这些领域给标志分类。
-
-| 衰老标志 | 本维基的归档位置 |
+| 标志 | 本站归档位置 |
 | --- | --- |
-| 基因组不稳定、端粒损耗 | [基因](/zh-cn/genetic/)、[细胞与再生](/zh-cn/cellular/) |
-| 表观遗传改变 | [基因](/zh-cn/genetic/)中的时钟，[细胞与再生](/zh-cn/cellular/)中的重编程 |
-| 蛋白稳态丧失、巨自噬受损 | [生化小分子](/zh-cn/biochemical/)、[环境信号](/zh-cn/lifestyle/) |
-| 营养感知失调 | [生化小分子](/zh-cn/biochemical/)、[肽](/zh-cn/peptides/)、[环境信号](/zh-cn/lifestyle/) |
-| 线粒体功能障碍 | [生化小分子](/zh-cn/biochemical/)、[肽](/zh-cn/peptides/) |
-| 细胞衰老 | [细胞与再生](/zh-cn/cellular/)，清除衰老细胞的小分子在[生化小分子](/zh-cn/biochemical/) |
-| 干细胞耗竭 | [细胞与再生](/zh-cn/cellular/) |
-| 细胞间通讯改变 | [肽](/zh-cn/peptides/) |
-| 慢性炎症 | [生化小分子](/zh-cn/biochemical/)、[微生物组](/zh-cn/microbiome/) |
-| 菌群失调 | [微生物组](/zh-cn/microbiome/) |
-| 测量生物年龄 | [量化自我](/zh-cn/quantified-self/)、[基因](/zh-cn/genetic/)中的时钟 |
-
-## 这里没有写的内容
-
-本页不推荐清单上的任何干预。NIA 干预测试计划页面在本草稿中没有取回，因此不写小鼠寿命结果。
-
-本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
+| 基因组不稳定、端粒磨损 | [遗传](/zh-cn/genetic/)、[细胞](/zh-cn/cellular/) |
+| 表观遗传改变 | [遗传](/zh-cn/genetic/) 时钟、[细胞](/zh-cn/cellular/) 重编程 |
+| 蛋白稳态丧失、巨自噬失能 | [生物化学](/zh-cn/biochemical/)、[亚精胺](/zh-cn/biochemical/longevity-compounds/spermidine/) |
+| 营养感知失调 | [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/)、[二甲双胍](/zh-cn/biochemical/longevity-compounds/metformin/)、[热量限制](/zh-cn/goals/longevity/calorie-restriction/) |
+| 线粒体功能障碍 | [NAD+ 前体](/zh-cn/biochemical/longevity-compounds/nad-precursors/)、[尿石素 A](/zh-cn/biochemical/longevity-compounds/urolithin-a/) |
+| 细胞衰老 | [衰老细胞清除剂](/zh-cn/biochemical/longevity-compounds/senolytics/) |
+| 测量生物学年龄 | [量化自我](/zh-cn/quantified-self/)、[遗传](/zh-cn/genetic/) 时钟 |
 
 ## 另见
 
-- [长寿](/zh-cn/goals/longevity/)
+- [长寿化合物](/zh-cn/biochemical/longevity-compounds/)
 - [NIA 干预测试计划](/zh-cn/goals/longevity/nia-itp/)
+- [延寿目标](/zh-cn/goals/longevity/)
+
+本页不提供剂量或产品购买信息。

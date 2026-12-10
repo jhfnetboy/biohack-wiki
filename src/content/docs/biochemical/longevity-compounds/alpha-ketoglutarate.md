@@ -1,0 +1,94 @@
+---
+title: "Alpha-ketoglutarate (CaAKG)"
+titleZh: "α-酮戊二酸（CaAKG）"
+description: "TCA-cycle metabolite studied as CaAKG in mice for lifespan and morbidity compression: Asadi Shahmirzadi 2020 findings, and the absence of definitive human longevity outcome trials."
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "AKG"
+  - "CaAKG"
+  - "alpha ketoglutarate"
+compoundClass:
+  - "TCA cycle metabolite / calcium salt supplement"
+evidenceLevel: "C"
+layer: "intervene"
+goals:
+  - extend
+maturity: "research"
+regulatoryStatus: "Sold as a dietary supplement in some markets. Not an FDA-approved aging drug."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32877690/"
+    title: "Asadi Shahmirzadi A et al. (2020). Alpha-ketoglutarate extends lifespan and compresses morbidity in aging mice. Cell Metab 32(3):447-456.e6"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32877686/"
+    title: "Rhoads TW, Anderson RM (2020). Alpha-ketoglutarate, the metabolite that regulates aging in mice (preview). Cell Metab 32(3):323-325"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36599349/"
+    title: "López-Otín C et al. (2023). Hallmarks of aging. PMID 36599349"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40773213/"
+    title: "Kritchevsky SB et al. (2025). Geroscience translational review. JAMA 334(12):1094-1102"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37269831/"
+    title: "Tyshkovskiy A et al. (2023). Distinct longevity mechanisms across and within species. Cell 186(13):2929-2949.e20"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=alpha-ketoglutarate%20aging"
+    title: "ClinicalTrials.gov search: alpha-ketoglutarate aging (checked 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/food/dietary-supplements"
+    title: "FDA. Dietary Supplements landing page"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.nia.nih.gov/research/dab/interventions-testing-program-itp"
+    title: "NIA ITP landing page (context for rigorous mouse lifespan testing)"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 17
+---
+
+Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with fasting, exercise and aging. A calcium salt (CaAKG) extended lifespan and compressed morbidity in a mouse study that drew commercial interest. Human longevity outcomes are not established. This page covers the key mouse paper. It gives no doses.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| Mouse lifespan / healthspan? | CaAKG promoted longer, healthier life with lower inflammatory cytokines (Asadi Shahmirzadi 2020). | Mouse |
+| Human longevity RCT conclusive? | Not established in sources opened. | — |
+
+## Evidence
+
+- **Asadi Shahmirzadi et al. (2020).** CaAKG in C57BL/6 mice associated with longer, healthier life and decreased systemic inflammatory cytokines; authors propose IL-10 induction contributing to benefits.
+- **Rhoads and Anderson (2020).** Preview discussing AKG as a metabolite regulating aging in mice.
+
+## Controversies
+
+- **Single-lab mouse results** are not ITP multi-site replications unless separately tested.
+- **Supplement marketing** often skips the animal-to-human gap.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| CaAKG extends mouse lifespan / compresses morbidity | C | Asadi Shahmirzadi 2020 |
+| AKG supplements proven in humans for longevity | Not supported | — |
+
+## Limits
+
+No doses or "biological age" product claims.
+
+## See also
+
+- [NIA ITP](/goals/longevity/nia-itp/)
+- [GlyNAC](/biochemical/longevity-compounds/glynac/)
+- [Longevity compounds index](/biochemical/longevity-compounds/)

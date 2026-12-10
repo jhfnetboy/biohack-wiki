@@ -1,0 +1,97 @@
+---
+title: "Senolytics (dasatinib + quercetin and related)"
+titleZh: "衰老细胞清除剂（达沙替尼 + 槲皮素等）"
+description: "Drugs and flavonoids proposed to clear senescent cells: first-in-human IPF pilot of D+Q, a later placebo-controlled IPF pilot, and the gap between mouse geroscience and proven human aging benefit."
+entityType: "topic"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "D+Q"
+  - "dasatinib quercetin"
+  - "fisetin"
+  - "senescent cell clearance"
+evidenceLevel: "B"
+layer: "intervene"
+goals:
+  - extend
+maturity: "early-clinical"
+regulatoryStatus: "Dasatinib is an approved oncology drug; quercetin and fisetin are sold as supplements. The D+Q combination is not an FDA-approved aging therapy."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30616998/"
+    title: "Justice JN et al. (2019). Senolytics in idiopathic pulmonary fibrosis: first-in-human open-label pilot. EBioMedicine 40:554-563"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36857968/"
+    title: "Nambiar A et al. (2023). Dasatinib and quercetin in IPF: phase I randomised placebo-controlled pilot on feasibility and tolerability. EBioMedicine 90:104481"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37261678/"
+    title: "Ruggiero AD et al. (2023). Long-term D+Q in nonhuman primates: implications for trial design. Geroscience 45(5):2785-2803"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36599349/"
+    title: "López-Otín C et al. (2023). Hallmarks of aging: an expanding universe. Cell (PMID 36599349)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=dasatinib%20quercetin"
+    title: "ClinicalTrials.gov search: dasatinib quercetin (22 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40773213/"
+    title: "Kritchevsky SB et al. (2025). Geroscience: a translational review. JAMA 334(12):1094-1102"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35343051/"
+    title: "Kulkarni AS et al. (2022). Geroscience-guided drug repurposing. Aging Cell 21(4):e13596"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.nia.nih.gov/research/dab/interventions-testing-program-itp"
+    title: "NIA Interventions Testing Program landing page"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 13
+---
+
+Senolytics are agents proposed to selectively clear senescent cells — a hallmark of aging. The best-known experimental combination is dasatinib (a kinase inhibitor) plus quercetin (a flavonoid), often abbreviated D+Q. Human data so far are small pilots, mostly in idiopathic pulmonary fibrosis (IPF), not healthy longevity seekers. This page covers those pilots. It gives no regimens.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| First-in-human D+Q (IPF)? | Open-label pilot: feasible; physical function improved; pulmonary function unchanged. | Pilot |
+| Placebo-controlled IPF pilot? | Phase I feasibility/tolerability trial published 2023. | Phase I RCT |
+| Proven to extend human lifespan? | No. | — |
+
+## Human evidence
+
+- **Justice et al. (2019).** Open-label pilot in 14 patients with stable IPF. Retention 100%; one serious adverse event. Non-serious events were mostly mild–moderate (respiratory, skin, GI). 6-minute walk, gait speed and chair-stands improved; pulmonary function and frailty index were unchanged. Circulating SASP changes were inconclusive.
+- **Nambiar et al. (2023).** Phase I single-blind, randomised, placebo-controlled pilot of D+Q in IPF focused on feasibility and tolerability.
+
+On 10 December 2026, ClinicalTrials.gov listed 22 records for "dasatinib quercetin".
+
+## Controversies and risks
+
+- **Oncology drug + supplement stacks** carry drug-specific toxicities; dasatinib is not a wellness product.
+- **Function gains in open-label pilots** need confirmation in larger blinded trials.
+- **Fisetin and other "senolytics"** marketed online lack the same depth of human controlled data reviewed here.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| D+Q is feasible to study in IPF | B/A (pilots) | Justice 2019; Nambiar 2023 |
+| Senolytics proven anti-aging therapy in healthy adults | Not supported | — |
+
+## Limits
+
+No intermittent "hit-and-run" schedules, lab panels or product sources.
+
+## See also
+
+- [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
+- [Rapamycin](/biochemical/longevity-compounds/rapamycin/)
+- [Longevity compounds index](/biochemical/longevity-compounds/)

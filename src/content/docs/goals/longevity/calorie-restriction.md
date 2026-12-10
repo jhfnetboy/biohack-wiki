@@ -1,0 +1,90 @@
+---
+title: "Calorie restriction (CALERIE)"
+titleZh: "热量限制（CALERIE）"
+description: "Human CALERIE phase 2 trial: modest achieved restriction, sustained weight and fat loss, improved cardiometabolic risk markers — and what two years of CR does not prove about lifespan."
+entityType: "topic"
+domain: "cross-cutting"
+domains:
+  - "cross-cutting"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - extend
+maturity: "clinical-partial"
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31303390/"
+    title: "Kraus WE et al. (2019). 2 years of calorie restriction and cardiometabolic risk (CALERIE). Lancet Diabetes Endocrinol 7(9):673-683"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37823711/"
+    title: "Das JK et al. (2023). Calorie restriction modulates stress-response and longevity-related genes in human muscle: CALERIE. Aging Cell 22(12):e13963"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41057847/"
+    title: "Dorling JL et al. (2025). Physical activity energy expenditure and healthspan markers during prolonged CR: CALERIE phase 2. Int J Behav Nutr Phys Act 22(1):124"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35443107/"
+    title: "Liu D et al. (2022). Calorie restriction ± time-restricted eating. N Engl J Med 386(16):1495-1504"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34919135/"
+    title: "Patikorn C et al. (2021). Intermittent fasting umbrella review. JAMA Netw Open 4(12):e2139558"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40773213/"
+    title: "Kritchevsky SB et al. (2025). Geroscience translational review. JAMA 334(12):1094-1102"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19587680/"
+    title: "Harrison DE et al. (2009). Rapamycin mouse lifespan (pharmacologic contrast to CR). Nature 460(7253):392-5"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=CALERIE"
+    title: "ClinicalTrials.gov search: CALERIE (checked 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+sidebar:
+  order: 4
+---
+
+Calorie restriction (CR) without malnutrition is the classic non-drug intervention that extends lifespan in many animals. CALERIE is the major randomised human trial of sustained CR in non-obese adults. This page covers its cardiometabolic results. It gives no meal plans.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| Did participants hit 25% CR? | Achieved mean ~11.9% restriction over 2 years. | RCT |
+| Weight / fat? | Sustained −7.5 kg; ~71% of loss was fat mass. | RCT |
+| Cardiometabolic markers? | Improved lipids, blood pressure, CRP, insulin sensitivity. | RCT |
+| Human lifespan proven? | Not by CALERIE (2-year risk markers, not mortality). | — |
+
+## Human evidence
+
+- **Kraus et al. (2019) — CALERIE phase 2 exploratory outcomes.** 218 adults started 25% CR (n=143) or ad libitum control (n=75). Achieved intake reduction 11.9% vs 0.8%; weight −7.5 kg vs +0.1 kg. Persistent improvements in LDL-C, total/HDL ratio, systolic and diastolic blood pressure, CRP and insulin sensitivity index over 2 years.
+- **Das et al. (2023).** Muscle transcriptomic analyses from CALERIE — CR modulates stress-response and longevity-related gene transcription.
+- Related behavioural work: Dorling et al. (2025) examine physical activity energy expenditure during prolonged CR in CALERIE.
+
+## Controversies
+
+- **Adherence gap.** Prescribed 25% vs achieved ~12% matters for interpreting animal-to-human translation.
+- **CR vs TRE.** Timing alone is not the same as energy restriction ([intermittent fasting](/biochemical/metabolic/intermittent-fasting/); Liu 2022).
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Sustained CR improves cardiometabolic risk markers in humans | A | Kraus 2019 |
+| CALERIE proves longer human lifespan | Not supported | — |
+
+## Limits
+
+No calorie targets, fasting schedules or clinical CR programs.
+
+## See also
+
+- [Intermittent fasting](/biochemical/metabolic/intermittent-fasting/)
+- [NIA ITP](/goals/longevity/nia-itp/)
+- [Extend goal](/goals/longevity/)

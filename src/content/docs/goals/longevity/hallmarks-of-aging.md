@@ -1,7 +1,7 @@
 ---
 title: "Twelve hallmarks of aging (2023)"
 titleZh: "衰老的十二个标志（2023）"
-description: "The twelve hallmarks named in the PubMed abstract for “Hallmarks of aging: An expanding universe” (36599349)."
+description: "The twelve hallmarks from López-Otín 2023 — genomic instability through dysbiosis — as a framework for navigating compound and goal pages, not as a treatment menu."
 entityType: "topic"
 domain: "cross-cutting"
 domains:
@@ -13,13 +13,41 @@ goals:
   - enhance
   - extend
 maturity: "research"
-lastReviewed: "2026-11-20"
+lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
   - url: "https://pubmed.ncbi.nlm.nih.gov/36599349/"
-    title: "Hallmarks of aging: An expanding universe. PubMed 36599349"
-    accessed: "2026-11-20"
+    title: "López-Otín C et al. (2023). Hallmarks of aging: An expanding universe. Cell (PMID 36599349)"
+    accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40773213/"
+    title: "Kritchevsky SB et al. (2025). Geroscience: a translational review. JAMA 334(12):1094-1102"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19587680/"
+    title: "Harrison DE et al. (2009). Rapamycin lifespan in mice (nutrient-sensing / mTOR example). Nature 460(7253):392-5"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30616998/"
+    title: "Justice JN et al. (2019). Senolytics D+Q pilot (cellular senescence example). EBioMedicine 40:554-563"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31303390/"
+    title: "Kraus WE et al. (2019). CALERIE (nutrient-sensing / CR example). Lancet Diabetes Endocrinol 7(9):673-683"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37068054/"
+    title: "Freeberg KA et al. (2023). NAD+ precursors review (mitochondrial / metabolic aging). J Gerontol A Biol Sci Med Sci 78(12):2435-2448"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27304507/"
+    title: "Barzilai N et al. (2016). Metformin as a tool to target aging. Cell Metab 23(6):1060-1065"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.nia.nih.gov/research/dab/interventions-testing-program-itp"
+    title: "NIA Interventions Testing Program"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 2
 pmid: "36599349"
@@ -41,23 +69,25 @@ The rows below are an editorial map for navigation. The 2023 paper does not sort
 | --- | --- |
 | Genomic instability, telomere attrition | [Genetic](/genetic/), [Cellular](/cellular/) |
 | Epigenetic alterations | [Genetic](/genetic/) clocks, [Cellular](/cellular/) reprogramming |
-| Loss of proteostasis, disabled macroautophagy | [Biochemical](/biochemical/), [Environmental signals](/lifestyle/) |
-| Deregulated nutrient-sensing | [Biochemical](/biochemical/), [Peptides](/peptides/), [Environmental signals](/lifestyle/) |
-| Mitochondrial dysfunction | [Biochemical](/biochemical/), [Peptides](/peptides/) |
-| Cellular senescence | [Cellular](/cellular/), senolytics under [Biochemical](/biochemical/) |
+| Loss of proteostasis, disabled macroautophagy | [Biochemical](/biochemical/), [Environmental signals](/lifestyle/), [spermidine](/biochemical/longevity-compounds/spermidine/) |
+| Deregulated nutrient-sensing | [Rapamycin](/biochemical/longevity-compounds/rapamycin/), [metformin](/biochemical/longevity-compounds/metformin/), [calorie restriction](/goals/longevity/calorie-restriction/) |
+| Mitochondrial dysfunction | [NAD+ precursors](/biochemical/longevity-compounds/nad-precursors/), [urolithin A](/biochemical/longevity-compounds/urolithin-a/), [peptides](/peptides/) |
+| Cellular senescence | [Senolytics](/biochemical/longevity-compounds/senolytics/), [Cellular](/cellular/) |
 | Stem cell exhaustion | [Cellular](/cellular/) |
 | Altered intercellular communication | [Peptides](/peptides/) |
 | Chronic inflammation | [Biochemical](/biochemical/), [Microbiome](/microbiome/) |
 | Dysbiosis | [Microbiome](/microbiome/) |
 | Measuring biological age | [Quantified self](/quantified-self/), [Genetic](/genetic/) clocks |
 
-## Not stated here
+## Open questions
 
-No intervention on this list is endorsed. The NIA Interventions Testing Program page was not retrieved for this draft, so mouse-lifespan results are not stated.
-
-This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
+- Which hallmark interventions will show **hard human outcomes** (disability-free survival, multimorbidity) rather than biomarkers alone?
+- How should multi-site mouse positives ([NIA ITP](/goals/longevity/nia-itp/)) be prioritised for human trials?
 
 ## See also
 
-- [Longevity](/goals/longevity/)
+- [Longevity compounds](/biochemical/longevity-compounds/)
 - [NIA Interventions Testing Program](/goals/longevity/nia-itp/)
+- [Extend goal](/goals/longevity/)
+
+This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
