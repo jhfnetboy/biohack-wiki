@@ -1,7 +1,7 @@
 ---
 title: "Companies"
 titleZh: "公司"
-description: "基因药物与部分植入公司档案：仅监管与同行评审锚点；不含价格或投资建议。"
+description: "基因药物与部分植入公司档案：仅监管与同行评审锚点；不含价格或投资建议。神经技术条目仍为 stubs。"
 entityType: "navigation"
 domain: "cross-cutting"
 domains:
