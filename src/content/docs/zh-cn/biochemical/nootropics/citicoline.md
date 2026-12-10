@@ -63,6 +63,10 @@ sources:
     title: "Cotroneo AM et al. (2013). Citicoline in mild vascular cognitive impairment: IDEALE study. Clin Interv Aging 8:131-7"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37768938/"
+    title: "Prinz J et al. (2023). Efficacy of citicoline as a supplement in glaucoma patients: systematic review. PLoS One 18(9):e0291836"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
@@ -81,6 +85,7 @@ sidebar:
 | 急性缺血性卒中？ | ICTUS（n=2298）因无效停试；整体恢复相对安慰剂无获益。 | 大型 RCT |
 | 2023 卒中荟萃？ | 胞磷胆碱未改善 NIHSS 或 mRS 终点。 | 荟萃分析 |
 | 健康人“聪明药”用途？ | 营销超前于本页所见的健康志愿者结局试验。 | 缺口 |
+| 青光眼进展减缓？ | 证据不足（Prinz 2023 系统综述）。 | 系统综述 |
 
 ## 作用机制
 
@@ -108,6 +113,8 @@ Sagaro 等（2023）汇总卒中中的含胆碱磷脂（15 项研究，8357 人�
 
 Que 等（2021）系统综述其作为帕金森病辅助治疗。Jasielski（2020）覆盖更广神经科文献。二者都不能替代针对消费者“专注力”声称的现代 RCT。
 
+- **Prinz 等（2023）。** 胞磷胆碱作为青光眼辅助的系统综述（10 项临床研究；n=424；平均随访约 12 个月；总体偏倚风险低至中等）。相对对照在眼压、视野平均偏差（24-2）、RNFL 厚度或 PERG P50–N95 振幅上无显著组间差异；这些终点从基线到末次随访亦未见明确改善。作者结论：证据**不足以**支持胞磷胆碱减缓青光眼进展——在 ICTUS 卒中无效与 Bonvicini 痴呆荟萃质量差之外，进一步 抑制眼科营销主张（PMID: 37768938）。
+
 ## 争议与未决问题
 
 - **质量缺口：** 痴呆荟萃的正向效应建立在低质量原始研究上（Bonvicini 2023）。
@@ -119,6 +126,7 @@ Que 等（2021）系统综述其作为帕金森病辅助治疗。Jasielski（202
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 胞磷胆碱减缓青光眼进展 | 不支持（系统综述） | Prinz 2023 |
 | 可能有助于 MCI/痴呆队列认知（数据质量低） | B/C | Bonvicini 2023 |
 | 轻度血管性认知损害开放研究（IDEALE） | C（开放、非随机） | Cotroneo 2013 |
 | 有效的急性缺血性卒中治疗 | 不支持 | ICTUS 2012；Sagaro 2023 |

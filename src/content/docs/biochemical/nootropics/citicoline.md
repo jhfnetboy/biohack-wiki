@@ -63,6 +63,10 @@ sources:
     title: "Cotroneo AM et al. (2013). Citicoline in mild vascular cognitive impairment: IDEALE study. Clin Interv Aging 8:131-7"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37768938/"
+    title: "Prinz J et al. (2023). Efficacy of citicoline as a supplement in glaucoma patients: systematic review. PLoS One 18(9):e0291836"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
@@ -108,6 +112,8 @@ Sagaro et al. (2023) pooled choline-containing phospholipids in stroke (15 studi
 
 Que et al. (2021) systematically reviewed citicoline as Parkinson's adjuvant therapy. Jasielski (2020) covers a broader neurology landscape (47 eligible articles after screening). Neither replaces dedicated modern RCTs for consumer "focus" claims.
 
+- **Prinz et al. (2023).** Systematic review of citicoline as a glaucoma adjunct (10 clinical studies; n=424; mean follow-up ~12 months; low-to-moderate risk of bias overall). No significant between-group differences vs control for IOP, visual-field mean deviation (24-2), RNFL thickness, or PERG P50–N95 amplitude; no clear improvement from baseline to last follow-up on those endpoints either. Authors conclude evidence is **insufficient** to support citicoline slowing glaucoma progression — tempering ophthalmology marketing claims beside ICTUS stroke futility and Bonvicini’s poor-quality dementia meta (PMID: 37768938).
+
 ## Controversies and open questions
 
 - **Quality gap:** Positive dementia meta-analytic effects sit on low-quality primary studies (Bonvicini 2023).
@@ -119,6 +125,7 @@ Que et al. (2021) systematically reviewed citicoline as Parkinson's adjuvant the
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Citicoline slows glaucoma progression | Not supported (SR) | Prinz 2023 |
 | May aid cognition in MCI/dementia cohorts (low-quality data) | B/C | Bonvicini 2023 |
 | Mild vascular CI open study (IDEALE) | C (open, non-randomised) | Cotroneo 2013 |
 | Effective acute ischaemic stroke therapy | Not supported | ICTUS 2012; Sagaro 2023 |
