@@ -43,6 +43,9 @@ sidebar:
 | [Creatine and cognition](/biochemical/nootropics/creatine/) | Energy-buffer supplement tested for memory | A: memory gain in meta-analyses; EFSA rejected claim |
 | [Prescription stimulants](/biochemical/nootropics/prescription-stimulants/) | Methylphenidate and amphetamines used without ADHD | A: small, domain-specific effects; FDA 2023 warning |
 | [Psychedelic microdosing](/biochemical/nootropics/psychedelic-microdosing/) | Sub-perceptual LSD or psilocybin | A: no difference from placebo in largest trial |
+| [Bacopa monnieri](/biochemical/nootropics/bacopa/) | Ayurvedic memory herb | A: attention/speed signals in meta-analysis |
+| [Ginkgo biloba (GEM)](/biochemical/nootropics/ginkgo/) | Landmark prevention trials | A: does not prevent dementia or slow decline |
+| [Nicotine (non-smoking)](/biochemical/nootropics/nicotine/) | Transdermal nicotine cognition meta | A: attention gain; addiction risk |
 
 ## Origins: a short timeline
 

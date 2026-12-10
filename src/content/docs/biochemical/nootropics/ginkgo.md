@@ -1,0 +1,97 @@
+---
+title: "Ginkgo biloba (GEM trial)"
+titleZh: "银杏（GEM 试验）"
+description: "Ginkgo Evaluation of Memory: large RCTs found no prevention of dementia or slowing of cognitive decline in older adults — a cautionary landmark for botanical nootropics."
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "EGb 761"
+  - "Ginkgo biloba"
+  - "GEM study"
+compoundClass:
+  - "botanical nootropic"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - enhance
+maturity: "commercial"
+regulatoryStatus: "Sold as a dietary supplement in the US. Not FDA-approved to prevent dementia."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19017911/"
+    title: "DeKosky ST et al. (2008). Ginkgo biloba for prevention of dementia: a randomized controlled trial (GEM). JAMA 300(19):2253-62"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20040554/"
+    title: "Snitz BE et al. (2009). Ginkgo biloba for preventing cognitive decline in older adults: a randomized trial. JAMA 302(24):2663-70"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/16627007/"
+    title: "DeKosky ST et al. (2006). GEM study design and baseline data. Contemp Clin Trials 27(3):238-53"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=ginkgo%20biloba%20dementia"
+    title: "ClinicalTrials.gov search: ginkgo biloba dementia (20 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/food/dietary-supplements"
+    title: "FDA. Dietary Supplements landing page"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32709551/"
+    title: "Roberts CA et al. (2020). Cognitive enhancement pharmaceuticals meta-analyses (effect-size context). Eur Neuropsychopharmacol 38:40-62"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34484905/"
+    title: "Cohen PA et al. (2021). Unapproved drugs in cognitive enhancement supplements. Neurol Clin Pract"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24252493/"
+    title: "Kongkeaw C et al. (2014). Bacopa meta-analysis (contrast botanical with larger null trials). J Ethnopharmacol 151(1):528-35"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 17
+---
+
+*Ginkgo biloba* extracts are among the most marketed botanical nootropics. The Ginkgo Evaluation of Memory (GEM) programme tested whether ginkgo prevents dementia or slows cognitive decline in older adults. It did not. This page covers those landmark null results. It gives no doses.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| Prevent all-cause dementia (GEM)? | No (HR 1.12, 0.94–1.33). | Large RCT |
+| Prevent Alzheimer's dementia? | No (HR 1.16, 0.97–1.39). | Large RCT |
+| Slow cognitive decline? | No domain showed a treatment difference. | Large RCT |
+
+## Human evidence
+
+- **DeKosky et al. (2008).** GEM dementia-prevention RCT: 523 incident dementia cases. Dementia rates 3.3 vs 2.9 per 100 person-years (ginkgo vs placebo). HR for all-cause dementia 1.12 (0.94–1.33); for AD 1.16 (0.97–1.39). No effect on progression from MCI. Dropout low; adverse-effect profiles similar.
+- **Snitz et al. (2009).** GEM cognitive-decline analysis: annual decline rates did not differ between ginkgo and placebo in memory, attention, visuospatial, language or executive domains.
+
+On 10 December 2026, ClinicalTrials.gov listed 20 records for "ginkgo biloba dementia".
+
+## Controversies
+
+- **Persistent consumer use** despite null prevention trials.
+- **Bleeding risk discussions** appear in clinical literature; not re-litigated with new primary sources here.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Ginkgo prevents dementia in older adults | A, not supported | DeKosky 2008 |
+| Ginkgo slows cognitive decline | A, not supported | Snitz 2009 |
+
+## Limits
+
+No doses or product advice.
+
+## See also
+
+- [Nootropics overview](/biochemical/nootropics/)
+- [Bacopa](/biochemical/nootropics/bacopa/)
+- [Psychedelic microdosing](/biochemical/nootropics/psychedelic-microdosing/)

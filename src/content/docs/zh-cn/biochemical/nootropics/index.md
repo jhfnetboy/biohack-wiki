@@ -43,6 +43,9 @@ sidebar:
 | [肌酸与认知](/zh-cn/biochemical/nootropics/creatine/) | 用于记忆测试的能量缓冲补充剂 | A：荟萃分析显示记忆提升；EFSA 否决声称 |
 | [处方兴奋剂](/zh-cn/biochemical/nootropics/prescription-stimulants/) | 无 ADHD 者使用哌甲酯和苯丙胺类 | A：效应小且限于特定领域；FDA 2023 警告 |
 | [迷幻药微剂量](/zh-cn/biochemical/nootropics/psychedelic-microdosing/) | 低于感知阈值的 LSD 或裸盖菇素 | A：最大试验中与安慰剂无差别 |
+| [假马齿苋](/zh-cn/biochemical/nootropics/bacopa/) | 阿育吠陀记忆草药 | A：荟萃分析显示注意/速度信号 |
+| [银杏（GEM）](/zh-cn/biochemical/nootropics/ginkgo/) | 里程碑预防试验 | A：不能预防痴呆或减缓下降 |
+| [尼古丁（非吸烟）](/zh-cn/biochemical/nootropics/nicotine/) | 透皮尼古丁认知荟萃 | A：注意力提升；成瘾风险 |
 
 ## 起源：简要时间线
 
