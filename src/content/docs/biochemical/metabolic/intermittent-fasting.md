@@ -67,7 +67,7 @@ Intermittent fasting (IF) and time-restricted eating (TRE) limit *when* food is 
 | Question | Short answer | Evidence |
 | --- | --- | --- |
 | TRE better than eating across the day (TREAT)? | No significant between-group weight difference. | RCT |
-| TRE better than daily calorie restriction (Liu 2022)? | Not significantly (net −1.8 kg, CI crossed 0). | RCT |
+| TRE better than daily calorie restriction (Liu D 2022)? | Not significantly (net −1.8 kg, CI crossed 0). | RCT |
 | Umbrella review of IF metas? | Some benefits, but most associations low-quality evidence. | Umbrella review |
 
 ## Human evidence
@@ -95,7 +95,7 @@ On 10 December 2026, ClinicalTrials.gov listed 1,064 records for "time-restricte
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | TRE beats unrestricted timing for weight (TREAT) | A, not supported | Lowe 2020 |
-| Adding TRE beats calorie restriction alone | A, not supported | Liu 2022 |
+| Adding TRE beats calorie restriction alone | A, not supported | Liu D 2022 |
 | IF associated with weight/metabolic changes in metas | A/B, often low-quality evidence | Patikorn 2021 |
 
 ## Limits
