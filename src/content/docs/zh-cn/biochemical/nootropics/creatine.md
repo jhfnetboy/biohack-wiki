@@ -71,6 +71,10 @@ sources:
     title: "Forbes SC et al. (2021). Meta-analysis: creatine ingestion strategies, lean mass and strength in older adults. Nutrients 13(6)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34662902/"
+    title: "Ostojic SM, Forbes SC. (2022). Perspective: creatine, a conditionally essential nutrient. Adv Nutr 13(1):34-37"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -102,6 +106,8 @@ Rae 等（2003）把肌酸描述为胞质和线粒体中 ATP 与 ADP 的时间�
 - **Almeida 等（2026）。** 健康与表现领域系统评价/荟萃的伞状综述：结局特异信号（含部分力量/功率/瘦体重/体能与部分认知）；耐力/恢复/炎症/心理健康混杂。作者强调**无高 AMSTAR-2 信心综述**、综合间原发研究大量复用，以及长期肾脏安全证据有限（尽管所综合文献中短期 GFR/损伤标志偏中性）。
 
 - **Forbes 等（2021）。** 老年成人抗阻训练期间肌酸 vs 安慰剂的更新荟萃：总体而言，肌酸增强 RT 带来的瘦组织质量与力量增益（主汇总不依赖摄入策略）。亚分析提示力量信号与策略相关；仅训练日使用的方案在其模型中亦有利于瘦组织/力量。属**肌肉/力量路径**，与本页认知荟萃（Avgerinos/Prokopidis）互补——非负荷或“脑增强”配方；不列用量（PMID: 34199420）。
+
+- **Ostojic 与 Forbes（2022）。** 观点文章主张肌酸可能是**条件必需营养素**：内源合成加膳食未必总能满足骨骼肌、脑与心脏相关生长/发育/健康需求。框定膳食肌酸充足性问题，而非证明认知或长寿结局——与本页 Forbes 2021 RT 瘦组织荟萃及 Prokopidis 认知荟萃互补（PMID: 34662902）。
 
 ## 监管
 

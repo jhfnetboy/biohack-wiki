@@ -70,6 +70,10 @@ sources:
     title: "Forbes SC et al. (2021). Meta-analysis: creatine ingestion strategies, lean mass and strength in older adults. Nutrients 13(6)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34662902/"
+    title: "Ostojic SM, Forbes SC. (2022). Perspective: creatine, a conditionally essential nutrient. Adv Nutr 13(1):34-37"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -102,6 +106,8 @@ Rae et al. (2003) describe creatine as a temporal and spatial buffer for ATP and
 
 - **Forbes et al. (2021).** Updated meta-analyses of creatine vs placebo **during resistance training** in older adults: overall, creatine augments lean-tissue mass and strength gains from RT versus placebo (independent of ingestion strategy in the primary pooled contrast). Subanalyses suggest strategy-dependent strength signals, and training-day-only protocols also favoured creatine for lean mass/strength in their models. **Muscle/strength lane** complementary to the cognition metas (Avgerinos/Prokopidis) on this page — not a loading or “brain-boost” recipe; amounts omitted (PMID: 34199420).
 
+- **Ostojic & Forbes (2022).** Perspective arguing creatine may be a **conditionally essential nutrient**: endogenous synthesis plus diet may not always meet needs for growth/development/health across skeletal muscle, brain and heart contexts. Frames dietary creatine adequacy questions rather than proving cognitive or longevity outcomes — companion to Forbes 2021 RT lean-mass meta and Prokopidis cognition metas on this page (PMID: 34662902).
+
 ## Regulation
 
 - **EU.** EFSA's negative 2024 opinion means that application did not support an authorised claim about cognitive function.
@@ -118,6 +124,7 @@ Rae et al. (2003) describe creatine as a temporal and spatial buffer for ATP and
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Creatine may be conditionally essential (perspective) | C (opinion) | Ostojic 2022 |
 | Creatine + RT augments lean mass/strength in older adults | A | Forbes 2021 |
 | Improves memory in healthy adults | A, moderate certainty, heterogeneous | Prokopidis 2023; Xu 2024 |
 | Umbrella confidence high across creatine domains | Not supported (AMSTAR-2) | Almeida 2026 |
