@@ -65,6 +65,10 @@ sources:
     title: "Saffati G et al. (2024). Safety and efficacy of enclomiphene and clomiphene for hypogonadal men. Transl Androl Urol 13(9):1984-1990"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29772111/"
+    title: "Habous M et al. (2018). Clomiphene citrate and hCG both restore testosterone in hypogonadism: short-course RCT. BJU Int 122(5):889-897"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 18
 ---
@@ -95,6 +99,8 @@ sidebar:
 - **Hohl 等（2025）。** 克罗米芬或恩氯米芬对照的 RCT 荟萃分析。SERM 相对安慰剂改善总睾酮（MD 273.76 ng/dL，95% CI 191.87–355.66），并升高 LH、FSH。与睾酮凝胶相比 TT 无显著差异；SERM 比凝胶更能升高 LH/FSH。
 - **Kim 等（2016）、Wiehle 等（2014）、Kaminetsky 等（2013）。** 口服恩氯米芬与外用睾酮在继发性/肥胖性腺功能减退中的随机比较。二者均升高 TT；恩氯米芬升高 LH/FSH 并维持精子浓度，凝胶则降低精子生成。
 
+- **Habous 等（2018）。** 希望保留生育力的性腺功能减退男性短程 RCT（n=282），比较枸橼酸氯米芬、hCG 或联合。三个臂在 3 个月时总睾酮升幅相似（基线约 2.3 nmol/L 至总体约 5.2 nmol/L）；各臂 qADAM 症状评分均改善，联合臂在 3 个月组间分析中高于任一单药。作者结论：当需保留生育力时，单用氯米芬可恢复睾酮，睾酮终点效力与 hCG（±联合）相似——属**男性超说明书语境**；非周期或剂量指南（PMID: 29772111）。
+
 ## 监管
 
 - **克罗米芬（Clomid 及仿制药）。** FDA 批准用于希望妊娠的女性排卵障碍（DailyMed 说明书）。男性性腺功能减退不是说明书适应证。
@@ -112,6 +118,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 保留生育力的性腺减退中氯米芬恢复 TT 似 hCG | B | Habous 2018 |
 | 克罗米芬升高性腺功能减退男性 TT | A/B | Huijben 2022；Hohl 2025 |
 | 恩氯米芬升高 TT 并相对凝胶保留精子 | A | Kim 2016；Wiehle 2014；Kaminetsky 2013 |
 | 恩氯米芬获 FDA 批准 | 不支持 | openFDA Drugs@FDA |

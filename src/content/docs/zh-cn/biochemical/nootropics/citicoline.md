@@ -67,6 +67,10 @@ sources:
     title: "Prinz J et al. (2023). Efficacy of citicoline as a supplement in glaucoma patients: systematic review. PLoS One 18(9):e0291836"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42179665/"
+    title: "Icel E et al. (2026). The use of citicoline in ophthalmology: a systematic review. Beyoglu Eye J 11(1):1-12"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
@@ -114,6 +118,8 @@ Sagaro 等（2023）汇总卒中中的含胆碱磷脂（15 项研究，8357 人�
 Que 等（2021）系统综述其作为帕金森病辅助治疗。Jasielski（2020）覆盖更广神经科文献。二者都不能替代针对消费者“专注力”声称的现代 RCT。
 
 - **Prinz 等（2023）。** 胞磷胆碱作为青光眼辅助的系统综述（10 项临床研究；n=424；平均随访约 12 个月；总体偏倚风险低至中等）。相对对照在眼压、视野平均偏差（24-2）、RNFL 厚度或 PERG P50–N95 振幅上无显著组间差异；这些终点从基线到末次随访亦未见明确改善。作者结论：证据**不足以**支持胞磷胆碱减缓青光眼进展——在 ICTUS 卒中无效与 Bonvicini 痴呆荟萃质量差之外，进一步 抑制眼科营销主张（PMID: 37768938）。
+
+- **Icel 等（2026）。** 胞磷胆碱眼科应用的叙述性系统综述指出研究数量/设计有限，剂量与疗效无明确共识，同时汇总弱视、青光眼与非动脉炎性前部缺血性视神经病变等异质性临床报告中的信号。应对照 **Prinz 2023** 青光眼系统综述“证据不足以减缓进展”的结论——眼科兴趣仍在，但高质量疾病修饰证据仍薄（PMID: 42179665）。
 
 ## 争议与未决问题
 

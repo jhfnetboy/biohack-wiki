@@ -65,6 +65,10 @@ sources:
     title: "Saffati G et al. (2024). Safety and efficacy of enclomiphene and clomiphene for hypogonadal men. Transl Androl Urol 13(9):1984-1990"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29772111/"
+    title: "Habous M et al. (2018). Clomiphene citrate and hCG both restore testosterone in hypogonadism: short-course RCT. BJU Int 122(5):889-897"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 18
 ---
@@ -95,6 +99,8 @@ Clomiphene and enclomiphene are selective estrogen receptor modulators. By reduc
 - **Hohl et al. (2025).** Meta-analysis of RCTs of clomiphene or enclomiphene vs controls. SERM therapy improved total testosterone vs placebo (MD 273.76 ng/dL, 95% CI 191.87–355.66), and also LH and FSH. No significant TT difference vs testosterone gel; SERMs raised LH/FSH more than gel.
 - **Kim et al. (2016), Wiehle et al. (2014), Kaminetsky et al. (2013).** Randomized comparisons of oral enclomiphene with topical testosterone in secondary/obese hypogonadism. Both raised TT; enclomiphene raised LH/FSH and conserved sperm concentration, while gel reduced spermatogenesis.
 
+- **Habous et al. (2018).** Short-course RCT in men with hypogonadism wishing to preserve fertility (n=282) comparing clomiphene citrate, hCG, or combination. Mean total testosterone rose similarly across all three arms by 3 months (baseline ~2.3 nmol/L to ~5.2 nmol/L overall); qADAM symptom scores improved in all arms, with the combination arm higher than either monotherapy at 3 months on intergroup analysis. Authors conclude single-agent clomiphene can restore testosterone when fertility maintenance is desired, with efficacy similar to hCG (± combination) for the testosterone endpoint — **off-label male use context**; not a cycle or dosing guide (PMID: 29772111).
+
 ## Regulation
 
 - **Clomiphene citrate (Clomid and generics).** FDA-approved for ovulatory dysfunction in women desiring pregnancy (DailyMed label). Male hypogonadism is not a labeled indication.
@@ -115,6 +121,7 @@ Clomiphene and enclomiphene are selective estrogen receptor modulators. By reduc
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| CC restores TT similarly to hCG in fertility-preserving hypogonadism | B | Habous 2018 |
 | Clomiphene raises TT in hypogonadal men | A/B | Huijben 2022; Hohl 2025 |
 | Enclomiphene raises TT and preserves sperm vs gel | A | Kim 2016; Wiehle 2014; Kaminetsky 2013 |
 | Enclomiphene is FDA-approved | Not supported | openFDA Drugs@FDA |
