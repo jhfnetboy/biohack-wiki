@@ -95,6 +95,7 @@ Santín-Márquez et al. (2026) review 17α-E2 as a mildly feminising estrogen wi
 Site-to-site heterogeneity mattered in 2014 (stronger benefit at one site). Body-weight changes did not fully explain the sex difference.
 
 - **Stout et al. (2017).** Male mice: 17α-E2 reduced body mass, visceral adiposity and ectopic lipid without losing lean mass; improved fasting glucose/insulin/HbA1c and clamp glucose disposal; lowered visceral/circulating inflammatory mediators; activated AMPKα and reduced mTORC1 in visceral fat (not liver/quadriceps) — tissue-selective vs generalised caloric restriction. Authors report **no feminization or cardiac dysfunction** in this model. Mechanistic/metabolic companion to ITP lifespan results — still **animal** evidence, not a human therapeutic.
+- **Mau et al. (2020).** Compared ITP lifespan drugs’ effects on gonadal white-adipose inflammation in HET3 mice. Rapamycin increased adipose leukocytes/M1 ATMs; **acarbose and 17α-estradiol did not strongly alter** the age-associated adipose-inflammation phenotypes measured — suggesting those two agents may extend lifespan through mechanisms other than damping gWAT inflammation. Useful mechanistic contrast beside Stout 2017’s metabolic improvements.
 
 ## Controversies and open questions
 

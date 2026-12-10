@@ -59,6 +59,10 @@ sources:
     title: "FDA. Dietary Supplements landing page"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23403474/"
+    title: "Cotroneo AM et al. (2013). Citicoline in mild vascular cognitive impairment: IDEALE study. Clin Interv Aging 8:131-7"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
@@ -90,6 +94,8 @@ Jasielski 等（2020）将其描述为参与细胞膜合成，并在神经科、
 
 Bonvicini 等（2023）纳入轻度认知损害、阿尔茨海默病或卒中后痴呆的 7 项研究，均报告认知正向效应；6 项进入荟萃分析。不同敏感性分析中合并标准化均数差介于 0.56（95% CI 0.37–0.75）至 1.57（95% CI 0.77–2.37）。作者认为总体研究质量**差**。Piamonte 等（2020）综述其作为阿尔茨海默病辅助治疗，同样呼吁更好试验。
 
+- **IDEALE（Cotroneo 等 2013）。** 意大利开放多中心：老年轻度血管性认知损害（活性臂 n=265 vs 对照 n=84；MMSE ≥21 且有血管病灶；排除很可能 AD）。活性臂 MMSE 大致稳定并在随访与对照有差异；ADL/IADL 无差异；报告无不良事件。**开放/非随机设计**——不能覆盖 ICTUS 卒中无效或 Bonvicini 痴呆荟萃质量差的告诫。**此处不复述方案用量。**
+
 ### 急性卒中 — ICTUS
 
 Dávalos 等（2012）将 2298 名急性缺血性卒中患者随机分到胞磷胆碱或安慰剂。第三次期中分析因无效停试。整体恢复相似（OR 1.03，95% CI 0.86–1.25；p=0.364）。安全性终点无显著差别。解释：在 ICTUS 条件下，胞磷胆碱对急性缺血性卒中无效。
@@ -114,6 +120,7 @@ Que 等（2021）系统综述其作为帕金森病辅助治疗。Jasielski（202
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
 | 可能有助于 MCI/痴呆队列认知（数据质量低） | B/C | Bonvicini 2023 |
+| 轻度血管性认知损害开放研究（IDEALE） | C（开放、非随机） | Cotroneo 2013 |
 | 有效的急性缺血性卒中治疗 | 不支持 | ICTUS 2012；Sagaro 2023 |
 | 已证实的健康成人促智剂 | 未确立 | — |
 

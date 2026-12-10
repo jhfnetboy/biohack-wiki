@@ -59,6 +59,10 @@ sources:
     title: "FDA. Dietary Supplements landing page"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23403474/"
+    title: "Cotroneo AM et al. (2013). Citicoline in mild vascular cognitive impairment: IDEALE study. Clin Interv Aging 8:131-7"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 20
 ---
@@ -90,6 +94,8 @@ Jasielski et al. (2020) describe citicoline as involved in cell-membrane synthes
 
 Bonvicini et al. (2023) selected seven studies in mild cognitive impairment, Alzheimer's disease or post-stroke dementia. All reported a positive cognitive effect; six entered a meta-analysis. Pooled standardised mean differences ranged from 0.56 (95% CI 0.37–0.75) to 1.57 (95% CI 0.77–2.37) across sensitivity analyses. The authors judged overall study quality **poor**. Piamonte et al. (2020) reviewed citicoline as an Alzheimer's adjunct and likewise called for better trials.
 
+- **IDEALE (Cotroneo et al. 2013).** Open multicentre Italian study in elderly mild vascular cognitive impairment (active n=265 vs control n=84; MMSE ≥21 with vascular lesions; probable AD excluded). Active-arm MMSE stayed roughly stable while differing from controls at follow-up visits; ADL/IADL did not differ; no adverse events recorded as reported. **Open / non-randomised design** — does not override ICTUS stroke futility or Bonvicini’s poor-quality dementia meta caveat. **No regimen amounts reproduced.**
+
 ### Acute stroke — ICTUS
 
 Dávalos et al. (2012) randomised 2298 patients with acute ischaemic stroke (Spain, Portugal, Germany) to citicoline or placebo. The trial stopped for futility at the third interim analysis. Global recovery was similar (OR 1.03, 95% CI 0.86–1.25; p=0.364). Safety endpoints did not differ meaningfully. Interpretation: under ICTUS conditions, citicoline was not efficacious for acute ischaemic stroke.
@@ -114,6 +120,7 @@ Que et al. (2021) systematically reviewed citicoline as Parkinson's adjuvant the
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | May aid cognition in MCI/dementia cohorts (low-quality data) | B/C | Bonvicini 2023 |
+| Mild vascular CI open study (IDEALE) | C (open, non-randomised) | Cotroneo 2013 |
 | Effective acute ischaemic stroke therapy | Not supported | ICTUS 2012; Sagaro 2023 |
 | Proven healthy-adult nootropic | Not established | — |
 
