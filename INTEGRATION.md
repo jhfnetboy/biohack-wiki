@@ -19,6 +19,7 @@ link('Payment implants', '支付植入', 'ชิปชำระเงิน', 'c
 link('MRI and implants', 'MRI 与植入物', 'MRI กับชิปฝัง', 'cyborg/mri-and-implants'),
 link('Cyborg ethics and consent', '赛博格伦理与同意', 'จริยธรรมไซบอร์ก', 'cyborg/cyborg-ethics'),
 link('VeriChip and medical ID', 'VeriChip 与医用身份植入', 'VeriChip', 'cyborg/verichip-and-medical-id'),
+link('Cochlear implants (boundary)', '人工耳蜗（边界）', 'ประสาทหูเทียม', 'cyborg/cochlear-implants'),
 ```
 
 Existing: Overview + Grinder implants (upgraded from stub).
@@ -30,11 +31,11 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | Company | Why | Suggested path |
 | --- | --- | --- |
-| Vertex / CRISPR Therapeutics | Casgevy sponsors | `companies/vertex-crispr-casgevy.md` |
-| Intellia Therapeutics | In-vivo CRISPR TTR | `companies/intellia.md` |
-| Senseonics | Eversense | `companies/senseonics.md` |
 | Biohax / Walletmor | Lifestyle implants (critical, no prices) | propose only |
 | Verve / Lilly | In-vivo PCSK9 deal | `companies/verve-therapeutics.md` |
+| Vertex / CRISPR Therapeutics | Casgevy sponsors | `companies/vertex-crispr-casgevy.md` (**written**) |
+| Intellia Therapeutics | In-vivo CRISPR TTR | `companies/intellia.md` (**written**) |
+| Senseonics | Eversense | `companies/senseonics.md` (**written**) |
 
 ## Glossary terms (for later glossary page — do not edit glossary here)
 

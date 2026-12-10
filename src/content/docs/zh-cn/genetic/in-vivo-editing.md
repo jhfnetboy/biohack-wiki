@@ -57,58 +57,85 @@ sources:
     title: "FDA. Information About Self-Administration of Gene Therapy"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39555828/"
+    title: "Fontana M et al. (2024). CRISPR-Cas9 Gene Editing with Nexiguran Ziclumeran for ATTR Cardiomyopathy. N Engl J Med 391(23):2231-2241"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34012082/"
+    title: "Musunuru K et al. (2021). In vivo CRISPR base editing of PCSK9 durably lowers cholesterol in primates. Nature 593(7859):429-434"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
-
-体内基因编辑把 CRISPR、碱基编辑器等送入患者体内（常经脂质纳米粒），使肝细胞等组织在不取出细胞的情况下被编辑。早期药效学数据对 TTR 敲低很强；后期也出现肝毒性。本页仅供教育。
+体内基因编辑将 CRISPR、碱基编辑器或相关核酸酶递送到患者体内（常经脂质纳米粒），使肝细胞或其他组织在不取出细胞的情况下被编辑。该路径旨在一次性治疗系统性疾病。TTR 敲低的早期药效数据强劲；晚期也出现了肝毒性。本页仅供教育。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| First major human in-vivo CRISPR PD signal | NTLA-2001 day-28 mean serum TTR −52% (0.1 mg/kg) and −87% (0.3 mg/kg). | Gillmore 2021 |
-| Longer ATTR-PN follow-up | nex-z (n=36): mean TTR −90% at day 28, −92% at month 24. | Gillmore 2025 |
-| Phase 3 safety halt | MAGNITUDE paused Oct 2025 after grade 4 liver injury; FDA clinical hold; patient later died. | CGTLive; GEN |
-| Custom neonatal base edit | CPS1 deficiency treated with LNP base editor (Musunuru 2025). | *NEJM* |
-| Big-pharma CVD bet | Lilly agreed to acquire Verve (VERVE-102 PCSK9) on 17 Jun 2025 for ~$1.0B + CVR. | Company PR |
+| 首个主要人体体内 CRISPR 药效信号 | NTLA-2001 第 28 天平均血清 TTR：0.1 mg/kg 降 52%，0.3 mg/kg 降 87%。 | Gillmore 2021 |
+| 更长 ATTR-PN 随访 | nex-z（n=36）：第 28 天 TTR −90%，第 24 月 −92%。 | Gillmore 2025 |
+| III 期安全中断 | MAGNITUDE 于 2025-10 因 4 级肝损伤暂停；FDA 临床搁置；患者随后死亡。 | CGTLive；GEN |
+| 定制新生儿碱基编辑 | CPS1 缺乏用 LNP 碱基编辑治疗（Musunuru 2025）。 | *NEJM* |
+| 大药企心血管押注 | Lilly 于 2025-06-17 同意收购 Verve（VERVE-102 PCSK9），约 10 亿美元 + CVR。 | 公司新闻稿 |
 
 ## 它是什么
 
-Ex vivo editing (Casgevy) modifies cells outside the body. **In vivo** editing packages the editor (mRNA + guide, or other formats) for intravenous or local delivery. Lipid nanoparticles targeting the liver have enabled knockdown of *TTR*. Base editors are being explored for metabolic and cardiovascular genes. Off-target editing, delivery toxicity, and irreversible on-target effects are core issues.
+体外编辑（Casgevy）在体外修饰细胞。**体内**编辑将编辑器（mRNA + 向导或其他形式）包装后静脉或局部递送。靶向肝脏的脂质纳米粒已实现 *TTR* 敲低。碱基编辑器正探索代谢与心血管基因。脱靶编辑、递送毒性与不可逆的靶上效应是核心问题。
 
-## 关键临床项目
+## 关键临床试验项目
 
-### Intellia NTLA-2001 / nexiguran ziclumeran (nex-z)
+### Intellia NTLA-2001 / nexiguran ziclumeran（nex-z）
 
-Gillmore et al. (*NEJM* 2021): small Phase 1 hereditary ATTR polyneuropathy cohort; mild adverse events in the first 28 days; dose-dependent TTR reduction as above (NCT04601051).
+Gillmore 等（*NEJM* 2021）：小规模 I 期遗传性 ATTR 多神经病队列；前 28 天不良事件多为轻度；TTR 下降呈剂量依赖（NCT04601051）。
 
-Gillmore et al. (*NEJM* 2025): 36 patients, mean follow-up 27 months; deep durable TTR reduction; infusion-related reactions in 21; neuropathy scores mostly stable or improved; one death from cardiac amyloidosis and one withdrawal for progressive motor decline reported in that paper’s results section.
+Gillmore 等（*NEJM* 2025）：36 例患者，平均随访 27 个月；TTR 深度持久下降；21 例输液相关反应；神经病变评分多数稳定或改善；该论文结果部分报告 1 例死于心脏淀粉样变、1 例因进行性运动功能下降退出。
 
-**Phase 3 interruption.** CGTLive (27–28 Oct 2025) reported Intellia paused MAGNITUDE (ATTR-CM, NCT06128629) and MAGNITUDE-2 after a patient dosed 30 Sep 2025 developed grade 4 liver transaminases and elevated bilirubin and was hospitalised. GEN (7 Nov 2025) reported the patient’s death, FDA clinical holds, enrollment &gt;650 in MAGNITUDE, and company statements that grade 4 elevations were &lt;1% of enrolled MAGNITUDE patients. Causality and comorbidities remain under evaluation in those reports.
+**III 期中断。** CGTLive（2025-10-27/28）报道 Intellia 在一名于 2025-09-30 给药的患者出现 4 级肝转氨酶升高伴胆红素升高并住院后，暂停 MAGNITUDE（ATTR-CM，NCT06128629）与 MAGNITUDE-2。GEN（2025-11-07）报道该患者死亡、FDA 临床搁置、MAGNITUDE 入组逾 650，以及公司称 MAGNITUDE 入组患者中 4 级升高 <1%。因果与合并症仍在那些报道的评估中。
 
-### Neonatal base editing
+### 新生儿碱基编辑
 
-Musunuru et al. (*NEJM* 2025) described rapid development and two infusions of a customised LNP base-editing therapy for severe CPS1 deficiency, with short-term metabolic improvements and no serious adverse events in the reported window.
+Musunuru 等（*NEJM* 2025）描述为重度 CPS1 缺乏快速开发并两次输注定制 LNP 碱基编辑疗法，报告窗口内短期代谢改善且无严重不良事件。
 
 ### Verve / Lilly
 
-Company PR dated **17 Jun 2025**: Lilly to acquire Verve; lead VERVE-102 in vivo PCSK9 editor in Phase 1b with Fast Track; cash about **$10.50/share (~$1.0B)** plus CVR up to **$3.00/share** (about **$1.3B** total potential).
+公司新闻稿日期 **2025-06-17**：Lilly 收购 Verve；领先项目 VERVE-102 体内 PCSK9 编辑器处于 Ib 期并获 Fast Track；现金约 **每股 10.50 美元（约 10 亿美元）**，另加最高 **每股 3.00 美元** 的 CVR（潜在总额约 **13 亿美元**）。
+
+## 关键试验表
+
+| 项目 | 设计快照 | 药效 / 备注 | 来源 |
+| --- | --- | --- | --- |
+| NTLA-2001 I 期 ATTR-PN（NCT04601051） | 单次静脉 LNP CRISPR | 第 28 天 TTR 按剂量 −52% / −87% | Gillmore *NEJM* 2021 |
+| nex-z ATTR-PN 更长随访 | n=36；平均随访约 27 月 | 第 28 天 TTR −90%；第 24 月 −92% | Gillmore *NEJM* 2025 |
+| nex-z ATTR-CM I 期（同一 NCT） | n=36；≥12 月随访 | 第 28 天 TTR −89%；第 12 月 −90%；92% NYHA 改善或稳定 | Fontana *NEJM* 2024 |
+| MAGNITUDE III 期 ATTR-CM（NCT06128629） | 关键 | 2025-10 因 4 级肝 AE 暂停；随后死亡 / FDA 搁置（媒体） | CGTLive；GEN |
+| 定制新生儿 CPS1 碱基编辑 | n-of-1 | 报告短期代谢改善 | Musunuru *NEJM* 2025 |
+| VERVE-102 PCSK9 | Ib 期 | 体内碱基编辑器；Lilly 收购新闻稿 2025-06-17 | 公司稿；Musunuru 灵长类 Nature 2021（临床前桥接） |
+
+2026-12-10 ClinicalTrials.gov：“NTLA-2001 OR nexiguran” **4** 项；“VERVE-101 OR VERVE-102” **3** 项。
 
 ## 争议与风险
 
-- **Hepatotoxicity** can be life-threatening even when early cohorts look mild.
-- **Irreversibility** of on-target knockout.
-- **Equity and cost** of one-time genetic medicines.
-- Not available as self-administration; FDA prohibits DIY gene-therapy kits.
+- **肝毒性** 即使早期队列看似温和，仍可能危及生命。
+- **靶上敲除的不可逆性。**
+- **一次性基因药物的公平性与费用。**
+- 不可自我给药；FDA 禁止 DIY 基因治疗试剂盒。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| LNP CRISPR can deeply lower serum TTR in humans | A | Gillmore 2021/2025 |
-| Late-stage in-vivo CRISPR can still hit severe liver toxicity | B/regulatory | 2025 MAGNITUDE reports |
-| Individualised in-vivo base editing is technically feasible in a neonate | Early A/case | Musunuru 2025 |
+| LNP CRISPR 可在人体深度降低血清 TTR | A | Gillmore 2021/2025 |
+| 晚期体内 CRISPR 仍可能出现严重肝毒性 | B/监管 | 2025 MAGNITUDE 报道 |
+| 个体化体内碱基编辑在新生儿技术上可行 | 早期 A/病例 | Musunuru 2025 |
+
+## 未决问题
+
+- 在 2025 MAGNITUDE 事件之后，大型 III 期 ATTR-CM 队列的肝毒性率能否低到足以支持有利的获益–风险？
+- 肝靶向 LNP 编辑如何在没有 AAV 样嗜性限制的情况下迁移到肝外组织？
+- 一次性 PCSK9 碱基编辑相对终身单抗或 siRNA，能否显示结局（而不只是 LDL）获益？
+- 快速 n-of-1 新生儿编辑器需要怎样的治理，才不至于速度超过脱靶表征？
 
 ## 边界
 
@@ -116,7 +143,7 @@ Company PR dated **17 Jun 2025**: Lilly to acquire Verve; lead VERVE-102 in vivo
 
 ## 另见
 
-- [Base and prime editing](/zh-cn/genetic/base-and-prime-editing/)
-- [AAV gene therapy](/zh-cn/genetic/aav-gene-therapy/)
+- [碱基编辑与先导编辑](/zh-cn/genetic/base-and-prime-editing/)
+- [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
 - [医疗免责声明](/zh-cn/disclaimer/)

@@ -54,41 +54,37 @@ sources:
 sidebar:
   order: 8
 ---
-
-支付植入把非接触 NFC/RFID 元件放入皮下，使手能像银行卡或手机钱包一样使用。厂商强调便利；批评者追问安全、吊销与医疗风险。**本站不写价格或植入步骤。**
+支付植入是面向非接触支付网络的皮下 NFC 装置，有别于仅门禁的芯片。采用报道存在；独立安全审计稀疏。
 
 ## 一览
 
-| 主张 from sources | Detail | Source |
+| 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Walletmor | British–Polish firm; BBC 2022: company said it sold **>500** payment implants | BBC |
-| BioTeq | UK firm; founder told BBC **>500** implants performed in the UK | BBC |
-| Survey openness | BBC cites 2021 UK/EU survey of **>4,000** people: **51%** would consider an implant | BBC |
-| Physics | Short-range magnetic coupling; not GPS tracking like a phone | BBC interview physics |
-| Spoofing heritage | Earlier medical RFID IDs were cloneable | Halamka 2006 |
+| 与医用 ID 芯片差别 | 支付产品模拟卡/钱包令牌；VeriChip 风格指针查库。 | 产品类别描述 |
+| Walletmor | 公司向 BBC 称售出逾 500 枚（2022）。 | BBC |
+| BioTeq | BBC 文称英国逾 500 例植入主张。 | BBC |
+| 安全 | 令牌化有助，但植入失去“可放入法拉第袋”的便利。 | 二级讨论 |
 
-## 与医用身份芯片的区别
+## 与医用 ID 芯片有何不同
 
-Medical implantable RF transponders (21 CFR 880.6300) store a pointer to health records. Payment implants tokenise or emulate card credentials for merchants. Loss/theft models differ: you cannot freeze a chip as easily as a card without issuer processes, and explant is a procedure.
+医用 ID 应答器常存储查找键。支付植入旨在授权交易。监管路径可能与 II 类患者识别系统不同，尤其当作为消费电子而非医疗器械销售时。
 
 ## 采用快照
 
-BBC (2022) profiles users paying in shops with a wave of the hand and quotes Walletmor’s CEO on beach-to-grocery universality wherever contactless works. Independent (2018) covered Swedish lifestyle RFID including rail tickets via Biohax. Workplace snack payments (AP 2017) were an earlier organisational use case.
+BBC（2022）报道支付芯片创业公司与早期采用者。数字多为公司自述。
 
 ## 争议
 
-- Revocation after relationship or account changes.
-- Pressure to implant for “frictionless” retail.
-- Infection/MRI issues shared with other [RFID implants](/zh-cn/cyborg/rfid-nfc-implants/).
-- Function creep into identity and access.
+- 胁迫与职场捆绑（见[职场微芯片](/zh-cn/cyborg/workplace-microchipping/)）。
+- 盗窃/胁迫下的身体支付凭证。
+- 商家接受度参差。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Commercial payment implants have been sold in the hundreds | Vendor claims via BBC | E |
-| Majority willingness in one 2021 survey | BBC-cited survey | E/secondary |
-| RCTs of health or financial outcomes | No evidence found | — |
+| 支付导向皮下芯片已售予早期采用者 | E/二级 | BBC |
+| 大规模独立安全认证 | 本页未找到 | — |
 
 ## 边界
 
@@ -96,7 +92,6 @@ BBC (2022) profiles users paying in shops with a wave of the hand and quotes Wal
 
 ## 另见
 
-- [RFID and NFC implants](/zh-cn/cyborg/rfid-nfc-implants/)
-- [Workplace microchipping](/zh-cn/cyborg/workplace-microchipping/)
-- [Cyborg ethics and consent](/zh-cn/cyborg/cyborg-ethics/)
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
+- [职场微芯片](/zh-cn/cyborg/workplace-microchipping/)
 - [医疗免责声明](/zh-cn/disclaimer/)

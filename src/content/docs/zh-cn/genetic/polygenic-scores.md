@@ -61,57 +61,55 @@ sources:
 sidebar:
   order: 17
 ---
-
-多基因评分（PRS）把许多常见 DNA 变异合成一个数字，对复杂性状或疾病做相对风险排序。成人研究日增，胚胎筛选营销则有争议。本页区分成人用途、胚胎筛查与消费级基因组学。
+多基因评分（也称多基因风险评分，PRS）把许多常见 DNA 变异合成一个数字，用于复杂性状或疾病的相对风险排序。成人研究日增，胚胎筛选营销则备受争议。本页区分成人研究用途、胚胎筛查与消费级基因组学。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Can PRS identify high-risk adults? | Khera et al. (2018) found 8.0% of people at &gt;3× risk for CAD—about 20× more prevalent than rare monogenic CAD mutations of similar effect. | *Nat Genet* |
-| Embryo PRS (PGT-P)? | ESHG authors (Forzano 2022) called it unproven/unethical; ACMG (2024) does not recommend clinical offering. | EJHG; ACMG |
-| DTC genetics regulation | FDA warned 23andMe (22 Nov 2013); authorised first DTC genetic health risk reports 6 Apr 2017. | FDA letter/archive |
-| 23andMe 2025 | TTAM completed acquisition of PGS/research assets 14 Jul 2025 after Chapter 11. | Nasdaq PR |
-| Trials tagged PRS | 154 ClinicalTrials.gov studies on 10 Dec 2026. | API |
+| PRS 能否识别高风险成人？ | Khera 等（2018）发现 8.0% 人群 CAD 风险 >3×——约为效应相近的罕见单基因 CAD 突变流行率的 20 倍。 | *Nat Genet* |
+| 胚胎 PRS（PGT-P）？ | ESHG 作者（Forzano 2022）称未经验证/不伦理；ACMG（2024）不建议临床提供。 | EJHG；ACMG |
+| DTC 遗传监管 | FDA 警告 23andMe（2013-11-22）；2017-04-06 授权首批 DTC 遗传健康风险报告。 | FDA 信函/档案 |
+| 23andMe 2025 | TTAM 于 2025-07-14 在 Chapter 11 后完成对 PGS/研究资产的收购。 | Nasdaq PR |
+| 标记 PRS 的试验 | 2026-12-10 ClinicalTrials.gov **154** 项。 | API |
 
-## What a polygenic score is
+## 多基因评分是什么
 
-Unlike a single pathogenic variant, a PRS sums weighted effects across thousands to millions of SNPs from genome-wide association studies. Scores are continuous and population-relative. Performance depends on ancestry representation in training data, trait heritability, and clinical context. A high score is a probabilistic risk marker, not a diagnosis.
+与单一致病变异不同，PRS 汇总全基因组关联研究中数千至数百万 SNP 的加权效应。分数连续且相对人群。表现依赖训练数据的祖源代表性、性状遗传率与临床情境。高分是概率性风险标记，不是诊断。
 
-## Adult evidence highlight
+## 成人证据要点
 
-Khera et al. (2018) validated genome-wide polygenic scores for five common diseases. Proportions at greater than threefold risk were **8.0%** (coronary artery disease), **6.1%** (atrial fibrillation), **3.5%** (type 2 diabetes), **3.2%** (IBD), and **1.5%** (breast cancer). For CAD, that high-risk fraction was about **20-fold** more common than carriers of rare monogenic mutations conferring comparable risk in their framing.
+Khera 等（2018）展示基因组宽 PRS 可将常见病风险分层至接近单基因突变的效应量，同时影响更多人。这支持预防研究中的风险沟通，而不是胚胎选择。
 
-## Embryo selection (PGT-P) — not recommended
+## 胚胎选择（PGT-P）——不推荐
 
-Forzano et al. (2022, European Society of Human Genetics-associated authors) argued that marketing PRS on IVF embryos is unproven and ethically problematic, noting limited utility and lack of clinical research in embryos. ACMG’s Social, Ethical and Legal Issues Committee (Grebe et al., *Genetics in Medicine* 2024; EurekAlert summary 23 Feb 2024) concluded there is **insufficient evidence of clinical utility** and **does not recommend** offering PGT-P as a clinical service until further research—including ethical examination—is done.
+Forzano 等（2022，ESHG）称植入前基因检测中的多基因风险评分为未经验证且不伦理的做法。ACMG（2024）不建议临床提供基于 PRS 的胚胎选择。预测区间宽、祖源偏倚与选择压力伦理是核心反对理由。
 
-## Direct-to-consumer genetics
+## 直接面向消费者的遗传学
 
-FDA’s **22 Nov 2013** warning letter ordered 23andMe to stop marketing Personal Genome Service disease claims without authorisation. On **6 Apr 2017** FDA allowed marketing of the first DTC tests providing genetic risk information for certain conditions (ten diseases in contemporaneous coverage). After 23andMe’s March 2025 Chapter 11 filing, **TTAM Research Institute** announced on **14 Jul 2025** that it completed acquisition of the Personal Genome Service and Research Services lines; services continued under TTAM’s statement.
+FDA 2013 年警告限制 23andMe 健康声明；2017 年授权特定 DTC 健康风险报告。公司所有权在 2025 年破产程序后发生变化（TTAM 收购）。DTC 报告不等于临床 PRS 服务。
 
 ## 争议与风险
 
-- **Ancestry bias** — scores trained in European cohorts transfer poorly.
-- **False reassurance / anxiety** without counselling.
-- **Embryo ranking** for complex traits oversells tiny expected differences.
-- **Data privacy** after corporate distress (bankruptcy sale).
+- 祖源偏倚削弱非欧洲人群准确性。
+- 胚胎 PRS 营销走在证据前面。
+- 隐私与保险歧视担忧。
+- 把相对风险误读为命运。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| PRS can stratify adult CAD risk at monogenic-comparable odds for a larger share of people | B | Khera 2018 |
-| Embryo PRS ready for routine clinical use | Not supported | Forzano 2022; ACMG 2024 |
-| DTC disease-risk claims need regulator authorisation in the US | Regulatory | FDA 2013/2017 |
+| PRS 可分层成人常见病风险 | B/A | Khera 2018 等 |
+| 临床胚胎 PRS 选择有充分证据 | 不推荐 / 证据不足 | Forzano 2022；ACMG 2024 |
+| 部分 DTC 健康风险报告受 FDA 授权 | 监管事实 | FDA 2017 |
 
 ## 边界
 
-本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。 It does not interpret any individual’s genetic report.
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤、检测购买指南，也不提供诊所排名。
 
 ## 另见
 
-- [Genetic overview](/zh-cn/genetic/)
-- [Germline editing ethics](/zh-cn/genetic/germline-editing-ethics/)
-- [证据 and safety](/zh-cn/overview/evidence-and-safety/)
+- [表观遗传时钟](/zh-cn/genetic/epigenetic-clocks/)
+- [基因概览](/zh-cn/genetic/)
 - [医疗免责声明](/zh-cn/disclaimer/)

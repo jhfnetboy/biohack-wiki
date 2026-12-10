@@ -88,6 +88,12 @@ Non-neural implants raise familiar bioethics questions with a cybernetic twist: 
 | Consent does not always legalise serious DIY surgery (E&W) | Legal fact | R v BM |
 | Public fully accepts grinder implants | Contested | Heffernan 2022 |
 
+## Open questions
+
+- Where should law draw the line between protected bodily autonomy and criminalisation of serious elective mods?
+- What labour standards make “voluntary” workplace implants meaningfully non-coercive?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It is not legal advice.

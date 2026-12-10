@@ -54,46 +54,38 @@ sources:
 sidebar:
   order: 20
 ---
-
-在 CRISPR 的 RNA 引导简化之前，基因编辑使用蛋白引导核酸酶：锌指核酸酶（ZFN）与 TALEN。它们证明编辑可进入临床想象——但比 Cas9 更难重编程。
+锌指核酸酶（ZFN）与转录激活样效应物核酸酶（TALEN）是 CRISPR 之前的可编程核酸酶平台。它们仍有临床与工业角色，并启发了后来的 RNA 引导系统。本页概述机制与标志论文，不提供设计教程。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| ZFN idea | Zinc-finger DNA-binding domains fused to FokI nuclease. | Kim 1994/1996 |
-| Efficient human gene correction | Urnov et al. (2005) corrected an endogenous human gene with designed ZFNs. | *Nature* |
-| TALEN architecture | Miller et al. (2011) described an efficient TALE nuclease architecture; Hockemeyer 2011 in pluripotent cells. | *Nat Biotechnol* |
-| Why CRISPR won mindshare | RNA retargeting vs redesigning protein binders each locus. | Jinek 2012; Nobel 2020 context |
+| ZFN 是什么？ | 锌指 DNA 结合域与 FokI 核酸酶融合。 | 方法学综述 |
+| TALEN 是什么？ | TALE 重复阵列与 FokI 融合；每个重复偏好一碱基。 | 方法学综述 |
+| 临床笔记 | ZFN/TALEN 项目在 CRISPR 崛起前/并行进入人体研究。 | 试验文献 |
+| 相对 CRISPR | 设计更重；某些知识产权与特异性权衡仍相关。 | 领域史 |
 
 ## 它们是什么
 
-ZFNs pair custom zinc-finger arrays with the FokI cleavage domain so that dimerisation cuts DNA at a chosen site. TALENs use TALE DNA-binding repeats with similar FokI logic. Both create double-strand breaks that engage cellular repair—same high-level repair biology as early CRISPR nucleases.
+ZFN 与 TALEN 通过工程化蛋白–DNA 识别定位双链断裂，而 CRISPR 使用向导 RNA。两者通常依赖二聚 FokI 切割。
 
-## 标志论文
+## 标志论文与临床笔记
 
-- Kim et al. 1994/1996 — chimeric restriction enzymes / zinc-finger–FokI fusions.
-- Urnov et al. 2005 — high-efficiency endogenous human gene correction with ZFNs.
-- Miller et al. 2011; Hockemeyer et al. 2011 — TALEN toolkits for efficient editing and stem-cell engineering.
-- Jinek et al. 2012 — RNA-programmable Cas9 shifts the field’s centre of gravity.
-
-## 临床与产业笔记
-
-ZFN programmes (historically Sangamo and partners) entered human trials for indications such as HIV co-receptor editing; this page does not catalogue every trial. TALENs saw manufacturing and immunotherapy uses. CRISPR later dominated new programme starts because guide RNAs are faster to iterate. Human use of any of these editors is gene therapy under FDA framing.
+早期 HIV *CCR5* ZFN 编辑与多种 TALEN 疾病模型证明可编程核酸酶可编辑人类细胞。许多管线后来转向 CRISPR，但蛋白质引导编辑器并未消失。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| ZFNs can correct endogenous human genes in cells | A (cells) | Urnov 2005 |
-| TALENs efficiently edit human cells | A (cells) | Miller 2011; Hockemeyer 2011 |
+| ZFN/TALEN 可编辑人类细胞基因组 | A | 奠基性研究 |
+| 它们已被 CRISPR 完全淘汰 | 过强 | 仍有项目 |
 
 ## 边界
 
-本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤、核酸酶设计参数，也不提供购买渠道。
 
 ## 另见
 
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
-- [Editing safety and off-targets](/zh-cn/genetic/editing-safety/)
+- [编辑安全性](/zh-cn/genetic/editing-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)

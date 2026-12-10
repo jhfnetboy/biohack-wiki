@@ -71,53 +71,59 @@ sources:
 sidebar:
   order: 3
 ---
-
-RFID 与 NFC 植入是放在皮下（常在手部）的米粒大小无源应答器，用于开门、存身份指针或（某些产品）非接触支付。它们不读取大脑。本页覆盖历史、监管、采用报道与安全。**不描述植入操作或卖家目录。**
+RFID 与 NFC 植入物是米粒大小的被动应答器，置于皮下——通常在手部——用于开门、存储身份指针，或（在部分产品中）非接触支付。它们不读取大脑。本页覆盖历史、监管、采用报道与安全。**不描述植入手法或卖家目录。**
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Early human demo | Kevin Warwick had an RFID-style chip implanted Aug 1998 at Reading (CNN). | CNN 1998 |
-| US device class | Implantable RF transponder systems for patient ID are Class II (21 CFR 880.6300). | eCFR |
-| VeriChip security | Halamka et al. (2006): spoofable; use for identification not authentication. | JAMIA |
-| Workplace trial | Three Square Market (2017): &gt;50 of ~85 staff volunteered; ~$300 chips; BioHax partner. | AP |
-| Sweden scale | Biohax reported &gt;4,000 installs by Oct 2018 (Independent). | Independent |
-| Payment implants | Walletmor told BBC it sold &gt;500 payment chips (2022 article). | BBC |
+| 早期人体演示 | Kevin Warwick 于 1998-08 在 Reading 植入 RFID 类芯片（CNN）。 | CNN 1998 |
+| 美国器械类别 | 用于患者身份识别的植入式射频应答器系统为 II 类（21 CFR 880.6300）。 | eCFR |
+| VeriChip 安全性 | Halamka 等（2006）：可欺骗；宜作识别而非认证。 | JAMIA |
+| 职场试验 | Three Square Market（2017）：约 85 名员工中逾 50 人自愿；芯片约 300 美元；BioHax 合作。 | AP |
+| 瑞典规模 | Biohax 称至 2018-10 逾 4,000 例植入（Independent）。 | Independent |
+| 支付植入 | Walletmor 向 BBC 称售出逾 500 枚支付芯片（2022 文）。 | BBC |
 
 ## 它们是什么
 
-Passive implants harvest power from a nearby reader. RFID and NFC differ mainly by frequency and protocol; consumer “chip in hand” products often use NFC so phones and access readers can interrogate them. Fram et al. (2020) note common placement in the dorsal first web space and list FDA-stated potential risks from the 2004-era approval framing: tissue reaction, migration, information-security compromise, electrical hazards, and MRI incompatibility.
+被动植入从附近读写器取电。RFID 与 NFC 主要差在频率与协议；消费级“手中芯片”产品常用 NFC，以便手机与门禁读写。Fram 等（2020）指出常见位置在第一指蹼背侧，并列出去 2004 年前后批准框架中 FDA 所述潜在风险：组织反应、游走、信息安全受损、电气危害与 MRI 不相容。
 
 ## 历史与产业快照
 
-- **1998.** Warwick’s building-automation demo (CNN).
-- **2004–2008.** VeriChip medical ID product and ethics/security literature (Foster 2008; Halamka 2006).
-- **2017.** Three Square Market “chip party” (AP): voluntary implants for door/computer/snack access; privacy scholars warned about function creep.
-- **2018.** Swedish Biohax scale claim (&gt;4,000) and rail-ticket use narratives (Independent).
-- **2022.** Payment-focused implants (Walletmor; BioTeq &gt;500 UK implants claimed to BBC).
+- **1998.** Warwick 的楼宇自动化演示（CNN）。
+- **2004–2008.** VeriChip 医用身份产品与伦理/安全文献（Foster 2008；Halamka 2006）。
+- **2017.** Three Square Market“芯片派对”（AP）：自愿植入用于门禁/电脑/零食；隐私学者警告功能蔓延。
+- **2018.** 瑞典 Biohax 规模宣称（逾 4,000）与火车票使用叙事（Independent）。
+- **2022.** 支付导向植入（Walletmor；BioTeq 向 BBC 称英国逾 500 例）。
 
-Gangadharbatla (2020, N=1063 survey) modelled acceptance with perceived usefulness, ease of use, self-efficacy, risk and privacy concerns.
+Gangadharbatla（2020，N=1063 调查）用感知有用性、易用性、自我效能、风险与隐私关切建模接受度。
 
-## 监管 and coercion
+## 监管与胁迫
 
-21 CFR 880.6300 defines a Class II implantable RF transponder system that stores a unique electronic ID used to look up health information in a database. Wisconsin’s 2006 law (Network World) banned forcing microchip implantation, with **$10,000 per day** fines until removal—illustrating early US concern about coercion even when voluntary workplace chips later appeared.
+21 CFR 880.6300 定义 II 类植入式射频应答器系统，存储用于在数据库中查找健康信息的唯一电子身份。威斯康星 2006 年法律（Network World）禁止强制植入微芯片，罚款 **每日 10,000 美元** 直至移除——说明即便后来出现自愿职场芯片，美国早期已担忧胁迫。
 
 ## 争议与风险
 
-- **Cloning / spoofing** of static IDs (Halamka 2006).
-- **MRI artefact and migration** concerns (Fram 2020; veterinary RFID MRI data in Baker 2011 is animal evidence only).
-- **Surveillance fears** versus short read-range physics (BBC interview comments).
-- **Infection and foreign-body reaction** as with any implant—quantitative hobbyist complication registries remain sparse in peer-reviewed literature opened for this page.
+- **静态 ID 的克隆 / 仿冒**（Halamka 2006）。
+- **MRI 伪影与游走**关切（Fram 2020；Baker 2011 兽医 RFID MRI 数据仅为动物证据）。
+- **监控恐惧**对短读取距离物理现实（BBC 采访评论）。
+- **感染与异物反应**——与任何植入一样；本页打开的同行评审文献中，爱好者并发症登记仍稀少。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Passive RFID/NFC implants can function as access tokens in humans | B/E | Case series, journalism, device regulation |
-| VeriChip-style IDs are cloneable over the air | B | Halamka 2006 |
-| Forced workplace implants are restricted in some US states | Legal fact | Wisconsin 2006 reporting |
-| Large controlled trials of hobbyist implants for health outcomes | No evidence found | — |
+| 皮下 RFID/NFC 植入可在人体作为门禁令牌工作 | B/E | 病例系列、新闻、器械监管 |
+| VeriChip 类 ID 可空中克隆 | B | Halamka 2006 |
+| 部分美国州限制强制职场植入 | 法律事实 | 威斯康星 2006 报道 |
+| 爱好者植入健康结局的大型对照试验 | 未发现证据 | — |
+
+## 未决问题
+
+- 现代 NFC 支付植入是否改变了 Halamka 时代的仿冒图景，还是静态 UID 在实践中仍可克隆？
+- 爱好者手部芯片相对 II 类医用身份器械的同行评审并发症率是多少？
+- 当拒绝意味着职业代价时，职业健康监管应如何对待“自愿”职场芯片？
+- 哪些 MRI 场强与序列对哪些玻璃胶囊设计在人体中真正安全（兽医数据不能定论）？
 
 ## 边界
 
@@ -125,8 +131,8 @@ Gangadharbatla (2020, N=1063 survey) modelled acceptance with perceived usefulne
 
 ## 另见
 
-- [Grinder implants](/zh-cn/cyborg/grinder-implants/)
-- [Magnet implants](/zh-cn/cyborg/magnet-implants/)
-- [Implant biocompatibility and regulation](/zh-cn/cyborg/implant-biocompatibility-regulation/)
-- [Cyborg overview](/zh-cn/cyborg/)
+- [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)
+- [磁体植入](/zh-cn/cyborg/magnet-implants/)
+- [植入生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)
+- [赛博格概览](/zh-cn/cyborg/)
 - [医疗免责声明](/zh-cn/disclaimer/)

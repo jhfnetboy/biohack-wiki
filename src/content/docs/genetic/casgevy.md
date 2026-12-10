@@ -59,6 +59,14 @@ sources:
     title: "ClinicalTrials.gov NCT03655678 CLIMB THAL-111"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42252696/"
+    title: "Sheth S et al. (2026). Correction of Ineffective Erythropoiesis… after exa-cel in TDT. Am J Hematol 101(8):1969-1979"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04208529"
+    title: "ClinicalTrials.gov NCT04208529 CLIMB-131 long-term follow-up"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -111,6 +119,28 @@ MHRA’s November 2023 interim figures were 28/29 (97%) SCD patients free of sev
 | Exa-cel can eliminate VOCs for ≥12 months in most evaluable SCD patients | A | Frangoul 2024; FDA 2023 |
 | Exa-cel can produce transfusion independence in most evaluable TDT patients | A | Locatelli 2024 |
 | Casgevy is the first approved CRISPR/Cas9 therapy | Regulatory fact | FDA/MHRA |
+
+## Key trials table
+
+| Trial | Population | Key result | Source |
+| --- | --- | --- | --- |
+| CLIMB SCD-121 (NCT03745287) | Severe SCD with VOCs | 29/30 (97%) VOC-free ≥12 mo | Frangoul *NEJM* 2024 |
+| CLIMB THAL-111 (NCT03655678) | TDT | 32/35 (91%) transfusion-independent | Locatelli *NEJM* 2024 |
+| CLIMB-131 long-term + THAL-111 exploratory | TDT iron / erythropoiesis | At Apr 2025 cut: 55/56 (98%) TI ≥12 mo; 38/56 (68%) off iron-removal therapy | Sheth *Am J Hematol* 2026 |
+
+On 10 Dec 2026 ClinicalTrials.gov listed **13** studies matching “exa-cel OR Casgevy OR CTX001”.
+
+## Mechanism (non-protocol)
+
+*BCL11A* represses γ-globin in adult erythroid cells. Disrupting the erythroid enhancer of *BCL11A* with CRISPR/Cas9 reactivates fetal hemoglobin (HbF). Elevated HbF interferes with HbS polymerisation (SCD) and compensates for missing β-globin (TDT). Editing is performed ex vivo on autologous CD34+ HSPCs; the patient then receives myeloablative conditioning and the edited graft—distinct from [in-vivo editing](/genetic/in-vivo-editing/).
+
+## Open questions
+
+- How durable is VOC-free / transfusion-independent status beyond the published medians (~19–20 months in the 2024 *NEJM* cuts)?
+- What is the long-term malignancy risk after busulfan myeloablation plus CRISPR editing relative to conventional autologous transplant?
+- Which access and centre-capacity constraints will dominate outside high-income transplant networks (pricing is not listed here)?
+- How do iron-homeostasis normalisations in Sheth 2026 translate into organ outcomes over decades?
+
 
 ## Limits
 

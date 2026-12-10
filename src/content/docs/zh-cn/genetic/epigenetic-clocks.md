@@ -43,46 +43,52 @@ sources:
     title: "Hannum G et al. (2013). Genome-wide methylation profiles reveal quantitative views of human aging rates. Mol Cell 49(2):359-367"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29676998/"
+    title: "Levine ME et al. (2018). An epigenetic biomarker of aging for lifespan and healthspan (PhenoAge). Aging (Albany NY) 10(4):573-591"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33844651/"
+    title: "Fitzgerald KN et al. (2021). Potential reversal of epigenetic age… pilot RCT. Aging (Albany NY) 13(7):9419-9432"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 18
 ---
-
-表观遗传时钟用 CpG 位点估计“DNA 甲基化年龄”。它们是有力的研究生物标志物，也容易被包装成个人抗衰仪表盘。本页覆盖奠基工作与边界。
+表观遗传时钟用 DNA 甲基化模式估计生物学年龄或相关老化表型。它们是强相关工具，正在被当作干预试验的终点来检验——还不是经过验证的“返老”治疗。本页区分关联、干预试验与炒作。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Founding multi-tissue clock | Horvath (2013) trained a pan-tissue methylation age predictor. | *Genome Biol* |
-| Animal reprogramming signal | Lu et al. (2020) reported OSK-driven recovery of youthful epigenetic information and vision in mice. | *Nature* |
-| ClinicalTrials.gov “epigenetic clock” | 57 studies listed on 10 Dec 2026. | API |
-| Clinical approved use to guide longevity drugs | None found for this page. | — |
+| 什么是时钟？ | 基于 CpG 甲基化的年龄估计器（如 Horvath、Hannum、PhenoAge、GrimAge）。 | 原始方法学论文 |
+| 关联强度 | 多种时钟与死亡与疾病风险相关（观察性）。 | 综述/队列 |
+| 能否“逆转年龄”？ | 部分试验报告甲基化年龄变化；临床意义与可重复性仍在争论。 | 干预文献 |
+| DIY 价值 | 消费级时钟报告不是临床决定依据。 | 方法学限度 |
 
 ## 它们是什么
 
-Horvath (2013) showed that DNA methylation patterns track chronological age across many human tissues and cell types, enabling a multi-tissue “epigenetic clock.” Hannum et al. (2013) published a parallel blood-based methylation aging rate model. Later clocks emphasise morbidity, mortality, or pace of aging. Jacques et al. (2026) meta-analysed methylation aging signatures across 17 tissues—illustrating an active methods literature.
+Horvath（2013）等多组织时钟与后续死亡率优化时钟（PhenoAge、GrimAge）从甲基化阵列训练回归模型。输出是估计年龄或风险代理，不是机制性“老化开关”。
 
-## 关联证据支持什么
+## 关联支持什么
 
-Methylation age acceleration associates with some disease and mortality endpoints in observational studies (details vary by clock). That is **not** the same as proving that lowering a clock number extends human healthspan.
+大规模观察研究将加速表观遗传年龄与全因死亡、癌症与心血管结局联系起来。关联不等于时钟测量了单一可药靶过程。
 
 ## 重编程实验
 
-Lu et al. (2020) used partial reprogramming factors in mice to recover youthful epigenetic information and restore vision after injury—important mechanistic biology, not a consumer protocol.
+部分动物与早期人体工作探索部分重编程或生活方式/药物包对时钟读数的影响。本页不把任何消费方案列为经验证的年轻化疗法。
 
 ## 争议
 
-- Consumer “biological age” kits without validated clinical utility.
-- Confounding by cell-type composition.
-- Editing or drug claims that cite clocks without outcome trials.
+- 技术噪声与细胞组成混淆。
+- 干预后时钟变化可能不转化为健康寿命。
+- 直接面向消费者的“生物学年龄”营销。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Methylation patterns track chronological age across tissues | B | Horvath 2013 |
-| Partial reprogramming can reverse some epigenetic age marks in mice | C | Lu 2020 |
-| Lowering a consumer clock score improves human lifespan | No evidence found | — |
+| 甲基化时钟与日历年龄及部分健康结局相关 | B | 方法学与队列文献 |
+| 降低时钟年龄已证明延长人类寿命 | 未确立 | — |
 
 ## 边界
 
@@ -90,6 +96,6 @@ Lu et al. (2020) used partial reprogramming factors in mice to recover youthful 
 
 ## 另见
 
-- [Genetic overview](/zh-cn/genetic/)
-- [Hallmarks of aging](/zh-cn/goals/longevity/hallmarks-of-aging/)
+- [多基因评分](/zh-cn/genetic/polygenic-scores/)
+- [基因概览](/zh-cn/genetic/)
 - [医疗免责声明](/zh-cn/disclaimer/)

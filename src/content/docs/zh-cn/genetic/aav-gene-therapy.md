@@ -62,56 +62,61 @@ sources:
 sidebar:
   order: 13
 ---
-
-腺相关病毒（AAV）载体把治疗基因送入靶细胞，而不依赖 CRISPR 切割。多种获批产品使用 AAV。肝毒性仍是核心安全主题。本页覆盖标志性批准与证据，不含剂量或购买指引。
+腺相关病毒（AAV）载体向靶细胞递送治疗基因，不必依赖 CRISPR 切割。多种获批产品使用 AAV。肝毒性仍是核心安全主题。本页覆盖标志性批准与证据，不提供剂量或购买指导。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Luxturna (voretigene) | First US in vivo gene therapy for a specific gene defect (RPE65); FDA approved 19 Dec 2017. | AP / Penn-CHOP; Russell 2017 |
-| Phase 3 vision endpoint | Mean bilateral MLMT change +1.8 (SD 1.1) light levels at 1 year vs controls. | Russell 2017 *Lancet* |
-| Zolgensma | AAV9 SMN1 gene replacement for SMA; FDA approved 24 May 2019 for children &lt;2 years. | FDA 2019 |
-| Early SMA1 trial | All 15 treated infants event-free at 20 months vs 8% historical survival; high-dose cohort gained motor milestones. | Mendell 2017 |
-| Elevidys 2025 update | Boxed warning for acute liver failure; indication limited to ambulatory DMD patients ≥4 years (14 Nov 2025). | FDA 2025 |
-| Trial volume | 330 ClinicalTrials.gov studies for “adeno-associated virus” on 10 Dec 2026. | API |
+| Luxturna（voretigene） | 美国首个针对特定基因缺陷（RPE65）的体内基因治疗；FDA 2017-12-19 批准。 | AP / Penn-CHOP；Russell 2017 |
+| III 期视力终点 | 1 年时双侧 MLMT 平均变化 +1.8（SD 1.1）光照等级 vs 对照。 | Russell 2017 *Lancet* |
+| Zolgensma | AAV9 SMN1 基因替代治疗 SMA；FDA 2019-05-24 批准用于 <2 岁儿童。 | FDA 2019 |
+| 早期 SMA1 试验 | 15 例治疗婴儿 20 月时全部无事件，历史对照生存约 8%；高剂量组获运动里程碑。 | Mendell 2017 |
+| Elevidys 2025 更新 | 急性肝衰竭黑框警告；适应证限于 ≥4 岁可步行 DMD（2025-11-14）。 | FDA 2025 |
+| 试验体量 | 2026-12-10 ClinicalTrials.gov “adeno-associated virus” **330** 项。 | API |
 
-## What AAV gene therapy is
+## AAV 基因治疗是什么
 
-AAV is a small, typically non-pathogenic virus engineered as a gene-delivery vehicle. Unlike CRISPR medicines that edit DNA in situ, many AAV products deliver a working gene copy (gene replacement) or related payloads. Tissue tropism depends on serotype (for example AAV2 for retina, AAV9 for motor neurons in Zolgensma’s design). Pre-existing immunity, vector genome size limits, and dose-related toxicity constrain use.
+AAV 是小型、通常非致病的病毒，被改造成基因递送工具。与原位编辑 DNA 的 CRISPR 药物不同，许多 AAV 产品递送可用基因拷贝（基因替代）或相关载荷。组织嗜性取决于血清型（如视网膜 AAV2、Zolgensma 设计中的运动神经元 AAV9）。预存免疫、载体基因组大小限制与剂量相关毒性约束使用。
 
-## 标志产品
+## 标志性产品
 
-### Luxturna (voretigene neparvovec)
+### Luxturna（voretigene neparvovec）
 
-Russell et al. (*Lancet* 2017, NCT00999609): randomised open-label Phase 3 at two US sites; subretinal AAV2-*RPE65*. Primary endpoint: multi-luminance mobility test (MLMT). At 1 year, mean bilateral MLMT change was **1.8 (SD 1.1)** light levels in the intervention group. FDA approved Luxturna on **19 Dec 2017** as the first US gene therapy targeting a disease caused by mutations in a specific gene (in vivo ocular delivery). Sponsors and academic groups estimated roughly **1,000–2,000** US patients with biallelic *RPE65* disease.
+Russell 等（*Lancet* 2017，NCT00999609）：美国两中心随机开放 III 期；视网膜下 AAV2-*RPE65*。主要终点：多亮度移动测试（MLMT）。1 年时干预组双侧 MLMT 平均变化 **1.8（SD 1.1）** 光照等级。FDA 于 **2017-12-19** 批准 Luxturna，作为美国首个针对特定基因突变所致疾病的基因治疗（体内眼部递送）。申办方与学术团队估计美国双等位基因 *RPE65* 疾病患者约 **1,000–2,000** 人。
 
-### Zolgensma (onasemnogene abeparvovec)
+### Zolgensma（onasemnogene abeparvovec）
 
-Mendell et al. (*NEJM* 2017): 15 SMA1 infants received intravenous AAV9-*SMN*; as of the 7 Aug 2017 cutoff all were alive and event-free at 20 months of age versus **8%** survival in a historical cohort; high-dose patients showed rapid CHOP INTEND gains. FDA approved Zolgensma on **24 May 2019** for SMA in children under two, with a boxed warning for acute serious liver injury. Day et al. (2021) reviewed clinical and postmarketing safety, including hepatotoxicity managed with corticosteroids and postmarketing thrombotic microangiopathy reports.
+Mendell 等（*NEJM* 2017）：15 例 SMA1 婴儿接受静脉 AAV9-*SMN*；截至 2017-08-07，全部在 20 月龄存活且无事件，历史队列生存约 **8%**；高剂量患者 CHOP INTEND 快速改善。FDA 于 **2019-05-24** 批准 Zolgensma 用于两岁以下 SMA，并有急性严重肝损伤黑框警告。Day 等（2021）综述临床与上市后安全性，包括皮质类固醇管理的肝毒性与上市后血栓性微血管病报告。
 
-### Elevidys (delandistrogene moxeparvovec) — safety lesson
+### Elevidys（delandistrogene moxeparvovec）——安全课
 
-On **14 Nov 2025** FDA approved labeling that adds a **Boxed Warning** for serious liver injury and acute liver failure (including fatal outcomes), limits the indication to **ambulatory** DMD patients **4 years and older**, and removes the non-ambulatory indication after fatal acute liver failure reports in non-ambulatory pediatric males. Weekly liver tests for ≥3 months and proximity to medical care for ≥2 months post-infusion are among the labeled monitoring themes. A postmarketing observational study of about 200 patients was required.
+**2025-11-14** FDA 批准的标签增加严重肝损伤与急性肝衰竭（含致命结局）的**黑框警告**，将适应证限于 **≥4 岁可步行** DMD 患者，并在非步行男童致命急性肝衰竭报告后撤销非步行适应证。标签监测主题包括输注后 ≥3 个月每周肝检、≥2 个月靠近医疗机构等。并要求约 200 例患者的上市后观察研究。
 
 ## 产业图景
 
-AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscular disease, and other rare indications. On 10 Dec 2026 ClinicalTrials.gov listed **330** studies for “adeno-associated virus”. Manufacturing capacity, empty/full capsids, and immune responses shape commercial viability. This page lists no prices.
+AAV 仍是视网膜、神经肌肉及其他罕见适应证中占主导的体内基因治疗模态。2026-12-10 ClinicalTrials.gov 列出 **330** 项。产能、空/满衣壳与免疫反应塑造商业可行性。本页不列价格。
 
 ## 争议与风险
 
-- **Dose-limiting liver toxicity** (Zolgensma boxed warning; Elevidys 2025 restriction).
-- **Redosing limits** due to anti-AAV immunity.
-- **Durability** varies by tissue and disease; long-term registries continue.
-- AAV products are not interchangeable with CRISPR editing therapies such as [Casgevy](/zh-cn/genetic/casgevy/).
+- **剂量限制性肝毒性**（Zolgensma 黑框；Elevidys 2025 限制）。
+- **抗 AAV 免疫导致的再给药限制。**
+- **持久性**因组织与疾病而异；长期登记仍在继续。
+- AAV 产品与 [Casgevy](/zh-cn/genetic/casgevy/) 等 CRISPR 编辑疗法不可互换。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Subretinal AAV-RPE65 improves low-light mobility | A | Russell 2017 |
-| Systemic AAV9-SMN1 improves SMA1 survival/milestones vs natural history | A | Mendell 2017; FDA 2019 |
-| AAV gene therapy can cause fatal acute liver failure in some settings | Regulatory + case reports | FDA Elevidys 2025 |
+| 视网膜下 AAV-RPE65 改善低光移动 | A | Russell 2017 |
+| 全身 AAV9-SMN1 相对自然史改善 SMA1 生存/里程碑 | A | Mendell 2017；FDA 2019 |
+| AAV 基因治疗在某些情形可致致命急性肝衰竭 | 监管 + 病例报告 | FDA Elevidys 2025 |
+
+## 未决问题
+
+- 如何在不牺牲疗效的前提下降低高剂量全身 AAV 的肝毒性？
+- 空/满衣壳工艺改进能否显著改变免疫与安全曲线？
+- 对已有抗 AAV 抗体的患者，哪些再给药或替代血清型策略真正可行？
 
 ## 边界
 
@@ -119,7 +124,7 @@ AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscula
 
 ## 另见
 
-- [In-vivo gene editing](/zh-cn/genetic/in-vivo-editing/)
+- [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
 - [Casgevy](/zh-cn/genetic/casgevy/)
-- [Genetic overview](/zh-cn/genetic/)
+- [基因概览](/zh-cn/genetic/)
 - [医疗免责声明](/zh-cn/disclaimer/)

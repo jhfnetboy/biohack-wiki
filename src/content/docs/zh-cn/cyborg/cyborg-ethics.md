@@ -57,44 +57,45 @@ sources:
 sidebar:
   order: 10
 ---
-
-非神经植入提出熟悉的生命伦理问题，并带有控制论色彩：谁同意？谁能拒绝？芯片内或芯片指向的数据归谁？本页梳理争论——不是操作。
+赛博格伦理覆盖选修式皮下硬件的同意、胁迫、监控、残疾公正与身体完整性。本页映射主题并指向监管/判例锚点。
 
 ## 一览
 
-| Issue | Takeaway | Source |
+| 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Privacy / coercion | Foster & Jaeger (2008) urged limits before implantable RFID spread | *AJOB* |
-| Security | VeriChip-style IDs are spoofable; better as ID than authentication | Halamka 2006 |
-| Social contest | Insertables remain contested across technical, social, regulatory contexts | Heffernan 2022 |
-| Consent ≠ legality | R v BM: consent no defence to GBH for certain body mods by non-clinicians | EWCA 2018 |
-| Forced work chips | State bans (e.g. Wisconsin 2006) | Network World |
+| 同意足以合法化一切？ | 不尽然——见 R v BM（英格兰与威尔士）论严重身体伤害。 | EWCA 2018 |
+| 强制芯片 | 部分美国州禁止强制员工微芯片。 | WI 2006 等 |
+| 监控 | 身份植入可能功能蔓延。 | Foster 2008 |
+| 医学对照 | 受监管假体/传感器有适应证与标签；生活方式芯片通常没有。 | 器械法 |
 
 ## 主题
 
-**Autonomy.** Voluntary workplace offers (AP 2017) still risk soft coercion. Forced implantation bans draw a bright line.
-
-**Privacy.** Identification implants can enable function creep; short-range physics does not eliminate database-side surveillance.
-
-**Professional boundaries.** R v BM shows English criminal law refusing to treat extreme body modification like tattooing. EU MDR Annex XVI pulls some non-medical surgically invasive anatomy-modifying products into device regulation.
-
-**Medicine vs lifestyle.** Clinicians at Grindfest (ABC 2025) emphasised infection, imaging loss, and liability when devices lack approvals.
+- **同意与权力：** 职场“自愿”植入可能受职业压力扭曲。
+- **身体完整性：** 刑事与侵权理论限制即使有同意的伤害。
+- **公平与强迫：** 谁承担取出费用、感染护理与数据风险？
+- **残疾与增强：** 医疗赛博格（CI、假肢）与选修 grinder 实践不应混为一谈。
+- **隐私：** 可克隆 ID 与云连接传感器带来不同风险面。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Ethicists warned early about implantable RFID coercion/privacy | Documented | Foster 2008 |
-| Consent does not always legalise serious DIY surgery (E&W) | Legal fact | R v BM |
-| Public fully accepts grinder implants | Contested | Heffernan 2022 |
+| 法律体系限制某些同意下的身体改造 | 法律事实 | R v BM |
+| 强制微芯片在部分辖区被禁 | 法律事实 | 州法报道 |
+| 统一的全球赛博格伦理法典存在 | 无 | — |
+
+## 未决问题
+
+- 法律应在何处划分受保护的身体自主与严重选修改造的刑事化？
+- 何种劳动标准能使“自愿”职场植入真正非胁迫？
 
 ## 边界
 
-本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。 It is not legal advice.
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
 
 ## 另见
 
-- [Workplace microchipping](/zh-cn/cyborg/workplace-microchipping/)
-- [Implant biocompatibility and regulation](/zh-cn/cyborg/implant-biocompatibility-regulation/)
-- [Grinder implants](/zh-cn/cyborg/grinder-implants/)
+- [职场微芯片](/zh-cn/cyborg/workplace-microchipping/)
+- [植入生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)
+- [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)
 - [医疗免责声明](/zh-cn/disclaimer/)

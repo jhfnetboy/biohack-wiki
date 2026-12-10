@@ -59,44 +59,48 @@ sources:
 sidebar:
   order: 2
 ---
-
-Grinders 是植入非神经装置——磁体、NFC 芯片、LED、实验传感器——以增加感觉或便利的 DIY 身体黑客。场景真实、规模小、临床证据薄弱。**本页拒绝操作说明与卖家排名。**
+Grinders 是 DIY 身体黑客，植入非神经装置——磁体、NFC 芯片、LED、实验性传感器——以增加感官或便利。该场景真实、规模小，且临床证据匮乏。**本页拒绝植入操作说明与卖家排名。**
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Who are grinders? | Practitioners of DIY electronic body modification; related to “insertables” research language. | Heffernan 2022; WIRED 2012 |
-| Signature project | Circadia 1.0 temperature/Bluetooth implant in Tim Cannon’s forearm (Oct 2013–Jan 2014). | Powerhouse; Guinness |
-| Community | Grindfest meetups (ABC 2025) showcase chips, magnets, prosthetics. | ABC |
-| 证据 for health benefit | Anecdotal / absent in controlled trials found for this page. | — |
-| Legal caution | Serious body mods by non-clinicians can be criminal despite consent (R v BM). | EWCA 2018 |
+| 谁是 grinders？ | DIY 电子身体改造实践者；与 “insertables” 研究用语相关。 | Heffernan 2022；WIRED 2012 |
+| 标志项目 | Circadia 1.0 温度/蓝牙植入，Tim Cannon 前臂（2013-10 至 2014-01）。 | Powerhouse；吉尼斯 |
+| 社区 | Grindfest 聚会（ABC 2025）展示芯片、磁体、假肢。 | ABC |
+| 健康获益证据 | 逸事性 / 本页未找到对照试验。 | — |
+| 法律警示 | 非临床人员的严重身体改造即使有同意也可能构成犯罪（R v BM）。 | EWCA 2018 |
 
 ## 文化与节点
 
-WIRED UK (2012) portrayed Lepht Anonym’s early self-surgery narratives and Grindhouse Wetware’s attempt to professionalise open-source implants (magnets, planned LED/compass projects). Powerhouse Museum documents **Circadia 1.0**, designed in Pittsburgh and implanted in Essen by Steve Haworth; Guinness recognises Cannon’s 2013 bio-monitoring implant. ABC News (2025) covers Grindfest in California, including practitioners with dozens of implants and clinicians warning about infection, MRI loss, and removal.
+WIRED UK（2012）描绘 Lepht Anonym 早期自我手术叙事，以及 Grindhouse Wetware 试图把开源植入专业化（磁体、计划中的 LED/指南针项目）。Powerhouse 博物馆记录 **Circadia 1.0**，于匹兹堡设计、由 Steve Haworth 在埃森植入；吉尼斯认定 Cannon 2013 生物监测植入。ABC News（2025）报道加州 Grindfest，包括拥有数十枚植入的实践者，以及临床医生对感染、MRI 损失与取出的警告。
 
-Heffernan et al. (2022) analyse why insertables provoke social pushback. Gangadharbatla (2020) surveys adoption factors for embedded tech (N=1063).
+Heffernan 等（2022）分析 insertables 为何引发社会反弹。Gangadharbatla（2020）调查嵌入技术接受因素（N=1063）。
 
 ## 典型装置类别（仅描述）
 
-- [RFID/NFC chips](/zh-cn/cyborg/rfid-nfc-implants/) for access or payment.
-- [Magnet implants](/zh-cn/cyborg/magnet-implants/) for EM sensation.
-- Experimental sensors (Circadia) versus regulated [implantable sensors](/zh-cn/cyborg/implantable-sensors/).
+- [RFID/NFC 芯片](/zh-cn/cyborg/rfid-nfc-implants/)：门禁或支付。
+- [磁体植入](/zh-cn/cyborg/magnet-implants/)：电磁感觉。
+- 实验传感器（Circadia）对受监管的[植入式传感器](/zh-cn/cyborg/implantable-sensors/)。
 
-Neural interfaces such as Neuralink are **not** grinder toys; see [neurotech](/zh-cn/neurohacking/).
+Neuralink 等神经接口**不是** grinder 玩具；见[神经科技](/zh-cn/neurohacking/)。
 
 ## 风险与监管
 
-Infection, migration, coating failure, burns from batteries, and MRI incompatibility dominate clinician comments (ABC 2025; Fram 2020 for chips). [Biocompatibility and regulation](/zh-cn/cyborg/implant-biocompatibility-regulation/) summarises ISO 10993, EU Annex XVI, and R v BM. This wiki’s hard rule: **no how-to**.
+感染、游走、涂层失效、电池灼伤与 MRI 不相容主导临床医生评论（ABC 2025；芯片见 Fram 2020）。[生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)汇总 ISO 10993、欧盟附件 XVI 与 R v BM。本站硬规则：**无操作说明**。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| A grinder community implants consumer electronics subdermally | E/documented | Journalism; museum artefact |
-| DIY implants improve clinical outcomes | No evidence found | — |
-| Unregulated implantation carries medical and legal risk | Expert + case law | ABC; R v BM |
+| Grinder 社区在皮下植入消费电子 | E/有记录 | 新闻；博物馆器物 |
+| DIY 植入改善临床结局 | 未发现证据 | — |
+| 不受监管的植入有医疗与法律风险 | 专家 + 判例 | ABC；R v BM |
+
+## 未决问题
+
+- 社区并发症登记能否达到可发表质量，同时不变成操作手册？
+- 急诊临床医生在 MRI 前应如何筛查未申报的 insertables？
 
 ## 边界
 
@@ -104,9 +108,9 @@ Infection, migration, coating failure, burns from batteries, and MRI incompatibi
 
 ## 另见
 
-- [RFID and NFC implants](/zh-cn/cyborg/rfid-nfc-implants/)
-- [Magnet implants](/zh-cn/cyborg/magnet-implants/)
-- [Cyborg history](/zh-cn/cyborg/cyborg-history/)
-- [Implant biocompatibility and regulation](/zh-cn/cyborg/implant-biocompatibility-regulation/)
-- [DIY gene therapy claims](/zh-cn/genetic/diy-gene-therapy/)
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
+- [磁体植入](/zh-cn/cyborg/magnet-implants/)
+- [赛博格史](/zh-cn/cyborg/cyborg-history/)
+- [植入生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)
+- [DIY 基因治疗宣称](/zh-cn/genetic/diy-gene-therapy/)
 - [医疗免责声明](/zh-cn/disclaimer/)

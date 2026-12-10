@@ -572,4 +572,6 @@ export const thUi: Record<string, string> = {
 
   'CRISPR-Cas9': 'CRISPR-Cas9',
   'Casgevy': 'Casgevy',
+  'RFID/NFC lifestyle chips documented; Class II medical ID pathway exists; coercion bans in some US states.': 'มีเอกสารชิป RFID/NFC ไลฟ์สไตล์; มีเส้นทางอุปกรณ์แพทย์ Class II สำหรับ ID; บางรัฐในสหรัฐห้ามการบังคับ',
+  'Infection/migration risks plus R v BM and forced-chip bans; this page still refuses how-to.': 'ความเสี่ยงติดเชื้อ/เคลื่อนที่ รวม R v BM และห้ามบังคับฝังชิป; หน้านี้ยังไม่ให้วิธีทำ',
 };

@@ -60,57 +60,61 @@ sources:
 sidebar:
   order: 15
 ---
-
-生殖系（可遗传）基因组编辑改变胚胎、配子或生殖系祖细胞的 DNA，使编辑可传给后代。2018 年贺建奎事件后，科学与法律共识强化反对临床使用。本页记录历史与治理，不描述如何编辑胚胎。
+生殖系（可遗传）基因组编辑改变胚胎、配子或生殖系祖细胞的 DNA，使编辑可传给后代。2018 年贺建奎事件后，科学与法律共识更强硬地反对临床使用。本页记录该历史与治理，不描述如何编辑胚胎。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| What did He claim? | Helping create genome-edited twin girls (announced Nov 2018). | Nature news 2018 |
-| Legal outcome | Chinese court sentenced He to three years’ prison for illegal medical practice; two colleagues shorter sentences (reported Jan 2020). | Cyranoski 2020 |
-| Scientist response | Lander et al. (2019) called for a moratorium on heritable genome editing. | *Nature* comment |
-| WHO | Published *Human genome editing: a framework for governance* (12 Jul 2021). | WHO |
-| CCR5 rationale | A 2019 *Nat Med* claim that CCR5-Δ32 is deleterious was retracted; Maier 2020 found no lifespan effect in UK Biobank. | Retraction; Maier 2020 |
+| 贺建奎宣称什么？ | 协助诞生基因组编辑双胞胎女孩（2018-11 宣布）。 | Nature 新闻 2018 |
+| 法律结局 | 中国法院以非法行医判处贺建奎有期徒刑三年；两名同事刑期较短（2020-01 报道）。 | Cyranoski 2020 |
+| 科学界回应 | Lander 等（2019）呼吁对可遗传基因组编辑暂停。 | *Nature* 评论 |
+| WHO | 发布《人类基因组编辑：治理框架》（2021-07-12）。 | WHO |
+| CCR5 理由 | 2019 年 *Nat Med* 称 CCR5-Δ32 有害的分析已撤稿；Maier 2020 在英国生物银行未发现寿命效应。 | 撤稿；Maier 2020 |
 
 ## 时间线
 
-- **Nov 2018.** He Jiankui’s claim of CRISPR-edited babies triggered international outcry (Cyranoski & Ledford, *Nature*).
-- **Mar 2019.** Lander, Baylis, Zhang, Charpentier and co-authors urged a moratorium on heritable genome editing.
-- **Dec 2019 / Jan 2020 reporting.** A Chinese court sentenced He to **three years** in prison for illegal medical practice.
-- **12 Jul 2021.** WHO released a governance framework for human genome editing.
-- Somatic (non-heritable) therapies such as [Casgevy](/zh-cn/genetic/casgevy/) proceeded on a separate, regulated path.
+- **2018-11.** 贺建奎宣称 CRISPR 编辑婴儿，引发国际哗然（Cyranoski & Ledford，*Nature*）。
+- **2019-03.** Lander、Baylis、Zhang、Charpentier 等作者敦促对可遗传基因组编辑暂停。
+- **2019-12 / 2020-01 报道.** 中国法院以非法行医判处贺建奎**三年**有期徒刑。
+- **2021-07-12.** WHO 发布人类基因组编辑治理框架。
+- [Casgevy](/zh-cn/genetic/casgevy/) 等体细胞（不可遗传）疗法走另一条受监管路径。
 
-## 为何 CCR5 编辑不能正当化该实验
+## 为何 CCR5 编辑不能为该实验辩护
 
-He’s stated HIV-resistance rationale targeted *CCR5*. Subsequent literature undercut casual claims that CCR5-Δ32 is clearly beneficial: Wei & Nielsen’s short 2019 analysis was **retracted**, and Maier et al. (2020) reported **no statistical evidence** for a CCR5-Δ32 effect on lifespan in UK Biobank. Regardless of any single variant’s epidemiology, editing embryos outside approved oversight violated norms of consent, risk, and legality described in the Nature coverage.
+贺建奎所述 HIV 抗性理由针对 *CCR5*。后续文献削弱了 CCR5-Δ32 明显有益的草率说法：Wei & Nielsen 2019 短文**已撤稿**，Maier 等（2020）报告英国生物银行中**无统计证据**支持 CCR5-Δ32 对寿命的效应。无论单一变异流行病学如何，在批准监管之外编辑胚胎违反了 Nature 报道中所述的同意、风险与合法性规范。
 
 ## 治理主题（WHO 与暂停）
 
-WHO’s 2021 framework addresses responsible stewardship of somatic and germline editing, including transparency, due diligence, and global cooperation. The Lander et al. moratorium statement argued that clinical heritable editing should not proceed until safety, efficacy, and societal consensus criteria are met. National laws differ; many ban reproductive germline editing outright. This wiki does not provide a jurisdiction-by-jurisdiction legal opinion.
+WHO 2021 框架强调透明、问责、公众参与，以及对体细胞与生殖系用途的区分。2019 年暂停呼吁针对的是可遗传临床使用，而非一切基础研究。各国刑法与专业规范差异很大，但临床生殖系编辑在主要司法辖区仍被广泛禁止或严格限制。
 
 ## 争议
 
-- **Cosmetic or enhancement germline edits** remain speculative and ethically contested.
-- **Medical tourism** risk if actors seek permissive venues—the He case showed that secrecy and national criminal law still apply.
-- **Somatic ≠ germline.** Approved CRISPR medicines edit a patient’s body cells, not the heritable germline.
+- 治疗 vs 增强边界模糊。
+- 全球监管套利风险。
+- 把体细胞成功（如 Casgevy）错误外推到胚胎编辑。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| He Jiankui’s claim provoked global condemnation | Documented | Nature 2018 |
-| Criminal sentence of three years was reported | Documented | Nature 2020 |
-| Broad scientist call for moratorium | Documented | Lander 2019 |
-| CCR5-Δ32 lifespan harm claim failed replication/retraction path | B | Retraction; Maier 2020 |
+| 贺建奎案导致刑事处罚 | 法律事实 | Cyranoski 2020 报道 |
+| 主要科学声音呼吁暂停可遗传临床编辑 | 共识文件 | Lander 2019；WHO 2021 |
+| CCR5-Δ32 明确延长寿命 | 不成立 / 已撤稿主张 | Maier 2020；撤稿记录 |
+
+## 未决问题
+
+- 国际治理应如何处理可遗传编辑的管辖区套利？
+- 若有的话，何种证据标准才能为单基因病的临床生殖系编辑辩护？
+- 体细胞 CRISPR 成功如何被误引为胚胎编辑的论据？
 
 ## 边界
 
-This page does not give doses, titration schedules, injection or implantation technique, preparation steps, embryo-editing methods, or places to purchase a product.
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤、胚胎操作方法，也不提供购买渠道。
 
 ## 另见
 
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
-- [DIY gene therapy claims](/zh-cn/genetic/diy-gene-therapy/)
-- [Polygenic scores](/zh-cn/genetic/polygenic-scores/)
+- [DIY 基因治疗宣称](/zh-cn/genetic/diy-gene-therapy/)
+- [编辑安全性](/zh-cn/genetic/editing-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)

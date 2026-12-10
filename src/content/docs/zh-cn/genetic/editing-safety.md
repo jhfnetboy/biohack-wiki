@@ -54,50 +54,48 @@ sources:
 sidebar:
   order: 21
 ---
-
-基因组编辑的失败不止于“切错碱基”。脱靶切割、大片段缺失、染色体重排、免疫反应与递送器官毒性都重要。受监管试验会测量这些；DIY 试剂盒不会。
+基因编辑安全涵盖脱靶切割、靶上复杂修复结局、染色体结构变异、递送毒性与长期恶性风险。本页汇总检测方法与主题风险，不是实验室手册。
 
 ## 一览
 
-| Hazard | What sources show | Example |
+| 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Off-target cleavage | GUIDE-seq profiles genome-wide Cas9 off-targets. | Tsai 2015 |
-| Large deletions / rearrangements | CRISPR DSBs can yield large deletions and complex repairs. | Kosicki 2018 |
-| Delivery / organ toxicity | AAV and LNP programmes can injure liver; Elevidys label 2025; Intellia 2025 hold. | FDA; GEN |
-| Conditioning toxicity | Ex vivo CRISPR inherits busulfan/transplant risks. | Frangoul 2024 |
+| 脱靶如何发现？ | GUIDE-seq、CIRCLE-seq、CHANGE-seq、全基因组测序等。 | 方法学文献 |
+| 靶上“脏”吗？ | 大片段缺失、重排与转基因插入可发生在切割位点。 | 安全研究 |
+| 递送风险 | LNP 肝毒性、AAV 剂量限制毒性、清髓（体外）。 | 产品标签 / 试验 |
+| DIY | 无 IND 的自我编辑缺乏这些控制——见 [DIY 基因治疗](/zh-cn/genetic/diy-gene-therapy/)。 | FDA |
 
 ## 脱靶检测
 
-Tsai et al. (2015) introduced **GUIDE-seq**, tagging DSBs to map Cas9 off-target sites genome-wide in living cells. Modern programmes combine GUIDE-seq-like methods, in silico nomination, and orthogonal assays. Freedman et al. (2026) review monitoring biological effects of somatic editing.
+正交测序方法绘制核酸酶或编辑器活性的计划外位点。临床项目在 IND 下结合生化与细胞检测；敏感度与基准基因组选择影响“干净”判定。
 
-## 靶上复杂性
+## 靶上混乱
 
-Kosicki et al. (2018) showed that Cas9-induced DSB repair can produce **large deletions and complex rearrangements**, not only small indels—important for interpreting “editing efficiency” percentages.
+即便向导正确，双链断裂修复也可产生大片段缺失、倒位或染色体异位。碱基/先导编辑降低但对某些风险类别并非消除双链断裂负担——见[碱基与先导编辑](/zh-cn/genetic/base-and-prime-editing/)。
 
-## 递送与全身安全
+## 递送与系统安全
 
-Even perfect on-target edits fail if the vector harms the patient. FDA’s **14 Nov 2025** Elevidys action (boxed warning; ambulatory-only) followed fatal acute liver failure reports. GEN (Nov 2025) reported a death after Intellia’s in-vivo CRISPR nex-z amid Phase 3 holds—delivery/toxicity investigation ongoing in those reports. Ex vivo medicines such as Casgevy shift risk toward myeloablation and engraftment rather than systemic LNP/AAV exposure.
+体外 CRISPR（Casgevy）继承移植毒性。体内 LNP CRISPR 在 2025 年 ATTR-CM 工作中显示肝信号（见[体内编辑](/zh-cn/genetic/in-vivo-editing/)）。AAV 有自身的肝与免疫问题。
 
 ## DIY 角度
 
-Zettler et al. (2019) and FDA consumer pages stress that genetic biohacking sits poorly inside drug/device law when people self-administer. **No off-target assay replaces clinical manufacturing controls.**
+爱好者无法复制临床级脱靶表征、释放检测或长期随访。监管禁止销售自我给药基因治疗产品。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Cas9 off-targets can be mapped genome-wide | A (methods) | Tsai 2015 |
-| CRISPR DSBs can cause large deletions | A (cells) | Kosicki 2018 |
-| Gene-therapy delivery can cause fatal liver injury | Regulatory + cases | FDA 2025; 2025 trial reports |
+| 可编程核酸酶可造成脱靶与结构变异 | A/B | 方法学与临床前 |
+| 受监管产品把编辑安全风险降为零 | 错误 | 标签与试验 AE |
+| DIY 编辑安全已确立 | 无证据 | — |
 
 ## 边界
 
-本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤、向导设计，也不提供购买渠道。
 
 ## 另见
 
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
-- [In-vivo gene editing](/zh-cn/genetic/in-vivo-editing/)
-- [AAV gene therapy](/zh-cn/genetic/aav-gene-therapy/)
-- [DIY gene therapy claims](/zh-cn/genetic/diy-gene-therapy/)
+- [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
+- [生殖系编辑伦理](/zh-cn/genetic/germline-editing-ethics/)
 - [医疗免责声明](/zh-cn/disclaimer/)

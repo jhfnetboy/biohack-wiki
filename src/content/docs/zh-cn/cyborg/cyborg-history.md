@@ -59,35 +59,29 @@ sources:
 sidebar:
   order: 1
 ---
-
-“赛博格”始于航天工程提案，后成为艺术家、学者与 grinders 融合硬件与身体的标签。脑读取植入在本站归[神经科技](/zh-cn/neurohacking/)；本页聚焦身份芯片、磁体、传感器与文化节点。
+“赛博格”一词与皮下硬件的文化史，从太空医学隐喻走到 Warwick 的芯片演示、Harbisson 的天线叙事与 grinder 场景。本页是历史定位，不是操作手册。
 
 ## 一览
 
-| Milestone | Year | Note |
+| 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Clynes & Kline coin “cyborg” | 1960 | Astronautics essay on artificial adaptation for space |
-| Warwick RFID implant | 1998 | Building automation demo (CNN) |
-| Warwick median-nerve array | 2002–2003 | Published *Arch Neurol* 2003 — neural, cross-link neurotech |
-| Harbisson antenna | mid-2000s onward | Colour-to-sound; UK passport photo narrative (NatGeo 2017) |
-| Grindhouse Circadia | 2013 | Tim Cannon subdermal biosensor (museum/Guinness) |
-| Grindfest culture | 2010s–2020s | Community meetup coverage (ABC 2025) |
+| 谁创造了 “cyborg”？ | Manfred Clynes 与 Nathan Kline（1960）论太空中的人工适应。 | 领域史来源 |
+| 早期人体芯片演示 | Kevin Warwick 1998 年 RFID 风格手臂植入。 | CNN |
+| 神经边界 | Warwick 2003 正中神经阵列——方法归神经科技，此处作历史。 | *Arch Neurol* |
+| 艺术/身份 | Neil Harbisson 的颜色–声音天线（护照叙事；NatGeo）。 | 二级报道 |
+| Grinder 时代 | 2010 年代磁体/芯片/传感器 DIY 文化。 | WIRED；博物馆 |
 
 ## 学术与文化渊源
 
-Manfred Clynes and Nathan Kline introduced “cyborg” in 1960 in the astronautics literature as a human augmented for extraterrestrial environments. Later popular culture expanded the word far beyond that paper.
-
-**Kevin Warwick (University of Reading)** implanted an RFID-style transponder in August 1998 so doors and computers reacted to his presence (CNN). In 2002–2003 he trialled a median-nerve microelectrode array, reporting prosthetic-hand feedback and remote control experiments (*Archives of Neurology* 2003). Those nerve interfaces are cybernetic history but are classified under neurotech for filing on this site.
-
-**Neil Harbisson** implanted an antenna that transduces colour wavelengths into skull vibrations, describing himself as a cyborg; National Geographic (2017) recounts UK passport recognition of the antenna in his photo and his UV/infrared upgrades.
+Clynes 与 Kline 的宇航员控制论写作把赛博格定为扩展稳态的人机系统。此后数十年，假肢、起搏器与感官假体（见[人工耳蜗边界词条](/zh-cn/cyborg/cochlear-implants/)）在医学中常态化，而选修式植入仍边缘。
 
 ## Grinder 时代
 
-WIRED UK (2012) chronicled magnet implants and Grindhouse Wetware’s push for open-source bodyhacking. Powerhouse Museum holds Cannon’s **Circadia 1.0**, implanted October 2013 in Essen by body-modification artist Steve Haworth, removed January 2014; Guinness lists Cannon as first to implant a bio-monitoring computer (2013). ABC News (2025) describes Grindfest meetups and heavily implanted practitioners—still a niche culture.
+2010 年代见证磁体、NFC 与实验传感器的社区实践（见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)），以及职场/支付芯片报道。受监管传感器如 Eversense（2018）提供对照案例。
 
 ## 边界说明
 
-Cochlear implants and retinal prostheses are life-changing medical sensory devices; this wiki files limb/sensory prostheses primarily under [bionics](/zh-cn/bionic/) and neural interfaces under [neurotech](/zh-cn/neurohacking/). They are conceptual neighbours, not duplicates of RFID/magnet grinder topics.
+脑机接口 → [神经科技](/zh-cn/neurohacking/)。肢体假肢 → [仿生](/zh-cn/bionic/)。本文件夹聚焦非神经皮下硬件。
 
 ## 边界
 
@@ -95,8 +89,8 @@ Cochlear implants and retinal prostheses are life-changing medical sensory devic
 
 ## 另见
 
-- [RFID and NFC implants](/zh-cn/cyborg/rfid-nfc-implants/)
-- [Magnet implants](/zh-cn/cyborg/magnet-implants/)
-- [Grinder implants](/zh-cn/cyborg/grinder-implants/)
-- [Neurotech overview](/zh-cn/neurohacking/)
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
+- [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)
+- [赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)
+- [赛博格概览](/zh-cn/cyborg/)
 - [医疗免责声明](/zh-cn/disclaimer/)

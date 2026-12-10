@@ -59,58 +59,86 @@ sources:
     title: "ClinicalTrials.gov NCT03655678 CLIMB THAL-111"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42252696/"
+    title: "Sheth S et al. (2026). Correction of Ineffective Erythropoiesis… after exa-cel in TDT. Am J Hematol 101(8):1969-1979"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT04208529"
+    title: "ClinicalTrials.gov NCT04208529 CLIMB-131 long-term follow-up"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
-
 Casgevy（exagamglogene autotemcel，exa-cel）是自体 CRISPR/Cas9 编辑造血干细胞疗法，通过编辑 *BCL11A* 红系增强子提高胎儿血红蛋白。它是首个使用 CRISPR/Cas9 的获批药物。本页汇总试验与批准信息，不是治疗建议，也不列价格。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| First CRISPR approval where? | UK MHRA authorised Casgevy on 15–16 Nov 2023 for SCD and TDT (age ≥12). | MHRA news |
-| US SCD approval | FDA approved Casgevy for SCD with recurrent VOCs, age ≥12, on 8 Dec 2023 (alongside Lyfgenia). | FDA press |
-| US TDT approval | FDA approved Casgevy for transfusion-dependent β-thalassemia on 16 Jan 2024. | FDA Roundup |
-| EU status | EMA lists marketing authorisation issued 9 Feb 2024. | EMA EPAR |
-| Pivotal SCD efficacy (NEJM 2024) | 29/30 evaluable patients (97%) free of VOCs ≥12 months. | Frangoul 2024 |
-| Pivotal TDT efficacy (NEJM 2024) | 32/35 (91%) achieved transfusion independence. | Locatelli 2024 |
+| 首个 CRISPR 批准在何处？ | 英国 MHRA 于 2023-11-15/16 授权 Casgevy 用于 SCD 与 TDT（≥12 岁）。 | MHRA 新闻 |
+| 美国 SCD 批准 | FDA 于 2023-12-08 批准 Casgevy 用于反复 VOC 的 SCD（≥12 岁），同日还有 Lyfgenia。 | FDA 新闻稿 |
+| 美国 TDT 批准 | FDA 于 2024-01-16 批准 Casgevy 用于输血依赖型 β 地中海贫血。 | FDA Roundup |
+| 欧盟状态 | EMA 列上市许可签发于 2024-02-09。 | EMA EPAR |
+| SCD 关键疗效（NEJM 2024） | 30 例可评估中 29 例（97%）连续 ≥12 个月无 VOC。 | Frangoul 2024 |
+| TDT 关键疗效（NEJM 2024） | 35 例可评估中 32 例（91%）达到输血独立。 | Locatelli 2024 |
 
 ## 它是什么
 
-Patients’ CD34+ hematopoietic stem and progenitor cells are collected, edited ex vivo with CRISPR/Cas9 at the *BCL11A* erythroid-specific enhancer to raise fetal hemoglobin (HbF), then infused after myeloablative conditioning. FDA’s SCD release states that increased HbF prevents sickling. The product is one-time for a given course of therapy and requires specialised transplant-capable centres.
+采集患者 CD34+ 造血干/祖细胞，在体外用 CRISPR/Cas9 编辑 *BCL11A* 红系特异性增强子以提高胎儿血红蛋白（HbF），经清髓预处理后回输。FDA 的 SCD 说明称升高的 HbF 有助于防止镰变。该产品对给定疗程为一次性，且需要具备移植能力的专科中心。
 
-Early human signal: Frangoul et al. (2021) reported more than a year of high allelic editing, pancellular HbF increases, transfusion independence in a TDT patient, and elimination of vaso-occlusive episodes in an SCD patient after analogous editing (NCT03655678, NCT03745287).
+早期人体信号：Frangoul 等（2021）报告一年以上高比例等位基因编辑、全细胞 HbF 升高、一例 TDT 患者输血独立，以及一例 SCD 患者血管闭塞事件消失（NCT03655678、NCT03745287）。
 
-## 人体证据 (pivotal publications)
+## 人体证据（关键发表）
 
-**Sickle cell (CLIMB SCD-121).** Frangoul et al. (*NEJM* 2024): 44 patients received exa-cel; median follow-up 19.3 months. Of 30 evaluable, **29 (97%; 95% CI 83–100)** were free from VOCs for ≥12 consecutive months; all 30 were free from VOC hospitalisations for ≥12 months. Safety resembled myeloablative busulfan autologous transplant; no cancers in that report.
+**镰状细胞病（CLIMB SCD-121）。** Frangoul 等（*NEJM* 2024）：44 例患者接受 exa-cel；中位随访 19.3 个月。30 例可评估中 **29 例（97%；95% CI 83–100）** 连续 ≥12 个月无 VOC；全部 30 例连续 ≥12 个月无因 VOC 住院。安全性类似白消安清髓自体移植；该报告中未见癌症。
 
-FDA’s December 2023 summary cited 31 evaluable patients with **29 (93.5%)** free from severe VOCs for ≥12 months in the 24-month follow-up window used for that review—figures differ slightly by data cut and evaluable set; both sources are listed.
+FDA 2023 年 12 月摘要引用 31 例可评估中 **29 例（93.5%）** 在用于审评的 24 个月随访窗口内严重 VOC 消失 ≥12 个月——因数据截止与可评估集不同，数字略有差异；两处来源均已列出。
 
-**β-thalassemia (CLIMB THAL-111).** Locatelli et al. (*NEJM* 2024): 52 patients received exa-cel; median follow-up 20.4 months. Of 35 evaluable, **32 (91%; 95% CI 77–98)** achieved transfusion independence; during independence mean total Hb 13.1 g/dL and mean fetal Hb 11.9 g/dL. No deaths or cancers in that report.
+**β 地中海贫血（CLIMB THAL-111）。** Locatelli 等（*NEJM* 2024）：52 例接受 exa-cel；中位随访 20.4 个月。35 例可评估中 **32 例（91%；95% CI 77–98）** 达到输血独立；独立期间平均总 Hb 13.1 g/dL、平均胎儿 Hb 11.9 g/dL。该报告中无死亡或癌症。
 
-MHRA’s November 2023 interim figures were 28/29 (97%) SCD patients free of severe pain crises ≥12 months and 39/42 (93%) TDT patients without RBC transfusion ≥12 months—again interim cuts before the 2024 *NEJM* papers.
+MHRA 2023 年 11 月中期数字为 28/29（97%）SCD 患者严重疼痛危象消失 ≥12 个月，以及 39/42（93%）TDT 患者 ≥12 个月无需红细胞输注——均为 2024 年 *NEJM* 论文之前的中期截点。
 
-## 监管 by jurisdiction
+## 关键试验表
 
-- **UK.** MHRA authorisation announced 16 Nov 2023 (indication granted 15 Nov 2023 to Vertex/CRISPR Therapeutics).
-- **US.** SCD 8 Dec 2023; TDT 16 Jan 2024. Same-day SCD approvals also included Lyfgenia (lovo-cel), a lentiviral gene therapy with a boxed warning for hematologic malignancy—distinct from Casgevy.
-- **EU.** EMA EPAR: authorised; Commission decision / MA issued **9 Feb 2024**; CHMP opinion 14 Dec 2023.
+| 试验 | 人群 | 关键结果 | 来源 |
+| --- | --- | --- | --- |
+| CLIMB SCD-121（NCT03745287） | 伴 VOC 的重度 SCD | 29/30（97%）≥12 个月无 VOC | Frangoul *NEJM* 2024 |
+| CLIMB THAL-111（NCT03655678） | TDT | 32/35（91%）输血独立 | Locatelli *NEJM* 2024 |
+| CLIMB-131 长期 + THAL-111 探索 | TDT 铁代谢 / 无效造血 | 2025-04 截止：55/56（98%）TI ≥12 月；38/56（68%）停用除铁 | Sheth *Am J Hematol* 2026 |
+
+2026-12-10 ClinicalTrials.gov 检索 “exa-cel OR Casgevy OR CTX001” 共 **13** 项。
+
+## 机制（非操作说明）
+
+*BCL11A* 在成人红系细胞中抑制 γ 珠蛋白。用 CRISPR/Cas9 破坏其红系增强子可重新激活胎儿血红蛋白（HbF）。升高的 HbF 干扰 HbS 聚合（SCD），并补偿缺失的 β 珠蛋白（TDT）。编辑在体外对自体 CD34+ HSPC 完成；患者随后接受清髓预处理并回输编辑移植物——这与[体内编辑](/zh-cn/genetic/in-vivo-editing/)不同。
+
+## 各司法辖区监管
+
+- **英国。** MHRA 授权于 2023-11-16 公告（适应证授予日 2023-11-15，Vertex/CRISPR Therapeutics）。
+- **美国。** SCD 2023-12-08；TDT 2024-01-16。同日 SCD 批准还包括 Lyfgenia（lovo-cel），一种带血液恶性肿瘤黑框警告的慢病毒基因治疗——与 Casgevy 不同。
+- **欧盟。** EMA EPAR：已授权；委员会决定 / MA 签发于 **2024-02-09**；CHMP 意见 2023-12-14。
 
 ## 争议与风险
 
-- **Myeloablation toxicity** (cytopenias, mucositis, infection risk) dominates acute safety.
-- **Access and cost.** Pricing is not listed on this wiki; access barriers are widely reported in secondary press and are outside this page’s scope.
-- **Not a DIY technology.** Editing occurs in regulated manufacturing under transplant protocols.
+- **清髓毒性**（血细胞减少、黏膜炎、感染风险）主导急性安全性。
+- **可及性与费用。** 本站不列价格；二级媒体广泛报道可及障碍，超出本页范围。
+- **不是 DIY 技术。** 编辑在受监管生产与移植流程下进行。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Exa-cel can eliminate VOCs for ≥12 months in most evaluable SCD patients | A | Frangoul 2024; FDA 2023 |
-| Exa-cel can produce transfusion independence in most evaluable TDT patients | A | Locatelli 2024 |
-| Casgevy is the first approved CRISPR/Cas9 therapy | Regulatory fact | FDA/MHRA |
+| Exa-cel 可使多数可评估 SCD 患者 ≥12 个月无 VOC | A | Frangoul 2024；FDA 2023 |
+| Exa-cel 可使多数可评估 TDT 患者输血独立 | A | Locatelli 2024 |
+| Casgevy 是首个获批的 CRISPR/Cas9 疗法 | 监管事实 | FDA/MHRA |
+
+## 未决问题
+
+- 在已发表中位随访（2024 年 *NEJM* 截点约 19–20 个月）之后，无 VOC / 输血独立还能维持多久？
+- 白消安清髓加 CRISPR 编辑后的长期恶性风险，相对传统自体移植如何？
+- 在高收入移植网络之外，哪些可及性与中心产能约束会占主导（此处不列价格）？
+- Sheth 2026 中铁稳态正常化，数十年后如何转化为器官结局？
 
 ## 边界
 
@@ -119,6 +147,6 @@ MHRA’s November 2023 interim figures were 28/29 (97%) SCD patients free of sev
 ## 另见
 
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
-- [AAV gene therapy](/zh-cn/genetic/aav-gene-therapy/)
-- [Genetic overview](/zh-cn/genetic/)
+- [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)
+- [基因概览](/zh-cn/genetic/)
 - [医疗免责声明](/zh-cn/disclaimer/)

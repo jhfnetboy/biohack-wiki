@@ -59,48 +59,52 @@ sources:
 sidebar:
   order: 5
 ---
-
-医学中的植入式传感器在监管批准下测量血糖、心律或血流动力学。它们体现成熟的“皮下硬件”，与未监管 grinder 装置有本质区别。消费级可穿戴与[CGM 概览](/zh-cn/quantified-self/cgm/)覆盖贴肤传感器；本页聚焦长期植入装置。
+受监管的植入式监测器——如 Eversense CGM 与植入式心律/压力传感器——带有准确性数据与批准，不同于 grinder 小工具。本页汇总锚点研究与监管节点。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Eversense FDA | First fully implantable CGM sensor approved 21 Jun 2018 (up to 90 days). | FDA |
-| PRECISE II accuracy | MARD 8.8% vs YSI; 91% sensors functional to day 90. | Christiansen 2018 |
-| PROMISE 180-day | Primary sensor MARD 9.1%; 65% survived to 180 days; no device/procedure SAEs in report. | Garg 2022 |
-| ICM for AF after stroke | CRYSTAL-AF used insertable cardiac monitors. | Sanna 2014 |
-| PA pressure sensor | CHAMPION RCT of wireless PA haemodynamic monitoring. | Abraham 2011 |
-| Trial counts (10 Dec 2026) | 433 “implantable cardiac monitor”; 13 “Eversense”. | ClinicalTrials.gov |
+| Eversense FDA | 首个全植入式 CGM 传感器于 2018-06-21 批准（至多 90 天）。 | FDA |
+| PRECISE II 准确性 | 相对 YSI 的 MARD 8.8%；91% 传感器功能至第 90 天。 | Christiansen 2018 |
+| PROMISE 180 天 | 主传感器 MARD 9.1%；65% 存活至 180 天；报告中无器械/操作 SAE。 | Garg 2022 |
+| 卒中后房颤 ICM | CRYSTAL-AF 使用插入式心电监测。 | Sanna 2014 |
+| 肺动脉压力传感器 | CHAMPION 无线肺动脉血流动力学监测 RCT。 | Abraham 2011 |
+| 试验计数（2026-12-10） | “implantable cardiac monitor” 433；“Eversense” 13。 | ClinicalTrials.gov |
 
 ## 植入式 CGM（Eversense）
 
-FDA (2018) approved Senseonics’ Eversense for adults, with a clinician-inserted subcutaneous sensor, fluorescence-based glucose measurement, and smartphone app alerts. Safety evaluation cited &lt;1% serious adverse events related to the implanted sensor in studied individuals, plus an advisory committee 8–0 benefit-risk vote.
+FDA（2018）批准 Senseonics 的 Eversense 用于成人：临床医生置入的皮下传感器、荧光葡萄糖测量与智能手机警报。安全性评估称受试者中与植入传感器相关的严重不良事件 <1%，顾问委员会获益–风险投票 8–0。
 
-PRECISE II (n=90): overall MARD **8.8%** (95% CI 8.1–9.3); 93% of CGM values within 20/20% of reference; one related SAE (1.1%) during sensor removal. PRECISION confirmed accuracy (MARD **9.6%**). PROMISE evaluated up to **180 days**: primary sensor MARD **9.1%**, confirmed alert detection 93% at 70 mg/dL and 99% at 180 mg/dL; 65% of primary sensors survived to 180 days (90% for SBA-modified sensors in that arm).
+PRECISE II（n=90）：总体 MARD **8.8%**（95% CI 8.1–9.3）；93% 的 CGM 值在参比的 20/20% 内；取出时 1 例相关 SAE（1.1%）。PRECISION 确认准确性（MARD **9.6%**）。PROMISE 评估至多 **180 天**：主传感器 MARD **9.1%**，确认警报检出在 70 mg/dL 为 93%、180 mg/dL 为 99%；65% 主传感器存活至 180 天（该臂中 SBA 改良传感器为 90%）。
 
-## 心脏植入监测
+## 心脏植入式监测
 
-Sanna et al. (*NEJM* 2014, CRYSTAL-AF) showed the clinical role of insertable cardiac monitors in detecting atrial fibrillation after cryptogenic stroke. Abraham et al. (*Lancet* 2011, CHAMPION) randomised wireless pulmonary-artery pressure monitoring in chronic heart failure. These are physician-implanted, indication-bound devices—not lifestyle chips.
+Sanna 等（*NEJM* 2014，CRYSTAL-AF）显示插入式心电监测在隐源性卒中后检出房颤的临床角色。Abraham 等（*Lancet* 2011，CHAMPION）在慢性心衰中随机无线肺动脉压力监测。这些是医生植入、有适应证约束的装置——不是生活方式芯片。
 
 ## DIY 对照
 
-Grindhouse’s Circadia 1.0 (2013) was an open-source temperature/Bluetooth experiment, not an FDA-cleared monitor. It belongs to [grinder](/zh-cn/cyborg/grinder-implants/) history, not diabetes standard of care.
+Circadia 类实验传感器缺乏上述准确性试验与器械批准。见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)。
 
 ## 争议与风险
 
-- Insertion/removal complications (infection, scarring, adhesive allergy for on-body transmitters).
-- Calibration burden and missed alerts if phones are elsewhere.
-- Cost and clinic access (prices not listed here).
-- Confusing medical sensors with RFID lifestyle implants.
+- 置入/取出操作风险。
+- 厂商云的数据隐私。
+- 把医疗 CGM 证据误贴到无标签爱好者装置。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Implantable CGM can meet predefined accuracy goals for 90–180 days | A | PRECISE II; PROMISE |
-| Insertable monitors detect AF after cryptogenic stroke better than short monitoring strategies in CRYSTAL-AF framing | A | Sanna 2014 |
-| DIY biosensors match medical CGM accuracy | No evidence found | — |
+| Eversense 达到研究中的准确性终点并获 FDA 批准 | A | Christiansen；Garg；FDA |
+| 插入式心电/PA 传感器可改变特定心脏路径中的检测/管理 | A | Sanna；Abraham |
+| DIY 植入传感器具有同等证据 | 无 | — |
+
+## 未决问题
+
+- 植入式 CGM 的长期准确性与更换周期，在真实世界中如何对比出厂校准的经皮传感器？
+- 多分析物植入（超越葡萄糖）会在消费者“grinder”多传感器宣称类似功能却无证据之前通过监管吗？
+- 当植入物向厂商云连续流式传输生理数据时，应适用哪些隐私规则？
 
 ## 边界
 
@@ -108,7 +112,7 @@ Grindhouse’s Circadia 1.0 (2013) was an open-source temperature/Bluetooth expe
 
 ## 另见
 
-- [Continuous glucose monitors](/zh-cn/quantified-self/cgm/)
-- [Grinder implants](/zh-cn/cyborg/grinder-implants/)
-- [Cyborg overview](/zh-cn/cyborg/)
+- [Senseonics（Eversense）](/zh-cn/companies/senseonics/)
+- [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)
+- [赛博格概览](/zh-cn/cyborg/)
 - [医疗免责声明](/zh-cn/disclaimer/)

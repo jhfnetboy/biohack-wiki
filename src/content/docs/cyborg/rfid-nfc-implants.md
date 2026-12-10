@@ -119,6 +119,14 @@ Gangadharbatla (2020, N=1063 survey) modelled acceptance with perceived usefulne
 | Forced workplace implants are restricted in some US states | Legal fact | Wisconsin 2006 reporting |
 | Large controlled trials of hobbyist implants for health outcomes | No evidence found | — |
 
+## Open questions
+
+- Do modern NFC payment implants change the Halamka-era spoofing picture, or do static UIDs remain cloneable in practice?
+- What is the peer-reviewed complication rate for hobbyist hand chips versus Class II medical ID devices?
+- How should occupational-health regulators treat “voluntary” workplace chips when refusal carries career cost?
+- Which MRI field strengths and sequences are actually safe for which glass-capsule designs in humans (veterinary data do not settle this)?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

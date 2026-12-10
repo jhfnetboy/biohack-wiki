@@ -98,6 +98,12 @@ Infection, migration, coating failure, burns from batteries, and MRI incompatibi
 | DIY implants improve clinical outcomes | No evidence found | — |
 | Unregulated implantation carries medical and legal risk | Expert + case law | ABC; R v BM |
 
+## Open questions
+
+- Can community complication registries reach publishable quality without becoming how-to manuals?
+- How should emergency clinicians screen for undeclared insertables before MRI?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

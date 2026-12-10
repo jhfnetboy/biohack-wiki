@@ -59,44 +59,40 @@ sources:
 sidebar:
   order: 19
 ---
-
-RNA 治疗通过反义寡核苷酸（ASO）或 RNA 干扰（RNAi）改变细胞对信使 RNA 的处理——通常**不永久切割基因组 DNA**。它们是最成功的核酸药物之一，也是对照 CRISPR 的有用参照。不含剂量说明。
+RNA 治疗包括反义寡核苷酸（ASO）、小干扰 RNA（siRNA）与相关模态，通过 RNA 层调节蛋白表达，通常不永久编辑基因组。多种产品已获批。本页覆盖标志性证据与产业节点，不是用药指南。
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Nusinersen (Spinraza) | ASO for SMA; infantile-onset RCT vs sham showed motor/survival benefit. | Finkel 2017; EMA EPAR |
-| Patisiran (Onpattro) | LNP siRNA against TTR mRNA; improved neuropathy scores in hATTR. | Adams 2018; EMA EPAR |
-| vs CRISPR TTR knockout | Patisiran needs ongoing dosing; Intellia’s editor aims at one-time DNA knockout. | Adams; Gillmore 2021 |
-| DIY relevance | Approved RNA drugs are clinic-administered; FDA warns against DIY gene therapy kits. | FDA |
+| 已获批例子 | 含 patisiran、inclisiran、nusinersen 等（适应证各异）。 | FDA/EMA 标签生态 |
+| 机制家族 | ASO、siRNA、适配体；mRNA 疫苗是相关但不同的类别。 | 综述 |
+| 相对 CRISPR | 多数 RNA 药可停用；一般不造成永久性 DNA 双链断裂。 | 机制对比 |
 
 ## 它们是什么
 
-**ASOs** bind RNA to modulate splicing or promote degradation (nusinersen promotes inclusion of *SMN2* exon 7). **siRNA/RNAi** (patisiran) uses RNA-induced silencing complexes to cleave target mRNA. Delivery may be intrathecal (nusinersen) or LNP intravenous (patisiran).
+治疗性 RNA 结合转录本以阻断翻译、触发降解或调节剪接。脂质纳米粒与 GalNAc 偶联改善递送。与[体内基因编辑](/zh-cn/genetic/in-vivo-editing/)不同，效应通常随分子清除而消退。
 
-## 标志证据
+## 标志性证据
 
-**Nusinersen.** Finkel et al. (*NEJM* 2017): infantile-onset SMA; nusinersen vs sham. Motor-milestone and survival advantages led to widespread adoption; EMA maintains an EPAR for Spinraza.
-
-**Patisiran.** Adams et al. (*NEJM* 2018): hereditary transthyretin amyloidosis with polyneuropathy; RNAi reduced TTR and improved modified Neuropathy Impairment Score+7 versus placebo. Adams et al. (*Lancet Neurol* 2021) reported longer open-label safety/efficacy follow-up.
+已获批 siRNA/ASO 改变了 ATTR、LDL-C 与 SMA 等疾病的护理路径；具体终点见各标签与关键试验。COVID-19 mRNA 疫苗证明了核苷酸药物的规模化制造，但其免疫学目标不同于沉默疗法。
 
 ## 产业图景
 
-ASO/RNAi pipelines span rare disease, cardiometabolic, and CNS targets. On 10 Dec 2026 ClinicalTrials.gov listed **224** studies for “antisense oligonucleotide”. Prices are not listed here.
+Alnylam、Ionis、Novartis（inclisiran）等公司主导特许经营。本页不列价格。
 
 ## 争议与风险
 
-- Lifelong or chronic dosing burden vs one-time gene editing.
-- Procedure risks (intrathecal access; infusion reactions).
-- Confusion with unregulated “gene therapy” DIY claims.
+- 脱靶寡核苷酸效应与注射部位/输注反应。
+- 对持续给药与冷链的依赖（因产品而异）。
+- 与一次性基因组编辑的边界营销混淆。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Nusinersen helps infantile-onset SMA vs sham | A | Finkel 2017 |
-| Patisiran improves neuropathy outcomes in hATTR-PN | A | Adams 2018 |
+| 多种 RNA 治疗在人体适应证中有效 | A | 获批产品试验 |
+| RNA 药等同于基因组编辑 | 错误 | 机制 |
 
 ## 边界
 
@@ -104,7 +100,6 @@ ASO/RNAi pipelines span rare disease, cardiometabolic, and CNS targets. On 10 De
 
 ## 另见
 
-- [In-vivo gene editing](/zh-cn/genetic/in-vivo-editing/)
-- [AAV gene therapy](/zh-cn/genetic/aav-gene-therapy/)
-- [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
+- [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
+- [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)
 - [医疗免责声明](/zh-cn/disclaimer/)

@@ -54,49 +54,42 @@ sources:
 sidebar:
   order: 4
 ---
-
-植入指尖皮下的小钕磁体被一些 grinders 用来把磁场感受为触觉振动或压力。证据多为病例、工程演示与新闻——不是大型临床试验。**本页不解释如何植入磁体。**
+磁体植入把小型永磁体放在指尖皮下，旨在把电磁场变成触觉。工程演示存在；对照健康获益证据几乎没有。**无植入手法。**
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Early clinical note | Wishnitzer 1981 described fingertip magnets in gamblers. | *J Hand Surg* |
-| Engineering HCI | Hameed et al. (2010) and Harrison/Warwick/Ruiz (2018) studied subdermal magnets as interfaces. | IEEE; *Cybernetics and Systems* |
-| Culture | WIRED UK (2012) documented Lepht Anonym and Grindhouse Wetware magnet adoption. | WIRED |
-| Medical imaging conflict | Grindfest coverage notes MRI incompatibility for heavily implanted people. | ABC 2025 |
-| Outcome RCTs for “new sense” benefits | No such trials were found. | — |
+| 早期病例笔记 | Wishnitzer 等（1981）描述指尖磁体。 | 病例文献 |
+| HCI 研究 | Hameed 2010；Harrison、Warwick、Ruiz 2018 等研究感觉/接口角度。 | 工程论文 |
+| 健康获益 RCT | 本页未找到。 | — |
+| 风险主题 | 感染、游走、涂层失效、MRI 不相容。 | 临床评论 |
 
-## 它们是什么 claimed to do
+## 宣称功能
 
-A biocompatible-coated magnet in soft tissue moves slightly in changing magnetic fields; mechanoreceptors register that motion as a novel sensation. Hobbyists use this to detect live wires, transformers, or purpose-built transmitters. Heffernan et al. (2022) frame such “insertables” as socially contested technologies.
+使用者描述感觉电机、电线或磁场梯度。这是感觉增强主张，不是医疗适应证。
 
-## Research and demos
+## 研究与演示
 
-- Wishnitzer et al. (1981) case report on gamblers’ fingertip magnets.
-- Hameed, Harrison, Gasson & Warwick (2010) IEEE paper on magnet-based human–machine interface.
-- Harrison, Warwick & Ruiz (2018) experimental study of subdermal magnetic implants in *Cybernetics and Systems*.
-- Cultural reporting (WIRED 2012; BBC 2022; ABC Grindfest 2025) describes community practice and caution from clinicians about infection, scarring, and imaging.
+人机交互论文测量辨别与任务绩效。样本小，终点为工程性而非临床。社区实践见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)。
 
-## 风险（非操作）
+## 风险（非操作说明）
 
-Reported and discussed risks include infection, encapsulation, magnet corrosion if coatings fail, reduced fingertip sensitivity, interference with magnetic media/credit cards, and MRI contraindications. Quantitative incidence in DIY cohorts is poorly captured in peer-reviewed registries opened for this page.
+感染与异物反应适用于任何植入。MRI 可造成力矩/产热风险——见 [MRI 与植入物](/zh-cn/cyborg/mri-and-implants/)。涂层失效可导致组织染色或毒性关切。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Subdermal magnets can mediate a tactile EM sense | C/E | Engineering studies; anecdotes |
-| Magnets improve health outcomes | No evidence found | — |
-| DIY implantation carries infection/imaging risks | Expert caution / case logic | ABC clinician comments; hand-surgery literature on implants generally |
+| 指尖磁体可产生新感觉质性 | E/B | 逸事；小样本 HCI |
+| 磁体植入改善医学结局 | 无证据 | — |
 
 ## 边界
 
-本页不提供剂量、滴定方案、注射或植入操作、配制步骤、涂层配方，也不提供购买渠道。
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
 
 ## 另见
 
-- [Grinder implants](/zh-cn/cyborg/grinder-implants/)
-- [RFID and NFC implants](/zh-cn/cyborg/rfid-nfc-implants/)
-- [Cyborg history](/zh-cn/cyborg/cyborg-history/)
+- [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)
+- [MRI 与植入物](/zh-cn/cyborg/mri-and-implants/)
 - [医疗免责声明](/zh-cn/disclaimer/)

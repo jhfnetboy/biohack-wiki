@@ -46,6 +46,10 @@ sources:
     title: "Circadia 1.0 — battery/coil implant example"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://www.fda.gov/medical-devices/cochlear-implants/cochlear-implants-and-mri-safety"
+    title: "FDA. Cochlear Implants and MRI Safety (regulated contrast case)"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 9
 ---

@@ -132,6 +132,14 @@ This page lists no prices and endorses no kit or clinic.
 | CRISPR-Cas9 edits human cells | A | Cong 2013; Mali 2013 |
 | CRISPR/Cas9 can be an approved human therapy | A | FDA Casgevy SCD approval 2023 |
 
+## Open questions
+
+- How will remanded CRISPR patent interference issues reshape licensing costs for clinical programmes after the 2025 Federal Circuit opinion?
+- Can prime and base editors fully displace nuclease Cas9 for therapies where indel by-products are unacceptable?
+- What surveillance duration is enough to bound oncogenic risk after ex vivo CRISPR HSPC products?
+- Will in-vivo CRISPR recover regulatory momentum after 2025 ATTR-CM liver-toxicity holds (see [in-vivo editing](/genetic/in-vivo-editing/))?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, guide sequences, electroporation settings, or places to purchase a product.

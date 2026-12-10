@@ -106,6 +106,13 @@ Human editing remains gene therapy under FDA CBER. No marketed base- or prime-ed
 | Prime-edited autologous HSCs can restore oxidase activity in p47-CGD | A (n=2, early) | Gori 2026 |
 | In vivo base editing can be customised for a neonatal metabolic emergency | E→early A | Musunuru 2025 case |
 
+## Open questions
+
+- Will adenine and cytosine base editors show cleaner long-term genomic profiles than nuclease Cas9 in large human cohorts?
+- How often do prime-editing pegRNA designs fail to translate from cells to animals to humans at therapeutic efficiency?
+- What delivery formats beyond LNP-liver will unlock muscle, CNS, and hematopoietic niches for base/prime editors?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, guide or pegRNA sequences, or places to purchase a product.

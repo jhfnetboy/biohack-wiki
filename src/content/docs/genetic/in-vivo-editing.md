@@ -57,6 +57,14 @@ sources:
     title: "FDA. Information About Self-Administration of Gene Therapy"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39555828/"
+    title: "Fontana M et al. (2024). CRISPR-Cas9 Gene Editing with Nexiguran Ziclumeran for ATTR Cardiomyopathy. N Engl J Med 391(23):2231-2241"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34012082/"
+    title: "Musunuru K et al. (2021). In vivo CRISPR base editing of PCSK9 durably lowers cholesterol in primates. Nature 593(7859):429-434"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -109,6 +117,27 @@ Company PR dated **17 Jun 2025**: Lilly to acquire Verve; lead VERVE-102 in vivo
 | LNP CRISPR can deeply lower serum TTR in humans | A | Gillmore 2021/2025 |
 | Late-stage in-vivo CRISPR can still hit severe liver toxicity | B/regulatory | 2025 MAGNITUDE reports |
 | Individualised in-vivo base editing is technically feasible in a neonate | Early A/case | Musunuru 2025 |
+
+## Key trials table
+
+| Programme | Design snapshot | Pharmacodynamics / notes | Source |
+| --- | --- | --- | --- |
+| NTLA-2001 Phase 1 ATTR-PN (NCT04601051) | Single IV LNP CRISPR | Day-28 TTR −52% / −87% by dose | Gillmore *NEJM* 2021 |
+| nex-z ATTR-PN longer follow-up | n=36; mean FU ~27 mo | TTR −90% day 28; −92% month 24 | Gillmore *NEJM* 2025 |
+| nex-z ATTR-CM Phase 1 (same NCT) | n=36; ≥12 mo FU | TTR −89% day 28; −90% month 12; 92% NYHA improved or stable | Fontana *NEJM* 2024 |
+| MAGNITUDE Phase 3 ATTR-CM (NCT06128629) | Pivotal | Paused Oct 2025 after grade 4 liver AE; later death / FDA hold (press) | CGTLive; GEN |
+| Custom neonatal CPS1 base edit | n-of-1 | Short-term metabolic improvement reported | Musunuru *NEJM* 2025 |
+| VERVE-102 PCSK9 | Phase 1b | In-vivo base editor; Lilly acquisition PR 17 Jun 2025 | Company PR; Musunuru primate Nature 2021 (preclinical bridge) |
+
+On 10 Dec 2026 ClinicalTrials.gov listed **4** studies for “NTLA-2001 OR nexiguran” and **3** for “VERVE-101 OR VERVE-102”.
+
+## Open questions
+
+- Can hepatotoxicity rates in large Phase 3 ATTR-CM cohorts be brought low enough for a favourable risk–benefit after the 2025 MAGNITUDE events?
+- How transferable is liver-targeted LNP editing to extrahepatic tissues without AAV-like tropism limits?
+- Will one-time PCSK9 base editing show outcome (not just LDL) benefit versus lifelong monoclonal antibodies or siRNA?
+- What governance is needed for rapid n-of-1 neonatal editors so that speed does not outrun off-target characterisation?
+
 
 ## Limits
 

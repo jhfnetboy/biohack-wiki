@@ -104,6 +104,13 @@ WHO’s 2021 framework addresses responsible stewardship of somatic and germline
 | Broad scientist call for moratorium | Documented | Lander 2019 |
 | CCR5-Δ32 lifespan harm claim failed replication/retraction path | B | Retraction; Maier 2020 |
 
+## Open questions
+
+- How should international governance handle jurisdiction shopping for heritable edits?
+- What evidence standard would ever justify clinical germline editing for monogenic disease—if any?
+- How do somatic CRISPR successes get mis-cited as arguments for embryo editing?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, embryo-editing methods, or places to purchase a product.

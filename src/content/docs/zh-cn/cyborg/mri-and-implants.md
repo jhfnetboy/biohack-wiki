@@ -46,50 +46,52 @@ sources:
     title: "Circadia 1.0 — battery/coil implant example"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://www.fda.gov/medical-devices/cochlear-implants/cochlear-implants-and-mri-safety"
+    title: "FDA. Cochlear Implants and MRI Safety (regulated contrast case)"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 9
 ---
-
-MRI 扫描仪的强磁场与射频能量与许多铁磁或导电植入物严重冲突。带磁体或未知合金的 grinders 可能失去 MRI 机会。本页汇总证据——不是扫描协议。
+MRI 与皮下植入物相互作用可通过磁矩、感应产热与伪影造成风险。兽医 RFID 数据存在；爱好者芯片的人体试验稀疏。医疗植入（如人工耳蜗）有专用标签——不要混用。
 
 ## 一览
 
-| Point | Detail | Source |
+| 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Veterinary RFID at 1 T | Baker 2011: translation/torque larger than gravity; heating not significant; function OK; capsule formation matters; wait ~3 months post-implant suggested for that 1 T system | *Vet Radiol Ultrasound* |
-| Human microchip primer | Fram 2020 lists MRI incompatibility among FDA-noted risks | *J Hand Surg* |
-| Lived experience | ABC Grindfest coverage: heavily implanted person reports no longer able to get MRI | ABC 2025 |
-| Magnets | Ferromagnetic fingertip magnets are intuitively MR Unsafe; formal labelling usually absent | WIRED; engineering papers |
+| 兽医 RFID @ 1 T | Baker 等（2011）评估兽医 RFID 装置 MRI 安全性。 | 兽医研究 |
+| 人体 DIY 外推 | 不合理——场强、壳体与定位不同。 | 方法学限度 |
+| 人工耳蜗 | FDA 有专用 CI MRI 安全页。 | FDA |
+| 临床建议主题 | 扫描前告知影像团队一切植入。 | 安全文化 |
 
-## 兽医研究测量了什么
+## 兽医研究测了什么
 
-Baker et al. (2011) tested three commercial veterinary microchips at **1 T**: translational force, torque, heating, artefact, and function. Force/torque exceeded normal gravitational expectations; heating was not significant; signal voids could hide pathology; devices kept working. Authors emphasised capsule formation and warned results may not translate across field strengths.
+Baker 等在 1 T 评估兽医 RFID 装置的偏移/产热相关终点。这是动物器械证据，不是人体 grinder 芯片许可。
 
 ## 人体 DIY 缺口
 
-Consumer NFC/RFID and neodymium magnet implants rarely carry ASTM/ISO MR Conditional labels. Battery-bearing experiments (Circadia) add heating and force hazards. Clinicians in ABC’s 2025 piece stressed unknown long-term interactions and diagnostic blind spots when imaging is impossible.
+Fram 等（2020）列出微芯片患者的 MRI 不相容为临床关切。受控人体系列按壳体、场强与序列分类爱好者植入的公开数据仍然很少。
 
-## 实践主题（非操作）
+## 实用主题（非操作说明）
 
-- Declare all implants before MRI screening.
-- Magnets and unknown alloys are high concern.
-- Medical devices with “MR Conditional” labels specify field strength and conditions—hobby parts usually do not.
+- 披露一切植入物。
+- 不要假设“玻璃胶囊 = MRI 安全”。
+- 对 CI 与心脏装置，遵循标注条件——见[人工耳蜗](/zh-cn/cyborg/cochlear-implants/)。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Passive RFID chips experience force/torque in 1 T MRI | C (animal devices) | Baker 2011 |
-| DIY magnets/chips can preclude MRI access | E + clinical caution | ABC; Fram |
-| All NFC implants are formally MR Conditional at 3 T | No evidence found | — |
+| 某些 RFID 装置在特定 MRI 条件下显示可测效应 | C/B | Baker 2011 |
+| 所有爱好者芯片 MRI 安全 | 无证据 | — |
 
 ## 边界
 
-本页不提供剂量、滴定方案、注射或植入操作、配制步骤、扫描参数，也不提供购买渠道。
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤、扫描参数处方，也不提供购买渠道。
 
 ## 另见
 
-- [RFID and NFC implants](/zh-cn/cyborg/rfid-nfc-implants/)
-- [Magnet implants](/zh-cn/cyborg/magnet-implants/)
-- [Implant biocompatibility and regulation](/zh-cn/cyborg/implant-biocompatibility-regulation/)
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
+- [磁体植入](/zh-cn/cyborg/magnet-implants/)
+- [人工耳蜗](/zh-cn/cyborg/cochlear-implants/)
 - [医疗免责声明](/zh-cn/disclaimer/)

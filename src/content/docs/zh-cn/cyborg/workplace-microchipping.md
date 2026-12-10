@@ -54,41 +54,37 @@ sources:
 sidebar:
   order: 7
 ---
-
-职场微芯片指雇主提供（或假设性要求）皮下芯片，以便员工挥手开门、登录或买零食。美国记录最完整的事件是 2017 年 Three Square Market。本页谈劳动、隐私与同意——不是如何植入。
+职场微芯片指雇主赞助的 RFID/NFC 植入，用于门禁、登录或支付。2017 年 Three Square Market 事件是标志性新闻节点；胁迫法与伦理批评紧随其后。
 
 ## 一览
 
-| Fact | Detail | Source |
+| 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Three Square Market | River Falls, WI; “chip party” 1 Aug 2017; **>50** of ~**85** staff volunteered | AP |
-| Partner / cost | BioHax; company-paid chips reported at about **$300** | AP |
-| Stated uses | Doors, computers, break-room purchases; no GPS per company | AP |
-| Forced implants | Wisconsin 2006 ban; **$10,000/day** fines until removal | Network World |
-| Security | Static RFID IDs can be spoofed | Halamka 2006 |
+| 2017 事件 | 威斯康星 Three Square Market：约 85 人中逾 50 人自愿植入。 | AP |
+| 强制植入法 | 威斯康星 2006 年禁止强制微芯片，罚款每日 10,000 美元。 | Network World |
+| 伦理主题 | 同意质量、功能蔓延、监控。 | Foster 2008；新闻评论 |
 
 ## 2017 年发生了什么
 
-AP reporting described Three Square Market partnering with Sweden’s BioHax, hosting a voluntary implant event, and executives framing chips as convenience. Privacy scholar Michael Zimmer warned about **function creep**—today’s snack badge becoming tomorrow’s surveillance channel—even when GPS is absent.
+AP 报道公司“芯片派对”，与 BioHax 合作，芯片用于开门、电脑与零食购买。报道强调自愿，但批评者质疑职场权力下的同意。
 
 ## 法律与伦理
 
-Wisconsin’s early ban on forced implantation shows legislatures separated **voluntary** from **compelled** chipping. Foster & Jaeger (2008) flagged coercion and privacy for VeriChip-era tags. Gangadharbatla (2020) found age, gender, usefulness, ease, self-efficacy, risk and privacy all predicted embedded-tech adoption intent.
+即使在自愿试点出现之前，州法已针对强制植入。英国等司法辖区的身体改性判例（R v BM）提醒：同意并不自动使非医疗严重身体干预合法。详见[植入生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)与[赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)。
 
 ## 争议
 
-- Soft coercion (“opt in” cultures).
-- Data ownership when the employer pays.
-- Medical complications without occupational-health frameworks.
-- Conflating lifestyle NFC with Class II medical ID transponders (21 CFR 880.6300).
+- “自愿”在职业压力下是否有效。
+- 任务蔓延：门禁 → 工时追踪 → 健康数据。
+- 退出与取出成本。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Dozens of US employees voluntarily took workplace chips in 2017 | Documented | AP |
-| Forced microchipping banned in some states | Legal fact | WI 2006 |
-| Workplace chips improve productivity in RCTs | No evidence found | — |
+| 至少一次广为人知的美国雇主芯片试点发生 | 有记录 | AP 2017 |
+| 强制职场芯片在部分美国州受限 | 法律事实 | WI 2006 |
+| 职场芯片改善生产力的对照证据 | 未发现 | — |
 
 ## 边界
 
@@ -96,7 +92,7 @@ Wisconsin’s early ban on forced implantation shows legislatures separated **vo
 
 ## 另见
 
-- [RFID and NFC implants](/zh-cn/cyborg/rfid-nfc-implants/)
-- [Implant biocompatibility and regulation](/zh-cn/cyborg/implant-biocompatibility-regulation/)
-- [Cyborg ethics and consent](/zh-cn/cyborg/cyborg-ethics/)
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
+- [支付植入](/zh-cn/cyborg/payment-implants/)
+- [赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)
 - [医疗免责声明](/zh-cn/disclaimer/)

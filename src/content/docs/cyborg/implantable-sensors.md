@@ -102,6 +102,13 @@ Grindhouse’s Circadia 1.0 (2013) was an open-source temperature/Bluetooth expe
 | Insertable monitors detect AF after cryptogenic stroke better than short monitoring strategies in CRYSTAL-AF framing | A | Sanna 2014 |
 | DIY biosensors match medical CGM accuracy | No evidence found | — |
 
+## Open questions
+
+- How do long-term accuracy and replacement-cycle data for implantable CGMs compare with factory-calibrated transcutaneous sensors in real-world use?
+- Will multi-analyte implants (beyond glucose) clear regulators before consumer “grinder” multi-sensors claim similar functions without evidence?
+- What privacy rules should apply when an implant streams continuous physiologic data to a vendor cloud?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

@@ -58,52 +58,56 @@ sources:
 sidebar:
   order: 16
 ---
-
-此处“DIY 基因治疗”指在 IND 试验之外的自我实验或基因干预营销。新闻记录了戏剧性宣称；对照受益证据基本缺失，安全监管正是关键。**本页批判这些宣称，不提供方法。**
+此处“DIY 基因治疗”指在 IND 监管试验之外的自我实验或基因干预营销。新闻记录了戏剧性宣称；获益的对照证据基本缺失，安全监管才是重点。**本页批评这些宣称，不提供方法。**
 
 ## 一览
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| FDA position | Gene therapy for self-administration and DIY kits are illegal to sell; CRISPR in humans is gene therapy. | FDA page |
-| BioViva / Parrish | 2015 claim of overseas anti-aging gene therapy (follistatin / telomerase narratives); key details unverified by MIT TR. | Regalado 2015 |
-| Zayner | Public CRISPR self-injection; 2019 California unlicensed-practice investigation reported. | Regalado 2019 |
-| Traywick | Feb 2018 live DIY herpes injection; died Apr/May 2018 at a DC spa (cause not established as gene therapy here). | Mullin 2018; Wikipedia/cited press |
-| Scholarly framing | Zettler, Guerrini & Sherkow (2019) analyse regulatory gaps for genetic biohacking. | *Science* |
+| FDA 立场 | 自我给药基因治疗与 DIY 试剂盒非法销售；人体 CRISPR 属于基因治疗。 | FDA 页面 |
+| BioViva / Parrish | 2015 年宣称海外抗衰老基因治疗（卵泡抑素 / 端粒酶叙事）；关键细节未经 MIT TR 核实。 | Regalado 2015 |
+| Zayner | 公开 CRISPR 自我注射；2019 年加州无证行医调查见报。 | Regalado 2019 |
+| Traywick | 2018-02 直播 DIY 疱疹注射；2018-04/05 在华盛顿特区水疗身亡（此处不认定死因为基因治疗）。 | Mullin 2018；维基/引用媒体 |
+| 学术框架 | Zettler、Guerrini 与 Sherkow（2019）分析基因生物黑客监管缺口。 | *Science* |
 
-## 记录案例（批判性笔记）
+## 有记录的案例（批判性笔记）
 
-### Elizabeth Parrish / BioViva (2015)
+### Elizabeth Parrish / BioViva（2015）
 
-MIT Technology Review reported Parrish’s claim that she received gene therapy abroad (company associates pointed to Colombia, 15 Sep 2015) aiming at aging, describing follistatin and telomerase-related viral narratives. Regalado emphasised that many details could not be independently verified. Academic blogs (Knoepfler) stressed cancer risk themes around telomerase and lack of controlled data. **No peer-reviewed clinical trial establishing efficacy of that self-experiment was found for this page.**
+《麻省理工科技评论》报道 Parrish 称在海外接受基因治疗（公司关联人士指向哥伦比亚，2015-09-15），目标抗衰老，描述卵泡抑素与端粒酶相关病毒叙事。Regalado 强调许多细节无法独立核实。学术博客（Knoepfler）强调端粒酶相关癌症风险主题与缺乏对照数据。**本页未发现确立该自我实验疗效的同行评审临床试验。**
 
 ### Josiah Zayner
 
-Zayner publicly injected CRISPR material and sells DIY biology kits via The Odin (business model described in MIT TR). In May 2019 MIT TR reported a California Department of Consumer Affairs letter about a complaint of unlicensed practice of medicine. Zayner denied treating others. FDA had separately warned against DIY gene-therapy kits. **Self-experimentation celebrity is not clinical evidence.**
+Zayner 公开注射 CRISPR 材料，并通过 The Odin 销售 DIY 生物学试剂盒（商业模式见 MIT TR）。2019-05 MIT TR 报道加州消费者事务部就无证行医投诉致函。Zayner 否认治疗他人。FDA 另有警告反对 DIY 基因治疗试剂盒。**自我实验网红不等于临床证据。**
 
 ### Aaron Traywick / Ascendance Biomedical
 
-On 4 Feb 2018 Traywick injected an untested herpes treatment on Facebook Live at a biohacking conference (Mullin, MIT TR). Even other biohackers criticised the stunt. Traywick died on 29 April 2018; secondary sources summarised in his Wikipedia article (citing BBC, Washingtonian, Bloomberg and others) state he was found in a sensory-deprivation tank in Washington, D.C., with drowning listed as cause and ketamine reported in toxicology. **This wiki does not assert that the February injection caused the death**.
+2018-02-04 Traywick 在生物黑客大会上 Facebook Live 注射未经试验的疱疹治疗（Mullin，MIT TR）。即便其他生物黑客也批评该噱头。Traywick 于 2018-04-29 死亡；其维基条目汇总的二级来源（引用 BBC、Washingtonian、Bloomberg 等）称其在华盛顿特区感觉剥夺舱中被发现，死因列为溺水，毒理报告有氯胺酮。**本站不断言二月注射导致死亡。**
 
 ## 受监管医学对照
 
-[Casgevy](/zh-cn/genetic/casgevy/) required multi-centre trials, myeloablative protocols, and regulator review before CRISPR editing became an approved medicine. That contrast is the educational point: **editing capability ≠ safe therapy**.
+[Casgevy](/zh-cn/genetic/casgevy/) 在 CRISPR 编辑成为获批药物前，需要多中心试验、清髓方案与监管审评。教育要点是：**编辑能力 ≠ 安全疗法**。
 
 ## 争议与风险
 
-- Infection, insertional mutagenesis, immune reactions, and unknown biodistribution.
-- Vulnerable patients seeking unproven “cures”.
-- Legal exposure (unlicensed practice; illegal marketing).
-- Zettler et al. (2019) argue existing frameworks only partly cover genetic biohacking and need attention.
+- 感染、插入突变、免疫反应与未知生物分布。
+- 脆弱患者寻求未经验证的“治愈”。
+- 法律风险（无证行医；非法营销）。
+- Zettler 等（2019）认为现有框架仅部分覆盖基因生物黑客，需要关注。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| DIY gene-therapy marketing is illegal in the US | Regulatory | FDA |
-| Public self-injection events occurred | Documented | MIT TR |
-| DIY anti-aging gene therapy has proven human efficacy | No evidence found | — |
-| Regulated CRISPR medicine can work in narrow indications | A | Casgevy trials |
+| 美国 DIY 基因治疗营销非法 | 监管 | FDA |
+| 公开自我注射事件确曾发生 | 有记录 | MIT TR |
+| DIY 抗衰老基因治疗已证明人体疗效 | 未发现证据 | — |
+| 受监管 CRISPR 药物可在狭窄适应证有效 | A | Casgevy 试验 |
+
+## 未决问题
+
+- 哪些平台责任规则最能遏制试剂盒卖家，又不寒蝉合法 DIY 生物学教育？
+- 临床医生应如何记录 unsupervised 基因自我实验后来诊患者的处置？
 
 ## 边界
 
@@ -111,7 +115,7 @@ On 4 Feb 2018 Traywick injected an untested herpes treatment on Facebook Live at
 
 ## 另见
 
-- [Germline editing ethics](/zh-cn/genetic/germline-editing-ethics/)
+- [生殖系编辑伦理](/zh-cn/genetic/germline-editing-ethics/)
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
-- [证据 and safety](/zh-cn/overview/evidence-and-safety/)
+- [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)

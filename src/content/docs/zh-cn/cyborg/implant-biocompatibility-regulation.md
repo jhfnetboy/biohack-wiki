@@ -63,56 +63,50 @@ sources:
 sidebar:
   order: 6
 ---
-
-把硬件放进身体会带来材料、感染、影像与法律问题。医用厂商用生物相容性标准与器械申报回答；DIY grinders 往往没有。本页梳理监管图景，不含植入操作。
+皮下植入物横跨材料生物相容性标准、医疗器械法与（对选修身体改造而言）刑法。本页汇总 ISO 10993、器械路径与同意判例主题——无操作说明。
 
 ## 一览
 
-| Topic | Point | Source |
+| 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Materials testing | ISO 10993-1 biological evaluation framework; FDA guidance on its use | ISO; FDA |
-| US RFID implants | Class II special controls pathway (21 CFR 880.6300) | eCFR; FDA guidance |
-| EU non-medical implants | MDR Annex XVI lists surgically invasive anatomy-modifying products (excl. tattoo/piercing) | Annex XVI PDF |
-| Forced chipping | Wisconsin 2006 ban example ($10k/day) | Network World |
-| Extreme body mods | R v BM [2018] EWCA Crim 560: consent not a defence to GBH for certain modifications by a tattooist | Case commentaries |
+| ISO 10993 | 医疗器械生物学评价系列（刺激、致敏、系统毒性等）。 | ISO 10993-1 |
+| 生活方式芯片 vs 器械 | 许多爱好者产品在医疗器械审批外销售。 | 监管对比 |
+| 英格兰与威尔士 | R v BM [2018] EWCA Crim 560：同意不一定使严重身体伤害合法。 | 判例 |
+| 美国胁迫法例 | 威斯康星禁止强制员工微芯片（2006）。 | 报道 |
 
 ## 生物相容性（ISO 10993）
 
-ISO 10993-1:2018 sets a framework for biological evaluation of medical devices based on nature and duration of body contact. FDA’s guidance explains how sponsors should use that standard in US submissions. Tests may include cytotoxicity, sensitisation, implantation effects, and others selected by risk analysis. **Passing a coating anecdote on a forum is not ISO 10993.**
+医疗器械制造商按接触类型与时长映射试验。消费级植入卖家未必发表同等数据包。
 
 ## 器械监管 vs 生活方式芯片
 
-Cleared/approved implants (for example medical RFID ID systems, [Eversense](/zh-cn/cyborg/implantable-sensors/)) carry labelled indications, IFUs, and postmarket duties. Fram et al. (2020) reiterate FDA-noted risks for human microchips: tissue reaction, migration, security compromise, electrical hazards, MRI issues.
-
-EU MDR **Annex XVI** brings certain products **without** an intended medical purpose into the device regime, including “products intended to be totally or partially introduced into the human body through surgically invasive means for the purpose of modifying the anatomy… with the exception of tattooing products and piercings.” That matters for some aesthetic implants; exact classification needs qualified regulatory advice.
+FDA II 类路径存在于患者识别应答器（21 CFR 880.6300）。欧盟 MDR 附件 XVI 可覆盖某些无医疗目的的产品。爱好者磁体/LED 很少携带完整器械证书。
 
 ## 同意与刑法（英格兰与威尔士例）
 
-Commentaries on **R v BM [2018] EWCA Crim 560** explain that the Court of Appeal treated serious body modifications (ear removal, nipple removal, tongue splitting) performed by a tattooist as grievous bodily harm to which consent was no defence—unlike tattooing/piercing within recognised exceptions. Grinders should not assume “consent makes it legal” for invasive procedures outside medical practice.
+R v BM 确认某些严重身体改造即使有同意也可起诉——对非临床植入师与顾客是关键信号。
 
-## 强制法（美国例）
+## 胁迫法（美国例）
 
-Wisconsin’s 2006 statute banning forced microchip implants (Network World) shows legislators separating voluntary augmentation from compelled chipping.
+州级禁令针对强制微芯片，承认职场权力失衡。
 
-## Practical safety themes (non-howto)
+## 实用安全主题（非操作说明）
 
-Clinicians quoted in ABC’s Grindfest coverage emphasise infection, inflammation, removal difficulty, and MRI incompatibility. Medical tourism to lightly regulated zones adds further uncertainty.
+感染控制、可逆性规划、MRI 披露与诚实的风险沟通——细节见专科页面。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Medical implants require structured biocompatibility evaluation | Regulatory standard | ISO 10993; FDA guidance |
-| Some US states prohibit forced implants | Legal fact | Wisconsin 2006 |
-| Consent always legalises serious DIY surgery in England & Wales | False per R v BM commentaries | Case law summaries |
+| 医疗植入预期遵循生物相容性标准 | 标准/监管 | ISO 10993；FDA |
+| 同意使一切选修植入合法 | 假（至少在某些辖区） | R v BM |
 
 ## 边界
 
-本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。 It is not legal advice.
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
 
 ## 另见
 
-- [RFID and NFC implants](/zh-cn/cyborg/rfid-nfc-implants/)
-- [Grinder implants](/zh-cn/cyborg/grinder-implants/)
-- [Cyborg overview](/zh-cn/cyborg/)
+- [赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
 - [医疗免责声明](/zh-cn/disclaimer/)

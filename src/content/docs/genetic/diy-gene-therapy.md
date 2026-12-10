@@ -105,6 +105,12 @@ On 4 Feb 2018 Traywick injected an untested herpes treatment on Facebook Live at
 | DIY anti-aging gene therapy has proven human efficacy | No evidence found | — |
 | Regulated CRISPR medicine can work in narrow indications | A | Casgevy trials |
 
+## Open questions
+
+- Which platform liability rules best deter kit sellers without chilling legitimate DIY biology education?
+- How should clinicians document care for patients who present after unsupervised genetic self-experiments?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, plasmid maps, or places to purchase a product.

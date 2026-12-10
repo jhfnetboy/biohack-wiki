@@ -113,6 +113,13 @@ AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscula
 | Systemic AAV9-SMN1 improves SMA1 survival/milestones vs natural history | A | Mendell 2017; FDA 2019 |
 | AAV gene therapy can cause fatal acute liver failure in some settings | Regulatory + case reports | FDA Elevidys 2025 |
 
+## Open questions
+
+- Can liver toxicity of high-dose systemic AAV be lowered without losing efficacy?
+- Will empty/full capsid manufacturing gains materially change immune and safety curves?
+- Which redosing or alternate-serotype strategies work for patients with pre-existing anti-AAV antibodies?
+
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

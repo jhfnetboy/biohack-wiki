@@ -54,42 +54,39 @@ sources:
 sidebar:
   order: 11
 ---
-
-VeriChip 是 2000 年代早期标志性的患者识别植入式 RFID——把唯一代码链到医疗数据库。它让“人体芯片”观念常态化，也暴露了安全与伦理缺陷，这些问题仍适用于生活方式 NFC 植入。
+VeriChip 是早期植入式医用身份产品，处于 FDA II 类射频应答器路径。安全研究显示克隆风险；伦理辩论预示了后来的职场芯片争议。
 
 ## 一览
 
-| Topic | Point | Source |
+| 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| Regulation | Class II implantable RF transponder systems; special controls guidance 10 Dec 2004 | eCFR; FDA |
-| Function | Passive implant stores ID code read by scanner to fetch records | 21 CFR 880.6300 |
-| Security | Easily spoofed; authors argue ID ≠ authentication; easy spoofing may reduce violent extraction incentives | Halamka 2006 |
-| Ethics | Privacy and coercive implantation concerns | Foster 2008 |
-| Early users | Survey work on acceptability among technology early adopters | Smith 2007 |
+| 监管框 | 植入式射频应答器患者识别系统：21 CFR 880.6300；2004 特殊控制指导。 | eCFR；FDA |
+| 克隆 | Halamka 等（2006）：可欺骗；用于识别而非认证。 | JAMIA |
+| 伦理 | Foster & Jaeger（2008）论植入 RFID 伦理。 | AJOB |
+| 与 grinder 连续性 | 同一物理形式因素；不同宣称用途。 | 领域笔记 |
 
 ## 监管覆盖什么
 
-§880.6300 describes a system with passive implanted transponder, inserter, and scanner. The implant holds a unique electronic identification code used to access patient identity and health information in a database—not a full EHR inside the glass capsule.
+II 类框架设想用唯一电子 ID 在数据库中查找健康信息——急诊身份主张——而非支付或门禁令牌。
 
 ## 安全发现
 
-Halamka et al. (2006) showed VeriChip signals could be cloned: an attacker who scans or learns the serial can emulate the radio appearance. They recommended identification-only use, not access control, and noted a paradox that easy spoofing might reduce incentives for coercive removal.
+Halamka 等证明空中欺骗，弱化“植入物认证用户”的想法。
 
 ## 伦理与劳动外溢
 
-Foster & Jaeger (2008) reviewed medical and proposed nonmedical uses, urging a national conversation before misuse. Network World (2006) recorded VeriChip leadership agreeing in principle with Wisconsin’s forced-implant ban while promoting voluntary medical uses—foreshadowing later [workplace microchipping](/zh-cn/cyborg/workplace-microchipping/) fights.
+2000 年代中期伦理文献中的监控与同意主题，在 2017 年职场试点报道中再次出现。
 
-## 与 grinders 的延续
+## 与 grinders 的连续性
 
-Hand surgeons still meet patients with web-space chips (Fram 2020). Lifestyle NFC products inherit the same physics and many of the same privacy questions without VeriMed’s clinical framing.
+爱好者 NFC 植入常复用类似玻璃胶囊形式，但销售渠道与宣称通常在医疗器械路径之外。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Implantable RF medical ID is a defined US device type | Regulatory | 21 CFR 880.6300 |
-| VeriChip-class tags are clonable over the air | B | Halamka 2006 |
-| Ethical risks include privacy and coercion | Documented | Foster 2008 |
+| 医用 ID 应答器曾作为 II 类概念受监管 | 监管事实 | 21 CFR 880.6300 |
+| VeriChip 风格 ID 可克隆 | B | Halamka 2006 |
 
 ## 边界
 
@@ -97,7 +94,6 @@ Hand surgeons still meet patients with web-space chips (Fram 2020). Lifestyle NF
 
 ## 另见
 
-- [RFID and NFC implants](/zh-cn/cyborg/rfid-nfc-implants/)
-- [Cyborg ethics and consent](/zh-cn/cyborg/cyborg-ethics/)
-- [Workplace microchipping](/zh-cn/cyborg/workplace-microchipping/)
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
+- [职场微芯片](/zh-cn/cyborg/workplace-microchipping/)
 - [医疗免责声明](/zh-cn/disclaimer/)

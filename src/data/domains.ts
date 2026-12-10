@@ -782,9 +782,9 @@ export const domains: DomainDef[] = [
 			{
 				label: 'Subdermal identification implants',
 				labelZh: '皮下身份植入',
-				note: 'Stub, needs sourcing.',
-				noteZh: '存根，需要来源。',
-				tone: 'stub',
+				note: 'RFID/NFC lifestyle chips documented; Class II medical ID pathway exists; coercion bans in some US states.',
+				noteZh: '已记录 RFID/NFC 生活方式芯片；存在 II 类医用身份路径；部分美国州禁止胁迫。',
+				tone: 'mixed',
 			},
 			{
 				label: 'Regulated medical implants',
@@ -798,9 +798,8 @@ export const domains: DomainDef[] = [
 			{
 				title: 'Infection and consent',
 				titleZh: '感染与同意',
-				text: 'Stub. This page refuses how-to instructions.',
-				textZh: '存根。本页拒绝操作说明。',
-				stub,
+				text: 'Infection/migration risks plus R v BM and forced-chip bans; this page still refuses how-to.',
+				textZh: '感染/游走风险，加上 R v BM 与强制芯片禁令；本页仍拒绝操作说明。',
 			},
 			{
 				title: 'Surveillance',

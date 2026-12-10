@@ -43,6 +43,14 @@ sources:
     title: "Hannum G et al. (2013). Genome-wide methylation profiles reveal quantitative views of human aging rates. Mol Cell 49(2):359-367"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29676998/"
+    title: "Levine ME et al. (2018). An epigenetic biomarker of aging for lifespan and healthspan (PhenoAge). Aging (Albany NY) 10(4):573-591"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33844651/"
+    title: "Fitzgerald KN et al. (2021). Potential reversal of epigenetic age… pilot RCT. Aging (Albany NY) 13(7):9419-9432"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 18
 ---
