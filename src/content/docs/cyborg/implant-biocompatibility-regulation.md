@@ -93,7 +93,7 @@ EU MDR **Annex XVI** lists product groups without an intended medical purpose th
 
 ## Consent and criminal law (England & Wales example)
 
-Commentaries on **R v BM [2018] EWCA Crim 560** explain that the Court of Appeal treated serious body modifications (ear removal, nipple removal, tongue splitting) performed by a tattooist as grievous bodily harm to which consent was no defence—unlike tattooing/piercing within recognised exceptions. Grinders should not assume “consent makes it legal” for invasive procedures outside medical practice.
+**R v BM [2018] EWCA Crim 560** (22 Mar 2018; Lord Burnett LCJ): a Wolverhampton tattooist and body piercer who added “body modification” faced Offences Against the Person Act 1861 **Section 18** counts for **ear removal**, **nipple removal**, and **tongue splitting**. The Crown accepted customer consent as fact; the legal question was whether consent could be a defence. The Court of Appeal held it could **not**, dismissed the appeal, and said creating a new exception for such procedures would be for **Parliament**—not a “natural extension” of tattooing/piercing. The judgment also records that prosecutors considered counts about **transdermal scalp implants** and inserting an object under the skin of a hand. Grinders should not assume “consent makes it legal” for invasive elective procedures outside medical practice.
 
 ## Coercion law (US example)
 

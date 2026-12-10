@@ -1531,3 +1531,9 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - `cyborg/cyborg-history` (+zh): Warwick *Arch Neurol* 2003 PMID 14568806 — median-nerve array Mar–Jun 2002; prosthetic force/slip feedback; NY↔Reading Internet control; wheelchair via hand open/close; explant for percutaneous fatigue (PubMed 203). Powerhouse Circadia 1.0 object 2019/27/1 — forearm temperature ~3 mo, LEDs, Essen Oct 2013 / Jan 2014 removal (HTTP 200).
 - `cyborg/implant-biocompatibility-regulation` (+zh): FDA Sept 2023 ISO 10993-1 guidance (Docket FDA-2013-D-0350) — risk-based testing decisions, chemical assessment, nanotech/absorbable, intact-skin (FDA page HTTP 200).
+
+
+## Wave24 append — Circadia object detail + R v BM judgment facts (2026-12-10 ~20:50 +07)
+
+- `cyborg/grinder-implants` (+zh): Powerhouse Circadia 1.0 object 2019/27/1 temperature/~3 mo/LEDs (HTTP 200); R v BM [2018] EWCA Crim 560 — ear/nipple/tongue; s.18 OAPA; consent no defence; appeal dismissed; scalp/hand implant counts considered (caselaw.nationalarchives.gov.uk HTTP 200).
+- `cyborg/implant-biocompatibility-regulation` (+zh): same R v BM primary judgment detail (Lord Burnett LCJ 22 Mar 2018).
