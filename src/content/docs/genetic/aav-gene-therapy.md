@@ -27,6 +27,10 @@ sources:
     title: "Russell S et al. (2017). Efficacy and safety of voretigene neparvovec… Lancet 390(10097):849-860"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33798654/"
+    title: "Maguire AM et al. (2021). Durability of Voretigene Neparvovec… Phase 3 Results at 3 and 4 Years. Ophthalmology"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna"
     title: "FDA. Luxturna (voretigene neparvovec-rzyl) cellular & gene therapy products — Luxturna"
     accessed: "2026-12-10"
@@ -107,6 +111,10 @@ AAV is a small, typically non-pathogenic virus engineered as a gene-delivery veh
 
 Russell et al. (*Lancet* 2017, NCT00999609): randomised open-label Phase 3 at two US sites; subretinal AAV2-*RPE65*. Primary endpoint: multi-luminance mobility test (MLMT). At 1 year, mean bilateral MLMT change was **1.8 (SD 1.1)** light levels in the intervention group. FDA approved Luxturna on **19 Dec 2017** as the first US gene therapy targeting a disease caused by mutations in a specific gene (in vivo ocular delivery). Sponsors and academic groups estimated roughly **1,000–2,000** US patients with biallelic *RPE65* disease.
 
+
+
+Maguire et al. (*Ophthalmology* 2021; PMID 33798654) reported Phase 3 durability: mean bilateral **MLMT** change scores were **1.7** at year 4 (original intervention) and **2.4** at year 3 (delayed intervention); **71%** of patients with a year-3 visit passed MLMT at the lowest light level. Full-field light sensitivity and visual-field gains were broadly maintained; no product-related serious AEs; one original-intervention patient had retinal detachment around year 4 affecting VA. Safety profile tracked vitrectomy/subretinal injection.
+
 ### Zolgensma (onasemnogene abeparvovec)
 
 Mendell et al. (*NEJM* 2017): 15 SMA1 infants received intravenous AAV9-*SMN*; as of the 7 Aug 2017 cutoff all were alive and event-free at 20 months of age versus **8%** survival in a historical cohort; high-dose patients showed rapid CHOP INTEND gains. FDA approved Zolgensma on **24 May 2019** for SMA in children under two, with a boxed warning for acute serious liver injury. Day et al. (2021) reviewed clinical and postmarketing safety, including hepatotoxicity managed with corticosteroids and postmarketing thrombotic microangiopathy reports.
@@ -156,6 +164,7 @@ AAV remains a dominant in vivo gene-therapy modality across retina, neuromuscula
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Subretinal AAV-RPE65 improves low-light mobility | A | Russell 2017 |
+| Luxturna MLMT/light-sensitivity gains maintained to 3–4 years | A | Maguire 2021 |
 | Systemic AAV9-SMN1 improves SMA1 survival/milestones vs natural history | A | Mendell 2017; FDA 2019 |
 | Hemgenix authorised as adult hemophilia B AAV gene therapy | A (regulatory) | FDA 22 Nov 2022; EMA EPAR |
 | High-dose systemic AAV associated with hepatotoxicity/TMA risk themes | B (review) | Assaf 2024 |

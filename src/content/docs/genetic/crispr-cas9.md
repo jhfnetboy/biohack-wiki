@@ -145,6 +145,8 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Gene therapy safety history](/genetic/gene-therapy-safety-history/)
+
 - [CRISPR Therapeutics](/companies/crispr-therapeutics/)
 - [Vertex / CRISPR Casgevy](/companies/vertex-crispr-casgevy/)
 - [Editas Medicine](/companies/editas-medicine/)

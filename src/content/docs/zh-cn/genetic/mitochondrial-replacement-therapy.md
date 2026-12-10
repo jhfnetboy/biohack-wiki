@@ -41,6 +41,10 @@ sources:
     title: "FDA. Advisory on Legal Restrictions on the Use of Mitochondrial Replacement Techniques…"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.nhmrc.gov.au/mitochondrial-donation"
+    title: "NHMRC. Mitochondrial donation — Australia phased introduction (Maeve’s Law era overview)"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/40689593/"
     title: "McFarland R et al. (2025). Mitochondrial Donation in a Reproductive Care Pathway for mtDNA Disease. N Engl J Med 393(5):461-468"
     accessed: "2026-12-10"
@@ -118,6 +122,12 @@ McFarland 等与 Hyslop 等（2025 年 7 月；PMID 40689593 / 40673696）报告
 | 随访事件 | 1 例高脂血症+心律失常（母孕期亦有高脂；治疗有效）；1 例婴儿肌阵挛癫痫后自发缓解；报告时发育正常 | McFarland 2025 |
 
 这把 MRT 从「临床前 + 单例报告」推进到**受监管国家路径的系列活产证据**——仍非零风险保证，且与美国拨款附加条款下的临床研究禁令形成对照。
+
+
+
+## 澳大利亚——分阶段引入（2022 年修正）
+
+NHMRC 线粒体捐献概览写明：澳大利亚议会于 **2022 年 10 月**修正《2002 年涉及人类胚胎研究法》与《2002 年禁止生殖性克隆人法》，允许**分阶段**引入：先是研究/培训（含临床研究试验），再视试验结果与进一步法规修正用于人类生殖，并有许可计划。NHMRC 称澳大利亚一生中约 **1/5000 至 1/10000** 人发生严重线粒体病。这是继英国 HFEA 许可与美国 FDA 拨款禁令之外的第三种国家模型——不是 DIY 路径。
 
 ## 美国——拨款附加条款禁止临床 MRT 研究受理
 

@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 18:42:30  (wave6 epigenome MECP2 + EMBARK/PGT fixes)
+Generated: 2026-12-10 18:43:24  (wave7 AU MRT + Luxturna durability)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1416,4 +1416,12 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - Epigenome: Qian 2023 MECP2 Xi reactivation preclinical (PMID 36652535, Sci Transl Med)
 - Prior wave fixes: EN AAV EMBARK +4.39 NSAA body; PGT-P Lencz modeling restored; FDA DIY kit illegality quote
+
+
+
+## Wave7 append
+
+- MRT: NHMRC Australia phased introduction Oct 2022 (Maeve’s Law amendments overview) — WebFetch verified
+- AAV Luxturna: Maguire 2021 PMID 33798654 MLMT 1.7/2.4 at 4y/3y; 71% lowest-light pass
+- CRISPR pages: link to gene-therapy-safety-history
 

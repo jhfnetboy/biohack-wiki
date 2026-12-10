@@ -27,6 +27,10 @@ sources:
     title: "Russell S et al. (2017). Efficacy and safety of voretigene neparvovec… Lancet 390(10097):849-860"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33798654/"
+    title: "Maguire AM et al. (2021). Durability of Voretigene Neparvovec… Phase 3 Results at 3 and 4 Years. Ophthalmology"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna"
     title: "FDA. Luxturna (voretigene neparvovec-rzyl) cellular & gene therapy products — Luxturna"
     accessed: "2026-12-10"
@@ -105,6 +109,10 @@ AAV 是小型、通常非致病的病毒，被改造成基因递送工具。与�
 ### Luxturna（voretigene neparvovec）
 
 Russell 等（*Lancet* 2017，NCT00999609）：美国两中心随机开放 III 期；视网膜下 AAV2-*RPE65*。主要终点：多亮度移动测试（MLMT）。1 年时干预组双侧 MLMT 平均变化 **1.8（SD 1.1）** 光照等级。FDA 于 **2017-12-19** 批准 Luxturna，作为美国首个针对特定基因突变所致疾病的基因治疗（体内眼部递送）。申办方与学术团队估计美国双等位基因 *RPE65* 疾病患者约 **1,000–2,000** 人。
+
+
+
+Maguire 等（《Ophthalmology》2021；PMID 33798654）报告 Phase 3 持久性：双侧 **MLMT** 平均变化评分在原干预组第 4 年为 **1.7**、延迟干预组第 3 年为 **2.4**；有第 3 年访视的患者中 **71%** 能在最低光照水平通过 MLMT。全视野光敏与视野获益大体维持；无产品相关严重不良事件；原干预组 1 例约第 4 年视网膜脱离影响视力。安全剖面与玻璃体切除/视网膜下注射程序一致。
 
 ### Zolgensma（onasemnogene abeparvovec）
 
