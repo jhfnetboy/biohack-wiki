@@ -91,6 +91,12 @@ Methylphenidate (Ritalin, Concerta) and amphetamines (Adderall, Dexedrine) are a
 - **2023 boxed warning.** On 11 May 2023 FDA required class-wide updates to the Boxed Warning and other label sections on misuse, abuse, addiction, overdose and death, and told patients never to share their medicine. FDA's literature review found that 56% to 80% of people who used stimulants non-medically got them from friends or family, usually for free, while 10% to 20% used their own prescription. FDA names young adults aged 18 to 25, college students and young people with ADHD as the groups with the highest past-year non-medical use.
 - **Other jurisdictions** were not checked for this page.
 
+## Open questions
+
+- Academic integrity / diversion epidemiology updates post-2023 boxed warning
+- Whether any cognitive domain shows clinically meaningful gain in non-ADHD adults after expectation control
+- Cardiovascular absolute risk in young adults without ADHD using stimulants intermittently
+
 ## Controversies and risks
 
 - **Perception gap.** Users feel more focused and motivated; measured gains are small.

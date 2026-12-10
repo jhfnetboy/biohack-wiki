@@ -110,6 +110,12 @@ Franke et al. (2014) reviewed surveys of drug use for cognitive enhancement in h
 - **European Union.** On 22 July 2010 the EMA recommended that modafinil-containing medicines be used only for sleepiness associated with narcolepsy. It removed idiopathic hypersomnia, OSA and shift work sleep disorder, citing psychiatric and skin reactions, "significant off-label use and potential for abuse". At the time it was licensed in 21 European countries.
 - **Other jurisdictions** (UK, Australia, Thailand, China) were not checked for this page; rules on import of personal quantities differ by country.
 
+## Open questions
+
+- Effect size in sleep-deprived vs well-rested adults — already clearer for the former; still oversold for the latter
+- Long-term psychiatric and CV surveillance in off-label student/professional use
+- Armodafinil vs modafinil head-to-heads on cognition (not just wakefulness)
+
 ## Controversies and risks
 
 - **Small effect, big reputation.** The best pooled estimate in rested people is small. Most trials are single-dose lab studies.

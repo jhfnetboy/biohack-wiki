@@ -90,6 +90,12 @@ Microdosing means taking repeated doses of a psychedelic, usually LSD or psilocy
 - **Australia.** From 1 July 2023, psilocybin may be prescribed only by TGA-authorised psychiatrists for treatment-resistant depression (MDMA for PTSD); for all other uses both remain Schedule 9 prohibited substances, largely limited to clinical trials. This is full-dose assisted therapy, not microdosing.
 - **Other jurisdictions** (EU states, Thailand, China) were not checked for this page; possession is illegal in most places.
 
+## Open questions
+
+- Placebo-controlled designs that survive expectancy (Szigeti citizen-science lesson)
+- Long-term psychiatric risk of repeated sub-perceptual dosing outside clinical care
+- Regulatory divergence (e.g. TGA authorised psychiatrist pathways) vs DIY microdosing culture
+
 ## Controversies and risks
 
 - **Blinding.** Expectation and unblinding can explain most reported benefit (Szigeti 2021, 2023).
