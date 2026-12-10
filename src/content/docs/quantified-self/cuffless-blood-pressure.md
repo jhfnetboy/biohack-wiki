@@ -101,6 +101,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no blood-pressure targets and is not a substitute for a validated cuff or medical advice. Hypertension should be diagnosed and managed with validated devices under clinical care.
 
+## Open questions
+
+- **Can cuffless devices track real changes, not just a baseline?** Many are validated against a static reference; whether they follow true rises and falls over time is the harder, less-settled question.
+- **How often is recalibration needed?** Devices that rely on a cuff calibration can drift; the practical interval is unclear.
+- **Will a validation standard settle the market?** Competing protocols make cross-device comparison difficult today.
+
 ## See also
 
 - [Quantified self overview](/quantified-self/)

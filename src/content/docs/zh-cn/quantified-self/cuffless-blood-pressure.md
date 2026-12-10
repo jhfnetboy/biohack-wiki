@@ -108,3 +108,9 @@ sidebar:
 - [消费级可穿戴设备](/zh-cn/quantified-self/consumer-wearables/)
 - [可穿戴 ECG 与房颤检测](/zh-cn/quantified-self/wearable-ecg-afib/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+
+## 开放问题
+
+- **无袖带设备能追踪真实变化，而不只是基线吗？** 许多设备是对照静态参考验证的；能否随时间跟踪真实的血压升降，是更难也更无定论的问题。
+- **多久需要重新校准？** 依赖袖带校准的设备会漂移；实际校准间隔尚不清楚。
+- **验证标准能否稳定市场？** 当前相互竞争的方案使跨设备比较变得困难。

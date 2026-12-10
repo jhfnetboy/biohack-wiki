@@ -118,3 +118,9 @@ sidebar:
 - [消费级可穿戴设备](/zh-cn/quantified-self/consumer-wearables/)
 - [无袖带血压](/zh-cn/quantified-self/cuffless-blood-pressure/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+
+## 开放问题
+
+- **肤色偏差修正到什么程度了？** FDA 于 2025 年 1 月发布了指南草案，设备正在重新评估，但真实世界准确性能提升多少、多快，尚不清楚。
+- **家用 SpO2 读数意味着什么？** 消费级血氧仪多属一般健康用途而非诊断；家用数值在何阈值应就医并无统一标准。
+- **腕式连续 SpO2 有附加价值吗？** 单次测量准确性尚可，但对健康用户而言，整夜腕式趋势的临床用处尚不明确。

@@ -99,6 +99,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It is not contraceptive advice; anyone relying on fertility awareness to prevent or achieve pregnancy should consult a clinician.
 
+## Open questions
+
+- **How reliable is app-based prediction versus measured signals?** Calendar prediction and sensor-based (temperature) methods differ in accuracy; the real-world failure rate outside trials is debated.
+- **Who owns and sees the data?** The FTC action over period-data sharing showed privacy is unresolved; where cycle data flows is often unclear to users.
+- **Does it generalise beyond regular cycles?** Accuracy in irregular cycles, perimenopause and after hormonal contraception is less established.
+
 ## See also
 
 - [Quantified self overview](/quantified-self/)

@@ -101,3 +101,9 @@ sidebar:
 - [消费级可穿戴设备](/zh-cn/quantified-self/consumer-wearables/)
 - [家庭血液检测](/zh-cn/quantified-self/home-blood-tests/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+
+## 开放问题
+
+- **到底谁受保护？** 大多数消费级可穿戴数据不受医疗隐私法（如 HIPAA）约束；用户的设想与法律实际保护之间差距仍很大。
+- **数据能真正去标识化吗？** 位置、心率和周期模式可能可被重新识别；匿名化的可靠程度存在争议。
+- **被收购或泄露时会怎样？** 公司被出售或数据泄露时健康数据的去向，往往只由可随时更改的隐私政策约束。

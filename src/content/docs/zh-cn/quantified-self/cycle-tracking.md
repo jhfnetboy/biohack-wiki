@@ -105,3 +105,9 @@ sidebar:
 - [可穿戴健康数据隐私](/zh-cn/quantified-self/wearable-health-data-privacy/)
 - [消费级可穿戴设备](/zh-cn/quantified-self/consumer-wearables/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+
+## 开放问题
+
+- **基于应用的预测与实测信号相比有多可靠？** 日历预测与基于传感器（体温）的方法准确性不同；试验之外的真实失败率存在争议。
+- **谁拥有并能看到这些数据？** FTC 就经期数据共享采取的行动表明隐私问题尚未解决；经期数据流向对用户往往并不清楚。
+- **对非规律周期是否适用？** 在不规律周期、围绝经期以及停用激素避孕后的准确性较不确定。

@@ -112,6 +112,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It is not advice on diagnosing or treating low blood oxygen; sustained readings below about 90%, or breathlessness, need urgent medical attention regardless of device.
 
+## Open questions
+
+- **How well is the skin-tone bias being fixed?** FDA issued draft guidance in January 2025 and devices are being re-evaluated, but how much real-world accuracy improves, and how fast, is not yet known.
+- **What does a home SpO2 reading mean?** Consumer oximeters are often general-wellness, not diagnostic; the threshold at which a home number should prompt care is not standardised.
+- **Does continuous wrist SpO2 add value?** Spot-check accuracy is reasonable, but the clinical usefulness of overnight wrist trends for healthy users is unclear.
+
 ## See also
 
 - [Quantified self overview](/quantified-self/)

@@ -95,6 +95,12 @@ Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no personal step target; the cohort figures are population associations, not prescriptions.
 
+## Open questions
+
+- **How many steps, for whom?** Mortality benefit keeps appearing in cohort data but plateaus, and the useful range differs by age; no single target fits everyone.
+- **Does step count miss the point?** Intensity and continuous activity may matter as much as raw counts, which trackers capture unevenly.
+- **How accurate at slow speeds?** Many devices undercount at slow walking speeds and in certain populations.
+
 ## See also
 
 - [Quantified self overview](/quantified-self/)

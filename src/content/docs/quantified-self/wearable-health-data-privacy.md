@@ -94,6 +94,12 @@ This page is unrated for clinical evidence because it is about privacy and law, 
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It is general information about data privacy, not legal advice, and describes mainly the US framework.
 
+## Open questions
+
+- **Who is actually covered?** Most consumer wearable data falls outside medical-privacy law (e.g. HIPAA); the gaps between what users assume and what the law protects remain wide.
+- **Can data be truly de-identified?** Location, heart-rate and cycle patterns can be re-identifying; how well anonymisation holds is contested.
+- **What happens on acquisition or breach?** Where health data goes when a company is sold, or leaks, is often governed only by a changeable privacy policy.
+
 ## See also
 
 - [Quantified self overview](/quantified-self/)
