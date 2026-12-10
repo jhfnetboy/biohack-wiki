@@ -99,6 +99,10 @@ Polyamine pathways intersect autophagy and translation control. Madeo et al. (20
 
 - **Madeo et al. (2018).** *Science* review framing spermidine as a caloric-restriction mimetic: autophagy-dependent cardioprotective and neuroprotective effects in rodent models; dietary polyamine uptake correlates with lower cardiovascular and cancer-related mortality in human epidemiology. Positions clinical uptake trials as feasible because spermidine is already in daily nutrition — does **not** by itself prove supplement longevity outcomes (see SmartAge null primary endpoint).
 
+### Foundational mouse cardioprotection / lifespan (Eisenberg 2016)
+
+Eisenberg et al. (2016) showed oral spermidine extended mouse lifespan and reduced cardiac hypertrophy while preserving diastolic function in old mice, with enhanced cardiac autophagy/mitophagy and mitochondrial respiration; cardioprotection required cardiomyocyte Atg5. In Dahl salt-sensitive rats on high salt, spermidine lowered blood pressure and delayed hypertension-related heart-failure progression. Human food-questionnaire analyses associated higher dietary spermidine with lower blood pressure and CVD incidence — **observational diet**, not a supplement RCT (PMID: 27841876). Anchors the Madeo/Hofer autophagy narrative; SmartAge (Schwarz 2022) remains the key caution for cognition supplementation claims.
+
 ## Human trials (cognition)
 
 | Study | Population | Result (as reported) |
@@ -108,9 +112,6 @@ Polyamine pathways intersect autophagy and translation control. Madeo et al. (20
 | Schwarz et al. 2018 | Safety/tolerability; older adults with subjective cognitive decline | Focused on safety/tolerability in mice and humans |
 | SmartAge protocol (Wirth 2019) | SCD RCT protocol paper | Larger follow-on design; check trial registries for outcomes |
 
-### Foundational mouse cardioprotection / lifespan (Eisenberg 2016)
-
-Eisenberg et al. (2016) showed oral spermidine extended mouse lifespan and reduced cardiac hypertrophy while preserving diastolic function in old mice, with enhanced cardiac autophagy/mitophagy and mitochondrial respiration; cardioprotection required cardiomyocyte Atg5. In Dahl salt-sensitive rats on high salt, spermidine lowered blood pressure and delayed hypertension-related heart-failure progression. Human food-questionnaire analyses associated higher dietary spermidine with lower blood pressure and CVD incidence — **observational diet**, not a supplement RCT (PMID: 27841876). Anchors the Madeo/Hofer autophagy narrative; SmartAge (Schwarz 2022) remains the key caution for cognition supplementation claims.
 
 ## Human evidence detail
 
