@@ -114,3 +114,4 @@ Ipamorelin 是一种合成五肽，通过作用于 ghrelin（生长激素促分�
 - [FDA 第 2 类与撤回提名](/zh-cn/regulation/fda-503a-category-2/)
 - [2026 年 7 月 23–24 日 PCAC 会议](/zh-cn/regulation/pcac-2026-07-23/)
 - [肽概览](/zh-cn/peptides/)
+- [Sermorelin（舍莫瑞林）](/zh-cn/peptides/sermorelin/)

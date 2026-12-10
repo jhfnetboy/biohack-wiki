@@ -114,3 +114,4 @@ This page does not give doses, titration schedules, injection technique, prepara
 - [FDA Category 2 and withdrawn nominations](/regulation/fda-503a-category-2/)
 - [PCAC meeting of 23–24 July 2026](/regulation/pcac-2026-07-23/)
 - [Peptides overview](/peptides/)
+- [Sermorelin](/peptides/sermorelin/)

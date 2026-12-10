@@ -141,3 +141,4 @@ Tesamorelin 结合垂体细胞上的生长激素释放因子受体，刺激生�
 - [肽概览](/zh-cn/peptides/)
 - [编辑政策](/zh-cn/policies/editorial/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [Sermorelin（舍莫瑞林）](/zh-cn/peptides/sermorelin/)

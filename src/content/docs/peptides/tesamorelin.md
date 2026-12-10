@@ -141,3 +141,4 @@ This page does not give doses, titration schedules, injection technique, prepara
 - [Peptides overview](/peptides/)
 - [Editorial policy](/policies/editorial/)
 - [Medical disclaimer](/disclaimer/)
+- [Sermorelin](/peptides/sermorelin/)
