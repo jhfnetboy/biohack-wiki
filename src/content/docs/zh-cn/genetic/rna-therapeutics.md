@@ -124,6 +124,9 @@ Alnylam（RNAi）、Ionis（ASO）以及 Novartis（inclisiran）等伙伴主导
 
 ## 另见
 
+- [Alnylam](/zh-cn/companies/alnylam/)
+- [Ionis](/zh-cn/companies/ionis/)
+- [诺华（Leqvio）](/zh-cn/companies/novartis-leqvio/)
 - [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
 - [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)
 - [碱基编辑与先导编辑](/zh-cn/genetic/base-and-prime-editing/)

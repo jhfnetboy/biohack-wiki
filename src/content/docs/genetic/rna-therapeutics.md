@@ -124,6 +124,9 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Alnylam](/companies/alnylam/)
+- [Ionis](/companies/ionis/)
+- [Novartis (Leqvio)](/companies/novartis-leqvio/)
 - [In-vivo gene editing](/genetic/in-vivo-editing/)
 - [AAV gene therapy](/genetic/aav-gene-therapy/)
 - [Base and prime editing](/genetic/base-and-prime-editing/)

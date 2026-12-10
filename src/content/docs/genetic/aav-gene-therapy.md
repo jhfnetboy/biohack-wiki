@@ -159,6 +159,11 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
+- [Spark Therapeutics](/companies/spark-therapeutics/)
+- [uniQure](/companies/uniqure/)
+- [BioMarin (Roctavian)](/companies/biomarin/)
+- [Novartis (Zolgensma)](/companies/novartis-zolgensma/)
+- [Sarepta Therapeutics](/companies/sarepta-therapeutics/)
 - [In-vivo gene editing](/genetic/in-vivo-editing/)
 - [Casgevy](/genetic/casgevy/)
 - [Genetic overview](/genetic/)

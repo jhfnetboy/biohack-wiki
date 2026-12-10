@@ -123,9 +123,10 @@ Human editing remains gene therapy under FDA CBER. No marketed base- or prime-ed
 
 ## Open questions
 
-- Will adenine and cytosine base editors show cleaner long-term genomic profiles than nuclease Cas9 in large human cohorts?
-- How often do prime-editing pegRNA designs fail to translate from cells to animals to humans at therapeutic efficiency?
-- What delivery formats beyond LNP-liver will unlock muscle, CNS, and hematopoietic niches for base/prime editors?
+- Will BEAM-101 and PM359 readouts show durable clinical benefit without myeloablation-dominant toxicity?
+- How should IND packages compare guide-independent off-targets for deaminases versus Cas nickases?
+- Can prime editing scale manufacturing of pegRNA quality to match nuclease CRISPR HSPC products?
+- When should base/prime editors displace AAV gene replacement for the same monogenic diseases?
 
 
 ## Limits
