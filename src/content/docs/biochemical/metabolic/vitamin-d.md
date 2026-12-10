@@ -69,6 +69,10 @@ Vitamin D is both a nutrient and a hormone precursor. Deficiency causes rickets 
 | Major CVD events in D-Health? | HR 0.91 (0.81–1.01); absolute difference small. | Large RCT |
 | Cognition (D-Health analyses)? | Opened at title level; see Pham 2023. | Ancillary |
 
+## History
+
+Vitamin D shifted from rickets prevention to a "panacea" narrative in the 2000s–2010s. Large outcome RCTs (VITAL, D-Health) tested cancer and CVD prevention claims in generally replete adults — and largely disappointed for those primary endpoints.
+
 ## Human evidence
 
 - **VITAL vitamin D arm (Manson et al. 2019).** 25,871 US adults (including 5,106 Black participants), median 5.3 years. Vitamin D vs placebo: invasive cancer HR 0.96 (0.88–1.06); major cardiovascular events HR 0.97 (0.85–1.12). All-cause mortality HR 0.99 (0.87–1.12). Secondary cancer-death HR 0.83 (0.67–1.02) was not statistically significant for the primary design. No excess serious adverse events were highlighted for the primary comparisons summarised here.
