@@ -25,6 +25,10 @@ sources:
     title: "Asadi Shahmirzadi A et al. (2020). Alpha-ketoglutarate extends lifespan and compresses morbidity in aging mice. Cell Metab 32(3):447-456.e6"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38753230/"
+    title: "Miller RA et al. (2024). ITP cohort including AKG (null lifespan) and late-start canagliflozin. Geroscience 46(5):4657-4670"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/34952764/"
     title: "Gyanwali B et al. (2022). Alpha-ketoglutarate dietary supplementation to improve health in humans. Trends Endocrinol Metab 33(2):136-146"
     accessed: "2026-12-10"
@@ -109,6 +113,7 @@ Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with f
 
 - **ABLE 方案（Sandalova 等 2023）。** 中年、DNA 甲基化年龄升高成人中 Ca-AKG vs 安慰剂的双盲 RCT 设计——方案论文，非结果。
 - **Gyanwali 等（2022）。** AKG 膳食补充与人类健康的叙事综述：总结 TCA/表观遗传/免疫角色、蠕虫/小鼠衰老信号，以及 1980–1990 年代肌肉/伤口/术后恢复的较早人体文献。作者指出撰写时**近期严格人类衰老 RCT 缺口**——与 ABLE 仍为方案论文一致。
+- **Miller 等（2024）ITP。** UM-HET3 队列：AKG **未**延长雄性或雌性寿命——相对非 ITP 的 CaAKG 小鼠报告是重要阴性。
 - **Demidenko 等（2021）。** 商业 AKG-维生素配方回顾性 n=42，报告较大 TruAge DNAm 年龄降幅。视为**低等级/商业**证据：无随机对照，时钟噪声警告适用。不能替代 ITP 式或结局 RCT。
 
 ## 未决问题

@@ -294,3 +294,5 @@ Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, li
 - 2026-12-10 19:42 Asia/Bangkok: Melatonin Fatemeh 2022 PSQI meta (PMID 33417003); lithium Damiano 2023 long-term recall (PMID 36049127; maturity clinical-partial unchanged); GLP-1 Lee 2025 long-acting injectable+oral CV/kidney/mortality meta (PMID 40156846).
 
 - 2026-12-10 19:43 Asia/Bangkok: Creatine Xu 2024 cognition MA (PMID 39070254) + Almeida 2026 umbrella (PMID 43092893); caffeine/theanine Payne 2025 detail deepen; AKG Cui earlier.
+
+- 2026-12-10 19:45 Asia/Bangkok: Miller 2024 ITP (PMID 38753230) late-start canagliflozin male↑/female↓ + AKG null; CITP overview Driscoll 2025 (PMID 40178707). Added to nia-itp, sglt2, AKG EN+ZH.

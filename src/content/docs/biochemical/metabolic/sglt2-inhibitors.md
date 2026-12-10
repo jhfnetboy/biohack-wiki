@@ -29,6 +29,10 @@ sources:
     title: "Zinman B et al. (2015). Empagliflozin, cardiovascular outcomes, and mortality in T2DM (EMPA-REG OUTCOME). N Engl J Med 373(22):2117-28"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38753230/"
+    title: "Miller RA et al. (2024). Late-start canagliflozin and other agents in UM-HET3 mice. Geroscience 46(5):4657-4670"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/30990260/"
     title: "Perkovic V et al. (2019). Canagliflozin and renal outcomes in T2DM and nephropathy (CREDENCE). N Engl J Med 380(24):2295-2306"
     accessed: "2026-12-10"
@@ -93,6 +97,9 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 Jardiance (empagliflozin) DailyMed indications include: reducing cardiovascular death and heart-failure hospitalisation in adults with heart failure; reducing cardiovascular death in adults with type 2 diabetes and established cardiovascular disease; and improving glycemic control with diet and exercise in adults with type 2 diabetes. Other class members have overlapping but not identical labels. These are prescription-only medicines.
 
 ## Aging / ITP note
+
+- **Miller et al. (2024).** Late-start canagliflozin (16 months) again extended male UM-HET3 median lifespan but **reduced** female lifespan; higher measured drug exposure in aged females is proposed as a hypothesis for sex-dimorphic harm. Still **not** a human longevity indication — human labelled cardiorenal trials remain the clinical base.
+
 
 Miller et al. (2020) reported that canagliflozin extended lifespan in genetically heterogeneous **male** but not female mice — an ITP-adjacent sex-dimorphic finding. That does **not** create a human longevity indication; human outcome trials (EMPA-REG and peers) remain the clinical evidence base for labeled cardiorenal use. See [NIA ITP](/goals/longevity/nia-itp/).
 

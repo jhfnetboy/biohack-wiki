@@ -25,6 +25,10 @@ sources:
     title: "Asadi Shahmirzadi A et al. (2020). Alpha-ketoglutarate extends lifespan and compresses morbidity in aging mice. Cell Metab 32(3):447-456.e6"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38753230/"
+    title: "Miller RA et al. (2024). ITP cohort including AKG (null lifespan) and late-start canagliflozin. Geroscience 46(5):4657-4670"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/34952764/"
     title: "Gyanwali B et al. (2022). Alpha-ketoglutarate dietary supplementation to improve health in humans. Trends Endocrinol Metab 33(2):136-146"
     accessed: "2026-12-10"
@@ -107,6 +111,7 @@ AKG sits at the intersection of the TCA cycle, amino-acid metabolism and epigene
 This is a single-lab mouse study, not an NIA ITP three-site replication.
 
 ## Human evidence (limited)
+- **Miller et al. (2024) ITP.** UM-HET3 cohort: AKG did **not** extend lifespan in males or females — important null relative to non-ITP CaAKG mouse reports.
 
 - **ABLE protocol (Sandalova et al. 2023).** Registered double-blind RCT design of Ca-AKG vs placebo in middle-aged adults with elevated DNA-methylation age — protocol paper, not results.
 - **Demidenko et al. (2021).** Retrospective n=42 on a commercial AKG-vitamin formulation reporting large TruAge DNAm-age reductions. Treat as **low-grade / commercial** evidence: no randomised control, clock noise caveats apply ([Higgins-Chen 2022](/goals/longevity/blueprint-bryan-johnson/); Moqri 2023). Does not replace ITP-style or outcome RCTs.
@@ -127,6 +132,7 @@ This is a single-lab mouse study, not an NIA ITP three-site replication.
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | CaAKG extends mouse lifespan / compresses morbidity | C | Asadi Shahmirzadi 2020 |
+| AKG extends lifespan in ITP UM-HET3 (Miller 2024) | D, not supported | Miller 2024 |
 | AKG supplements proven in humans for longevity | Not supported | — |
 
 ## Limits
