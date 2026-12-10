@@ -75,7 +75,7 @@ Ketosis is a metabolic state with elevated ketone bodies (mainly β-hydroxybutyr
 
 - **Cox et al. (2016).** Five studies in 39 high-performance athletes using a ketone ester without caloric restriction. Ketosis decreased muscle glycolysis and plasma lactate, provided an alternative substrate for oxidative phosphorylation, and increased intramuscular triacylglycerol oxidation during exercise even with normal glycogen, co-ingested carbohydrate and elevated insulin. The paper frames endurance implications rather than clinical disease outcomes.
 - **Margolis and O'Fallon (2020).** Systematic review of ketone supplementation for physical performance — concludes utility is not settled as a general enhancer (see full review for study-level detail).
-- **Epilepsy — Cochrane (Martin et al. 2016).** Dietary treatments including ketogenic diet for epilepsy — foundational systematic review lane distinct from sports ketone esters.
+- **Epilepsy — Cochrane (Martin et al. 2016).** Seven RCTs in children/adolescents (no adults in that update); heterogeneous designs precluded meta-analysis; seizure-freedom and seizure-reduction rates varied widely across trials. Foundational systematic-review lane distinct from sports ketone esters.
 - **Epilepsy.** Ruan et al. (2022) and Pizzo et al. (2022) overview systematic reviews/meta-analyses of ketogenic diets for seizures — a clinical nutrition indication distinct from sports drinks.
 
 On 10 December 2026, ClinicalTrials.gov listed 114 records for "ketone ester".

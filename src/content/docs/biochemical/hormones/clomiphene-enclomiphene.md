@@ -67,6 +67,10 @@ sidebar:
 
 Clomiphene citrate is a mixture of two geometric isomers (zuclomiphene and enclomiphene). The mixed product is an approved ovulation drug for women. Both the mixed drug and the pure enclomiphene isomer are used in men's clinics to raise testosterone while trying to keep sperm production. This page covers the evidence and the approval status. It gives no doses or fertility protocols.
 
+## History
+
+Clomiphene has decades of labelled use for female ovulation induction. Male hypogonadism/fertility use grew off-label; enclomiphene was developed as a purified isomer but lacks US approval (openFDA empty; EMA EnCyzix refused).
+
 ## At a glance
 
 | Question | Short answer | Evidence |
