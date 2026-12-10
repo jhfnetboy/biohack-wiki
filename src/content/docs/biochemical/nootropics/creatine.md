@@ -89,7 +89,7 @@ Rae et al. (2003) describe creatine as a temporal and spatial buffer for ATP and
 - **Xu et al. (2024)** pooled 16 RCTs (492 participants, ages 20.8–76.4, healthy and diseased): memory SMD 0.31 (0.18 to 0.44), attention time SMD −0.31, processing speed time SMD −0.51, but no significant effect on overall cognition or executive function. GRADE certainty was moderate for memory and low for other outcomes. A corrigendum was published in 2025.
 - **EFSA (2024)** weighed 21 plus 2 intervention studies for an applicant's claim. An acute working-memory effect appeared in two studies with a high intake for under a week but not at lower intakes or with continuous use; a response-inhibition finding was isolated; the three studies in patients did not support an effect. The Panel concluded that "a cause-and-effect relationship has not been established".
 - **Depression.** Lyoo et al. (2012) randomised women with major depressive disorder starting an SSRI to creatine or placebo augmentation; the creatine group improved more on the HAM-D from week 2 through week 8, with no difference in adverse-event frequency. This is one trial.
-- **Umbrella view.** Almeida et al. (2026) published an umbrella review across health and performance outcomes; it was opened at abstract level only.
+- **Almeida et al. (2026).** Umbrella of SRs/MAs across health and performance: outcome-specific signals (selected strength/power/lean-mass/physical-function and some cognition); endurance/recovery/inflammation/mental-health mixed. Authors stress **no high AMSTAR-2 confidence reviews**, substantial primary-study reuse across syntheses, and limited long-term renal-safety evidence despite neutral short-term GFR/injury-marker signals in the synthesised literature.
 
 ## Regulation
 
@@ -108,6 +108,7 @@ Rae et al. (2003) describe creatine as a temporal and spatial buffer for ATP and
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Improves memory in healthy adults | A, moderate certainty, heterogeneous | Prokopidis 2023; Xu 2024 |
+| Umbrella confidence high across creatine domains | Not supported (AMSTAR-2) | Almeida 2026 |
 | Improves overall cognition or executive function | A, not supported | Xu 2024; EFSA 2024 |
 | Larger effect in older adults | A, subgroup analysis | Prokopidis 2023 |
 | Speeds SSRI response in women with depression | A, single trial | Lyoo 2012 |
