@@ -46,6 +46,14 @@ sources:
     title: "Chang Q et al. (2024). Replacement of sedentary behavior with various physical activities and the risk of all-cause and cause-specific mortality. BMC Med 22:385"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42443952/"
+    title: "Zhuang M et al. (2026). Acute cognitive effects of interruptions to prolonged sitting with brief standing or physical activity breaks: a systematic review and three-level meta-analysis. Int J Behav Nutr Phys Act 23:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35147898/"
+    title: "Buffey AJ et al. (2022). The Acute Effects of Interrupting Prolonged Sitting Time in Adults with Standing and Light-Intensity Walking on Biomarkers of Cardiometabolic Health in Adults: A Systematic Review and Meta-analysis. Sports Med 52:1765-1787"
+    accessed: "2026-12-10"
+    type: "primary"
 ---
 
 Sedentary behaviour means sitting or reclining while awake with very low energy use, such as desk work or watching television. Wearables now count sitting time and remind people to move. This page summarises what accelerometer-based cohort studies and trials of sitting breaks report. It is not medical advice.
@@ -69,6 +77,8 @@ Sedentary behaviour means sitting or reclining while awake with very low energy 
 | Bull 2020 (*Br J Sports Med*), WHO 2020 guidelines | Guideline summary | The guidelines recommend reducing sedentary behaviours across all age groups and abilities, although evidence was insufficient to quantify a sedentary-behaviour threshold.[^who] |
 | Gale 2026 (*Obes Rev*) | Systematic review and meta-analysis of activity breaks during prolonged sitting; 53 studies, 39 in meta-analysis | Activity breaks lowered post-meal glucose (SMD −0.30) and insulin (SMD −0.30) incremental area under the curve versus prolonged sitting; walking breaks had the greatest effect.[^gal] | Acute post-meal markers; break frequency details not repeated here. |
 | Chang 2024 (*BMC Med*) | Prospective cohorts (UK Biobank and NHANES) with isotemporal substitution modelling | Longer sitting was linked to higher all-cause and cause-specific mortality than sitting less than 5 h/day; replacing sedentary time with physical activity, even 30 minutes of walking for pleasure, reduced all-cause mortality risk by 3.5% (HR 0.965).[^cha] | Observational; modelled substitution. |
+| Buffey 2022 (*Sports Med*) | Systematic review and meta-analysis of 7 acute one-day randomised crossover trials, mostly overweight or obese adults | Standing breaks reduced post-meal glucose (Δ −0.31) but had no significant effect on insulin or systolic blood pressure; light-intensity walking breaks reduced post-meal glucose (Δ −0.72) and insulin (Δ −0.83), and were better than standing breaks.[^buf] | Acute, one-day laboratory studies. |
+| Zhuang 2026 (*Int J Behav Nutr Phys Act*) | Systematic review and three-level meta-analysis, 21 randomised crossover trials, 433 participants | Versus prolonged sitting, standing or activity breaks improved executive function (g = 0.18) and memory (g = 0.37); no clear improvement for global cognition, information processing or attention; certainty low or very low; benefits more pronounced in older adults and people with overweight or obesity.[^zhu] | Acute crossover trials; low certainty. |
 
 [^eke]: Ekelund U et al., BMJ 2019;366:l4570.
 [^loh]: Loh R et al., Sports Med 2020;50:295–330.
@@ -101,3 +111,5 @@ Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
 [^who]: Bull FC et al., Br J Sports Med 2020;54:1451–1462.
 [^gal]: Gale JT et al., Obes Rev 2026;27:e70152.
 [^cha]: Chang Q et al., BMC Med 2024;22:385.
+[^buf]: Buffey AJ et al., Sports Med 2022;52:1765–1787.
+[^zhu]: Zhuang M et al., Int J Behav Nutr Phys Act 2026;23.

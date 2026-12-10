@@ -74,6 +74,10 @@ sources:
     title: "openFDA 510(k)/De Novo API: Apple, Inc. records (checked 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39080098/"
+    title: "Doherty C et al. (2024). Keeping Pace with Wearables: A Living Umbrella Review of Systematic Reviews Evaluating the Accuracy of Consumer Wearable Technologies in Health Measurement. Sports Med 54:2907-2926"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -109,6 +113,7 @@ No FDA 510(k) or De Novo record under the applicant name "Oura" was found in ope
 - **Heart rate during activity and energy use.** Shcherbina et al. (2017) tested seven wrist devices in 60 people. Apple Watch had the lowest overall error, but no device estimated energy expenditure within 20%. Fuller et al. (2020) reviewed 158 publications on nine brands and concluded that "for energy expenditure, no brand was accurate". Bent et al. (2020) found no significant difference in heart-rate accuracy across skin tones in their sample, but absolute error during activity was on average 30% higher than at rest.
 - **Illness signals.** Mishra et al. (2020) analysed smartwatch data from 32 people with COVID-19 in a cohort of about 5,300; 26 (81%) showed changes in heart rate, steps or sleep, often before symptoms. This was retrospective and small.
 - **Cycle tracking.** An Oura-affiliated analysis of 1,155 cycles reported ovulation detection in 96.4% with an average error of 1.26 days against ovulation test kits (Thigpen 2025). Independent replication was not found.
+- **Accuracy across reviews.** Doherty et al. (2024), a living umbrella review of 24 systematic reviews covering 249 validation studies and 430,465 participants, found that about 11% of commercially available wearable devices had been validated for at least one biometric outcome, and that validation studies covered only about 3.5% of those needed. Heart rate had a mean bias of ±3%; VO2max was overestimated by about 15% at rest and 10% during exercise; step counts were mostly underestimated (mean absolute percentage errors −9% to 12%); sleep measurement tended to overestimate total sleep time.[Doherty 2024, *Sports Med*]
 
 ## Regulation
 
