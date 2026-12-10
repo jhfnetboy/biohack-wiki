@@ -54,6 +54,10 @@ sources:
     title: "Harrison DE et al. (2019). Acarbose improves health and lifespan in aging HET3 mice. Aging Cell 18(2):e12898"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32990681/"
+    title: "Miller RA et al. (2020). Canagliflozin extends life span in genetically heterogeneous male but not female mice. JCI Insight 5(21)"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
 ---
@@ -78,6 +82,7 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 - **Acarbose / 17α-estradiol / NDGA (Harrison 2014).** Acarbose: male median lifespan +22%, female +5%; 17α-estradiol: male median +12%, no female lifespan effect. Dedicated pages: [acarbose](/biochemical/longevity-compounds/acarbose/), [17α-estradiol](/biochemical/longevity-compounds/17a-estradiol/).
 - **Acarbose dose follow-up (Harrison 2019).** Three dietary concentrations; larger male than female effects replicated (~16–17% vs ~4–5% median at higher doses).
 - **Acarbose and other agents (Strong 2016).** Higher 17α-estradiol dose robustly extended male median and maximal lifespan; still male-only. Male mice also lived longer with several other agents in that cohort.
+- **Canagliflozin (Miller 2020).** SGLT2 inhibitor extended male median survival by 14% (and 90th-percentile age by 9%) in genetically heterogeneous mice across three sites; no female lifespan benefit — sex dimorphism again.
 - **Rapamycin + acarbose; captopril (Strong 2022).** Combination started at 9 months produced longer male lifespan than prior rapamycin-only cohorts; female combination similar to prior rapamycin-only. Captopril gave a small (~4–5%) female lifespan increase.
 
 ## How to use ITP results on this wiki

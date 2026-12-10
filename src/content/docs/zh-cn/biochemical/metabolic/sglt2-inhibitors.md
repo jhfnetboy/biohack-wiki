@@ -57,6 +57,10 @@ sources:
     title: "Nassif ME et al. (2019). Effects of SGLT2 inhibitors on heart failure. Diabetes Obes Metab 21 Suppl 2:19-23"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32990681/"
+    title: "Miller RA et al. (2020). Canagliflozin extends life span in male but not female heterogeneous mice. JCI Insight 5(21)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -87,6 +91,10 @@ Jardiance（恩格列净）DailyMed 适应证包括：降低心衰成人的心�
 | 恩格列净降低高危 T2DM 主要 CV 事件/CV 死亡 | A | EMPA-REG 2015 |
 | 类别肾脏保护 | A | Neuen 2019 |
 | 健康非糖尿病成人长寿获益已证实 | 不支持 | — |
+
+## 衰老 / ITP 备注
+
+Miller 等（2020）报告卡格列净延长遗传异质**雄性**而非雌性小鼠寿命——又一次性别二态。这**不**构成人体长寿适应症；人体结局试验（EMPA-REG 等）仍是标签内心肾用途的临床证据基础。见 [NIA ITP](/zh-cn/goals/longevity/nia-itp/)。
 
 ## 未决问题
 

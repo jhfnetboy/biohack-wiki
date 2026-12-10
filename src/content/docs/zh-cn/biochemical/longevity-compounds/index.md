@@ -56,6 +56,15 @@ sidebar:
 | [17α-雌二醇（ITP）](/zh-cn/biochemical/longevity-compounds/17a-estradiol/) | 雄性偏倚小鼠寿命 | D ITP |
 | [锂（痴呆 / 衰老假说）](/zh-cn/biochemical/longevity-compounds/lithium/) | 痕量水流行病学 + 微剂量预试验 | C 流行病学；非长寿处方 |
 
+## 时间线补充
+
+| 年份 | 事件 | 来源 |
+| --- | --- | --- |
+| 2014 | ITP：阿卡波糖与 17α-雌二醇优先延长雄鼠寿命 | Harrison 2014 |
+| 2017 | 饮用水锂与痴呆发病率（丹麦） | Kessing 2017 |
+| 2020 | 卡格列净延长雄性异质小鼠寿命（+14% 中位） | Miller 2020 |
+| 2023 | Singh：牛磺酸缺乏作为衰老驱动因素 | Singh 2023 |
+
 ## 其他链接
 
 - [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)

@@ -54,6 +54,10 @@ sources:
     title: "Harrison DE et al. (2019). Acarbose improves health and lifespan in aging HET3 mice. Aging Cell 18(2):e12898"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32990681/"
+    title: "Miller RA et al. (2020). Canagliflozin extends life span in genetically heterogeneous male but not female mice. JCI Insight 5(21)"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
 ---

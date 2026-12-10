@@ -57,6 +57,10 @@ sources:
     title: "Nassif ME et al. (2019). Effects of SGLT2 inhibitors on heart failure. Diabetes Obes Metab 21 Suppl 2:19-23"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32990681/"
+    title: "Miller RA et al. (2020). Canagliflozin extends life span in male but not female heterogeneous mice. JCI Insight 5(21)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -81,6 +85,10 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 ## Regulation
 
 Jardiance (empagliflozin) DailyMed indications include: reducing cardiovascular death and heart-failure hospitalisation in adults with heart failure; reducing cardiovascular death in adults with type 2 diabetes and established cardiovascular disease; and improving glycemic control with diet and exercise in adults with type 2 diabetes. Other class members have overlapping but not identical labels. These are prescription-only medicines.
+
+## Aging / ITP note
+
+Miller et al. (2020) reported that canagliflozin extended lifespan in genetically heterogeneous **male** but not female mice — an ITP-adjacent sex-dimorphic finding. That does **not** create a human longevity indication; human outcome trials (EMPA-REG and peers) remain the clinical evidence base for labeled cardiorenal use. See [NIA ITP](/goals/longevity/nia-itp/).
 
 ## Open questions
 
