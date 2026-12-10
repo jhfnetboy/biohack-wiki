@@ -97,3 +97,7 @@ Suggested label change (optional): `Osseointegration` → `TMR and osseointegrat
 - **Bionic senses** (sub-group under Bionics): cochlear implants, retinal prostheses, future vestibular implants.
 - **Lower-limb bionics** (sub-group under Bionics): powered legs, microprocessor knees, AMI, exoskeletons.
 - **Neuroethics / neural data** (under Neurotech): neurorights and neural-data privacy laws.
+
+## Overlap with `cyborg/cochlear-implants`
+
+The cyborg writer added `cyborg/cochlear-implants` as a boundary page. `bionic/cochlear-implants` (this branch) is the main clinical page: regulation (PMA, Class III), trials, NIDCD counts, controversies. The integrator should keep both, make the cyborg page a short boundary page that links to `/bionic/cochlear-implants/`, and avoid duplicating the trial and regulatory tables. No file in `cyborg/` was edited on this branch.

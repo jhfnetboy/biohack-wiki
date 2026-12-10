@@ -58,7 +58,7 @@ sources:
     title: "FDA 510(k) K191346: Blackrock NeuroCoG subdural cortical electrodes (strips and grids), decision 14 Feb 2020"
     accessed: "2026-12-10"
     type: "primary"
-  - url: "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K242618"
+  - url: "https://api.fda.gov/device/510k.json?search=k_number:K242618"
     title: "FDA 510(k) K242618: Layer 7-T (Precision Neuroscience), received 3 Sep 2024, decision 30 Mar 2025, 21 CFR 882.1310"
     accessed: "2026-12-10"
     type: "primary"
