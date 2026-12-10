@@ -1,7 +1,7 @@
 ---
 title: "锂、痴呆风险与衰老假说"
 titleZh: "锂、痴呆风险与衰老假说"
-description: "饮用水痕量锂与痴呆流行病学（Kessing 2017；队列结果冲突）、阿尔茨海默病微剂量预试验，以及精神科锂标签为何是另一条证据链。无微剂量或超适应症方案。"
+description: "饮用水痕量锂与痴呆流行病学、阿尔茨海默微剂量预试验，以及精神科锂标签为何是另一证据链。无微剂量方案。"
 entityType: "compound"
 domain: "biochemical"
 domains:

@@ -1,7 +1,7 @@
 ---
 title: "案例：Bryan Johnson 的 Blueprint（含批评）"
 titleZh: "案例：Bryan Johnson 的 Blueprint（含批评）"
-description: "Bryan Johnson 公开的 n-of-1 长寿方案：第一方网站声称什么、衰老时钟如何当记分板，以及表观遗传时钟与生物标志物的独立局限（Moqri 2023；Higgins-Chen 2022）。无价格或方案抄写。"
+description: "Bryan Johnson 公开的 n-of-1 长寿方案：第一方声称、衰老时钟记分板，以及时钟与生物标志物的独立局限。无价格或方案。"
 entityType: "topic"
 domain: "cross-cutting"
 domains:

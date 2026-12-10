@@ -1,7 +1,7 @@
 ---
 title: "阿卡波糖（ITP 与代谢衰老）"
 titleZh: "阿卡波糖（ITP 与代谢衰老）"
-description: "α-葡萄糖苷酶抑制剂，在 NIA ITP 中延长小鼠寿命（雄性效应更大），并有剂量与健康寿命随访——另有已批准的 2 型糖尿病适应症。无超适应症长寿方案。"
+description: "α-葡萄糖苷酶抑制剂：NIA ITP 延长小鼠寿命（雄性更大），另有已批准的 2 型糖尿病适应症。无超适应症长寿方案。"
 entityType: "compound"
 domain: "biochemical"
 domains:
