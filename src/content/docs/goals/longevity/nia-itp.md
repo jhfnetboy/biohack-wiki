@@ -95,6 +95,8 @@ Nadon et al. (2017) briefly restate the ITP’s multi-site, genetically heteroge
 
 NIA describes the ITP as designed to identify agents that extend lifespan and healthspan in mice, with investigators invited to propose interventions. Testing uses genetically heterogeneous mice at multiple laboratories to reduce genotype-specific artefacts. (NIA ITP pages returned a human-verification challenge to automated fetch on 10 Dec 2026; program description here follows the NIA "About the ITP" / landing page summaries captured via search plus the published papers below.)
 
+- **CITP companion (Driscoll et al. 2025).** NIA Caenorhabditis Intervention Testing Program overview: short-lived, genetically diverse *C. elegans* populations across three labs for reproducible longevity pharmacology — complementary invertebrate filter beside the mouse ITP, not a human translation shortcut.
+
 ## Published highlights (not a full inventory)
 
 - **Rapamycin (Harrison 2009).** Fed from 600 days of age, rapamycin extended median and maximal lifespan in both sexes at three sites; +14% (females) and +9% (males) based on age at 90% mortality. See [rapamycin](/biochemical/longevity-compounds/rapamycin/).

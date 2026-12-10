@@ -29,6 +29,10 @@ sources:
     title: "Manson JE et al. (2019). Marine n-3 fatty acids and prevention of CVD and cancer (VITAL). N Engl J Med 380(1):23-32"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34041918/"
+    title: "Kapoor K et al. (2021). Plasma omega-3 levels vs incident bleeding and AF (MESA). J Am Heart Assoc 10(11):e021431"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32860032/"
     title: "Budoff MJ et al. (2020). EVAPORATE: icosapent ethyl and coronary plaque progression on MDCT. Eur Heart J 41(40):3925-3932"
     accessed: "2026-12-10"
@@ -85,6 +89,8 @@ Omega-3 fatty acids from fish oil (EPA and DHA) are among the most studied suppl
 | Is Vascepa approved? | Yes, for labelled CV-risk reduction on statin therapy. | FDA label |
 
 ## Human evidence
+- **Kapoor et al. (2021; MESA).** Observational cohort (n=6546 free of clinical CVD): higher plasma EPA and EPA+DHA associated with **fewer** hospitalised bleeding events; higher DHA (not EPA/EPA+DHA) with fewer incident AF events — after adjustment including bleeding-modulating meds. Contrasts with REDUCE-IT’s higher AF hospitalisation signal for labelled high-purity EPA ester vs mineral oil — observational circulating levels ≠ pharmacological trial exposures.
+
 
 - **VITAL n-3 arm (Manson et al. 2019).** 25,871 adults, median 5.3 years. Major CVD: 386 vs 419 events (HR 0.92, 0.80–1.06). Invasive cancer HR 1.03 (0.93–1.13). Total myocardial infarction was lower as a secondary end point (HR 0.72, 0.59–0.90). All-cause mortality HR 1.02 (0.90–1.15). No excess bleeding or other serious adverse events were observed in the abstract summary.
 - **REDUCE-IT (Bhatt et al. 2019).** 8,179 statin-treated patients with elevated triglycerides, median 4.9 years. Primary end point 17.2% vs 22.0% (HR 0.75, 0.68–0.83). Cardiovascular death 4.3% vs 5.2% (HR 0.80, 0.66–0.98). More hospitalisation for atrial fibrillation or flutter (3.1% vs 2.1%). Serious bleeding 2.7% vs 2.1% (P=0.06).
