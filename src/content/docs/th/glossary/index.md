@@ -1,7 +1,7 @@
 ---
 title: "อภิธานศัพท์"
 titleZh: "术语表"
-description: "ศัพท์ภาษาง่าย ๆ 224 คำสำหรับวิกินี้ หนึ่งร้อยคำแรกเป็นตัวช่วยนำทางชั่วคราว คำที่เพิ่มภายหลังมีบรรทัดแหล่งที่มา"
+description: "ศัพท์ภาษาง่าย ๆ 250 คำสำหรับวิกินี้ หนึ่งร้อยคำแรกเป็นตัวช่วยนำทางชั่วคราว คำที่เพิ่มภายหลังมีบรรทัดแหล่งที่มา"
 entityType: "glossary"
 domain: "cross-cutting"
 domains:
@@ -31,7 +31,7 @@ term: "glossary"
 ฉบับร่าง ยังต้องหาแหล่งอ้างอิง คำอธิบายด้านล่างเป็นตัวช่วยนำทางด้วยภาษาง่าย ๆ ไม่ใช่คำอ้างอิง และไม่ใช่คำนิยามที่ผ่านการทบทวน อย่าอ้างเป็นหลักฐาน
 :::
 
-ศัพท์ 224 คำที่ใช้ในสิบสองโดเมน หนึ่งร้อยคำแรกเป็นคำอธิบายชั่วคราว 124 คำที่เพิ่มในเดือนธันวาคม 2026 แต่ละคำมีบรรทัดแหล่งที่มา เมื่อคำอธิบายชี้ไปยังอีกหน้าหนึ่ง หน้านั้นเป็นที่เก็บประโยคที่มีแหล่งอ้างอิง
+ศัพท์ 250 คำที่ใช้ในสิบสองโดเมน หนึ่งร้อยคำแรกเป็นคำอธิบายชั่วคราว 150 คำที่เพิ่มในเดือนธันวาคม 2026 แต่ละคำมีบรรทัดแหล่งที่มา เมื่อคำอธิบายชี้ไปยังอีกหน้าหนึ่ง หน้านั้นเป็นที่เก็บประโยคที่มีแหล่งอ้างอิง
 
 ## Active pharmaceutical ingredient
 
@@ -930,3 +930,109 @@ Oct4, Sox2, Klf4, c-Myc — ปัจจัยการถอดรหัสท�
 ## Zone 2 training
 
 การออกกำลังกายต่อเนื่องที่ความหนักต่ำถึงปานกลาง ใกล้เกณฑ์แลคเตตแรก แหล่งที่มา: [/lifestyle/zone-2-training/](/th/lifestyle/zone-2-training/).
+
+<!-- integrated-round2 -->
+
+## Afamelanotide (melanotan I)
+
+อนุพันธ์ของ alpha-MSH ที่กระตุ้นตัวรับเมลาโนคอร์ตินชนิดที่ 1 เป็นยาฝังที่ได้รับอนุมัติสำหรับโรค erythropoietic protoporphyria แหล่งที่มา: [/peptides/afamelanotide/](/th/peptides/afamelanotide/).
+
+## Allogeneic CAR-T
+
+เซลล์ CAR-T ที่สร้างจากเซลล์ T ของผู้บริจาค แทนที่จะใช้เซลล์ของผู้ป่วยเอง (autologous) แหล่งที่มา: [/companies/allogene-therapeutics/](/th/companies/allogene-therapeutics/); [/companies/caribou-biosciences/](/th/companies/caribou-biosciences/).
+
+## Chronotype
+
+ช่วงเวลานอนและทำกิจกรรมที่แต่ละคนชอบ (ตั้งแต่คนตื่นเช้าจนถึงคนนอนดึก) แหล่งที่มา: [/lifestyle/chronotype-circadian-misalignment/](/th/lifestyle/chronotype-circadian-misalignment/).
+
+## CRISPRoff
+
+โปรตีนหลอมรวม dCas9 แบบชั่วคราวที่เขียนเมทิลเลชันของ DNA และเครื่องหมายฮิสโตนแบบกดการแสดงออก เพื่อปิดยีนโดยไม่ตัด DNA ในงานของ Nuñez และคณะ 2021 การปิดยีนคงอยู่ผ่านการแบ่งเซลล์และการเปลี่ยนสเต็มเซลล์เป็นเซลล์ประสาท แหล่งที่มา: Nuñez 2021, <https://pubmed.ncbi.nlm.nih.gov/33838111/>; [/genetic/epigenome-editing/](/th/genetic/epigenome-editing/).
+
+## Digital detox
+
+การตั้งใจลดการใช้สมาร์ตโฟนหรือโซเชียลมีเดีย แหล่งที่มา: [/lifestyle/screen-time-digital-detox/](/th/lifestyle/screen-time-digital-detox/).
+
+## Elamipretide (SS-31)
+
+เปปไทด์ที่มุ่งเป้าไมโทคอนเดรียและจับกับคาร์ดิโอลิพิน ได้รับอนุมัติแบบเร่งรัดจาก FDA สำหรับกลุ่มอาการบาร์ธ (2025) แหล่งที่มา: [/peptides/elamipretide-ss-31/](/th/peptides/elamipretide-ss-31/).
+
+## Emideltide (DSIP)
+
+เปปไทด์ 9 กรดอะมิโนที่ถูกเสนอว่าเป็นปัจจัยการนอน เจ้าหน้าที่ FDA เสนอไม่ให้เพิ่มเข้าในรายการสารตั้งต้น 503A แหล่งที่มา: [/peptides/emideltide-dsip/](/th/peptides/emideltide-dsip/).
+
+## Gratitude intervention
+
+การฝึกโดยตั้งใจ เช่น รายการสิ่งที่ขอบคุณ บันทึก หรือจดหมายขอบคุณ ซึ่งศึกษาต่อความเป็นอยู่ที่ดี แหล่งที่มา: [/lifestyle/gratitude-practices/](/th/lifestyle/gratitude-practices/).
+
+## Greenspace exposure
+
+การสัมผัสสวนสาธารณะ ป่า และพื้นที่สีเขียวอื่น ๆ ซึ่งศึกษาต่อความเครียดและผลลัพธ์ด้านสุขภาพ แหล่งที่มา: [/lifestyle/nature-exposure/](/th/lifestyle/nature-exposure/).
+
+## Growth-hormone secretagogue
+
+สารที่ทำให้ต่อมใต้สมองหลั่งโกรทฮอร์โมน (เช่น ipamorelin, CJC-1295) แหล่งที่มา: <https://pubmed.ncbi.nlm.nih.gov/28400207/>.
+
+## GUIDE-seq
+
+วิธีในห้องปฏิบัติการที่จับแท็ก DNA สายคู่สั้น ๆ เข้าไปในรอยแตกสายคู่ที่เกิดจากนิวคลีเอส แล้วหาลำดับเบสเพื่อทำแผนที่ตำแหน่งตัดนอกเป้าทั่วจีโนมในเซลล์มีชีวิต แหล่งที่มา: Tsai 2015, <https://pubmed.ncbi.nlm.nih.gov/25513782/>; [/genetic/editing-safety/](/th/genetic/editing-safety/).
+
+## Home sleep apnea test
+
+การตรวจภาวะหยุดหายใจขณะหลับที่บ้านโดยไม่มีผู้ดูแล ใช้ช่องสัญญาณน้อยกว่าการตรวจการนอนหลับในห้องปฏิบัติการ แหล่งที่มา: [/quantified-self/sleep-apnea-home-testing/](/th/quantified-self/sleep-apnea-home-testing/).
+
+## ISSCR Category 3B
+
+ในแนวทางการวิจัยสเต็มเซลล์ของ ISSCR ปี 2021 คือการวิจัยที่ห้ามทำ การย้ายแบบจำลองตัวอ่อนจากสเต็มเซลล์มนุษย์เข้าสู่มดลูกของมนุษย์หรือสัตว์อยู่ในหมวดนี้ แหล่งที่มา: Clark 2021, <https://pubmed.ncbi.nlm.nih.gov/34048690/>; [/genetic/stem-cell-embryo-models/](/th/genetic/stem-cell-embryo-models/).
+
+## Larazotide
+
+สารควบคุมรอยต่อแน่นชนิดรับประทาน 8 กรดอะมิโน ศึกษาในโรคซีลิแอค การทดลองระยะที่ 3 ยุติแล้ว แหล่งที่มา: [/peptides/larazotide/](/th/peptides/larazotide/).
+
+## Melanopic EDI
+
+ตัวชี้วัดแสงที่ถ่วงน้ำหนักตามการตอบสนองของเมลานอปซินในดวงตา ใช้ในฉันทามติแสงภายในอาคารปี 2022 แหล่งที่มา: [/lifestyle/light-circadian/](/th/lifestyle/light-circadian/).
+
+## Micro-dystrophin (AAVrh74)
+
+ดิสโทรฟินแบบย่อ (ราว 138 kDa เทียบกับราว 427 kDa ของแบบเต็ม) ที่ส่งด้วยเวกเตอร์ AAVrh74 ในยีนบำบัดโรคดูเชนน์ Elevidys FDA รายงานกรณีตับวายเฉียบพลันถึงแก่ชีวิตในปี 2025 แหล่งที่มา: [/genetic/aav-gene-therapy/](/th/genetic/aav-gene-therapy/).
+
+## Oxytocin
+
+ฮอร์โมนเปปไทด์ 9 กรดอะมิโน ได้รับอนุมัติเป็นยาฉีดทางสูติกรรม การใช้พ่นจมูกเพื่อพฤติกรรมไม่ได้รับอนุมัติ แหล่งที่มา: [/peptides/oxytocin/](/th/peptides/oxytocin/).
+
+## Sedentary behaviour
+
+การนั่งหรือเอนกายขณะตื่นโดยใช้พลังงานต่ำมาก แหล่งที่มา: [/lifestyle/sedentary-behaviour/](/th/lifestyle/sedentary-behaviour/).
+
+## Sermorelin
+
+GHRH(1-29) เคยจำหน่ายในชื่อ Geref และหยุดผลิตในปี 2008 แหล่งที่มา: [/peptides/sermorelin/](/th/peptides/sermorelin/).
+
+## Social isolation vs loneliness
+
+การขาดการติดต่อทางสังคมในเชิงวัตถุวิสัย เทียบกับความรู้สึกโดดเดี่ยวในเชิงอัตวิสัย แหล่งที่มา: [/lifestyle/social-connection/](/th/lifestyle/social-connection/).
+
+## Social prescribing
+
+การส่งต่อโดยแพทย์หรือผู้ประสานงานไปยังกิจกรรมชุมชน (ศิลปะ การออกกำลังกาย กลุ่มสังคม) ซึ่งศึกษาต่อความเหงาและคุณภาพชีวิต แหล่งที่มา: [/lifestyle/social-connection/](/th/lifestyle/social-connection/).
+
+## Soft coercion
+
+แรงกดดันทางสังคมหรือทางอาชีพที่ทำให้ข้อเสนอฝังชิปซึ่งเป็น "ความสมัครใจ" ในนามรู้สึกเหมือนถูกบังคับ แหล่งที่มา: [/cyborg/workplace-microchipping/](/th/cyborg/workplace-microchipping/); [/cyborg/cyborg-ethics/](/th/cyborg/cyborg-ethics/).
+
+## Tai chi
+
+การออกกำลังกายและใจแบบจีนที่ช้าและลื่นไหล การวิเคราะห์อภิมานพบการหกล้มน้อยลงและการทรงตัวดีขึ้นในผู้สูงอายุ แหล่งที่มา: [/lifestyle/tai-chi/](/th/lifestyle/tai-chi/).
+
+## Wearable activity-tracker intervention
+
+การใช้อุปกรณ์ติดตามการออกกำลังกายหรือสมาร์ตวอทช์เป็นเครื่องมือเพื่อเปลี่ยนพฤติกรรมการเคลื่อนไหวร่างกาย แหล่งที่มา: [/quantified-self/wearable-activity-interventions/](/th/quantified-self/wearable-activity-interventions/).
+
+## Wearable illness detection
+
+การใช้สัญญาณจากอุปกรณ์สวมใส่ (อัตราการเต้นของหัวใจ อุณหภูมิ กิจกรรม) เพื่อเตือนการติดเชื้อที่อาจเกิดขึ้น บางครั้งก่อนมีอาการ แหล่งที่มา: [/quantified-self/wearable-illness-detection/](/th/quantified-self/wearable-illness-detection/).
+
+## Yoga
+
+การฝึกกายและใจที่รวมท่าทาง การหายใจ และการผ่อนคลาย ลดความเครียดที่รับรู้ได้ปานกลาง ผลต่อภาวะซึมเศร้าน้อยหรือขึ้นกับกลุ่มควบคุม แหล่งที่มา: [/lifestyle/yoga/](/th/lifestyle/yoga/).
