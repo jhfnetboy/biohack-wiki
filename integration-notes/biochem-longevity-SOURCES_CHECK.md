@@ -256,3 +256,7 @@ EN biochemical+longevity unique PubMed IDs **~405** at `5cce59b`. Continuous dee
 ## Partial recount — 2026-12-10 20:46 +07
 
 EN biochemical+longevity unique PubMed IDs **~413** at head `bffe14f`. Continuing.
+
+## Partial recount — 2026-12-10 20:54 +07
+
+EN biochemical+longevity unique PubMed IDs **~441**.

@@ -353,3 +353,10 @@ Continued deepen from 995bcc1 with frequent `npm run check` + push. MAIN_OK thro
 **Frontmatter preserved:** acarbose/lithium clinical-partial; Blueprint topic/cross-cutting.
 
 **Forbidden untouched:** cgm.md, glossary, astro.config, layout, studies/, trials/, deploy.
+
+## Enrichment progress — 2026-12-10 ~20:54 +07 (head continuing)
+
+Post-995bcc1 continue: SGLT2 EMPEROR/DAPA-HF/DAPA-CKD/DELIVER/DECLARE/CANVAS; GLP-1 FLOW primary; omega-3 JELIS; CR Colman/Mattison/Most; clomiphene Wheeler; T Budoff/Resnick; racetams Zhang aphasia; rhodiola Hung/Darbinyan; GlyNAC Kumar HIV; acarbose ACE/Hanefeld; melatonin Brzezinski/Posadzki; 17α-E2 late-life Harrison 2021; AAS Kanayama/Pope/Kaufman.
+
+**Glossary terms for integrator:** none (glossary.md not edited).
+**Unique EN biochemical+longevity PMIDs:** ~441.
