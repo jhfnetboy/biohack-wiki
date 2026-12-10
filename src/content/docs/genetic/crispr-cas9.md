@@ -89,7 +89,7 @@ CRISPR-Cas9 is a programmable DNA-cutting system adapted from bacterial antivira
 - **1987.** Ishino et al. sequenced unusual repeats downstream of *iap* in *E. coli* without recognising the later CRISPR function.
 - **2005.** Mojica et al. showed CRISPR spacers derive from foreign genetic elements and linked them to immunity against those elements.
 - **2007.** Barrangou et al. demonstrated experimentally that CRISPR/Cas confers acquired phage resistance in prokaryotes; spacer content determined specificity.
-- **2012.** Jinek, Chylinski, Fonfara, Hauer, Doudna and Charpentier reconstituted programmable Cas9 cleavage with a dual-RNA guide, and showed a chimeric single-guide RNA could direct site-specific cuts (*Science*).
+- **2012.** Jinek, Chylinski, Fonfara, Hauer, Doudna and Charpentier (*Science*; PMID 22745249) showed that mature **crRNA** base-paired to **tracrRNA** directs Cas9 to introduce dsDNA breaks: the **HNH** domain cleaves the complementary strand and the **RuvC-like** domain cleaves the noncomplementary strand at sites matching the crRNA guide. Engineering the dual-tracrRNA:crRNA as a **single RNA chimera** still directed sequence-specific Cas9 cleavage—the programmable “scissors” step.
 - **2013.** Cong et al. (Zhang lab) and Mali et al. (Church lab) independently reported RNA-guided Cas9 editing in human and mouse cells, including multiplex editing and nicking variants.
 - **2014.** Doudna and Charpentier reviewed the tool as a new frontier of genome engineering (*Science*).
 - **2020.** The Royal Swedish Academy of Sciences awarded the Chemistry Nobel to Charpentier and Doudna for the CRISPR/Cas9 genetic scissors.
@@ -98,7 +98,7 @@ CRISPR-Cas9 is a programmable DNA-cutting system adapted from bacterial antivira
 
 ## What Cas9 does (mechanism, non-protocol)
 
-Cas9 is an RNA-guided endonuclease. A guide RNA (historically dual tracrRNA:crRNA; commonly a single chimeric guide) directs Cas9 to a complementary DNA sequence next to a short PAM. At matching sites the HNH and RuvC-like domains cut the two strands, creating a double-strand break. Cells then repair via non-homologous end joining (often leaving indels) or homology-directed repair if a template is available. That break-first design is powerful and also the source of indel by-products that later motivated [base and prime editing](/genetic/base-and-prime-editing/).
+Cas9 is an RNA-guided endonuclease. A guide RNA (historically dual **tracrRNA:crRNA**; commonly a single chimeric guide as in Jinek 2012) directs Cas9 to a complementary DNA sequence next to a short PAM. At matching sites the **HNH** domain cuts the complementary strand and the **RuvC-like** domain cuts the noncomplementary strand (Jinek *Science* 2012), creating a double-strand break. Cells then repair via non-homologous end joining (often leaving indels) or homology-directed repair if a template is available. That break-first design is powerful and also the source of indel by-products that later motivated [base and prime editing](/genetic/base-and-prime-editing/).
 
 ## Landmark papers (selected)
 

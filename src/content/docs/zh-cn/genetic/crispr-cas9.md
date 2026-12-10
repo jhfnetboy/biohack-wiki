@@ -88,7 +88,7 @@ CRISPR-Cas9 是由细菌抗病毒防御改造而来的可编程 DNA 切割系统
 - **1987.** Ishino 等测序 *iap* 下游异常重复，当时未认识 CRISPR 功能。
 - **2005.** Mojica 等证明间隔序列来自外源遗传元件，并与免疫相关。
 - **2007.** Barrangou 等实验证明 CRISPR/Cas 赋予原核生物获得性噬菌体抗性。
-- **2012.** Jinek 等重建可编程 Cas9，并展示嵌合单链向导 RNA（*Science*）。
+- **2012.** Jinek、Chylinski、Fonfara、Hauer、Doudna 与 Charpentier（《Science》；PMID 22745249）显示成熟 **crRNA** 与 **tracrRNA** 碱基配对后引导 Cas9 造成双链断裂：在匹配位点 **HNH** 结构域切割互补链，**RuvC 样**结构域切割非互补链；将双 RNA 改造成**单一嵌合 RNA** 仍可引导序列特异切割——可编程“剪刀”步骤。
 - **2013.** Cong 等与 Mali 等独立报告哺乳动物细胞 RNA 引导编辑。
 - **2014.** Doudna 与 Charpentier 发表领域综述。
 - **2020.** 瑞典皇家科学院将化学奖授予二人。

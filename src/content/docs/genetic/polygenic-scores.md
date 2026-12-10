@@ -30,6 +30,10 @@ sources:
     title: "Forzano F et al. (2022). The use of polygenic risk scores in pre-implantation genetic testing: an unproven, unethical practice. Eur J Hum Genet 30(5):493-495"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30926966/"
+    title: "Martin AR et al. (2019). Clinical use of current polygenic risk scores may exacerbate health disparities. Nat Genet 51(4):584-591"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38393332/"
     title: "Grebe TA et al. (2024). Clinical utility of polygenic risk scores for embryo selection: ACMG points to consider. Genet Med 26(4):101052"
     accessed: "2026-12-10"
@@ -159,12 +163,13 @@ FDA’s **22 Nov 2013** warning letter ordered 23andMe to stop marketing Persona
 | --- | --- | --- |
 | PRS can stratify adult CAD risk at monogenic-comparable odds for a larger share of people | B | Khera 2018 |
 | Embryo PRS ready for routine clinical use | Not supported | Forzano 2022; ACMG 2024 |
+| Current Eurocentric PRS can be several-fold less accurate outside European ancestry | B (methods/equity) | Martin 2019 *Nat Genet* |
 | DTC disease-risk claims need regulator authorisation in the US | Regulatory | FDA 2013/2017 |
 
 
 ## Ancestry and transferability
 
-Most early PRS were trained in European-ancestry cohorts. Transferability to other ancestries is an active research and equity issue: the same numerical score can mean different absolute risks across populations. Clinical reporting should state the training population and calibration limits rather than presenting a single “universal” percentile. Consumer marketing that ignores ancestry gaps oversells precision.
+Most early PRS were trained in European-ancestry cohorts. Transferability to other ancestries is an active research and equity issue: the same numerical score can mean different absolute risks across populations. Martin et al. (*Nat Genet* 2019; PMID 30926966) argued that **clinical use of then-current PRS may exacerbate health disparities** because available scores were **several times more accurate** in individuals of European ancestry than in other ancestries—an inescapable consequence of Eurocentric GWAS biases—unlike many biomarkers/drugs that do not ubiquitously favour European populations. Early diversifying efforts showed promise even with smaller non-European samples; authors urged prioritising diversity and public summary statistics so PRS do not widen gaps for already underserved groups. Clinical reporting should state the training population and calibration limits rather than presenting a single “universal” percentile. Consumer marketing that ignores ancestry gaps oversells precision—and embryo PGT-P marketing inherits the same transferability failure mode.
 
 ## Open questions
 

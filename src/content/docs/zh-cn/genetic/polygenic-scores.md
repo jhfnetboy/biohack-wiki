@@ -30,6 +30,10 @@ sources:
     title: "Forzano F et al. (2022). The use of polygenic risk scores in pre-implantation genetic testing: an unproven, unethical practice. Eur J Hum Genet 30(5):493-495"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30926966/"
+    title: "Martin AR et al. (2019). Clinical use of current polygenic risk scores may exacerbate health disparities. Nat Genet 51(4):584-591"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38393332/"
     title: "Grebe TA et al. (2024). Clinical utility of polygenic risk scores for embryo selection: ACMG points to consider. Genet Med 26(4):101052"
     accessed: "2026-12-10"
@@ -162,7 +166,7 @@ FDA 2013 年警告限制 23andMe 健康声明；2017 年授权特定 DTC 健康�
 
 ## 祖先与可迁移性
 
-多数早期 PRS 在欧洲祖先队列中训练。向其他祖先的可迁移性是活跃的研究与公平议题：同一数值评分在不同人群中可对应不同绝对风险。临床报告应说明训练人群与校准限度，而非呈现单一“通用”百分位。忽视祖先缺口的消费营销会夸大精度。
+早期 PRS 多在欧洲祖先队列训练。向其他祖先群体的可迁移性是活跃的研究与公平问题：同一数值分数在不同人群可对应不同绝对风险。Martin 等（《Nat Genet》2019；PMID 30926966）指出，**当时可用的 PRS 若用于临床可能加剧健康差距**，因为其在欧洲祖先个体中的准确性可比其他祖先群体**高出数倍**——这是欧洲中心 GWAS 偏倚的必然结果，不同于许多生物标志物/药物并不普遍更利于欧洲人群。早期多样化努力即便在非欧洲样本量小得多时也显示拉平希望；作者呼吁优先增加多样性并公开汇总统计，以免 PRS 扩大本已服务不足群体的差距。临床报告应写明训练人群与校准限度，而非给出单一“通用”百分位。忽视祖先差距的消费营销夸大精度——胚胎 PGT-P 营销继承同一可迁移性失败模式。
 
 ## 未决问题
 

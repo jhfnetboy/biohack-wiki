@@ -1537,3 +1537,9 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - `cyborg/grinder-implants` (+zh): Powerhouse Circadia 1.0 object 2019/27/1 temperature/~3 mo/LEDs (HTTP 200); R v BM [2018] EWCA Crim 560 — ear/nipple/tongue; s.18 OAPA; consent no defence; appeal dismissed; scalp/hand implant counts considered (caselaw.nationalarchives.gov.uk HTTP 200).
 - `cyborg/implant-biocompatibility-regulation` (+zh): same R v BM primary judgment detail (Lord Burnett LCJ 22 Mar 2018).
+
+
+## Wave25 append — Jinek HNH/RuvC + Martin PRS disparities (2026-12-10 ~20:55 +07)
+
+- `genetic/crispr-cas9` (+zh): Jinek *Science* 2012 PMID 22745249 — crRNA:tracrRNA; HNH complementary / RuvC-like noncomplementary strand cleavage; single-guide chimera (PubMed 203).
+- `genetic/polygenic-scores` (+zh): Martin *Nat Genet* 2019 PMID 30926966 — clinical PRS several-fold more accurate in European ancestry; Eurocentric GWAS disparity risk (PubMed 203).
