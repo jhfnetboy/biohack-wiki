@@ -84,6 +84,9 @@ Ketosis is a metabolic state with elevated ketone bodies (mainly β-hydroxybutyr
 | Proven longevity drug effect in humans? | Not established. | — |
 
 ## Human evidence
+- **Bonnechère et al. (2026).** Systematic review/meta-analysis of exogenous ketone bodies on cognition across healthy adults and clinical populations (MCI/AD). Maps heterogeneous trial designs and endpoints; useful as a sobriety check on consumer “ketone for brain” claims pending clearer pooled signals.
+- **Stubbs et al. (2025; NCT05585762).** Pilot RCT in community-dwelling healthy older adults (≥65): 12 weeks daily ketone ester vs calorie-matched placebo (n=30 randomised; 23 completers). Exploratory physical function, cognitive function and quality-of-life outcomes showed **no** statistically significant longitudinal between-group differences. Tolerability/safety framing; authors point to larger pre-frail trials with primary functional endpoints. **No regimen amounts reproduced.**
+
 
 - **Cox et al. (2016).** Five studies in 39 high-performance athletes using a ketone ester without caloric restriction. Ketosis decreased muscle glycolysis and plasma lactate, provided an alternative substrate for oxidative phosphorylation, and increased intramuscular triacylglycerol oxidation during exercise even with normal glycogen, co-ingested carbohydrate and elevated insulin. The paper frames endurance implications rather than clinical disease outcomes.
 - **Margolis and O'Fallon (2020).** Systematic review of ketone supplementation for physical performance — concludes utility is not settled as a general enhancer (see full review for study-level detail).

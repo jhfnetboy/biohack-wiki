@@ -24,6 +24,10 @@ sources:
     title: "Lowe DA et al. (2020). TREAT RCT: time-restricted eating and weight loss. JAMA Intern Med 180(11):1491-1499"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31180809/"
+    title: "Chaix A et al. (2019). Time-restricted eating to prevent and manage chronic metabolic diseases. Annu Rev Nutr 39:291-315"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/35443107/"
     title: "Liu D et al. (2022). Calorie restriction with or without time-restricted eating in weight loss. N Engl J Med 386(16):1495-1504"
     accessed: "2026-12-10"
@@ -71,6 +75,8 @@ Intermittent fasting (IF) and time-restricted eating (TRE) limit *when* food is 
 | Umbrella review of IF metas? | Some benefits, but most associations low-quality evidence. | Umbrella review |
 
 ## Human evidence
+- **Chaix et al. (2019).** Annual Review synthesis integrating circadian biology with nutrition science into time-restricted eating (TRE) as a research/practice paradigm: align daily caloric intake to a consistent feeding window to orchestrate metabolism via clocks and nutrient-sensing pathways. Frames mechanistic rationale for human TRE trials (including later Liu D 2022 null add-on-to-CR results) — **not** a personalised fasting protocol.
+
 
 - **TREAT (Lowe et al. 2020).** 116 adults with overweight/obesity. TRE weight −0.94 kg; consistent meal timing −0.68 kg; between-group difference −0.26 kg (−1.30 to 0.78). Not more effective than eating throughout the day. Appendicular lean mass index fell more with TRE in the in-person subset.
 - **Liu D et al. (2022).** 139 adults with obesity randomised to calorie restriction with or without time restriction; 118 completed 12 months. Weight −8.0 kg (TRE+CR) vs −6.3 kg (daily CR); net −1.8 kg (−4.0 to 0.4), not significant. Waist, BMI, fat, lean mass, blood pressure and metabolic risk factors were consistent with the primary result.
