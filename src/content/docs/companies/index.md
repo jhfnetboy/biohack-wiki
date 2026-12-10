@@ -59,6 +59,9 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 - [Capsida Biotherapeutics](/companies/capsida-biotherapeutics/)
 - [Voyager Therapeutics](/companies/voyager-therapeutics/)
 
+- [Adverum Biotechnologies](/companies/adverum-biotechnologies/)
+- [Ocugen](/companies/ocugen/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)

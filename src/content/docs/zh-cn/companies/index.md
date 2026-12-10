@@ -59,6 +59,9 @@ sidebar:
 - [Capsida Biotherapeutics](/zh-cn/companies/capsida-biotherapeutics/)
 - [Voyager Therapeutics](/zh-cn/companies/voyager-therapeutics/)
 
+- [Adverum Biotechnologies](/zh-cn/companies/adverum-biotechnologies/)
+- [Ocugen](/zh-cn/companies/ocugen/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

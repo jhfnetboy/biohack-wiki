@@ -108,6 +108,18 @@ Ethicists repeatedly note that **cochlear implants** and other labelled sensory 
 - Treating medical sensory prostheses (e.g. [cochlear implants](/cyborg/cochlear-implants/)) and elective RFID grinders as one “cyborg” moral category.
 - Data ownership when an implant points to a vendor or employer database.
 
+
+## Consent checklist (non-legal)
+
+Ethics commentary on insertables and workplace chips repeatedly returns to whether consent is **informed**, **revocable**, and **non-punitive**:
+
+1. Was MRI / imaging access counselled before implantation?
+2. Can the person leave an employer or payment ecosystem without surgical or financial coercion?
+3. Is the identifier used for **authentication** (secret) or only **identification** (pointer)—see [VeriChip](/cyborg/verichip-and-medical-id/)?
+4. Are health claims absent unless a cleared medical pathway exists?
+
+These questions do not ban elective body modification; they mark when “choice” rhetoric becomes thin.
+
 ## Open questions
 
 - Where should law draw the line between protected bodily autonomy and criminalisation of serious elective mods?

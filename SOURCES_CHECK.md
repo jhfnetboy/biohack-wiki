@@ -1187,3 +1187,12 @@ Summary: `notes-cyborg-genetic/urlcheck_domain_sweep_summary.md`
 | --- | --- | --- |
 | companies/capsida-biotherapeutics (+zh) | NCT06983158 TERMINATED stopping rule; NCT07011771 WITHDRAWN | No efficacy invented |
 | companies/voyager-therapeutics (+zh) | NCT04885114 WITHDRAWN; whyStopped 2nd-gen note | No efficacy invented |
+
+### Batch — Adverum / Ocugen + cochlear/ethics deepen
+
+| Page | Check |
+| --- | --- |
+| companies/adverum-biotechnologies (+zh) | NCT06856577 ACTIVE_NOT_RECRUITING Phase 3 Ixo-vec; registry-only |
+| companies/ocugen (+zh) | NCT06388200/05203939/07770828 registry-only |
+| cyborg/cochlear-implants (+zh) | CI vs lifestyle implants boundary table |
+| cyborg/cyborg-ethics (+zh) | Consent checklist (informed/revocable/non-punitive) |

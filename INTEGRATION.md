@@ -82,6 +82,10 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 
 | Voyager Therapeutics | VY-HTT01 WITHDRAWN | `companies/voyager-therapeutics.md` (**written**) |
 
+| Adverum Biotechnologies | Ixo-vec nAMD Phase 3 | `companies/adverum-biotechnologies.md` (**written**) |
+
+| Ocugen | OCU400 RP / OCU410 GA | `companies/ocugen.md` (**written**) |
+
 ## Glossary terms (for later glossary page — do not edit glossary here)
 
 | en | zh | one-line definition | source |
@@ -165,6 +169,6 @@ None required for these pages. Optional future subsection under Cyborg: “Medic
 
 ## Overnight company tally (enrich/cyborg-genetic)
 
-Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou, Allogene, Tessera, Krystal Biotech, Precision BioSciences, MeiraGTx, 4DMT, Rocket, Abeona, Ultragenyx, Ascidian, REGENXBIO, Solid, Passage Bio, Capsida, Voyager.
+Written genetic/implant company pages this wave include: Vertex/CRISPR Casgevy, CRISPR Therapeutics, Intellia, Verve, Beam, Editas, Prime, Sangamo, bluebird, Spark, uniQure, BioMarin, Sarepta, Novartis Zolgensma, Novartis Leqvio, Alnylam, Ionis, Senseonics, Regeneron, Orchard, PTC, Caribou, Allogene, Tessera, Krystal Biotech, Precision BioSciences, MeiraGTx, 4DMT, Rocket, Abeona, Ultragenyx, Ascidian, REGENXBIO, Solid, Passage Bio, Capsida, Voyager, Adverum, Ocugen.
 
 Neuro stubs unchanged: Neuralink, Precision Neuroscience, Blackrock.

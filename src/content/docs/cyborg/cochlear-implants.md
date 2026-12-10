@@ -98,6 +98,18 @@ On **10 Dec 2026**, ClinicalTrials.gov listed **637** studies for the query “c
 | Consent model | Clinical informed consent | Variable; may not legalise serious surgery (R v BM) |
 | Wiki stance | Boundary case under Cyborg | Covered as culture/risk, never how-to |
 
+
+## CI vs lifestyle implants (boundary table)
+
+| Feature | Cochlear implant | Lifestyle RFID/NFC / magnet |
+| --- | --- | --- |
+| Regulatory class | Regulated medical device / prosthesis | Usually not a cleared sensory prosthesis |
+| Clinical pathway | Surgery + audiology mapping | Body-mod / consumer |
+| Evidence of hearing benefit | Decades of clinical use; FDA benefit/risk framing | No hearing-restoration claim |
+| MRI | Device-specific labelled pathways (FDA CI MRI page) | Often incompatible / unlabelled |
+
+This table exists to stop category errors in “cyborg” discourse—not to rank products.
+
 ## Controversies and boundary issues
 
 - **Deaf-culture and identity debates.** Some communities contest paediatric implantation as cultural erasure; others emphasise language access. This page records that the debate exists; it does not adjudicate it.
