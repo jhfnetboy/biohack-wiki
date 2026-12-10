@@ -70,6 +70,14 @@ sources:
     title: "Chen F et al. (2024). Magnesium and cognitive health in adults: systematic review and meta-analysis. Adv Nutr 15(8):100272"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33573164/"
+    title: "Barbagallo M et al. (2021). Magnesium in aging, health and diseases. Nutrients 13(2)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38398820/"
+    title: "Dominguez LJ et al. (2024). Magnesium and the hallmarks of aging. Nutrients 16(4)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -96,6 +104,10 @@ Magnesium is an essential mineral involved in insulin signalling and hundreds of
 - **Chan et al. (2022).** Broader meta of dietary supplements for sleep quality — magnesium sits among several agents with mixed/low-certainty signals; cited as context that sleep-supplement claims are not magnesium-specific.
 - **Chen et al. (2024).** Systematic review/meta of magnesium forms vs cognitive outcomes in adults (3 RCTs, 12 cohorts). Limited RCTs were insufficient to conclude on supplement effects. Dietary Mg vs cognitive disorders was inconsistent across populations. Cohorts showed a consistent **U-shaped** association of serum magnesium with all-cause dementia and cognitive impairment (pooled HRs elevated both below and above a mid-range serum reference vs ~0.85 mmol/L). Supports status-aware interpretation — not a license for high-dose cognitive stacking.
 
+### Aging / inflammaging framing (Barbagallo 2021; Dominguez 2024)
+
+Barbagallo et al. (2021) review age-related magnesium metabolism changes — lower intake, impaired intestinal absorption, renal wasting — and link chronic mild deficits to oxidative stress and age-associated diseases (cardiovascular, metabolic, neurodegenerative among others), noting that mild deficits are often asymptomatic or mistaken for “just aging” (PMID: 33573164). Dominguez et al. (2024) place magnesium inadequacy among proposed intermediaries connecting **inflammaging** to the hallmarks-of-aging framework, arguing chronic Mg insufficiency can promote inflammatory and free-radical signalling (PMID: 38398820). These are mechanistic/epidemiologic framing reviews — they do **not** establish that magnesium supplements reverse hallmarks or extend human lifespan; cognition associations on this page (e.g. Chen 2024 U-shape signals) remain observational.
+
 ## Mechanism notes
 
 Magnesium is a cofactor in ATP-dependent reactions and insulin-receptor signalling cascades. Supplement metas therefore track fasting glucose, OGTT glucose and insulin-sensitivity indices — not hard CV endpoints. Sleep claims (Mah 2021) are a separate, low-certainty evidence lane from glucose metas.
@@ -120,6 +132,7 @@ Oral magnesium RCTs for glycaemia have been pooled repeatedly (Simental-Mendía 
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Mg inadequacy linked to inflammaging/hallmarks (reviews) | C (mech/epi framing) | Barbagallo 2021; Dominguez 2024 |
 | Oral Mg improves selected glucose/insulin markers | A | Veronese 2021; Simental-Mendía 2016 |
 | Serum Mg U-shape vs dementia/impairment (cohorts) | B (observational) | Chen 2024 |
 | Oral Mg prevents diabetes complications | Not established here | — |

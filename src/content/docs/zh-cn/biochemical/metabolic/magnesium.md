@@ -70,6 +70,14 @@ sources:
     title: "Chen F et al. (2024). Magnesium and cognitive health in adults: systematic review and meta-analysis. Adv Nutr 15(8):100272"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33573164/"
+    title: "Barbagallo M et al. (2021). Magnesium in aging, health and diseases. Nutrients 13(2)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38398820/"
+    title: "Dominguez LJ et al. (2024). Magnesium and the hallmarks of aging. Nutrients 16(4)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 16
 ---
@@ -96,6 +104,10 @@ sidebar:
 - **Chen 等（2024）。** 成人镁形态与认知结局的系统综述/荟萃（3 项 RCT，12 项队列）。有限 RCT 不足以就补充剂效应下结论；膳食镁与认知障碍关系因人群而不一致。队列中血清镁与全因痴呆/认知损害呈一致 **U 形**关联（相对约 0.85 mmol/L 的中段参考，过低与过高的合并 HR 均升高）。支持“关注状态”的解读——不是高剂量认知堆叠的许可证。
 
 
+### 衰老 / 炎症衰老框架（Barbagallo 2021；Dominguez 2024）
+
+Barbagallo 等（2021）综述年龄相关镁代谢变化——摄入降低、肠道吸收受损、肾脏丢失——并将慢性轻度缺乏与氧化应激及年龄相关疾病（心血管、代谢、神经退行等）联系起来，指出轻度缺乏常无症状或被误认为“正常衰老”（PMID: 33573164）。Dominguez 等（2024）将镁不足置于连接**炎症衰老**与衰老标志框架的中介之一，认为慢性镁不足可促进炎症与自由基信号（PMID: 38398820）。属机理/流行病学框架综述——**不能**证明补镁可逆转衰老标志或延长人类寿命；本页认知关联（如 Chen 2024 U 型信号）仍为观察性。
+
 ## 机制笔记
 
 镁是 ATP 依赖反应与胰岛素受体信号级联的辅因子。补充剂荟萃因此追踪空腹血糖、OGTT 血糖与胰岛素敏感性指数——而非硬 CV 终点。睡眠声称（Mah 2021）是与血糖荟萃分开的、确定性较低的证据车道。
@@ -119,6 +131,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 镁不足与炎症衰老/衰老标志相关（综述） | C（机理/流行病学框架） | Barbagallo 2021; Dominguez 2024 |
 | 口服镁改善部分血糖/胰岛素指标 | A | Veronese 2021；Simental-Mendía 2016 |
 | 血清镁与痴呆/损害的 U 形（队列） | B（观察性） | Chen 2024 |
 | 口服镁预防糖尿病并发症 | 此处未确立 | — |

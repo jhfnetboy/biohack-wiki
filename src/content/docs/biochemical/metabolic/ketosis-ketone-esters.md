@@ -68,6 +68,14 @@ sources:
     title: "Martin-McGill KJ et al. (2020). Ketogenic diets for drug-resistant epilepsy. Cochrane Database Syst Rev 6(6):CD001903"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34581265/"
+    title: "Myette-Côté É et al. (2022). Ketones: potential to achieve brain energy rescue and sustain cognitive health during ageing. Br J Nutr 128(3):407-423"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29914035/"
+    title: "Croteau E et al. (2018). Ketogenic medium chain triglycerides increase brain energy metabolism in Alzheimer's disease. J Alzheimers Dis 64(2):551-561"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -95,6 +103,10 @@ Ketosis is a metabolic state with elevated ketone bodies (mainly β-hydroxybutyr
 
 On 10 December 2026, ClinicalTrials.gov listed 114 records for "ketone ester".
 
+### Brain energy rescue framing and MCT PET (Myette-Côté 2022; Croteau 2018)
+
+Myette-Côté et al. (2022) review the case that progressive brain glucose hypometabolism is a **pre-symptomatic** component of Alzheimer-related cognitive decline and that ketones may offer an alternative fuel to sustain cognitive health during ageing — a “brain energy rescue” framing that motivates ketone ester / MCT research without proving clinical dementia benefit (PMID: 34581265). Croteau et al. (2018) used PET in mild–moderate AD to show that ketogenic MCT supplementation roughly **doubled** brain ketone (11C-acetoacetate) uptake, with a plasma–brain ketone relationship similar to young healthy adults, raising total brain energy metabolism via ketones **without** reducing brain glucose utilization (PMID: 29914035). **No product amounts or regimens here**; Stubbs 2025’s null exploratory function/QoL pilot in healthy older adults (on this page) tempers translational hype.
+
 ## Open questions
 
 - Cognitive vs athletic vs epilepsy evidence lanes should not be conflated
@@ -114,6 +126,7 @@ Therapeutic ketogenic diets for epilepsy predate sports ketone esters by decades
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| MCT can raise brain ketone uptake in AD (PET) | B/C | Croteau 2018 |
 | Ketone esters alter exercise fuel selection | B/A (small athletic samples) | Cox 2016 |
 | Ketone supplements reliably improve performance | Not clearly supported | Margolis 2020 |
 | Ketogenic diet has a role in drug-resistant epilepsy | A (clinical metas) | Ruan 2022; Pizzo 2022 |

@@ -68,6 +68,14 @@ sources:
     title: "Martin-McGill KJ et al. (2020). Ketogenic diets for drug-resistant epilepsy. Cochrane Database Syst Rev 6(6):CD001903"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34581265/"
+    title: "Myette-Côté É et al. (2022). Ketones: potential to achieve brain energy rescue and sustain cognitive health during ageing. Br J Nutr 128(3):407-423"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29914035/"
+    title: "Croteau E et al. (2018). Ketogenic medium chain triglycerides increase brain energy metabolism in Alzheimer's disease. J Alzheimers Dis 64(2):551-561"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -94,6 +102,10 @@ sidebar:
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “ketone ester” 列出 114 条记录。
 
+### 脑能量救援框架与 MCT PET（Myette-Côté 2022；Croteau 2018）
+
+Myette-Côté 等（2022）综述认为进行性脑葡萄糖低代谢是阿尔茨海默相关认知下降的**症状前**成分，酮体可能作为替代燃料在衰老过程中维持认知——“脑能量救援”框架推动酮酯/MCT 研究，但**不能**证明临床痴呆获益（PMID: 34581265）。Croteau 等（2018）在轻中度 AD 中用 PET 显示生酮 MCT 补充使脑酮体（11C-乙酰乙酸）摄取约**翻倍**，血浆–脑酮关系与年轻健康成人相似，通过酮体提高总脑能量代谢且**不**降低脑葡萄糖利用（PMID: 29914035）。**此处无产品用量或方案**；本页 Stubbs 2025 健康老年探索性功能/生活质量试点阴性结果可抑制过度转化热情。
+
 ## 未决问题
 
 - 认知 vs 运动 vs 癫痫证据车道不应混淆
@@ -113,6 +125,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| MCT 可提高 AD 脑酮摄取（PET） | B/C | Croteau 2018 |
 | 酮酯改变运动燃料选择 | B/A（小样本运动员） | Cox 2016 |
 | 酮补充剂可靠提升成绩 | 不明显支持 | Margolis 2020 |
 | 生酮饮食在耐药癫痫中有角色 | A（临床荟萃） | Ruan 2022；Pizzo 2022 |
