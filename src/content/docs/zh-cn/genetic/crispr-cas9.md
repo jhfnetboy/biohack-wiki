@@ -1,0 +1,136 @@
+---
+title: "CRISPR-Cas9"
+titleZh: "CRISPR-Cas9"
+description: "CRISPR 适应性免疫渊源、2012 年可编程 Cas9、早期真核编辑论文、2020 年诺贝尔奖，以及对生物黑客而言这项工具是什么、不是什么。"
+entityType: "topic"
+domain: "genetic"
+domains:
+  - "genetic"
+aliases:
+  - "CRISPR"
+  - "Cas9"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - restore
+  - extend
+maturity: "commercial"
+regulatoryStatus: "人体使用 CRISPR/Cas9 在 FDA 属基因治疗（CBER，IND/BLA）。销售自我给药 DIY 试剂盒违法。可遗传生殖系编辑仍被广泛限制。"
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/3316184/"
+    title: "Ishino Y et al. (1987). Nucleotide sequence of the iap gene… J Bacteriol 169(12):5429-33"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15791728/"
+    title: "Mojica FJ et al. (2005). Intervening sequences… J Mol Evol 60(2):174-82"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17379808/"
+    title: "Barrangou R et al. (2007). CRISPR provides acquired resistance… Science 315(5819):1709-12"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22745249/"
+    title: "Jinek M et al. (2012). A programmable dual-RNA-guided DNA endonuclease… Science 337(6096):816-21"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23287718/"
+    title: "Cong L et al. (2013). Multiplex genome engineering… Science 339(6121):819-23"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23287722/"
+    title: "Mali P et al. (2013). RNA-guided human genome engineering via Cas9. Science 339(6121):823-6"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.nobelprize.org/prizes/chemistry/2020/press-release/"
+    title: "Nobel Prize in Chemistry 2020 press release: Charpentier and Doudna"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/information-about-self-administration-gene-therapy"
+    title: "FDA. Information About Self-Administration of Gene Therapy"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+    title: "FDA (8 Dec 2023). Casgevy and Lyfgenia for sickle cell disease"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.govinfo.gov/content/pkg/USCOURTS-ca13-22-01594/pdf/USCOURTS-ca13-22-01594-0.pdf"
+    title: "Federal Circuit (12 May 2025). Regents v. Broad Institute"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/api/v2/studies?query.term=CRISPR&countTotal=true&pageSize=1"
+    title: "ClinicalTrials.gov API v2 totalCount for CRISPR (10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25430774/"
+    title: "Doudna JA, Charpentier E (2014). The new frontier… Science 346(6213):1258096"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 10
+---
+
+CRISPR-Cas9 是由细菌抗病毒防御改造而来的可编程 DNA 切割系统，是现代基因编辑与首个获批 CRISPR 药物的基础。本页覆盖学术渊源、标志论文、产业节点与监管框架。不提供实验流程、向导 RNA 设计或 DIY 操作。
+
+## 一览
+
+| 问题 | 简答 | 证据 |
+| --- | --- | --- |
+| CRISPR 是否为可编程核酸酶？ | 是。Jinek 等（2012）展示双 RNA 引导的 Cas9 切割；Cong 与 Mali（2013）展示人类细胞编辑。 | 原始论文 |
+| 谁因“基因剪刀”获化学诺奖？ | Emmanuelle Charpentier 与 Jennifer Doudna（2020）。 | 诺贝尔新闻稿 |
+| 人体 CRISPR 是否算基因治疗？ | FDA 明确：人体 CRISPR/Cas9 基因编辑属于基因治疗。 | FDA 页面 |
+| 是否已有获批 CRISPR 药物？ | 有。Casgevy（exa-cel）为 FDA 首个 CRISPR/Cas9 疗法（镰状细胞病，2023-12-08）。 | FDA |
+| 登记试验数量？ | 2026-12-10 ClinicalTrials.gov 检索 “CRISPR” 共 **154** 项。 | API |
+
+## 学术渊源与时间线
+
+- **1987.** Ishino 等测序 *iap* 下游异常重复，当时未认识 CRISPR 功能。
+- **2005.** Mojica 等证明间隔序列来自外源遗传元件，并与免疫相关。
+- **2007.** Barrangou 等实验证明 CRISPR/Cas 赋予原核生物获得性噬菌体抗性。
+- **2012.** Jinek 等重建可编程 Cas9，并展示嵌合单链向导 RNA（*Science*）。
+- **2013.** Cong 等与 Mali 等独立报告哺乳动物细胞 RNA 引导编辑。
+- **2014.** Doudna 与 Charpentier 发表领域综述。
+- **2020.** 瑞典皇家科学院将化学奖授予二人。
+- **2023–2024.** Casgevy 获批，CRISPR 进入获批药物（见 [Casgevy](/zh-cn/genetic/casgevy/)）。
+- **2025-05-12.** 美国联邦巡回上诉法院对 UC/维也纳/Charpentier 与 Broad/MIT/哈佛的干扰程序部分维持、部分撤销并发回。专利权归属仍有争议。
+
+## 机制（非操作说明）
+
+Cas9 由向导 RNA 带到 PAM 旁的互补 DNA，HNH 与 RuvC 样结构域切开双链。细胞经由非同源末端连接（常产生 indel）或同源定向修复。双链断裂设计强大，也催生了后来的[碱基与先导编辑](/zh-cn/genetic/base-and-prime-editing/)。
+
+## 产业与争议
+
+平台公司包括 CRISPR Therapeutics/Vertex（Casgevy）、Intellia、Editas、Beam、Prime Medicine 等。专利拉锯仍在继续。脱靶切割、染色体结构变异、[生殖系滥用](/zh-cn/genetic/germline-editing-ethics/)与 DIY 炒作是主要风险；FDA 禁止销售自我给药基因治疗产品与 DIY 试剂盒。
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| CRISPR/Cas 是原核适应性免疫系统 | A/B | Barrangou 2007；Mojica 2005 |
+| Cas9 可用 RNA 编程切割选定 DNA | A | Jinek 2012 |
+| CRISPR-Cas9 可编辑人类细胞 | A | Cong 2013；Mali 2013 |
+| CRISPR/Cas9 可作为获批人体疗法 | A | FDA Casgevy 2023 |
+
+## 未决问题
+
+- 哪些递送平台能使体内 CRISPR 像已批准 AAV 基因替代产品一样可重复？
+- 支付方应如何比较一次性 CRISPR HSPC 疗法与针对同一蛋白的终身 RNAi/ASO 方案？
+- 清髓体外 CRISPR 后，何种最低长期恶性监测足够？
+
+
+## 边界
+
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤、向导序列、电转参数，也不提供购买渠道。
+
+## 另见
+
+- [CRISPR Therapeutics](/zh-cn/companies/crispr-therapeutics/)
+- [Vertex / CRISPR Casgevy](/zh-cn/companies/vertex-crispr-casgevy/)
+- [Editas Medicine](/zh-cn/companies/editas-medicine/)
+- [基因概览](/zh-cn/genetic/)
+- [碱基编辑与先导编辑](/zh-cn/genetic/base-and-prime-editing/)
+- [Casgevy](/zh-cn/genetic/casgevy/)
+- [DIY 基因治疗宣称](/zh-cn/genetic/diy-gene-therapy/)
+- [生殖系编辑伦理](/zh-cn/genetic/germline-editing-ethics/)
+- [医疗免责声明](/zh-cn/disclaimer/)

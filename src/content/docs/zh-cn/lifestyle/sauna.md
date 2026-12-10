@@ -104,3 +104,4 @@ Heinonen 和 Laukkanen（2018）综述了桑拿如何提高心率和心输出量
 - [冷暴露](/zh-cn/lifestyle/cold-exposure/)
 - [Zone 2 与 VO2max 训练](/zh-cn/lifestyle/zone-2-training/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [Laukkanen 2015：芬兰男性桑拿浴与死亡率](/zh-cn/studies/laukkanen-2015-sauna/)

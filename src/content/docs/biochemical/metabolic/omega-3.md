@@ -1,0 +1,112 @@
+---
+title: "Omega-3 fatty acids"
+titleZh: "Omega-3 脂肪酸"
+description: "Marine n-3 fats for heart and cancer prevention: VITAL null primary results, REDUCE-IT benefit with icosapent ethyl, STRENGTH null with omega-3 carboxylic acids, and why formulations differ."
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "EPA"
+  - "DHA"
+  - "icosapent ethyl"
+  - "Vascepa"
+  - "fish oil"
+compoundClass:
+  - "long-chain polyunsaturated fatty acids"
+approvedProducts:
+  - "Vascepa (icosapent ethyl): FDA-approved to reduce CV risk on maximally tolerated statin therapy in selected adults with elevated triglycerides"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Dietary supplements are widely sold. Icosapent ethyl (Vascepa) is an FDA-approved prescription drug for cardiovascular risk reduction in labelled populations. High-dose mixed omega-3 products have separate labels."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415637/"
+    title: "Manson JE et al. (2019). Marine n-3 fatty acids and prevention of CVD and cancer (VITAL). N Engl J Med 380(1):23-32"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415628/"
+    title: "Bhatt DL et al. (2019). Cardiovascular risk reduction with icosapent ethyl (REDUCE-IT). N Engl J Med 380(1):11-22"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33190147/"
+    title: "Nicholls SJ et al. (2020). High-dose omega-3 CA vs corn oil (STRENGTH). JAMA 324(22):2268-2280"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9c1a2828-1583-4414-ab22-a60480e8e508"
+    title: "DailyMed. VASCEPA (icosapent ethyl) — FDA prescribing information (setid 9c1a2828-1583-4414-ab22-a60480e8e508)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39758310/"
+    title: "Zhang W et al. (2024). Unraveling discrepancies between REDUCE-IT and STRENGTH. Front Nutr 11:1490953"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415629/"
+    title: "Manson JE et al. (2019). Vitamin D arm of VITAL (shared platform). N Engl J Med 380(1):33-44"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/search?term=icosapent%20ethyl"
+    title: "ClinicalTrials.gov search: icosapent ethyl (checked 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34710343/"
+    title: "Verma S et al. (2021). REDUCE-IT CABG subgroup. Circulation 144(23):1845-1855"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33993205/"
+    title: "Nissen SE et al. (2021). Achieved ω-3 levels and MACE in STRENGTH: secondary analysis. JAMA Cardiol 6(8):910-917"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 11
+---
+
+Omega-3 fatty acids from fish oil (EPA and DHA) are among the most studied supplements for heart disease. Results depend heavily on the product: a purified EPA ethyl ester drug succeeded in one large outcomes trial, while a mixed high-dose carboxylic-acid product and a standard supplement dose in a prevention trial did not. This page separates those findings. It gives no doses.
+
+## At a glance
+
+| Question | Short answer | Evidence |
+| --- | --- | --- |
+| VITAL (1 g/day marine n-3, primary prevention)? | No reduction in major CVD or cancer. | Large RCT |
+| REDUCE-IT (icosapent ethyl, high-risk, high TG on statin)? | Primary events 17.2% vs 22.0% (HR 0.75). | Large RCT |
+| STRENGTH (omega-3 carboxylic acids vs corn oil)? | No difference (HR 0.99); trial stopped for futility. | Large RCT |
+| Is Vascepa approved? | Yes, for labelled CV-risk reduction on statin therapy. | FDA label |
+
+## Human evidence
+
+- **VITAL n-3 arm (Manson et al. 2019).** 25,871 adults, median 5.3 years. Major CVD: 386 vs 419 events (HR 0.92, 0.80–1.06). Invasive cancer HR 1.03 (0.93–1.13). Total myocardial infarction was lower as a secondary end point (HR 0.72, 0.59–0.90). All-cause mortality HR 1.02 (0.90–1.15). No excess bleeding or other serious adverse events were observed in the abstract summary.
+- **REDUCE-IT (Bhatt et al. 2019).** 8,179 statin-treated patients with elevated triglycerides, median 4.9 years. Primary end point 17.2% vs 22.0% (HR 0.75, 0.68–0.83). Cardiovascular death 4.3% vs 5.2% (HR 0.80, 0.66–0.98). More hospitalisation for atrial fibrillation or flutter (3.1% vs 2.1%). Serious bleeding 2.7% vs 2.1% (P=0.06).
+- **STRENGTH (Nicholls et al. 2020).** 13,078 high-risk statin-treated patients. Omega-3 carboxylic acids vs corn oil: primary events 12.0% vs 12.2% (HR 0.99, 0.90–1.09). Stopped early for low probability of benefit. More gastrointestinal adverse events with omega-3 CA (24.7% vs 14.7%).
+- **Nissen et al. (2021).** STRENGTH secondary analysis relating achieved ω-3 levels to MACE — explores whether attained fatty-acid exposure explains the null primary result; does not convert STRENGTH into a positive outcome trial.
+
+## Regulation
+
+Vascepa (icosapent ethyl) is indicated as an adjunct to maximally tolerated statin therapy to reduce myocardial infarction, stroke, coronary revascularisation and unstable angina hospitalisation in adults with elevated triglycerides (≥150 mg/dL) and established cardiovascular disease or diabetes with additional risk factors (DailyMed label). Over-the-counter fish-oil supplements are not interchangeable with that labelled product.
+
+## Controversies
+
+- **REDUCE-IT vs STRENGTH.** Different formulations, comparators (mineral oil vs corn oil) and populations; secondary analyses discuss the discrepancy (Zhang 2024 opened at title level).
+- **Supplement ≠ drug.** VITAL's null primary result applies to the tested supplement regimen, not to labelled icosapent ethyl in high-risk patients.
+- **Atrial fibrillation** was more common with icosapent ethyl in REDUCE-IT.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Standard marine n-3 supplement prevents major CVD (VITAL primary) | A, not supported | VITAL 2019 |
+| Icosapent ethyl reduces ischemic events in labelled high-risk patients | A | REDUCE-IT 2019 |
+| High-dose mixed omega-3 CA reduces MACE vs corn oil | A, not supported | STRENGTH 2020 |
+
+## Limits
+
+No doses, brands (beyond the labelled drug name), or stack advice.
+
+## See also
+
+- [Vitamin D](/biochemical/metabolic/vitamin-d/)
+- [ApoB and atherogenic lipoproteins](/biochemical/metabolic/apob-lipids/)
+- [Metabolic health overview](/biochemical/metabolic/)

@@ -1,0 +1,109 @@
+---
+title: "尿石素 A"
+titleZh: "尿石素 A"
+description: "作为线粒体自噬激活剂销售的肠道来源代谢物：中老年肌肉耐力与力量 RCT，以及主要终点显示与未显示之处。本页不是医疗建议。"
+entityType: "compound"
+domain: "biochemical"
+domains:
+  - "biochemical"
+aliases:
+  - "Mitopure"
+  - "UA"
+  - "urolithin"
+compoundClass:
+  - "postbiotic / ellagitannin metabolite"
+evidenceLevel: "A"
+layer: "intervene"
+goals:
+  - extend
+maturity: "early-clinical"
+regulatoryStatus: "Sold as a dietary ingredient/supplement (e.g. Mitopure in trial reports). Not an FDA-approved drug for aging or muscle disease."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35584623/"
+    title: "Singh A et al. (2022). Urolithin A improves muscle strength, exercise performance and mitochondrial biomarkers — RCT in middle-aged adults. Cell Rep Med 3(5):100633"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35050355/"
+    title: "Liu S et al. (2022). Urolithin A on muscle endurance and mitochondrial health in older adults: RCT. JAMA Netw Open 5(1):e2144279"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41174221/"
+    title: "Denk D et al. (2025). Urolithin A and age-related immune decline: randomised placebo-controlled trial. Nat Aging 5(11):2309-2322"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/search?term=urolithin%20A"
+    title: "ClinicalTrials.gov search: urolithin A (68 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37068054/"
+    title: "Freeberg KA et al. (2023). NAD+ boosting review (adjacent mitochondrial aging supplements). J Gerontol A Biol Sci Med Sci 78(12):2435-2448"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40773213/"
+    title: "Kritchevsky SB et al. (2025). Geroscience translational review. JAMA 334(12):1094-1102"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.fda.gov/food/dietary-supplements"
+    title: "FDA. Dietary Supplements landing page"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36599349/"
+    title: "López-Otín C et al. (2023). Hallmarks of aging (mitochondrial dysfunction context). PMID 36599349"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42559151/"
+    title: "Dao T et al. (2026). Urolithin A supplementation and muscle health outcomes: systematic review of RCTs. Front Nutr 13:1834344"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 14
+---
+
+> 本页为英文条目的中文镜像，核心数据与来源与英文版一致。作为线粒体自噬激活剂销售的肠道来源代谢物：中老年肌肉耐力与力量 RCT，以及主要终点显示与未显示之处。
+
+
+Urolithin A is a metabolite produced by some gut microbiomes from ellagitannins (e.g. pomegranate). Commercial products deliver it directly as a "mitophagy activator." Randomised trials report muscle and biomarker effects; lifespan claims are not established. This page covers those trials. 本页不提供剂量.
+
+## 一览
+
+| 问题 | 简短答案 | 证据 |
+| --- | --- | --- |
+| Muscle strength (middle-aged RCT)? | ~12% improvement reported; peak power (primary) not significantly improved. | RCT |
+| Muscle endurance (older adults)? | Improved contractions-to-fatigue vs placebo at 2 months. | RCT |
+| Immune aging trial? | 2025 randomised trial published (Denk et al.). | RCT |
+
+## 人体证据
+
+- **Singh et al. (2022).** Randomised, placebo-controlled trial in middle-aged adults (NCT03464500), two doses for 4 months. Muscle strength improved (~12%). Clinically meaningful improvements noted for VO2 peak and 6-minute walk, but peak power output (primary endpoint) did not significantly improve. Plasma acylcarnitines and CRP fell.
+- **Liu et al. (2022).** 66 older adults (mean age 71.7). Urolithin A improved muscle endurance (contractions until fatigue) in first dorsal interosseus and tibialis anterior at 2 months vs placebo; several acylcarnitines, ceramides and CRP were lower at 4 months.
+- **Denk et al. (2025).** Randomised, placebo-controlled trial on age-related immune decline — cited for expanding endpoints beyond muscle.
+
+On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
+
+## 争议
+
+- **Primary vs secondary endpoints.** Strength/endurance signals with a missed primary power endpoint in Singh 2022 deserve careful reading.
+- **Manufacturer-linked trials** are common in this space; methods and registration still matter.
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| UA can improve selected muscle performance measures | A | Singh 2022; Liu 2022 |
+| UA extends human lifespan | 不支持 | — |
+
+## 局限
+
+No doses, brands as recommendations, or microbiome "hacks".
+
+## 未决问题
+
+线粒体生物标志物能否跨年龄与训练状态预测功能获益？食物基质 vs 补充剂比较；长期安全与线粒体自噬诱导剂的肿瘤生物学语境仍开放。
+
+## 另见
+
+- [NAD+ precursors](/zh-cn/biochemical/longevity-compounds/nad-precursors/)
+- [Senolytics](/zh-cn/biochemical/longevity-compounds/senolytics/)
+- [Longevity compounds index](/zh-cn/biochemical/longevity-compounds/)

@@ -112,8 +112,9 @@ Retatrutide 是礼来研发的处于研究阶段的每周一次肽类药物，�
 - [Mazdutide](/zh-cn/peptides/mazdutide/)
 - [Survodutide](/zh-cn/peptides/survodutide/)
 - [礼来](/zh-cn/companies/eli-lilly/)
-- [进口警示 66-80](/zh-cn/regulation/import-alert-66-80/)
-- [研究用途标签说明](/zh-cn/regulation/research-use-peptides-us/)
+- [进口警报 66-80](/zh-cn/regulation/import-alert-66-80/)
+- [研究用标识笔记](/zh-cn/regulation/research-use-peptides-us/)
+- [Retatrutide：2 期试验与 TRIUMPH-1 三期结果](/zh-cn/trials/retatrutide-phase-2-3/)
 
 [^p2]: Jastreboff AM et al. N Engl J Med 2023;389:514–526. PMID 37366315.
 [^p2d]: Rosenstock J et al. Lancet 2023. PMID 37385280.

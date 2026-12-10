@@ -114,6 +114,7 @@ The trials above used a pharmaceutical-grade product under protocol. They are no
 - [Eli Lilly](/companies/eli-lilly/)
 - [Import Alert 66-80](/regulation/import-alert-66-80/)
 - [Research-use labeling notes](/regulation/research-use-peptides-us/)
+- [Retatrutide: phase 2 trials and the TRIUMPH-1 phase 3 result](/trials/retatrutide-phase-2-3/)
 
 [^p2]: Jastreboff AM et al. N Engl J Med 2023;389:514–526. PMID 37366315.
 [^p2d]: Rosenstock J et al. Lancet 2023. PMID 37385280.

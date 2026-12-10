@@ -136,3 +136,5 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Light and circadian rhythm](/lifestyle/light-circadian/)
 - [GLP-1 agonists](/peptides/glp-1-agonists/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Time-restricted eating: randomised trials of eating windows](/studies/time-restricted-eating/)
+- [Intermittent fasting and time-restricted eating](/biochemical/metabolic/intermittent-fasting/)
