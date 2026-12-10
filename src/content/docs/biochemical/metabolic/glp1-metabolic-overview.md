@@ -85,6 +85,10 @@ sources:
     title: "Mann JFE et al. (2026). Effect of semaglutide on kidney outcomes in SELECT, FLOW, and SOUL: prespecified pooled analysis"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42233552/"
+    title: "Tuttle KR et al. Kidney and survival benefits of semaglutide in diabetes with CKD: FLOW CV-status subgroups. PMID 42233552"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---
@@ -119,6 +123,8 @@ GLP-1 receptor agonists and related incretin drugs are among the most effective 
 
 - **SELECT/FLOW/SOUL pooled kidney analysis (2026).** Participant-level pooled analysis across three large phase 3 semaglutide vs placebo trials (N=30,787; mean follow-up ~40–48 months) in CKD and/or atherosclerotic CVD populations. Semaglutide reduced a primary kidney composite (≥50% eGFR decline, kidney failure, kidney death, or CV death) vs placebo (HR 0.84, 0.77–0.91) and a narrower kidney composite excluding CV death (HR 0.80, 0.69–0.92); serious AEs were numerically lower with semaglutide. Authors frame major kidney-outcome benefit across a broad cardio-kidney-metabolic spectrum — labelled use context beside Badve 2025 class meta; **not** a longevity protocol. **No regimen amounts** (PMID: 42567173).
 
+- **Tuttle et al. (FLOW CV subgroups).** In FLOW (T2DM + CKD), semaglutide reduced the primary kidney composite and improved survival outcomes across baseline ASCVD, heart-failure, and high total CVD-risk strata without significant interactions — kidney/survival benefit **irrespective** of established ASCVD/HF or high PREVENT risk among those without established CVD (PMID: 42233552). Complements the SELECT/FLOW/SOUL pooled kidney analysis and Badve class meta; labelled cardiorenal context only. **No regimen amounts.**
+
 ## Mechanism notes (bridge-level)
 
 GLP-1 receptor agonists enhance glucose-dependent insulin secretion, slow gastric emptying and reduce appetite; dual GIP/GLP-1 agonism (tirzepatide) adds a second incretin axis. Outcome trials now extend beyond HbA1c to atherosclerotic events (SELECT) and heart-failure event pools (Kosiborod 2024). Drug-level safety tables live on peptide pages.
@@ -133,6 +139,7 @@ GLP-1 receptor agonists enhance glucose-dependent insulin secretion, slow gastri
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| FLOW kidney/survival benefit across ASCVD/HF risk strata | A | Tuttle / PMID 42233552 |
 | Semaglutide reduces major kidney composites (SELECT/FLOW/SOUL pooled) | A | PMID 42567173 |
 | GLP-1RA reduce kidney composite + MACE (large RCT meta) | A | Badve 2025 |
 | Semaglutide reduces MACE in obesity without T2D (SELECT) | A | Lincoff 2023 |

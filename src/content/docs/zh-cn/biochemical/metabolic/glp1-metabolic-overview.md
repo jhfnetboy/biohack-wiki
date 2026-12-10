@@ -85,6 +85,10 @@ sources:
     title: "Mann JFE et al. (2026). Effect of semaglutide on kidney outcomes in SELECT, FLOW, and SOUL: prespecified pooled analysis"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42233552/"
+    title: "Tuttle KR et al. Kidney and survival benefits of semaglutide in diabetes with CKD: FLOW CV-status subgroups. PMID 42233552"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 20
 ---
@@ -119,6 +123,8 @@ GLP-1 受体激动剂及相关肠促胰素药物是 2 型糖尿病与慢性体�
 
 - **SELECT/FLOW/SOUL 肾脏汇总分析（2026）。** 三项大型 3 期司美格鲁肽 vs 安慰剂试验的参与者水平汇总（N=30,787；平均随访约 40–48 个月），对象为 CKD 和/或动脉粥样硬化性 CVD 人群。司美格鲁肽相对安慰剂降低主要肾脏复合结局（eGFR 下降≥50%、肾衰竭、肾性死亡或 CV 死亡）（HR 0.84，0.77–0.91）及排除 CV 死亡的较窄肾脏复合结局（HR 0.80，0.69–0.92）；严重不良事件在司美格鲁肽组数值更低。作者框定为广泛心肾代谢谱上的主要肾脏获益——获批使用语境，旁及 Badve 2025 类别荟萃；**非**长寿方案。**无方案用量**（PMID: 42567173）。
 
+- **Tuttle 等（FLOW 心血管亚组）。** 在 FLOW（T2DM + CKD）中，司美格鲁肽降低主要肾脏复合结局并改善生存结局，横跨基线 ASCVD、心衰与高总 CVD 风险分层且无显著交互——无论是否已确立 ASCVD/HF，或无已确立 CVD 者中高 PREVENT 风险，均有肾脏/生存获益（PMID: 42233552）。与 SELECT/FLOW/SOUL 肾脏汇总及 Badve 类别荟萃互补；仅属获批心肾语境。**无方案用量。**
+
 ## 机制笔记（桥接层）
 
 GLP-1 受体激动剂增强葡萄糖依赖性胰岛素分泌、减慢胃排空并降低食欲；双 GIP/GLP-1 激动（替尔泊肽）增加第二条肠促胰素轴。结局试验现已从 HbA1c 延伸到动脉粥样硬化事件（SELECT）与心衰事件汇总（Kosiborod 2024）。药物级安全性表格在肽类页。
@@ -133,6 +139,7 @@ GLP-1 受体激动剂增强葡萄糖依赖性胰岛素分泌、减慢胃排空�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| FLOW 跨 ASCVD/HF 风险分层的肾脏/生存获益 | A | Tuttle / PMID 42233552 |
 | 司美格鲁肽降低主要肾脏复合结局（SELECT/FLOW/SOUL 汇总） | A | PMID 42567173 |
 | GLP-1RA 降低肾脏复合结局与 MACE（大型 RCT 荟萃） | A | Badve 2025 |
 | 司美格鲁肽降低无 T2D 肥胖的 MACE（SELECT） | A | Lincoff 2023 |
