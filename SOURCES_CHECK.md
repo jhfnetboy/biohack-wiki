@@ -55,3 +55,10 @@ Checked on 10 Dec 2026 (UTC+7) for `companies/{synchron,paradromics,medtronic-ne
 - Reuters links (2025 Ottobock IPO) returned 401 and were dropped from the Ottobock page.
 - Company, press-release and trade-press figures are labelled as company-reported on each page. Claims not verified are listed under "Not verified for this page".
 - No prices are quoted. The Cochlear FY26 price remark and the Touch Bionics deal value were left out on purpose.
+
+## Addendum 3 (10 Dec 2026): neuroethics, closed-loop DBS for depression, sleep stimulation
+
+- Added 3 pages (en+zh): neurorights-and-neural-data (14 sources), closed-loop-dbs-depression (14), sleep-closed-loop-stimulation (8).
+- All PMIDs were fetched from PubMed and every figure in the tables was checked against the abstract text. ClinicalTrials.gov records (NCT06423430, NCT04004169, NCT03437928, NCT07783906) were read through the v2 API.
+- Dropped: a 2022 *J Sleep Res* meta-analysis (Stanyer, PMID 34850995) because its PubMed record shows a retraction notice (J Sleep Res 2026;35(1):e70111). The page mentions the retraction and uses none of its numbers.
+- Re-running the URL checker on the full branch again returned only the known false-positive classes: publisher 403s, accessdata.fda.gov 400s, a truncated parenthesised DOI, NEJM DOIs that time out for curl (verified via PubMed instead) and Wayback timeouts.
