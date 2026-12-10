@@ -28,6 +28,10 @@ sources:
     title: "Ilieva IP, Hook CJ, Farah MJ (2015). Prescription stimulants' effects on healthy inhibitory control, working memory, and episodic memory: a meta-analysis. J Cogn Neurosci 27(6):1069-89"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40203844/"
+    title: "Farhat LC et al. (2025). Comparative cardiovascular safety of ADHD medications: network meta-analysis of RCTs. Lancet Psychiatry 12(5):355-365"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32709551/"
     title: "Roberts CA et al. (2020). How effective are pharmaceuticals for cognitive enhancement in healthy adults? Meta-analyses of modafinil, methylphenidate and d-amphetamine. Eur Neuropsychopharmacol 38:40-62"
     accessed: "2026-12-10"
@@ -79,6 +83,7 @@ sidebar:
 
 - **Ilieva、Hook 和 Farah（2015）**对 48 项研究（1,409 名受试者）中的哌甲酯和苯丙胺做了荟萃分析。他们发现对抑制控制和短期情景记忆有小而显著的效应，对工作记忆的小效应只在两种方法之一中显著，对延迟情景记忆有中等效应。由于记忆效应存在发表偏倚迹象，他们的结论是对健康认知的作用“总体上可能有限”。
 - **Roberts 等（2020）**分析了睡眠充足健康成人的急性研究：24 项哌甲酯研究总体 SMD 为 0.21，主要来自回忆（0.43）、持续注意（0.42）和抑制控制（0.27）。10 项右旋苯丙胺研究没有效应。作者认为用户觉得有效的看法“目前没有证据支持”。
+- **Farhat 等（2025）。** 比较 ADHD 药物对血压与脉搏短期影响的 RCT 网络荟萃（儿童/青少年与成人分别分析）。若干兴奋与非兴奋药在成人中相对安慰剂升高收缩压/舒张压/脉搏（确定性常很低）；胍法辛降低血流动力学值。作者结论：对**任何**药物 ADHD 干预均应监测血压与脉搏，而非仅兴奋剂——短程 RCT 限制长期因果推断。标签照护语境，非健康成人“专注”方案。
 - **Marraccini 等（2016）**发现对处理速度准确率有正向效应（g = 0.282，95% CI 0.077–0.488；n = 345），对计划、决策或固着既无益处也无损害，研究数量少。
 
 ## 非医疗使用有多普遍
