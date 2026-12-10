@@ -171,3 +171,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Sleep apnea and home sleep testing](/quantified-self/sleep-apnea-home-testing/)
 - [Smart rings versus smartwatches](/quantified-self/smart-rings-vs-smartwatches/)
 - [Alcohol](/lifestyle/alcohol/)
+- [Daytime napping](/lifestyle/napping/)

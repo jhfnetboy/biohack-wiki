@@ -171,3 +171,4 @@ sidebar:
 - [睡眠呼吸暂停与家庭睡眠检测](/zh-cn/quantified-self/sleep-apnea-home-testing/)
 - [智能戒指与智能手表](/zh-cn/quantified-self/smart-rings-vs-smartwatches/)
 - [酒精](/zh-cn/lifestyle/alcohol/)
+- [白天小睡](/zh-cn/lifestyle/napping/)
