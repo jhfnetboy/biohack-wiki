@@ -64,7 +64,7 @@ Zinc-finger nucleases (ZFNs) and transcription activator–like effector nucleas
 
 | Question | Short answer | Evidence |
 | --- | --- | --- |
-| ZFN breakthrough | Urnov et al. (2005) showed efficient endogenous human gene correction with designed ZFNs. | *Nature* |
+| ZFN breakthrough | Urnov 2005: *IL2RG* ZFN HDR **>18%** modified cells (no selection); ~**7%** biallelic | *Nature* |
 | TALEN architecture | Miller et al. (2011) reported an efficient TALE nuclease architecture; Hockemeyer 2011 applied TALENs in human pluripotent cells. | *Nat Biotechnol* |
 | Human ZFN trial | Tebas et al. (2014): autologous CCR5-ZFN CD4 cells in HIV; modified cells persisted (est. half-life 48 weeks). | *NEJM* |
 | vs CRISPR | Protein redesign per target vs shared Cas9 + new guide RNA. | Field history |
@@ -75,7 +75,7 @@ ZFNs fuse engineered Cys2His2 zinc-finger DNA-binding arrays to the FokI nucleas
 
 ## Landmark papers and clinical note
 
-1. **Urnov 2005** — designed ZFNs enable efficient endogenous human gene correction (*Nature*).
+1. **Urnov 2005** — ZFNs targeting an *IL2RG* SCID-X1 mutation yielded **>18%** gene-modified human cells without selection; ~**7%** acquired the desired edit on **both** X chromosomes (*Nature*; PMID 15806097). Frequencies in human T cells were comparably high in that report.
 2. **Miller 2011** — TALE nuclease architecture for efficient genome editing (*Nat Biotechnol*).
 3. **Hockemeyer 2011** — TALEN engineering of human pluripotent cells.
 4. **Tebas 2014 (CCR5 ZFN, HIV).** Infusion of ZFN-modified autologous CD4 T cells: median CD4 count rose from **448** to **1517**/mm³ at week 1 (P&lt;0.001); CCR5-modified cells were **13.9%** of circulating CD4 cells at 1 week with estimated mean half-life **48 weeks**. During treatment interruption, modified cells declined more slowly than unmodified (−1.81 vs −7.25 cells/day; P=0.02). One serious adverse event attributed to a transfusion reaction. HIV RNA became undetectable in one of four evaluable patients during that report’s window.
@@ -105,7 +105,7 @@ ZFNs and TALENs require protein redesign for each new target; CRISPR retargets w
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
-| ZFNs can correct endogenous human genes in cells | A/D bridge | Urnov 2005 |
+| ZFNs can correct endogenous human genes at high frequency without selection (>18% in Urnov SCID model) | A/D bridge | Urnov 2005 |
 | TALENs enable efficient genome editing architectures | A/methods | Miller 2011; Hockemeyer 2011 |
 | CCR5-ZFN–modified T cells can persist in people with HIV | A | Tebas 2014 |
 | ZFN/TALEN fully obsolete after CRISPR | Overstated | Ongoing niche use |

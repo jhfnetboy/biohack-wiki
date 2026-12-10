@@ -1500,3 +1500,9 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - `cyborg/mri-and-implants` (+zh): Shellock *Radiology* 2009 PMID 19789253; FDA guidance media/74201 (HTTP 200, ~1 MB) — ASTM F2503 MR Safe/Conditional/Unsafe.
 - `genetic/rna-therapeutics` (+zh): Adams *Lancet Neurol* 2021 PMID 33212063 — global OLE 12-mo interim mNIS+7 −4.0; AE/death counts (PubMed 203).
+
+
+## Wave19 append — RFID Fram clinic + Act 482; Urnov ZFN rates (2026-12-10 ~20:25 +07)
+
+- `cyborg/rfid-nfc-implants` (+zh): Fram 2020 dorsal first-web placement + fracture vignette; Wis. Act 482 primary.
+- `genetic/zinc-finger-talens` (+zh): Urnov *Nature* 2005 PMID 15806097 — >18% modified / ~7% biallelic IL2RG (PubMed 203).
