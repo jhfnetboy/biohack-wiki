@@ -1,0 +1,94 @@
+---
+title: "Meditation and mindfulness"
+titleZh: "冥想与正念"
+description: "Meditation and mindfulness: meta-analyses find small-to-moderate cuts in anxiety and depression, mixed effects on sleep and blood pressure, and adverse effects reported by some practitioners."
+entityType: "topic"
+domain: "lifestyle"
+domains:
+  - "lifestyle"
+aliases:
+  - "meditation"
+  - "mindfulness"
+  - "mindfulness meditation"
+  - "MBSR"
+evidenceLevel: "B"
+layer: "intervene"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Meditation programs are not regulated medical treatments; this page found no regulatory source on meditation apps or programs."
+riskNotes: "Meditation-related adverse effects (anxiety, traumatic re-experiencing, emotional sensitivity) were reported by a substantial share of meditators in a US population survey; effects were mostly not long-lasting."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24395196/"
+    title: "Goyal M et al. (2014). Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. JAMA Intern Med 174:357-68"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30575050/"
+    title: "Rusch HL et al. (2019). The effect of mindfulness meditation on sleep quality: a systematic review and meta-analysis of randomized controlled trials. Ann N Y Acad Sci 1445:5-16"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28033127/"
+    title: "Shi L et al. (2017). Meditation and blood pressure: a meta-analysis of randomized clinical trials. J Hypertens 35:696-706"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34074221/"
+    title: "Goldberg SB et al. (2022). Prevalence of meditation-related adverse effects in a population-based sample in the United States. Psychother Res 32:291-305"
+    accessed: "2026-12-10"
+    type: "primary"
+---
+
+Meditation and mindfulness programs are widely used for stress, anxiety, sleep and well-being, and are built into many consumer apps and wearables. The research is large but uneven: benefits are clearest for some psychological outcomes and weaker or absent for others, and adverse effects are reported. This page summarises systematic reviews. It is not medical advice.
+
+## At a glance
+
+| Question | Short answer | Source basis |
+| --- | --- | --- |
+| Does meditation reduce anxiety and depression? | Modestly: moderate evidence of improved anxiety and depression in trials with active controls. | Goyal 2014 |
+| Is it better than other treatments? | No evidence that meditation programs were better than active treatments such as drugs, exercise or other behavioural therapies. | Goyal 2014 |
+| Does it improve sleep? | Better than nonspecific controls, but not better than evidence-based sleep treatments. | Rusch 2019 |
+| Does it lower blood pressure? | Small reductions, varying by meditation type and measurement method. | Shi 2017 |
+| Can it cause harm? | Some meditators report adverse effects such as anxiety, traumatic re-experiencing and emotional sensitivity. | Goldberg 2022 |
+
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Goyal 2014 (*JAMA Intern Med*) | Systematic review and meta-analysis of 47 randomised trials with active controls, 3,515 participants | Mindfulness meditation programs: moderate evidence of improved anxiety (effect size 0.38 at 8 weeks; 0.22 at 3–6 months), depression (0.30 at 8 weeks; 0.23 at 3–6 months) and pain (0.33); low evidence for stress and mental-health quality of life; low or insufficient evidence for positive mood, attention, substance use, eating, sleep and weight; no evidence of superiority over active treatments.[^goy] | Trials up to November 2012; heterogeneous programs. |
+| Rusch 2019 (*Ann N Y Acad Sci*) | Systematic review and meta-analysis of 18 randomised trials, 1,654 participants, with active controls | Compared with specific active controls (such as evidence-based sleep treatments), low strength of evidence of no effect on sleep quality; compared with nonspecific active controls, moderate strength of evidence of improved sleep quality (effect size 0.33 post-intervention; 0.54 at follow-up).[^rus] | Preliminary; depends on control type. |
+| Shi 2017 (*J Hypertens*) | Meta-analysis of 19 randomised trials of meditation and blood pressure | Ambulatory-monitoring studies: systolic change −3.77 mmHg for non-transcendental meditation, −2.49 mmHg (not significant) for transcendental meditation; office measurements gave larger systolic reductions.[^shi] | Small samples; differences by measurement method. |
+| Goldberg 2022 (*Psychother Res*) | US population-based survey; 470 reported lifetime meditation exposure, 434 completed the adverse-effects follow-up | 32.3% endorsed a general adverse-effect item and 50.0% at least one specific item; 10.4% reported effects lasting a month or more; anxiety, traumatic re-experiencing and emotional sensitivity were most common; 10.6% reported some functional impairment; childhood adversity was linked to higher risk.[^gol] | Self-report survey, not a trial. |
+
+[^goy]: Goyal M et al., JAMA Intern Med 2014;174:357–368.
+[^rus]: Rusch HL et al., Ann N Y Acad Sci 2019;1445:5–16.
+[^shi]: Shi L et al., J Hypertens 2017;35:696–706.
+[^gol]: Goldberg SB et al., Psychother Res 2022;32:291–305.
+
+## Controversies and open questions
+
+- **Control groups decide the answer.** Benefits often appear against passive or nonspecific controls and shrink against active treatments, so headlines about meditation can overstate what the trials show.
+- **Heterogeneous practices.** Mindfulness, transcendental meditation and app-based programs differ; results from one do not transfer automatically.
+- **Adverse effects are under-studied.** Trials rarely report harms systematically, while survey data suggest unpleasant experiences are common.
+- **Consumer apps and wearables.** Claims about "stress scores" or guided sessions are not the same as the programs tested in trials.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Reduces anxiety and depression | B | Goyal 2014, moderate evidence, small-to-moderate effects |
+| Improves sleep quality | C | Better than nonspecific controls only (Rusch 2019) |
+| Lowers blood pressure | C | Small effects, method-dependent (Shi 2017) |
+| Free of adverse effects | Not supported | Goldberg 2022 survey |
+
+Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
+
+## Not stated here
+
+This page does not give practice schedules, session lengths or app recommendations.
+
+## See also
+
+- [Breathwork](/lifestyle/breathwork/)
+- [Stress and cortisol tracking](/quantified-self/stress-cortisol-tracking/)
+- [Sleep](/lifestyle/sleep/)

@@ -150,6 +150,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Cold exposure](/lifestyle/cold-exposure/)
 - [Sleep](/lifestyle/sleep/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Meditation and mindfulness](/lifestyle/meditation-mindfulness/)
 
 [^bal]: Balban MY et al., Cell Rep Med 2023;4:100895.
 [^fin]: Fincham GW et al., Sci Rep 2023;13:432.

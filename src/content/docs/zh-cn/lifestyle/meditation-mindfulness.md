@@ -1,0 +1,94 @@
+---
+title: "冥想与正念"
+titleZh: "冥想与正念"
+description: "冥想与正念课程：荟萃分析发现焦虑和抑郁有小到中等程度的减轻，对睡眠和血压的影响不一，部分练习者报告与冥想相关的不良影响。"
+entityType: "topic"
+domain: "lifestyle"
+domains:
+  - "lifestyle"
+aliases:
+  - "meditation"
+  - "mindfulness"
+  - "mindfulness meditation"
+  - "MBSR"
+evidenceLevel: "B"
+layer: "intervene"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "冥想课程不是受监管的医疗治疗；本页未找到关于冥想应用或课程的监管来源。"
+riskNotes: "在一项美国人群调查中，相当一部分冥想者报告了与冥想相关的不良影响（焦虑、创伤再体验、情绪敏感）；这些影响大多不持久。"
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24395196/"
+    title: "Goyal M et al. (2014). Meditation programs for psychological stress and well-being: a systematic review and meta-analysis. JAMA Intern Med 174:357-68"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30575050/"
+    title: "Rusch HL et al. (2019). The effect of mindfulness meditation on sleep quality: a systematic review and meta-analysis of randomized controlled trials. Ann N Y Acad Sci 1445:5-16"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28033127/"
+    title: "Shi L et al. (2017). Meditation and blood pressure: a meta-analysis of randomized clinical trials. J Hypertens 35:696-706"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34074221/"
+    title: "Goldberg SB et al. (2022). Prevalence of meditation-related adverse effects in a population-based sample in the United States. Psychother Res 32:291-305"
+    accessed: "2026-12-10"
+    type: "primary"
+---
+
+冥想和正念课程被广泛用于缓解压力、焦虑、改善睡眠和幸福感，并被集成到许多消费者应用和可穿戴设备中。研究数量多但不均衡：对某些心理结局的益处最清晰，对其他结局较弱或没有，并且有不良影响的报告。本页概述系统综述，不是医疗建议。
+
+## 一览
+
+| 问题 | 简短回答 | 来源依据 |
+| --- | --- | --- |
+| 冥想能减轻焦虑和抑郁吗？ | 程度不大：在有主动对照的试验中，有中等证据表明焦虑和抑郁改善。 | Goyal 2014 |
+| 比其他治疗更好吗？ | 没有证据表明冥想课程优于药物、运动或其他行为疗法等主动治疗。 | Goyal 2014 |
+| 能改善睡眠吗？ | 优于非特异性对照，但不优于循证的睡眠治疗。 | Rusch 2019 |
+| 能降低血压吗？ | 小幅下降，因冥想类型和测量方法而异。 | Shi 2017 |
+| 会造成伤害吗？ | 一些冥想者报告焦虑、创伤再体验和情绪敏感等不良影响。 | Goldberg 2022 |
+
+## 主要研究
+
+| 研究 | 设计 | 报告的结果 | 主要局限 |
+| --- | --- | --- | --- |
+| Goyal 2014（*JAMA Intern Med*） | 47 项有主动对照的随机试验的系统综述和荟萃分析，3,515 名参与者 | 正念冥想课程：有中等证据表明焦虑（效应量 8 周时 0.38；3–6 个月时 0.22）、抑郁（8 周时 0.30；3–6 个月时 0.23）和疼痛（0.33）改善；压力和心理健康相关生活质量为低证据；积极情绪、注意力、物质使用、饮食、睡眠和体重为低证据或证据不足；没有优于主动治疗的证据。[^goy] | 试验截至 2012 年 11 月；课程异质。 |
+| Rusch 2019（*Ann N Y Acad Sci*） | 18 项随机试验的系统综述和荟萃分析，1,654 名参与者，有主动对照 | 与特异性主动对照（如循证睡眠治疗）相比，有低强度证据表明对睡眠质量无影响；与非特异性主动对照相比，有中等强度证据表明睡眠质量改善（干预后效应量 0.33；随访时 0.54）。[^rus] | 初步；取决于对照类型。 |
+| Shi 2017（*J Hypertens*） | 19 项冥想与血压随机试验的荟萃分析 | 动态血压监测研究：非超觉冥想收缩压变化 −3.77 mmHg，超觉冥想 −2.49 mmHg（不显著）；诊室测量的收缩压下降幅度更大。[^shi] | 样本小；因测量方法而异。 |
+| Goldberg 2022（*Psychother Res*） | 美国人群调查；470 人报告曾接触冥想，434 人完成不良影响随访 | 32.3% 认可一般不良影响条目，50.0% 认可至少一个具体条目；10.4% 报告影响持续一个月或更久；最常见的是焦虑、创伤再体验和情绪敏感；10.6% 报告一定程度的功能损害；童年逆境与更高风险相关。[^gol] | 自报调查，不是试验。 |
+
+[^goy]: Goyal M 等，JAMA Intern Med 2014;174:357–368。
+[^rus]: Rusch HL 等，Ann N Y Acad Sci 2019;1445:5–16。
+[^shi]: Shi L 等，J Hypertens 2017;35:696–706。
+[^gol]: Goldberg SB 等，Psychother Res 2022;32:291–305。
+
+## 争议与悬而未决的问题
+
+- **对照组决定答案。** 与被动或非特异性对照相比常出现益处，与主动治疗相比则缩小，因此关于冥想的标题可能夸大了试验所显示的内容。
+- **练习方式异质。** 正念、超觉冥想和基于应用的课程各不相同；一种的结果不能自动套用到另一种。
+- **不良影响研究不足。** 试验很少系统报告伤害，而调查数据表明不愉快的体验很常见。
+- **消费者应用和可穿戴设备。** 关于“压力分数”或引导课程的说法，与试验中测试的课程并不相同。
+
+## 证据小结
+
+| 说法 | 等级 | 依据 |
+| --- | --- | --- |
+| 减轻焦虑和抑郁 | B | Goyal 2014，中等证据，小到中等效应 |
+| 改善睡眠质量 | C | 仅优于非特异性对照（Rusch 2019） |
+| 降低血压 | C | 效应小，取决于方法（Shi 2017） |
+| 没有不良影响 | 不支持 | Goldberg 2022 调查 |
+
+等级遵循本维基的[证据等级](/zh-cn/overview/evidence-and-safety/)。
+
+## 本页不涉及
+
+本页不提供练习计划、课程时长或应用推荐。
+
+## 另见
+
+- [呼吸训练](/zh-cn/lifestyle/breathwork/)
+- [压力与皮质醇追踪](/zh-cn/quantified-self/stress-cortisol-tracking/)
+- [睡眠](/zh-cn/lifestyle/sleep/)
