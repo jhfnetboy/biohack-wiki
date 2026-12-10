@@ -65,6 +65,10 @@ sources:
     title: "Nazari A et al. (2024). Berberine on glycemic control and inflammatory biomarkers: umbrella meta-analysis of RCTs. Clin Ther 46(2):e64-e72"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23118793/"
+    title: "Dong H et al. (2012). Berberine in the treatment of type 2 diabetes mellitus: a systemic review and meta-analysis. Evid Based Complement Alternat Med 2012:591654"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -91,6 +95,10 @@ Berberine is an alkaloid from plants such as *Coptis* and *Berberis*, long used 
 
 On 10 December 2026, ClinicalTrials.gov listed 136 records for "berberine".
 
+### Early T2DM meta-analysis (Dong 2012)
+
+Dong et al. synthesised 14 randomised trials (n=1,068) of berberine in type 2 diabetes. Methodological quality was generally low. Versus lifestyle ± placebo, berberine plus lifestyle showed hypoglycaemic and antidyslipidemic signals; versus oral hypoglycaemics alone, glycaemic control was not significantly better though a mild antidyslipidemic effect appeared; cointervention with the same oral agents favoured berberine for glycaemia. No serious adverse effects were reported in the included trials. Authors stressed careful interpretation given quality, sample size, trial count and unidentified bias risks (PMID: 23118793). Later metas (Liang, Xie, Zhao, Nazari and others on this page) refine the same adjunct framing — still not a licensed diabetes drug.
+
 ## Regulation
 
 In the United States berberine is marketed as a dietary supplement, not as an FDA-approved drug to treat diabetes. Supplement claims are not the same as drug approval. Other countries' traditional-medicine listings were not fully audited.
@@ -111,6 +119,7 @@ In the United States berberine is marketed as a dietary supplement, not as an FD
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Early T2DM RCT meta (low quality) adjunct signals | C | Dong 2012 |
 | Lowers FPG and HbA1c in T2DM vs control | A (pooled RCTs; quality variable) | Liang 2019; Zhao 2023; related metas |
 | Sex-specific glycemic effect sizes settled | A, uncertain (few sex-stratified trials) | Zhao 2023 |
 | Improves some MetS lipid/glucose measures vs placebo | A | Liu 2025 |

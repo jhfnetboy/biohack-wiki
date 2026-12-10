@@ -82,6 +82,10 @@ sources:
     title: "Pase MP et al. (2012). Cognitive-enhancing effects of Bacopa monnieri: systematic review of RCTs. J Altern Complement Med 18(7):647-52"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23281132/"
+    title: "Downey LA et al. (2013). Acute double-blind placebo-controlled crossover of Bacopa monnieri (CDRI 08) on sustained cognitive performance. Phytother Res 27(9):1407-13"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---
@@ -106,6 +110,10 @@ sidebar:
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “bacopa” 列出 18 条记录。
 
+### 急性认知负荷交叉试验（Downey 2013）
+
+Downey 等在 24 名健康志愿者中进行双盲安慰剂对照交叉试验，使用特定 Bacopa 提取物（CDRI 08）并重复认知负荷电池（CDB）测评。相对基线变化显示某一提取物臂在给药后若干早期重复上改善了 CDB 表现；心血管指标与任务诱发的压力/疲劳评分未见减弱。作者将其框定为健康成人的**急性**时间窗——补充而非替代更长程的 Bacopa RCT（PMID: 23281132）。此处不提供产品或方案指引。
+
 ## 简史与制剂问题
 
 假马齿苋是阿育吠陀记忆草药；现代 RCT 多用标准化提取物（部分试验为 CDRI-08 / KeenMind 类）。荟萃注意速度信号（Kongkeaw 2014）与提取物、疗程、量表异质并存。
@@ -126,6 +134,7 @@ sidebar:
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 健康成人急性 CDB 信号（小样本交叉） | C | Downey 2013 |
 | Bacopa 提取物可改善选定记忆/注意指标 | A | Kongkeaw 2014；Calabrese 2008 |
 | Bacopa 治疗痴呆 | 此处未确立 | — |
 | 跨试验认知终点一致重复 | 不支持 | Brimson 2021 |

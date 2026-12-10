@@ -81,6 +81,10 @@ sources:
     title: "Pase MP et al. (2012). Cognitive-enhancing effects of Bacopa monnieri: systematic review of RCTs. J Altern Complement Med 18(7):647-52"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23281132/"
+    title: "Downey LA et al. (2013). Acute double-blind placebo-controlled crossover of Bacopa monnieri (CDRI 08) on sustained cognitive performance. Phytother Res 27(9):1407-13"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---
@@ -109,6 +113,10 @@ sidebar:
 
 On 10 December 2026, ClinicalTrials.gov listed 18 records for "bacopa".
 
+### Acute Cognitive Demand Battery crossover (Downey 2013)
+
+Downey et al. ran a double-blind, placebo-controlled crossover in 24 healthy volunteers using a specialised Bacopa extract (CDRI 08) and repeated Cognitive Demand Battery (CDB) assessments. Change-from-baseline scores showed improved CDB performance on several early post-dose repetitions for one extract arm; cardiovascular measures and task-induced stress/fatigue ratings were not attenuated. Authors framed this as an **acute** window in healthy adults — complementary to longer chronic Bacopa RCTs, not a substitute for them (PMID: 23281132). No product or regimen guidance here.
+
 ## History and preparation issues
 
 Bacopa (*Bacopa monnieri*) is an Ayurvedic memory herb. Modern RCTs usually test standardised extracts (e.g. CDRI-08 / KeenMind-type preparations in some trials). Meta-analytic attention-speed signals (Kongkeaw 2014) coexist with heterogeneity in extract, duration and cognitive batteries.
@@ -129,6 +137,7 @@ Bacopa (*Bacopa monnieri*) is an Ayurvedic memory herb. Modern RCTs usually test
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Acute CDB signal in healthy adults (small crossover) | C | Downey 2013 |
 | Bacopa extract can improve selected memory/attention measures | A | Kongkeaw 2014; Calabrese 2008 |
 | Delfan 2024 MCI cognition/sleep | B | Delfan 2024 |
 | Lopresti 2025 healthy adults Bacumen | B | Lopresti 2025 |

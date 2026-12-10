@@ -65,6 +65,10 @@ sources:
     title: "Nazari A et al. (2024). Berberine on glycemic control and inflammatory biomarkers: umbrella meta-analysis of RCTs. Clin Ther 46(2):e64-e72"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23118793/"
+    title: "Dong H et al. (2012). Berberine in the treatment of type 2 diabetes mellitus: a systemic review and meta-analysis. Evid Based Complement Alternat Med 2012:591654"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -90,6 +94,10 @@ sidebar:
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “berberine” 列出 136 条记录。
 
+### 早期 2 型糖尿病荟萃分析（Dong 2012）
+
+Dong 等汇总 14 项随机试验（n=1,068）评估小檗碱用于 2 型糖尿病。方法学质量总体偏低。相对生活方式±安慰剂，小檗碱联合生活方式显示降糖与调脂信号；相对单用口服降糖药，血糖控制未见显著更优，但有轻度调脂效应；与相同口服药联用时血糖更优。纳入试验未报告严重不良事件。作者强调因质量、样本量、试验数与未识别偏倚风险需谨慎解读（PMID: 23118793）。本页后续荟萃（Liang、Xie、Zhao、Nazari 等）仍属辅助框架——并非获批降糖药。
+
 ## 监管
 
 在美国小檗碱作为膳食补充剂营销，不是 FDA 批准治疗糖尿病的药物。补充剂声称不同于药品批准。其他国家传统医药名录未全面审计。
@@ -110,6 +118,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 早期 T2DM RCT 荟萃（低质量）辅助信号 | C | Dong 2012 |
 | 相对对照降低 T2DM 的 FPG 与 HbA1c | A（汇总 RCT；质量参差） | Liang 2019；相关荟萃 |
 | 相对安慰剂改善部分 MetS 血脂/血糖指标 | A | Liu 2025 |
 | 已批准的美国糖尿病药 | 不支持 | FDA 补充剂背景 |
