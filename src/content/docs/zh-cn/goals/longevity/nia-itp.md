@@ -67,6 +67,9 @@ sidebar:
 - **雷帕霉素 + 阿卡波糖；卡托普利（Strong 2022）。** 9 月龄起联合使雄性寿命长于既往单用雷帕霉素队列。
 
 ## 另见
+- [阿卡波糖（ITP）](/zh-cn/biochemical/longevity-compounds/acarbose/)
+- [17α-雌二醇（ITP）](/zh-cn/biochemical/longevity-compounds/17a-estradiol/)
+
 
 - [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/)
 - [长寿化合物](/zh-cn/biochemical/longevity-compounds/)

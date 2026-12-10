@@ -68,15 +68,27 @@ GlyNAC combines glycine and N-acetylcysteine to support glutathione synthesis. T
 | Earlier pilot? | 2021 pilot reported broad improvements. | Pilot |
 | Human lifespan proven? | No. | — |
 
+## Mechanism
+
+Glycine and cysteine availability can limit glutathione (GSH) synthesis. NAC donates cysteine; the combination is studied as a way to correct age-associated GSH deficiency and downstream oxidative-stress phenotypes (Kumar 2021, 2023).
+
+## Key trials
+
+| Study | Design | Main reported findings |
+| --- | --- | --- |
+| Kumar 2021 | Pilot in older adults | Broad improvements: GSH, OxS, mitochondria, inflammation, insulin resistance, endothelial function, genotoxicity, strength, cognition (author-reported) |
+| Kumar 2023 (NCT01870193) | RCT, 16 weeks; OA vs YA baseline contrast | OA: GSH deficiency and multiple defects vs YA; GlyNAC (not placebo) improved/corrected defects; safe/well tolerated as reported |
+
 ## Human evidence
 
 - **Kumar et al. (2021).** Pilot clinical trial: GlyNAC in older adults improved glutathione deficiency, oxidative stress, mitochondrial dysfunction, inflammation, insulin resistance, endothelial dysfunction, genotoxicity, muscle strength and cognition measures as reported by the authors.
 - **Kumar et al. (2023).** Randomised clinical trial (NCT01870193): compared with young adults, older adults had GSH deficiency and multiple defects; GlyNAC (not placebo) improved/corrected these defects over 16 weeks and was described as safe and well tolerated.
 
-## Controversies
+## Controversies and open questions
 
 - **Single-group expertise and outcome multiplicity.** Many endpoints increase the chance of false positives; independent replication matters.
 - **Supplement vs drug standards** differ from EMPA-REG-style outcome trials.
+- **Open:** independent multicentre replication; hard clinical endpoints (falls, hospitalization, mortality); comparison to exercise/CALERIE-grade lifestyle controls; long-term safety of chronic NAC+glycine in unselected older adults.
 
 ## Evidence summary
 

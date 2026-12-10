@@ -89,6 +89,9 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 No human doses, no complete list of every ITP agent ever tested, no claim that ITP positives work in people.
 
 ## See also
+- [Acarbose (ITP)](/biochemical/longevity-compounds/acarbose/)
+- [17α-Estradiol (ITP)](/biochemical/longevity-compounds/17a-estradiol/)
+
 
 - [Rapamycin](/biochemical/longevity-compounds/rapamycin/)
 - [Longevity compounds](/biochemical/longevity-compounds/)

@@ -80,3 +80,7 @@ Nootropics 9 compound pages + index; hormones 10 + index; metabolic 11 + index; 
 - NCT: clinicaltrials.gov API v2
 - URLs: HTTP GET; note bot-walls
 - Abstract match: spot-check of landmark numbers (e.g. ICTUS OR, ITP % lifespan, Kessing IRR) against E-utilities abstracts when writing/editing pages
+
+## Follow-up (gap pages, 2026-12-10 ~17:49 +07)
+
+Re-checked 42 unique PMIDs across new/deepened gap pages (citicoline, lions-mane, rhodiola, 17a-estradiol, acarbose, lithium, blueprint, taurine, spermidine): **42/42 OK** via E-utilities esummary.

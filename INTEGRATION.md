@@ -21,6 +21,9 @@ link('Psychedelic microdosing', '迷幻药微剂量', 'ไมโครโดส�
 link('Bacopa', '假马齿苋', 'บาโคพา', 'biochemical/nootropics/bacopa'),
 link('Ginkgo (GEM)', '银杏', 'แปะก๊วย', 'biochemical/nootropics/ginkgo'),
 link('Nicotine (non-smoking)', '尼古丁', 'นิโคติน', 'biochemical/nootropics/nicotine'),
+link('Citicoline', '胞磷胆碱', 'ซิติโคลีน', 'biochemical/nootropics/citicoline'),
+link("Lion's mane", '猴头菇', 'เห็ดแผงคอยักษ์', 'biochemical/nootropics/lions-mane'),
+link('Rhodiola', '红景天', 'โรดิโอลา', 'biochemical/nootropics/rhodiola'),
 ```
 
 ### Hormones (`biochemical/hormones`)
@@ -97,6 +100,9 @@ link('Calorie restriction (CALERIE)', '热量限制（CALERIE）', 'การจ
 - `biochemical/nootropics/bacopa.md`
 - `biochemical/nootropics/ginkgo.md`
 - `biochemical/nootropics/nicotine.md`
+- `biochemical/nootropics/citicoline.md`
+- `biochemical/nootropics/lions-mane.md`
+- `biochemical/nootropics/rhodiola.md`
 
 ### Hormones
 - `biochemical/hormones/index.md` (upgraded)
@@ -207,14 +213,16 @@ Propose (do not create layout changes without permission). Sourced anchors only:
 
 ## Skipped / deferred
 
-- Extra nootropics: added bacopa, ginkgo, nicotine (now 9). Still short of 10–12; citicoline/lion's mane/rhodiola deferred.
+- Extra nootropics: citicoline, lion's mane, rhodiola added (12 compound pages + index).
+- Bryan Johnson Blueprint case study + critique: `goals/longevity/blueprint-bryan-johnson`.
+- ITP pages: acarbose, 17α-estradiol; lithium hypotheses; SOURCES_CHECK.md; metformin DailyMed fix; ITP site-wide noindex confirmed.
 - Enclomiphene 503A Category 1 list status — FDA list download unauthorized; noted on page.
 - NIA ITP HTML — bot challenge (405/verify); program facts from NIA search summaries + PubMed ITP papers.
 - ODS fact sheets — 403; not used.
 - `studies/` and `trials/` — owned by another writer; not edited.
 - Deploy — not performed (per brief).
-- Bryan Johnson Blueprint case study — deferred (needs careful critique sourcing).
-- 17α-estradiol / lithium longevity pages — deferred; partially covered via ITP narrative.
+- Blueprint case+critique shipped; ITP acarbose/17α-E + lithium pages; SOURCES_CHECK.md.
+- ITP compound pages shipped: acarbose, 17α-estradiol; lithium hypotheses page shipped.
 
 ## Build / check
 

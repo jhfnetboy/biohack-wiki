@@ -73,6 +73,20 @@ PubMed 记录 36599349 是题为“Hallmarks of aging: An expanding universe”�
 | 细胞衰老 | [衰老细胞清除剂](/zh-cn/biochemical/longevity-compounds/senolytics/) |
 | 测量生物学年龄 | [量化自我](/zh-cn/quantified-self/)、[遗传](/zh-cn/genetic/) 时钟 |
 
+## 化合物映射（本站示例）
+
+| 标志主题（宽松） | 示例页面 |
+| --- | --- |
+| 营养感应 / mTOR | [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/)、[二甲双胍](/zh-cn/biochemical/longevity-compounds/metformin/)、[阿卡波糖](/zh-cn/biochemical/longevity-compounds/acarbose/) |
+| 线粒体 / NAD | [NAD+ 前体](/zh-cn/biochemical/longevity-compounds/nad-precursors/)、[尿石素 A](/zh-cn/biochemical/longevity-compounds/urolithin-a/)、[GlyNAC](/zh-cn/biochemical/longevity-compounds/glynac/) |
+| 细胞衰老 | [衰老细胞清除剂](/zh-cn/biochemical/longevity-compounds/senolytics/) |
+| 自噬 | [亚精胺](/zh-cn/biochemical/longevity-compounds/spermidine/)、[间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/) |
+
+## 争议
+
+- **清单式思维：** 把标志当买药清单并非 López-Otín 等的主张。
+- **生物标志物记分板**继承时钟噪声与验证缺口（[Blueprint 批评](/zh-cn/goals/longevity/blueprint-bryan-johnson/)）。
+
 ## 另见
 
 - [长寿化合物](/zh-cn/biochemical/longevity-compounds/)

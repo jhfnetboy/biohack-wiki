@@ -85,6 +85,12 @@ On 10 December 2026, ClinicalTrials.gov returned 557 records for "dehydroepiandr
 - **EU.** Intravaginal prasterone is approved for postmenopausal vulvovaginal atrophy (Heo 2019). National status of oral DHEA was not checked.
 - **Sport.** MedlinePlus states DHEA is banned by the NCAA, the International Olympic Committee and the World Anti-Doping Agency.
 
+## Open questions
+
+- Which older-adult subgroups (adrenal insufficiency vs eugonadal aging) drive any QoL signals?
+- Long-term oncologic surveillance standards for non-labeled use remain unsettled in consumer settings.
+- Sex-specific risk/benefit ratios need clearer modern RCTs.
+
 ## Controversies and risks
 
 - **Low level ≠ deficiency.** Age-related decline in DHEA-S has not been shown to be a treatable deficiency by the trials above.

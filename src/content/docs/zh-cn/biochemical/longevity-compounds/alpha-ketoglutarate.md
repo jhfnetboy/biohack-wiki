@@ -74,6 +74,22 @@ Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with f
 - **Asadi Shahmirzadi et al. (2020).** CaAKG in C57BL/6 mice associated with longer, healthier life and decreased systemic inflammatory cytokines; authors propose IL-10 induction contributing to benefits.
 - **Rhoads and Anderson (2020).** Preview discussing AKG as a metabolite regulating aging in mice.
 
+## 关键研究细节 — Asadi Shahmirzadi 2020
+
+| 项目 | 细节 |
+| --- | --- |
+| 模型 | C57BL/6 小鼠；CaAKG 膳食给予 |
+| 设计意图 | 纵向、临床风格健康测量 + 寿命 |
+| 要点 | 更长更健康的生命；系统性炎症细胞因子降低 |
+| 拟议中介 | IL-10 诱导抑制慢性炎症 |
+
+这是单实验室小鼠研究，而非 NIA ITP 三站点重复。
+
+## 未决问题
+
+- ITP 式多中心测试会否确认延寿？
+- 转化前应锁定哪些人体生物标志物（炎症面板、带[噪声警告](/zh-cn/goals/longevity/blueprint-bryan-johnson/)的表观遗传时钟）？
+
 ## 争议
 
 - **Single-lab mouse results** are not ITP multi-site replications unless separately tested.

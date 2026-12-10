@@ -71,6 +71,10 @@ GlyNAC combines glycine and N-acetylcysteine to support glutathione synthesis. T
 | Earlier pilot? | 2021 pilot reported broad improvements. | Pilot |
 | Human lifespan proven? | No. | — |
 
+## 作用机制
+
+甘氨酸与半胱氨酸供应可限制谷胱甘肽（GSH）合成。NAC 提供半胱氨酸；该组合被研究用于纠正年龄相关 GSH 缺乏及其下游氧化应激表型（Kumar 2021、2023）。
+
 ## 人体证据
 
 - **Kumar et al. (2021).** Pilot clinical trial: GlyNAC in older adults improved glutathione deficiency, oxidative stress, mitochondrial dysfunction, inflammation, insulin resistance, endothelial dysfunction, genotoxicity, muscle strength and cognition measures as reported by the authors.

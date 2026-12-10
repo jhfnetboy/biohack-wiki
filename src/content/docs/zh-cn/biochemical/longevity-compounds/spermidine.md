@@ -50,6 +50,14 @@ sources:
     title: "Patikorn C et al. (2021). Intermittent fasting umbrella review (related fasting biology). JAMA Netw Open 4(12):e2139558"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30388439/"
+    title: "Wirth M et al. (2018). Spermidine and memory in older adults at risk for dementia: RCT. Cortex 109:181-188"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29315079/"
+    title: "Schwarz C et al. (2018). Safety and tolerability of spermidine in mice and older adults with SCD. Aging (Albany NY) 10(1):19-33"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -72,6 +80,10 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 - **Madeo et al. (2019).** Viewpoint framing spermidine as a physiological autophagy inducer and possible "anti-aging vitamin" in humans — hypothesis-generating, not a trial result.
 - **Hofer et al. (2022).** Review of mechanisms of spermidine-induced autophagy and geroprotection.
 - **Hofer et al. (2024).** Reports spermidine is essential for fasting-mediated autophagy and longevity in experimental systems.
+
+## 人体认知试验（摘要）
+
+Wirth 等（2018）在有痴呆风险的老年人中报告记忆中等效应信号（Cohen's d 约 0.77）；需更大重复。Schwarz 等（2018）侧重安全性/耐受性。
 
 ## 争议
 

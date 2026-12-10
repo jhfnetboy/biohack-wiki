@@ -79,6 +79,21 @@ The rows below are an editorial map for navigation. The 2023 paper does not sort
 | Dysbiosis | [Microbiome](/microbiome/) |
 | Measuring biological age | [Quantified self](/quantified-self/), [Genetic](/genetic/) clocks |
 
+## Compound mapping (examples on this wiki)
+
+| Hallmark theme (loosely) | Example pages |
+| --- | --- |
+| Nutrient sensing / mTOR | [Rapamycin](/biochemical/longevity-compounds/rapamycin/), [Metformin](/biochemical/longevity-compounds/metformin/), [Acarbose](/biochemical/longevity-compounds/acarbose/) |
+| Mitochondria / NAD | [NAD+ precursors](/biochemical/longevity-compounds/nad-precursors/), [Urolithin A](/biochemical/longevity-compounds/urolithin-a/), [GlyNAC](/biochemical/longevity-compounds/glynac/) |
+| Cellular senescence | [Senolytics](/biochemical/longevity-compounds/senolytics/) |
+| Autophagy | [Spermidine](/biochemical/longevity-compounds/spermidine/), [Intermittent fasting](/biochemical/metabolic/intermittent-fasting/) |
+| Framework limits | Mapping is pedagogical — one drug ≠ one hallmark |
+
+## Controversies
+
+- **Checklist thinking:** treating hallmarks as a shopping list of pills is not what López-Otín et al. argue.
+- **Biomarker scoreboards** for hallmark "reversal" inherit clock noise and validation gaps ([Blueprint critique](/goals/longevity/blueprint-bryan-johnson/); Moqri 2023).
+
 ## Open questions
 
 - Which hallmark interventions will show **hard human outcomes** (disability-free survival, multimorbidity) rather than biomarkers alone?

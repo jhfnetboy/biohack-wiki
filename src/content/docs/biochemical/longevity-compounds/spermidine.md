@@ -50,6 +50,14 @@ sources:
     title: "Patikorn C et al. (2021). Intermittent fasting umbrella review (related fasting biology). JAMA Netw Open 4(12):e2139558"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30388439/"
+    title: "Wirth M et al. (2018). Spermidine and memory in older adults at risk for dementia: RCT. Cortex 109:181-188"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29315079/"
+    title: "Schwarz C et al. (2018). Safety and tolerability of spermidine in mice and older adults with SCD. Aging (Albany NY) 10(1):19-33"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -63,17 +71,26 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 | Mechanistic role? | Autophagy induction; linked to geroprotection reviews. | Reviews |
 | Fasting biology? | 2024 work argues spermidine is essential for fasting-mediated autophagy/longevity in models. | Experimental |
 | Proven human lifespan benefit? | Not established. | — |
+| Memory in SCD / at-risk older adults? | Wirth 2018: moderate memory signal vs placebo (small RCT). | RCT |
 
-## Evidence
+## Mechanism and history
 
-- **Madeo et al. (2019).** Viewpoint framing spermidine as a physiological autophagy inducer and possible "anti-aging vitamin" in humans — hypothesis-generating, not a trial result.
-- **Hofer et al. (2022).** Review of mechanisms of spermidine-induced autophagy and geroprotection.
-- **Hofer et al. (2024).** Reports spermidine is essential for fasting-mediated autophagy and longevity in experimental systems.
+Polyamine pathways intersect autophagy and translation control. Madeo et al. (2019) popularised the "physiological autophagy inducer" framing for humans. Hofer et al. (2022, 2024) expand mechanistic geroprotection and argue spermidine is required for fasting-mediated autophagy/longevity in experimental systems — relevant to [intermittent fasting](/biochemical/metabolic/intermittent-fasting/) biology, not a license to stack products.
+
+## Human trials (cognition)
+
+| Study | Population | Result (as reported) |
+| --- | --- | --- |
+| Wirth et al. 2018 | Older adults at risk for dementia | Memory contrast mean 0.17 (95% CI −0.01 to 0.35), Cohen's d 0.77; mnemonic discrimination improved in spermidine arm (d 0.79) not placebo |
+| Schwarz et al. 2018 | Safety/tolerability; older adults with subjective cognitive decline | Focused on safety/tolerability in mice and humans |
+| SmartAge protocol (Wirth 2019) | SCD RCT protocol paper | Larger follow-on design; check trial registries for outcomes |
 
 ## Controversies
 
 - **Supplement wheat-germ extracts** vary widely; content was not assayed here.
-- **Human RCTs with hard endpoints** remain thinner than the mechanistic literature.
+- **Effect sizes from small cognition RCTs** need replication before clinical claims.
+- **Human RCTs with hard endpoints** (disability, dementia incidence, mortality) remain thinner than the mechanistic literature.
+- **Open:** dose-blinded multicentre cognition trials; interaction with fasting; cancer biology cautions for polyamine pathways in some contexts (not reviewed in depth here).
 
 ## Evidence summary
 
