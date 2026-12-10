@@ -1054,3 +1054,10 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
   - EMA EPAR Hemgenix / Onpattro / Roctavian / Spinraza: **429** rate-limit during parallel sweep (each previously returned 200 individually earlier tonight)
 - No content removals required from this sweep; EMA 429 treated as rate-limit not dead links.
 - Artifact: `/workspace/biohack-enrich/notes-cyborg-genetic/urlcheck_1758.json`
+
+## 2026-12-10 ~18:00 UTC+7 — Regeneron + Orchard/Lenmeldy
+
+| Page | Sources checked | Result |
+| --- | --- | --- |
+| companies/regeneron | Gillmore 34215024 numbers; NCT04601051; regeneron.com 403 secondary skipped | OK |
+| companies/orchard-therapeutics | Fumagalli 35065785 (n=29; interpretation); FDA Lenmeldy 18 Mar 2024 letter on product page; EMA Libmeldy | verify HTTP below |

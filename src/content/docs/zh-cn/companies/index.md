@@ -35,6 +35,8 @@ sidebar:
 - [Alnylam](/zh-cn/companies/alnylam/)
 - [Ionis](/zh-cn/companies/ionis/)
 - [Senseonics](/zh-cn/companies/senseonics/)
+- [Regeneron](/zh-cn/companies/regeneron/)
+- [Orchard Therapeutics](/zh-cn/companies/orchard-therapeutics/)
 
 ## 神经技术 stubs（既有）
 

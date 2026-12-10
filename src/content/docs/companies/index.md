@@ -35,6 +35,8 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 - [Alnylam](/companies/alnylam/)
 - [Ionis](/companies/ionis/)
 - [Senseonics](/companies/senseonics/)
+- [Regeneron](/companies/regeneron/)
+- [Orchard Therapeutics](/companies/orchard-therapeutics/)
 
 ## Neurotech stubs (pre-existing)
 
