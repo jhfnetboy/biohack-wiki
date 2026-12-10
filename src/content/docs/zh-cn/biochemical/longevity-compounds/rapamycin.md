@@ -118,7 +118,7 @@ Sirolimus is indicated for prophylaxis of organ rejection in patients aged ≥13
 
 ## 局限
 
-No doses, pulsed schedules, blood targets or clinic protocols.
+不提供剂量, pulsed schedules, blood targets or clinic protocols.
 
 ## 另见
 

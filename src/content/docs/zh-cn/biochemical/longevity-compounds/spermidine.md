@@ -83,12 +83,12 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 | Fasting biology? | 2024 work argues spermidine is essential for fasting-mediated autophagy/longevity in models. | Experimental |
 | Proven human lifespan benefit? | Not established. | — |
 
-## Evidence
+## 证据
 - **Alsaleh 等（2026）。** 双盲安慰剂对照试点（n=40，>65 岁）在第三剂 SARS-CoV-2 疫苗后：口服亚精胺约 13 周耐受良好。疫苗无应答者显示淋巴细胞衰老签名；亚精胺与**无应答者**中刺突特异性 IgG、记忆 B 召回与中和活性改善相关，并有 B 细胞自噬对齐的 scRNA-seq 信号。免疫学试点——**不是**认知或寿命声称；不覆盖 SmartAge 记忆主终点阴性。
 
-- **Madeo et al. (2019).** Viewpoint framing spermidine as a physiological autophagy inducer and possible "anti-aging vitamin" in humans — hypothesis-generating, not a trial result.
-- **Hofer et al. (2022).** Review of mechanisms of spermidine-induced autophagy and geroprotection.
-- **Hofer et al. (2024).** Reports spermidine is essential for fasting-mediated autophagy and longevity in experimental systems.
+- **Madeo 等（2019）。** 观点文章将亚精胺框为生理自噬诱导剂及人类可能的“抗衰老维生素”——假说生成，非试验结果。
+- **Hofer 等（2022）。** 亚精胺诱导自噬与老年保护机制综述。
+- **Hofer 等（2024）。** 报告亚精胺对实验系统中禁食介导自噬与寿命必需。
 
 ## 人体认知试验（摘要）
 
@@ -100,22 +100,23 @@ Wirth 2018 是高危老年人中的小样本阳性记忆信号。SmartAge（Schw
 
 ## 争议
 
-- **Supplement wheat-germ extracts** vary widely; content was not assayed here.
-- **Human RCTs with hard endpoints** remain thinner than the mechanistic literature.
+- **补充剂麦芽提取物** 含量差异大；本页未检测含量。
+- **硬终点人体 RCT** 仍薄于机制文献。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| Spermidine induces autophagy / geroprotection pathways | C/D (mech + models) | Hofer 2022, 2024 |
+| 亚精胺诱导自噬/老年保护通路 | C/D（机制+模型） | Hofer 2022, 2024 |
+| 亚精胺改善疫苗体液应答（试点，无应答者） | A（试点） | Alsaleh 2026 |
 | Spermidine supplements extend human lifespan | 不支持 | — |
 
 ## 局限
 
-No doses, fasting+spermidine stacks or product rankings.
+不提供剂量、禁食+亚精胺叠加或产品排名。
 
 ## 另见
 
-- [Intermittent fasting](/zh-cn/biochemical/metabolic/intermittent-fasting/)
-- [Hallmarks of aging](/zh-cn/goals/longevity/hallmarks-of-aging/)
+- [间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)
+- [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
 - [Longevity compounds index](/zh-cn/biochemical/longevity-compounds/)

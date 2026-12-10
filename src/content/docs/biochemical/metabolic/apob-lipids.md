@@ -24,6 +24,10 @@ sources:
     title: "Sniderman AD et al. (2019). Apolipoprotein B particles and cardiovascular disease: a narrative review. JAMA Cardiol 4(12):1287-1295"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32203549/"
+    title: "Richardson TG et al. (2020). Lipoprotein lipids/apolipoproteins and CHD: multivariable Mendelian randomisation. PLoS Med 17(3):e1003062"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/36216435/"
     title: "Glavinovic T et al. (2022). Physiological bases for apoB superiority over LDL-C and non-HDL-C. J Am Heart Assoc 11(20):e025858"
     accessed: "2026-12-10"
@@ -78,7 +82,7 @@ Apolipoprotein B (apoB) sits on atherogenic lipoprotein particles (LDL, VLDL, re
 
 - **FOURIER (Sabatine et al. 2017).** PCSK9 inhibitor evolocumab reduced LDL-C (≈59% vs placebo at 48 weeks) and the primary CV endpoint (9.8% vs 11.3%, HR 0.85, 95% CI 0.79–0.92) — an outcome-trial example of aggressive apoB-particle lowering (LDL-C is the reported lipid metric). Not an "apoB supplement" study.
 - **Sniderman et al. (2019).** Narrative review concludes apoB "unifies, amplifies, and simplifies" information from conventional lipid markers for atherogenic risk attributable to apoB lipoproteins.
-- **Sniderman et al. (2024).** Addresses discordance among apoB, non-HDL-C and triglycerides and implications for prevention.
+- **Sniderman et al. (2024).** UK Biobank adults free of baseline CVD (n=293,876; median ~11 years follow-up; ~20k new ASCVD events). ApoB correlated strongly with LDL-C/non-HDL-C yet showed **wide ranges at fixed conventional lipid strata**; high vs low apoB strata had meaningfully different 10-year ASCVD rates. Residual apoB remained predictive after accounting for LDL-C, non-HDL-C or triglycerides (plus HDL-C); residuals of those lipids were **not** significant once apoB was in the model. Authors conclude LDL-C/non-HDL-C/TG are not adequate clinical proxies for apoB.
 - **Sehayek et al. (2025).** Systematic review of apoB, LDL-C and non-HDL-C as CV risk markers — cited for contemporary synthesis.
 - Outcome context: [icosapent ethyl](/biochemical/metabolic/omega-3/) reduced events in REDUCE-IT; mixed high-dose omega-3 CA did not in STRENGTH — triglyceride-related strategies are agent-specific.
 

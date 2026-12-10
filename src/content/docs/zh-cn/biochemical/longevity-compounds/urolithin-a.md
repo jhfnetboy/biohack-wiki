@@ -106,7 +106,7 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
 ## 局限
 
-No doses, brands as recommendations, or microbiome "hacks".
+不提供剂量、品牌 as recommendations, or microbiome "hacks".
 
 ## 未决问题
 
