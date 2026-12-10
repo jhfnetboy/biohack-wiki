@@ -52,6 +52,22 @@ sources:
     title: "ClinicalTrials.gov 检索：microbiome test"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25387460"
+    title: "Salter SJ et al. (2014). Reagent and laboratory contamination can critically impact sequence-based microbiome analyses. BMC Biol 12:87"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30497919"
+    title: "Eisenhofer R et al. (2019). Contamination in low microbial biomass microbiome studies: issues and recommendations. Trends Microbiol 27:105-117"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41748906"
+    title: "Servetas SL et al. (2026). Evaluating the analytical performance of direct-to-consumer gut microbiome testing services. Commun Biol 9"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39695869"
+    title: "Rodriguez J et al. (2024). Microbiome testing in Europe: navigating analytical, ethical and regulatory challenges. Microbiome 12:258"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 7
 ---
@@ -83,6 +99,13 @@ sidebar:
 
 诚实的总结（Suez 等 2019 综述）是：科学有前景但尚处早期，大多数消费检测的健康宣称都超前于证据。
 
+## 结果有多可靠？
+
+- **实验室污染。** Salter 等（2014）表明，污染 DNA 普遍存在于常用的 DNA 提取试剂盒和其他试剂中，在不同试剂盒和批次之间有差异，并严重影响低微生物生物量样本的结果。Eisenhofer 等（2019）综述了污染 DNA 和交叉污染如何产生，并提出了低生物量研究的最低检查清单（「RIDE」）。
+- **比较服务商。** Servetas 等（2026）把一种标准化的、由 NIST 开发的人类粪便材料送到七家面向消费者的肠道微生物组检测服务商，发现同一服务商内部和不同服务商之间都存在重大差异；服务商之间的变异与不同捐献者之间的生物学变异处于同一量级。
+- **专家对报告的评审。** Rodriguez 等（2024）把一份粪便样本送到六家公司（五家在欧洲，一家在美国）；由 21 名专家组成的小组指出了过度承诺的信息、方法缺乏透明度以及缺乏可靠性，并认为其中的解读和建议为时过早。
+
+
 ## 监管
 
 - **美国。** 直接面向消费者的微生物组检测通常作为保健或研究产品销售，而非 FDA 批准的诊断。若宣称诊断或治疗疾病则需监管审查。
@@ -97,6 +120,10 @@ sidebar:
 - **隐私。** 基因/微生物组数据敏感；仅就本站见[隐私页](/zh-cn/policies/privacy/)。
 
 ## 关键研究
+| Salter 2014 | 实验室污染研究 | 试剂盒和试剂中的污染 DNA 影响低生物量样本 | 实验室 |
+| Eisenhofer 2019 | 综述 | 污染 DNA 和交叉污染；RIDE 检查清单 | 综述 |
+| Servetas 2026 | 标准化粪便材料送到 7 家 DTC 服务商 | 重大差异；服务商间变异与捐献者间变异相似 | 七家服务商 |
+| Rodriguez 2024 | 一份粪便样本送到 6 家公司；专家小组 | 过度承诺、透明度和可靠性有限 | 六家公司 |
 
 | 研究 | 设计 | 发现 | 局限 |
 | --- | --- | --- | --- |
