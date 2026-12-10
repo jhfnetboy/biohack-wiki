@@ -1471,3 +1471,10 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 - `genetic/polygenic-scores` (+zh): Karavani *Cell* 2019 PMID 31761530 — ≈2.5 cm / ≈2.5 IQ mean embryo-selection gains; top score ≠ tallest in most large families (PubMed 203).
 - `cyborg/payment-implants` (+zh): Gangadharbatla *Heliyon* 2020 PMID 32426543 — N=1,063 risk/privacy predictors for embedded-tech adoption.
 - `genetic/diy-gene-therapy` (+zh): explicit Gelsinger/SCID-X1 contrast via gene-therapy-safety-history + Raper PMID 14567964.
+
+
+## Wave14 append — Turley ESPS + North Sense detail + magnet framing (2026-12-10 ~19:40 +07)
+
+- `genetic/polygenic-scores` (+zh): Turley *NEJM* 2021 PMID 34192436 — ESPS predictive limits + unintended consequences (PubMed 203).
+- `cyborg/sensory-augmentation` (+zh): New Atlas 11 Jan 2017 verified detail — USB, bar piercings, no GPS/network, Haworth ~6 mo adaptation as press claim (HTTP 200; no prices listed).
+- `cyborg/magnet-implants` (+zh): Wishnitzer/Hameed/Harrison lineage framed as engineering/cultural not medical clearance.

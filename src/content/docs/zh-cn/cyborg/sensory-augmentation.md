@@ -65,7 +65,7 @@ sidebar:
 
 | 项目 | 宣称的感官 | 来源类型 |
 | --- | --- | --- |
-| North Sense（Cyborg Nest，约 2017） | 火柴盒大小的硅胶模块朝向磁北时振动；经锁骨下**钛条穿孔**锚定；USB 充电；设计上无 GPS/网络 | New Atlas; WIRED |
+| North Sense（Cyborg Nest，2017-01） | 火柴盒防水模块朝磁北振动；锁骨下**穿孔杆**；USB；**无 GPS/网络**；Haworth 新闻称约 **6 个月**适应 | New Atlas; WIRED |
 | Neil Harbisson / Eyeborg | 天线将颜色频率转为声音；自称赛博格艺术家 | cyborgarts.com; Alfaro 2015 |
 | Moon Ribas | 在线地震传感器在手臂振动；表演艺术 | WIRED 2017 |
 | Alfaro 等 2015 | 连续使用约 8 年后色盲 Eyeborg 使用者的 fMRI/DTI/MRS 个案——讨论可塑性信号 | *Front Syst Neurosci* |
@@ -73,7 +73,7 @@ sidebar:
 
 ## North Sense（Cyborg Nest）
 
-New Atlas（2017-01）与 WIRED（2017-03）描述 North Sense 为 Cyborg Nest 首款产品：防水、约火柴盒大小的罗盘模块，朝北时振动。附着使用**两根钛穿孔条**；模块本身可取下，但创始人主张需持续佩戴才能形成知觉适应。联合创始人 Liviu Babitz 与 Scott Cohen 是早期佩戴者；艺术家 **Neil Harbisson** 与 **Moon Ribas** 在报道中与 Nest/Cyborg Foundation 生态相关。设计有意省略 GPS 与网络——把定向当作*感官*而非被追踪的小工具。当代报道引用过发售价；**本维基不把价格或商家列为购物指南**。
+New Atlas（2017-01-11）与 WIRED（2017-03）描述 North Sense 为 Cyborg Nest 首款产品：**防水**、约**火柴盒**大小、经 **USB** 充电的罗盘模块，朝北时振动。优先附着于锁骨下方，由身体穿孔师使用**两根穿孔杆**固定，把装置当作感官器官而非偶尔使用的小工具——创始人主张持续佩戴才利于适应。New Atlas 引述身体改造联合创始人 **Steve Haworth** 称大脑大约需要 **六个月** 建立理解该信号的网络——这是**新闻引述的推测**，不是磁感应训练的 RCT。CEO **Liviu Babitz** 发稿时约已测试三周；艺术家 **Neil Harbisson** 与 **Moon Ribas** 出现在 Nest/Cyborg Foundation 生态报道中，另有音乐高管 Scott Cohen。设计有意**省略 GPS 与网络**——把定向当作*感官*而非被追踪的小工具。当代报道引用过发售价；**本维基不把价格或商家列为购物指南**。
 
 ## Harbisson、Ribas 与 Cyborg Foundation / Arts
 

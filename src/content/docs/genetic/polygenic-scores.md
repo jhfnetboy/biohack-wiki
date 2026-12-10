@@ -58,6 +58,10 @@ sources:
     title: "CNN (6 Apr 2017). At-home genetic test for 10 diseases gets first FDA approval"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34192436/"
+    title: "Turley P et al. (2021). Problems with Using Polygenic Scores to Select Embryos. N Engl J Med 385(1):78-86"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31761530/"
     title: "Karavani E et al. (2019). Screening human embryos for polygenic traits has limited utility. Cell 179(6):1424-1435.e8"
     accessed: "2026-12-10"
@@ -118,6 +122,8 @@ Khera et al. (2018) showed that CAD PRS can place a larger share of adults into 
 Karavani et al. (*Cell* 2019; PMID 31761530) quantified expected **trait** gains from selecting the top-scoring IVF embryo versus the average embryo, using theory, simulations, and real family data. Given then-current polygenic scores, average gains were only about **≈2.5 cm** for height and **≈2.5 IQ points** for cognitive ability—rising slowly with embryo count, faster with variance explained—yet with **wide prediction intervals**. In large nuclear families, the majority of children who were top-scoring for height were **not** the tallest as adults. That paper is the clearest quantitative rebuttal to “designer baby” marketing for complex traits.
 
 Lencz et al. (*eLife* 2021; PMID 34635206) modelled expected reduction in complex-disease risk after polygenic embryo screening for a **single** disease under a liability-threshold framework. A central result: **selection strategy** (how many embryos, how scores are ranked) strongly determines any projected utility. **Excluding only embryos with a very high PRS** achieves **minimal** risk reduction, whereas selecting the **lowest-PRS** embryo can yield larger relative reductions when enough viable embryos exist—still contingent on variance explained, embryo count, prevalence, parental scores/status, and pleiotropy risk. Companion commentary (Fletcher et al., “What’s the use?”, PMID 34635204) summarised that selecting embryos against many-gene traits has **few benefits** in theoretical frameworks. The authors confirmed predictions by simulating “virtual” couples/offspring from schizophrenia and Crohn’s case–control genomes.
+
+Turley et al. (*NEJM* 2021; PMID 34192436) review commercial **embryo selection based on polygenic scores (ESPS)**: many factors lower predictive power in the embryo context; the authors quantify effects across clinical and nonclinical traits and flag unintended consequences (selecting for adverse traits, demographic shifts, inequality, devaluing traits), calling for responsible clinician communication and society-wide debate—not retail marketing.
 
 Independent clinical commentaries reinforce the same caution: Polyakov et al. (2022, *Human Reproduction*; PMID 35852518) framed embryo PRS as **not ready for prime time**, and Siermann et al. (2024; PMID 38879662) called PGT-P technology-driven rather than evidence-based. Together with Forzano (2022) and ACMG Grebe (2024), the modelling literature argues against routine clinical offering—not merely a paperwork delay.
 

@@ -58,6 +58,10 @@ sources:
     title: "CNN (6 Apr 2017). At-home genetic test for 10 diseases gets first FDA approval"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34192436/"
+    title: "Turley P et al. (2021). Problems with Using Polygenic Scores to Select Embryos. N Engl J Med 385(1):78-86"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/31761530/"
     title: "Karavani E et al. (2019). Screening human embryos for polygenic traits has limited utility. Cell 179(6):1424-1435.e8"
     accessed: "2026-12-10"
@@ -117,6 +121,8 @@ Khera 等（2018）显示 CAD PRS 可比罕见单基因 CAD 突变把更大比�
 Karavani 等（《Cell》2019；PMID 31761530）用理论、模拟与真实家系数据量化：选出评分最高的 IVF 胚胎相对平均胚胎的**性状**增益。按当时多基因评分，平均增益仅约身高 **≈2.5 cm**、认知能力 **≈2.5 IQ 分**——随胚胎数增加很慢、随评分解释方差增加较快——但**预测区间很宽**。在大核家系中，身高评分最高的孩子成年后**多数并不是最高者**。该文是对复杂性状“设计婴儿”营销最清晰的定量反驳。
 
 Lencz 等（《eLife》2021；PMID 34635206）在责任阈值框架下建模：针对**单一**疾病的多基因胚胎筛查预期能降低多少复杂疾病风险。核心结果是**选择策略**（胚胎数量、评分如何排序）强烈决定任何预期效用。若**只排除极高 PRS 胚胎**，预期风险降幅**很小**；相对地，在有足够可移植胚胎时选择**最低 PRS** 胚胎可带来更大的相对风险降幅——但仍取决于 PRS 解释的方差、胚胎数、患病率与父母状态，并需面对多效性风险。配套评论（Fletcher 等，“What’s the use?”，PMID 34635204）概括：按理论框架，针对多基因性状筛选胚胎**获益很少**。该文用精神分裂症与克罗恩病病例对照的「虚拟」夫妇/子代基因组仿真确认理论预测。
+
+Turley 等（《NEJM》2021；PMID 34192436）综述商业化**基于多基因评分的胚胎选择（ESPS）**：胚胎情境下诸多因素降低预测力；作者量化临床与非临床性状上的影响，并警示非预期后果（选出不利性状、人口结构改变、加剧不平等、贬低某些性状），呼吁负责任的临床沟通与全社会讨论——而非零售营销。
 
 独立临床评论强化同一警示：Polyakov 等（2022，*Human Reproduction*；PMID 35852518）称胚胎 PRS **尚未准备好进入主流**；Siermann 等（2024；PMID 38879662）称 PGT-P 偏技术驱动而非证据驱动。连同 Forzano（2022）与 ACMG Grebe（2024），建模文献反对常规临床提供——不只是文书拖延。
 

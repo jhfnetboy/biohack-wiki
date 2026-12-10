@@ -65,7 +65,7 @@ sidebar:
 
 | Project | Claimed sense | Source type |
 | --- | --- | --- |
-| North Sense (Cyborg Nest, ~2017) | Matchbox-sized silicone module vibrates when facing magnetic north; anchored via **titanium bar piercings** below the collarbone; USB charge; no GPS/network by design | New Atlas; WIRED |
+| North Sense (Cyborg Nest, Jan 2017) | Matchbox-sized waterproof module vibrates for magnetic north; **bar piercings** below collarbone; USB; **no GPS/network**; Haworth press claim ~**6 mo** adaptation | New Atlas; WIRED |
 | Neil Harbisson / Eyeborg | Antenna converts colour frequencies to sound; self-described cyborg artist; Cyborg Arts site | cyborgarts.com; Alfaro 2015 |
 | Moon Ribas | Online seismic sensor vibrating at the arm; performance art | WIRED 2017 |
 | Alfaro et al. 2015 | fMRI/DTI/MRS case study of a colour-blind Eyeborg user after ~8 years continuous use — plasticity signals discussed | *Front Syst Neurosci* |
@@ -73,7 +73,7 @@ sidebar:
 
 ## North Sense (Cyborg Nest)
 
-New Atlas (Jan 2017) and WIRED (Mar 2017) describe North Sense as Cyborg Nest’s first product: a waterproof, roughly matchbox-sized compass module that vibrates when the wearer faces north. Attachment uses **two titanium piercing bars**; the module itself is removable but founders argued continuous wear is required for perceptual adaptation (“you can’t turn hearing off”). Co-founders Liviu Babitz and Scott Cohen were early wearers; artists **Neil Harbisson** and **Moon Ribas** were linked to the Nest/Cyborg Foundation ecosystem in that coverage. Design intentionally omitted GPS and network connectivity—orientation as a *sense*, not a tracked gadget. Contemporary press quoted launch pricing; **this wiki does not list prices or vendors as shopping guidance**.
+New Atlas (11 Jan 2017) and WIRED (Mar 2017) describe North Sense as Cyborg Nest’s first product: a **waterproof**, roughly **matchbox-sized** compass module charged via **USB** that vibrates when the wearer faces north. Preferred attachment is just below the collarbone via **two bar piercings** (body piercer), treating the device as a sensory organ rather than an occasional gadget—founders argued continuous wear matters for adaptation (“you don’t remove your tongue”). New Atlas quotes body-mod co-founder **Steve Haworth** claiming roughly **six months** for the brain to build networks that understand the signal—that is **press-quoted speculation**, not an RCT of magnetoreception training. CEO **Liviu Babitz** had been testing for about three weeks at publication; artists **Neil Harbisson** and **Moon Ribas** appear in the Nest/Cyborg Foundation ecosystem in that coverage, alongside music exec Scott Cohen. Design intentionally **omitted GPS and network connectivity**—orientation as a *sense*, not a tracked gadget. Contemporary press quoted launch pricing; **this wiki does not list prices or vendors as shopping guidance**.
 
 ## Harbisson, Ribas, and the Cyborg Foundation / Arts line
 
