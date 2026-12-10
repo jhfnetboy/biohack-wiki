@@ -54,6 +54,10 @@ sources:
     title: "Krug O et al. (2018). Analysis of new growth promoting black market products. Growth Horm IGF Res 41:1-6"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42395176/"
+    title: "Dominikowski A et al. (2026). The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration. Front Endocrinol (Lausanne) 17:1822475"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 24
 ---
@@ -79,6 +83,7 @@ Ipamorelin is a synthetic pentapeptide that stimulates growth hormone (GH) relea
 | Beck 2014 (*Int J Colorectal Dis*) | Phase 2 multicentre, double-blind, placebo-controlled proof-of-concept trial of intravenous ipamorelin for postoperative ileus after bowel resection; 117 patients enrolled | Median time to first tolerated meal 25.3 hours with ipamorelin versus 32.6 hours with placebo (p = 0.15); no significant differences in key or secondary efficacy analyses; treatment-emergent adverse events 87.5% versus 94.8%; judged well tolerated.[^be] | Small proof-of-concept study with varied surgeries and a non-significant primary result; the abstract does not mention deaths, so it is not clear whether it is the study FDA refers to. |
 | Sigalos 2018 (*Sex Med Rev*) | Review of GH secretagogue studies | Few long-term controlled studies; possible gains in lean mass and other outcomes in some groups, some concern about insulin sensitivity and glucose; cancer incidence and long-term safety remain unstudied.[^si] | Review of a heterogeneous class, not specific to ipamorelin. |
 | Villegas Meza 2026 (*JBJS Rev*) | Structured narrative review of injectable peptides in sports medicine | Growth-hormone-axis secretagogues (e.g., CJC-1295, ipamorelin, tesamorelin) remain investigational, with uncertain safety profiles, product-quality concerns and widespread antidoping restrictions; the review concludes injectable peptides for sports medicine remain largely experimental.[^vm] | Narrative review; level V evidence. |
+| Dominikowski 2026 (*Front Endocrinol*) | Narrative review of unregulated performance-enhancing peptides acting on the GH–IGF-1 axis, including ipamorelin | Groups these peptides into evidence tiers ranging from regulatory-grade randomised trials to no human studies; lists reported adverse effects including endocrine and metabolic disturbances, fluid retention, musculoskeletal symptoms and injection-site reactions; notes uncertainty about product composition and supply in unregulated markets.[^dom] | Narrative review; does not add new trial data. |
 
 [^ra]: Raun K et al., Eur J Endocrinol 1998;139:552–561.
 [^go]: Gobburu JV et al., Pharm Res 1999;16:1412–1416.
@@ -86,6 +91,7 @@ Ipamorelin is a synthetic pentapeptide that stimulates growth hormone (GH) relea
 [^si]: Sigalos JT, Pastuszak AW, Sex Med Rev 2018;6:45–53.
 [^vm]: Villegas Meza AD et al., JBJS Rev 2026;14.
 [^kr]: Krug O et al., Growth Horm IGF Res 2018;41:1–6.
+[^dom]: Dominikowski A et al., Front Endocrinol (Lausanne) 2026;17:1822475.
 
 ## Regulation
 

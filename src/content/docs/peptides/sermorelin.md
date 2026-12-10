@@ -52,6 +52,10 @@ sources:
     title: "Vittone J et al. (1997). Effects of single nightly injections of growth hormone-releasing hormone (GHRH 1-29) in healthy elderly men. Metabolism 46:89-96"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42395176/"
+    title: "Dominikowski A et al. (2026). The emerging landscape of performance-enhancing peptides modulating GH-IGF1 axis: bridging the gap between clinical evidence and patient self-administration. Front Endocrinol (Lausanne) 17:1822475"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 35
 ---
@@ -78,6 +82,7 @@ Sermorelin is a synthetic 29-amino-acid fragment of growth hormone-releasing hor
 | Vittone 1997 (*Metabolism*) | 11 healthy men aged 64–76 with low IGF-I; nightly GHRH(1-29) for 6 weeks; no placebo control | Increased nocturnal GH release and GH peak amplitude, with no change in IGF-I; two of six muscle-strength measures and one endurance test improved; no change in DEXA muscle or fat, body weight, glucose, insulin or lipids; no significant adverse effects.[^vit] | Small; uncontrolled before–after. |
 | Prakash 1999 (*BioDrugs*) | Review of sermorelin for diagnosis and treatment of idiopathic GH deficiency in children | Once-daily subcutaneous sermorelin was effective in some prepubertal children over 12 months, with data in a few children suggesting the effect is maintained to 36 months; transient facial flushing and injection-site pain were the most common adverse events.[^pr] | Review; limited long-term data; effect on final adult height not determined. |
 | Mendias 2026 (*Sports Med*) | Narrative review of approved and unapproved peptides in sports medicine, listing sermorelin | Says many unapproved peptides show favourable effects in animal models but rigorous human safety data are scarce, with potential for serious harm.[^me] | Narrative review; not sermorelin-specific. |
+| Dominikowski 2026 (*Front Endocrinol*) | Narrative review of unregulated performance-enhancing peptides acting on the GH–IGF-1 axis, including sermorelin | Groups these peptides into evidence tiers ranging from regulatory-grade randomised trials to no human studies; lists reported adverse effects including endocrine and metabolic disturbances, fluid retention, musculoskeletal symptoms and injection-site reactions; notes uncertainty about product composition and supply in unregulated markets.[^dom] | Narrative review; does not add new trial data. |
 
 [^sm]: Smith PJ, Brook CG, Arch Dis Child 1988;63:629–634.
 [^co]: Corpas E et al., J Clin Endocrinol Metab 1992;75:530–535.
@@ -85,6 +90,7 @@ Sermorelin is a synthetic 29-amino-acid fragment of growth hormone-releasing hor
 [^vit]: Vittone J et al., Metabolism 1997;46:89–96.
 [^pr]: Prakash A, Goa KL, BioDrugs 1999;12:139–157.
 [^me]: Mendias CL, Awan TM, Sports Med 2026;56:1921–1935.
+[^dom]: Dominikowski A et al., Front Endocrinol (Lausanne) 2026;17:1822475.
 
 ## Regulation
 
