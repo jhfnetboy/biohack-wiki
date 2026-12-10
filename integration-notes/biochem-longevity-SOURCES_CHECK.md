@@ -232,3 +232,7 @@ Continuing overnight deepenings; npm run check before each push; MAIN_OK.
 ## Recount 2026-12-10 20:17 Asia/Bangkok
 
 Unique PubMed IDs cited under biochemical + goals/longevity (EN+ZH): **346**.
+
+## Recount 2026-12-10 20:20 Asia/Bangkok
+
+Unique PubMed IDs (biochemical + goals/longevity EN+ZH): **354**.
