@@ -64,6 +64,14 @@ sources:
     title: "Sultana F et al. (2026). Declining testosterone and cognitive performance in older Australian women: ASPREE cohort. Climacteric 29(1):46-52"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36366914/"
+    title: "Sultana F et al. (2023). Testosterone and cognitive performance in postmenopausal women: SR of observational studies. Climacteric 26(1):5-14"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36493634/"
+    title: "Hemachandra C et al. (2023). Testosterone and depression in postmenopausal women: SR of observational studies. Maturitas 168:62-70"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 19
 ---
@@ -98,6 +106,10 @@ Testosterone is sometimes prescribed to women for low sexual desire after menopa
 - Long-term CV and cancer surveillance standards for labeled hypoactive sexual desire disorder use vs compounding
 - Measurement timing and assay variability in women
 
+- **Sultana et al. (2023).** Systematic review of observational studies (≥100 postmenopausal participants) on endogenous testosterone and cognitive performance: findings across designs were **inconsistent/inconclusive**; most reported no association between total/free testosterone and cognition, with both positive and inverse signals for some memory domains. Authors flag immunoassay imprecision and methodological heterogeneity — **not** support for testosterone as a cognitive drug in postmenopausal women (PMID: 36366914).
+
+- **Hemachandra et al. (2023).** Systematic review of observational studies on endogenous testosterone and depression in postmenopausal women (≥100 community participants): no association for total or free testosterone in cross-sectional or longitudinal studies; one study linked bioavailable testosterone to incident depressive symptoms only in women ≥21 years postmenopause. All used immunoassays; many cross-sectional samples lacked national representativeness — **uncertain contribution** of testosterone to late-life depression (PMID: 36493634).
+
 ## Controversies and risks
 
 - **Male-trial marketing.** TRAVERSE and the T Trials enrolled men; they are not evidence for women (see [Testosterone therapy](/biochemical/hormones/testosterone/)).
@@ -108,6 +120,8 @@ Testosterone is sometimes prescribed to women for low sexual desire after menopa
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Endogenous T predicts postmenopausal depression | Not established (obs SR) | Hemachandra 2023 |
+| Endogenous T predicts postmenopausal cognition | Not established (obs SR) | Sultana 2023 |
 | Testosterone improves sexual function in postmenopausal HSDD | A | Islam 2019; Global Consensus |
 | Testosterone treats fatigue, cognition or prevents disease in women | Not supported | Global Consensus |
 | Compounded bioidentical T is evidence-based for HSDD | Not supported | Global Consensus |

@@ -67,6 +67,10 @@ sources:
     title: "Ho KK et al. (2023). Physiology of GH in adults: translational journey to GH replacement. J Endocrinol 257(2)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35158212/"
+    title: "Dutta D et al. (2022). Long-acting GH in adult GH deficiency: SR/MA of efficacy and safety. Diabetes Metab Syndr 16(2):102421"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 14
 ---
@@ -112,6 +116,8 @@ GH-releasing hormone analogues and secretagogues are filed under peptides: [tesa
 - Long-term malignancy surveillance standards outside labeled deficiency
 - Secretagogue/peptide marketing vs labeled somatropin evidence ([tesamorelin](/peptides/tesamorelin/) is a different indication lane)
 
+- **Dutta et al. (2022).** Meta-analysis of long-acting (weekly) GH vs daily GH/placebo in **adult GH deficiency** (5 studies; n=648; 24–34 weeks). Lean and fat mass changes were comparable vs daily GH; visceral adipose tissue was lower and gynoid fat slightly higher with long-acting GH in their models; adverse-event rates not clearly increased. **Labelled AGHD formulation comparison** — not an anti-aging or wellness GH endorsement (PMID: 35158212).
+
 ## Controversies and risks
 
 - **Anti-aging clinics vs the law.** Selling GH for "low IGF-1" or "age management" without an approved indication falls under 333(e).
@@ -122,6 +128,7 @@ GH-releasing hormone analogues and secretagogues are filed under peptides: [tesa
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Long-acting GH ≈ daily GH on body composition in AGHD | A/B | Dutta 2022 |
 | GH improves body composition modestly in healthy older adults | A, small effect | Liu 2007 |
 | GH is a beneficial anti-aging therapy | A, not supported | Liu 2007 |
 | GH enhances athletic performance | A, not supported | Liu 2008 |

@@ -63,6 +63,14 @@ sources:
     title: "Sultana F et al. (2026). Declining testosterone and cognitive performance in older Australian women: ASPREE cohort. Climacteric 29(1):46-52"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36366914/"
+    title: "Sultana F et al. (2023). Testosterone and cognitive performance in postmenopausal women: SR of observational studies. Climacteric 26(1):5-14"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36493634/"
+    title: "Hemachandra C et al. (2023). Testosterone and depression in postmenopausal women: SR of observational studies. Maturitas 168:62-70"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 19
 ---
@@ -96,6 +104,10 @@ sidebar:
 - 标签 HSDD 使用 vs 复配的长期 CV 与癌症监测标准
 - 女性检测时机与检测方法变异
 
+- **Sultana 等（2023）。** 关于内源性睾酮与认知表现的观察性研究系统综述（≥100 名绝经后参与者）：跨设计结果**不一致/不确定**；多数报告总/游离睾酮与认知无关联，部分记忆域既有正向也有负向信号。作者指出免疫测定不精确与方法异质性——**不支持**将睾酮作为绝经后女性认知药物（PMID: 36366914）。
+
+- **Hemachandra 等（2023）。** 绝经后女性内源性睾酮与抑郁的观察性研究系统综述（≥100 名社区参与者）：横断面与纵向中总/游离睾酮均无关联；一项研究仅在绝经≥21 年女性中将生物可利用睾酮与新发抑郁症状联系。均用免疫测定；多数横断面缺乏全国代表性——睾酮对晚年抑郁的贡献**不确定**（PMID: 36493634）。
+
 ## 争议与风险
 
 - **男性试验营销。** TRAVERSE 与 T Trials 入组男性；不是女性证据（见 [睾酮治疗](/zh-cn/biochemical/hormones/testosterone/)）。
@@ -106,6 +118,8 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 内源性 T 预测绝经后抑郁 | 未确立（观察 SR） | Hemachandra 2023 |
+| 内源性 T 预测绝经后认知 | 未确立（观察 SR） | Sultana 2023 |
 | 睾酮改善绝经后 HSDD 性功能 | A | Islam 2019；全球共识 |
 | 睾酮治疗女性疲倦、认知或预防疾病 | 不支持 | 全球共识 |
 | 复配生物同质 T 是 HSDD 的循证疗法 | 不支持 | 全球共识 |
