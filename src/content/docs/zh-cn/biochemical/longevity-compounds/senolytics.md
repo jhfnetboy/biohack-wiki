@@ -52,6 +52,10 @@ sources:
     title: "NIA Interventions Testing Program landing page"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42796982/"
+    title: "Sandoval-Caballero C et al. (2026). Clinical translation of fisetin for age-related diseases: current evidence and future opportunities. Nutrients 18(18)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
