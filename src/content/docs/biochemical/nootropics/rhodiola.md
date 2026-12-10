@@ -61,6 +61,10 @@ sidebar:
 
 *Rhodiola rosea* (golden root) is marketed as an adaptogen for fatigue, stress and mental performance. Systematic review evidence is contradictory and often high-risk-of-bias; at least one carefully reported RCT found **worse** fatigue versus placebo. This page covers that evidence. It gives no amounts or regimens.
 
+## History
+
+*Rhodiola rosea* entered Western sports/fatigue markets as an "adaptogen" after Soviet-era and Scandinavian trials of uneven quality — the Ishaque 2012 review's bias findings are the modern starting point for evidence appraisal.
+
 ## At a glance
 
 | Question | Short answer | Evidence |

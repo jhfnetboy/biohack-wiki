@@ -60,6 +60,10 @@ sidebar:
 
 17α-Estradiol (17α-E2) is a C17 epimer of the canonical estrogen 17β-estradiol. In the NIA Interventions Testing Program (ITP) it extended lifespan **preferentially in male** genetically heterogeneous mice, with little or no female lifespan gain and only mild feminising effects relative to 17β-E2. It is a research tool, not a human anti-aging prescription. This page summarises ITP and related mouse work. It gives no human regimens.
 
+## History
+
+17α-E2 entered the ITP portfolio as a weakly estrogenic candidate distinct from menopausal 17β-estradiol products. Male-biased lifespan extension became a recurring ITP theme shared with acarbose and later canagliflozin.
+
 ## At a glance
 
 | Question | Short answer | Evidence |

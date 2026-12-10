@@ -83,6 +83,12 @@ On 10 December 2026, ClinicalTrials.gov listed 59 records for "metformin aging".
 
 Metformin hydrochloride products are indicated as adjuncts to diet and exercise to improve glycemic control in adults with type 2 diabetes. FDA's metformin information pages emphasise the lactic-acidosis risk that appears as a boxed warning on metformin-containing labels. Aging is not a labelled indication.
 
+## Open questions
+
+- Will a fully funded TAME-style multimorbidity outcomes trial ever report?
+- Exercise interaction — some literature asks whether metformin blunts training adaptations (not settled here)
+- When to prefer labelled diabetes care vs geroscience curiosity in the same patient
+
 ## Controversies
 
 - **Observational longevity claims** can be confounded by indication and healthy-user effects.

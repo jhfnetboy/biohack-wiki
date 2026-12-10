@@ -58,6 +58,10 @@ sources:
     title: "Schwarz C et al. (2018). Safety and tolerability of spermidine in mice and older adults with SCD. Aging (Albany NY) 10(1):19-33"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35616942/"
+    title: "Schwarz C et al. (2022). Spermidine supplementation on cognition and biomarkers in SCD: RCT (SmartAge). JAMA Netw Open 5(5):e2213875"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 15
 ---
@@ -71,7 +75,7 @@ Spermidine is a polyamine that declines with age in some tissues and is studied 
 | Mechanistic role? | Autophagy induction; linked to geroprotection reviews. | Reviews |
 | Fasting biology? | 2024 work argues spermidine is essential for fasting-mediated autophagy/longevity in models. | Experimental |
 | Proven human lifespan benefit? | Not established. | — |
-| Memory in SCD / at-risk older adults? | Wirth 2018: moderate memory signal vs placebo (small RCT). | RCT |
+| Memory in SCD / at-risk older adults? | Wirth 2018 small positive; Schwarz 2022 12-month SCD RCT null on primary. | Mixed RCTs |
 
 ## Mechanism and history
 
@@ -82,6 +86,7 @@ Polyamine pathways intersect autophagy and translation control. Madeo et al. (20
 | Study | Population | Result (as reported) |
 | --- | --- | --- |
 | Wirth et al. 2018 | Older adults at risk for dementia | Memory contrast mean 0.17 (95% CI −0.01 to 0.35), Cohen's d 0.77; mnemonic discrimination improved in spermidine arm (d 0.79) not placebo |
+| Schwarz et al. 2022 (SmartAge) | SCD, n=100, 12 months | **No** significant change in mnemonic discrimination (between-group −0.03, 95% CI −0.11 to 0.05); secondary outcomes null; exploratory inflammation/verbal memory signals; AEs balanced |
 | Schwarz et al. 2018 | Safety/tolerability; older adults with subjective cognitive decline | Focused on safety/tolerability in mice and humans |
 | SmartAge protocol (Wirth 2019) | SCD RCT protocol paper | Larger follow-on design; check trial registries for outcomes |
 

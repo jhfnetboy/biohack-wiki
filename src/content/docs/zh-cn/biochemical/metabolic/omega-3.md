@@ -57,6 +57,10 @@ sources:
     title: "Verma S et al. (2021). REDUCE-IT CABG subgroup. Circulation 144(23):1845-1855"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33993205/"
+    title: "Nissen SE et al. (2021). Achieved ω-3 levels and MACE in STRENGTH: secondary analysis. JAMA Cardiol 6(8):910-917"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 11
 ---
