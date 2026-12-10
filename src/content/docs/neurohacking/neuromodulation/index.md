@@ -43,6 +43,14 @@ sources:
     title: "FDA final order, 84 FR 70003 (20 Dec 2019): reclassification of CES devices for anxiety and/or insomnia to Class II; PMA required for depression"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31109199/"
+    title: "Carmi L et al. (2019). Efficacy and Safety of Deep Transcranial Magnetic Stimulation for Obsessive-Compulsive Disorder: A Prospective Multicenter Randomized Double-Blind Placebo-Controlled Trial. Am J Psychiatry 176(11):931-938 doi:10.1176/appi.ajp.2019.18101180"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32176800/"
+    title: "Ros T et al. (2020). Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist). Brain 143(6):1674-1685 doi:10.1093/brain/awaa009"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---

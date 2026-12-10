@@ -27,6 +27,14 @@ sources:
     title: "openFDA classification: Magnetoencephalograph (OLY), Class 2, 21 CFR 882.1400"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.kernel.com/products/flow-2"
+    title: "Kernel: Flow 2 technical specifications (\"For research use only\")"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32176800/"
+    title: "Ros T et al. (2020). Consensus on the reporting and experimental design of clinical and cognitive-behavioural neurofeedback studies (CRED-nf checklist). Brain 143(6):1674-1685 doi:10.1093/brain/awaa009"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---

@@ -75,3 +75,25 @@ Caveats:
 - The China Class III catalogue item rests on a trade report (secondary) and is labelled so.
 - EU status rests on a conference paper (secondary) and is labelled so.
 - Haptic suits: skipped; searches found no peer-reviewed clinical evidence suitable for a page.
+
+## Addendum 5 (10 Dec 2026, evening): further deepening, open questions, overview sources
+
+Source counts in frontmatter (en; zh matches):
+
+| Page | Before | After | Added |
+| --- | --- | --- | --- |
+| neurohacking/noninvasive/fnirs-kernel | 6 | 11 | Yücel 2021 best practices (PMID 33442557), Kinder 2022 chromophore reporting (36578778), Kwasa 2023 demographic reporting (37229429), Yücel 2025 hair and skin (40897802), Uchitel 2021 wearable EEG-fNIRS (34577313); inclusivity and reporting bullets; two open questions |
+| neurohacking/noninvasive/consumer-eeg | 8 | 11 | Maskeliunas 2016 (27014511), Lee 2026 (41667762), Paek 2021 (35126800); two evidence-table rows; "mixed validation results" and "medical versus consumer boundary" bullets |
+| neurohacking/neuromodulation/vagus-nerve | 9 | 11 | Genovese 2020 rheumatoid arthritis pilot (38273617), Ananda 2023 stroke meta-analysis (36167034); two table rows; surgical-risk bullet |
+| neurohacking/neuromodulation/sleep-closed-loop-stimulation | 8 | 10 | Baldassarri 2026 home-setting study (41229102), Kasties 2025 home phase-targeted stimulation (41263010); two table rows |
+| neurohacking/bci/index | 5 | 10 | FDA final implanted-BCI guidance (Federal Register, 20 May 2021), ISO/IEC 8663:2025 BCI vocabulary (IEC webstore), Zhu 2025 China/US/EU governance comparison (41328405), Patrick-Krueger 2025 trial-team convergence (41364937), Swanson 2026 recalibration review (42229507); new "Guidance and standards", "Pages in this section" and "Shared open questions" sections |
+| neurohacking/neuromodulation/index | 1 | 9 | openFDA original PMAs P960009 (DBS, 31 Jul 1997), P100026 (RNS, 14 Nov 2013), P150038 (focused ultrasound, 11 Jul 2016); DEN070003 (TMS); P970003 (VNS); Federal Register CES 2019; Carmi 2019 OCD dTMS RCT (31109199); Ros 2020 CRED-nf (32176800). "See page" cells in the table replaced with these anchors |
+| neurohacking/noninvasive/index | 1 | 5 | K222101 (biofeedback, 17 Mar 2023), openFDA classification OLY (MEG), Kernel Flow 2 specs, Ros 2020 CRED-nf; table gained a US regulatory anchor column |
+
+Open-questions sections (three questions each, en+zh) added before "Limits", drawn only from content already on each page: ECoG, intracortical microstimulation, Utah array, DBS, focused ultrasound, RNS, tACS/tRNS, neurofeedback, bionic hands, cochlear implants, EMG pattern recognition, powered lower-limb prostheses, retinal prostheses, sensory feedback, spinal cord stimulation for walking, TMR and osseointegration.
+
+Verification:
+- All 297 unique PMIDs cited anywhere under neurohacking/ and bionic/ were checked with PubMed esummary: all resolved, none is marked as a retracted publication.
+- 116 non-PubMed URLs were re-checked with curl. The non-200 results fall into the known classes: bot-blocking 403/406 on publisher and news sites, 400 on accessdata.fda.gov (the same records resolve through openFDA: K191346 Blackrock subdural electrodes; P190009 OPRA), and timeouts on web.archive.org (the Wayback availability API confirms snapshots exist for both archived FDA press releases).
+- openFDA was queried again for tDCS ("tDCS", "direct current stimulation", "direct current"): only unrelated bone-growth stimulators came back, so the tDCS page's "not found in the records checked" wording stands.
+- Haptic suits: re-searched. The peer-reviewed papers found (a 2026 Nat Commun full-body electrical-stimulation suit for XR and therapy, 2025 haptic-vest obstacle-alert studies) are engineering or XR usability work, not clinical evidence, so haptic suits remain skipped.
