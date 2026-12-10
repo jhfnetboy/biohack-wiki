@@ -111,6 +111,17 @@ Cochlear implants and retinal prostheses are life-changing medical sensory devic
 | 2017–2022 | Workplace and payment chip adoption reports | AP; BBC |
 | 2018 | Eversense implantable CGM FDA approval (regulated contrast) | FDA |
 
+
+## Periodisation (for readers)
+
+| Era | Theme | Wiki anchors |
+| --- | --- | --- |
+| Pre-2010 | Sci-fi / theoretical cyborg; early medical prostheses | Cochlear boundary |
+| 2010s | Grinder magnets & RFID; VeriChip debates; workplace chips | Magnet; RFID; VeriChip; workplace |
+| 2020s | Consumer NFC payment implants; MRI conflict journalism; regulated gene therapies surge in parallel | Payment; MRI; Genetic domain |
+
+The genetic-medicine boom (Casgevy, AAV approvals) is **not** the same social movement as grinders—even when both appear under “human enhancement” headlines.
+
 ## Open questions
 
 - How should museums and journalists periodise “cyborg” from Clynes & Kline (1960) without collapsing cochlear medicine into grinder culture?
