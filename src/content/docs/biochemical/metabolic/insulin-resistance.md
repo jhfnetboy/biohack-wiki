@@ -24,6 +24,10 @@ sources:
     title: "González-González JG et al. (2022). HOMA-IR as a predictor of health outcomes: systematic review and meta-analysis. High Blood Press Cardiovasc Prev 29(6):547-564"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35909522/"
+    title: "Yan H et al. (2022). GLP-1 RAs and SGLT-2 inhibitors for IR in NAFLD: network meta-analysis. Front Endocrinol (Lausanne) 13:923606"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/3899825/"
     title: "Matthews DR et al. (1985). Homeostasis model assessment: insulin resistance and beta-cell function from fasting plasma glucose and insulin. Diabetologia 28(7):412-9"
     accessed: "2026-12-10"
@@ -81,6 +85,8 @@ Insulin resistance means tissues respond less well to insulin, often with higher
 Matthews et al. (1985) introduced homeostasis model assessment (HOMA): fasting glucose and insulin (or C-peptide) plugged into a feedback model yield estimates of insulin resistance and β-cell function. Against clamp methods, HOMA-IR correlated with euglycaemic-clamp estimates (Rs ≈ 0.88 in that paper) but with substantial imprecision (coefficients of variation around 30%). Wallace, Levy and Matthews (2004) later reviewed “use and abuse”: HOMA suits cohort and epidemiology work when insulin assays are robust; it is a poor substitute for isolating β-cell function alone or for individual clinical “optimisation” without context. Approximate formulae circulate more widely than the computer model.
 
 ## Evidence
+- **Yan et al. (2022).** Network meta-analysis of 25 RCTs (1 595 NAFLD patients) comparing GLP-1 receptor agonists and SGLT-2 inhibitors vs control for insulin-resistance and metabolic markers. After mean ~29 weeks, GLP-1 RAs improved HOMA-IR, visceral fat, weight, fasting glucose and triglycerides vs control; SGLT-2 inhibitors showed no statistically significant improvement on those IR-focused markers in the included NAFLD set; GLP-1 RAs beat SGLT-2 on visceral fat and triglycerides in head-to-head network contrasts. IR-as-endpoint framing for labelled metabolic drugs — not a longevity claim.
+
 
 - **González-González et al. (2022).** 38 studies, 215,878 participants. Higher HOMA-IR associated with incident T2DM (HR 1.87, 1.40–2.49), non-fatal MACE (HR 1.46, 1.08–1.97) and hypertension (HR 1.35, 1.15–1.59). No association with cancer mortality or fatal MACE in the available data; insufficient data for cancer incidence, dyslipidemia and NASH meta-analysis.
 - Related literature links insulin resistance measures to depression metabolic profiles (Fernandes 2022) and shows lifestyle metas that include HOMA-IR as an outcome (Patikorn 2021).

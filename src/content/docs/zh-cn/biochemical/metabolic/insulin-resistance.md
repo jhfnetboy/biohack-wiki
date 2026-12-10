@@ -25,6 +25,10 @@ sources:
     title: "González-González JG et al. (2022). HOMA-IR as a predictor of health outcomes: systematic review and meta-analysis. High Blood Press Cardiovasc Prev 29(6):547-564"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35909522/"
+    title: "Yan H et al. (2022). GLP-1 RAs and SGLT-2 inhibitors for IR in NAFLD: network meta-analysis. Front Endocrinol (Lausanne) 13:923606"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/3899825/"
     title: "Matthews DR et al. (1985). Homeostasis model assessment: insulin resistance and beta-cell function from fasting plasma glucose and insulin. Diabetologia 28(7):412-9"
     accessed: "2026-12-10"
@@ -80,6 +84,8 @@ sidebar:
 Matthews 等（1985）提出稳态模型评估（HOMA）：空腹血糖与胰岛素（或 C 肽）代入反馈模型，得到胰岛素抵抗与 β 细胞功能估计。相对钳夹，HOMA-IR 与正糖钳夹估计相关（该文 Rs ≈ 0.88），但变异系数约 30%。Wallace、Levy 与 Matthews（2004）综述“使用与滥用”：在胰岛素检测稳健时，HOMA 适合队列与流行病学；不宜孤立当作 β 细胞功能替代，也不宜作为个体“优化”目标而脱离临床语境。近似公式比计算机模型更常用。
 
 ## 证据
+- **Yan 等（2022）。** 25 项 RCT（1 595 名 NAFLD）网络荟萃：GLP-1 RA 与 SGLT-2 抑制剂 vs 对照对胰岛素抵抗与代谢标志。平均约 29 周后，GLP-1 RA 改善 HOMA-IR、内脏脂肪、体重、空腹血糖与甘油三酯；纳入的 NAFLD 集合中 SGLT-2 对上述 IR 焦点指标无统计学显著改善；网络对比中 GLP-1 RA 在内脏脂肪与甘油三酯上优于 SGLT-2。标签代谢药的 IR 终点框架——非长寿主张。
+
 
 - **González-González 等（2022）。** 38 项研究，215,878 人。更高 HOMA-IR 与新发 T2DM（HR 1.87）、非致命 MACE（HR 1.46）与高血压（HR 1.35）相关。癌症死亡与致命 MACE 无关联；癌症发病、血脂异常与 NASH 数据不足。
 - 相关文献把胰岛素抵抗指标与抑郁代谢谱联系（Fernandes 2022），生活方式荟萃亦常把 HOMA-IR 当结局（Patikorn 2021）。

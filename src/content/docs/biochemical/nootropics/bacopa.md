@@ -25,6 +25,18 @@ sources:
     title: "Kongkeaw C et al. (2014). Meta-analysis of RCTs on cognitive effects of Bacopa monnieri extract. J Ethnopharmacol 151(1):528-35"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38538390/"
+    title: "Delfan M et al. (2024). Bacopa monnieri on cognition and sleep in MCI: triple-blind RCT. Explore (NY) 20(5):102990"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41091332/"
+    title: "Lopresti AL et al. (2025). Bacumen Bacopa extract on cognition, stress, fatigue in healthy adults: RCT. Clin Drug Investig 45(12):967-982"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37592293/"
+    title: "Cave AE et al. (2023). Herbal/nutritional medicines for cognition in older adults with/without SCI: systematic review. Syst Rev 12(1):143"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/41640686/"
     title: "Feng X et al. (2025). Plant active substances and cognition in healthy older adults: NMA of RCTs. Front Pharmacol 16:1672171"
     accessed: "2026-12-10"
@@ -84,6 +96,10 @@ sidebar:
 | FDA-approved cognition drug? | No (supplement). | Regulator context |
 
 ## Human evidence
+- **Delfan et al. (2024).** Triple-blind RCT in mild cognitive impairment (n=62): Bacopa vs placebo over ~2 months assessed Montreal Cognitive Assessment and Pittsburgh Sleep Quality Index at baseline, 1 month and end. Authors report cognitive and sleep-quality signals versus control — small single-centre trial; **no regimen amounts reproduced.**
+- **Lopresti et al. (2025).** Parallel-group RCT (n=101, ages 40–70 with self-reported memory/attention complaints): standardised Bacopa extract (Bacumen) vs placebo for 12 weeks. Primary outcomes verbal learning, attention and working memory; secondary mood/fatigue and selected blood markers (BDNF, MDA, AChE). Independent modern healthy-adult evidence lane alongside older elderly RCTs.
+- **Cave et al. (2023).** Systematic review of herbal/nutritional medicines for cognition in older adults with and without subjective cognitive impairment (21 RCTs extracted). Places Bacopa among botanicals with mixed-quality trials — useful context that positive small RCTs do not yet equal dementia-prevention claims.
+
 
 - **Pase et al. (2012).** Systematic review of randomised controlled human trials of Bacopa for cognition — earlier qualitative synthesis preceding Kongkeaw meta-analysis.
 - **Kongkeaw et al. (2014).** Nine RCTs (518 subjects; 437 in meta-analysis). Bacopa shortened Trail Making B (−17.9 ms, −24.6 to −11.2) and reduced choice reaction time (−10.6 ms, −12.1 to −9.2). Authors conclude potential to improve cognition, particularly speed of attention, but call for large head-to-head trials with standardised preparations.
@@ -114,6 +130,8 @@ Bacopa (*Bacopa monnieri*) is an Ayurvedic memory herb. Modern RCTs usually test
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Bacopa extract can improve selected memory/attention measures | A | Kongkeaw 2014; Calabrese 2008 |
+| Delfan 2024 MCI cognition/sleep | B | Delfan 2024 |
+| Lopresti 2025 healthy adults Bacumen | B | Lopresti 2025 |
 | Bacopa treats dementia | Not established here | — |
 | Cross-trial cognitive endpoints consistently replicate | Not supported | Brimson 2021 |
 
