@@ -106,6 +106,14 @@ A polygenic score is a **weighted sum of common variants** associated with a tra
 
 Khera et al. (2018) showed that CAD PRS can place a larger share of adults into high relative-risk bins than rare monogenic CAD mutations—but that adult epidemiology finding does not license embryo selection or DTC “destiny” marketing.
 
+
+
+## Modeling: how little PGT-P may buy
+
+Lencz et al. (*eLife* 2021; PMID 34635206) modelled expected reduction in complex-disease risk after polygenic embryo screening for a **single** disease under a liability-threshold framework. A central result: **selection strategy** (how many embryos, how scores are ranked) strongly determines any projected utility. **Excluding only embryos with a very high PRS** achieves **minimal** risk reduction, whereas selecting the **lowest-PRS** embryo can yield larger relative reductions when enough viable embryos exist—still contingent on variance explained, embryo count, prevalence, parental scores/status, and pleiotropy risk. Companion commentary (Fletcher et al., “What’s the use?”, PMID 34635204) summarised that selecting embryos against many-gene traits has **few benefits** in theoretical frameworks. The authors confirmed predictions by simulating “virtual” couples/offspring from schizophrenia and Crohn’s case–control genomes.
+
+Independent clinical commentaries reinforce the same caution: Polyakov et al. (2022, *Human Reproduction*; PMID 35852518) framed embryo PRS as **not ready for prime time**, and Siermann et al. (2024; PMID 38879662) called PGT-P technology-driven rather than evidence-based. Together with Forzano (2022) and ACMG Grebe (2024), the modelling literature argues against routine clinical offering—not merely a paperwork delay.
+
 ## Embryo selection (PGT-P) — not recommended
 
 Forzano et al. (2022, European Society of Human Genetics-associated authors) argued that marketing PRS on IVF embryos is unproven and ethically problematic, noting limited utility and lack of clinical research in embryos. ACMG’s Social, Ethical and Legal Issues Committee (Grebe et al., *Genetics in Medicine* 2024; EurekAlert summary 23 Feb 2024) concluded there is **insufficient evidence of clinical utility** and **does not recommend** offering PGT-P as a clinical service until further research—including ethical examination—is done.

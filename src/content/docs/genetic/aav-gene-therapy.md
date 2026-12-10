@@ -125,6 +125,10 @@ Shieh et al. (*Lancet Neurol* 2023; NCT03199469) reported AAV8-*MTM1* (resamirig
 On **14 Nov 2025** FDA approved labeling that adds a **Boxed Warning** for serious liver injury and acute liver failure (including fatal outcomes), limits the indication to **ambulatory** DMD patients **4 years and older**, and removes the non-ambulatory indication after fatal acute liver failure reports in non-ambulatory pediatric males. Weekly liver tests for ≥3 months and proximity to medical care for ≥2 months post-infusion are among the labeled monitoring themes. A postmarketing observational study of about 200 patients was required.
 
 
+
+
+EMBARK long-term follow-up (PMID 42944976): patients treated in Part 1 with a single IV dose of **1.33×10¹⁴** vg/kg (n=64) showed, at 3 years post-infusion, a between-cohort least-squares mean difference of **4.39** points on North Star Ambulatory Assessment total score versus a matched propensity-score–weighted external control (n=143; nominal P=0.0002). **Functional signal does not cancel the 14 Nov 2025 FDA boxed warning and ambulatory-only indication**—fatal acute liver failure remains the governing safety limit for labelling.
+
 ## Mechanism and constraints
 
 AAV vectors are typically engineered as **replication-defective** particles carrying a therapeutic expression cassette in place of viral genes. After transduction, many clinical products rely on **episomal** expression rather than intentional genomic integration. Practical constraints include:
