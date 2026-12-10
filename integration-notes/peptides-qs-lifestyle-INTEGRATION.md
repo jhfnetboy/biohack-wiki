@@ -37,6 +37,7 @@ All pages exist in English and a Simplified-Chinese mirror (`zh-cn/...`). No Tha
 | Screen time and digital detox | lifestyle | 4 | New: Pieh 2025 randomised trial, Ramadhan 2024 detox meta-analysis, Zimmermann 2023 field experiment (null), Schmidt-Persson 2024 family trial; no screen-time limits |
 | Oxytocin (intranasal) | peptides | 8 | New: approved obstetric injection (label, Drugs@FDA) vs intranasal behavioural trials: Sikich 2021 NEJM autism trial negative, Bonnieux 2026 42-trial meta-analysis; nasal Syntocinon discontinued |
 | Afamelanotide (melanotan I) | peptides | 4 | New: FDA-approved implant for EPP (NDA 210797, 2019), Langendonk 2015 NEJM trials, label hypersensitivity and skin-monitoring warnings; distinguished from melanotan II |
+| Wearable illness detection | quantified-self | 5 | New: Mishra 2020, Alavi 2022, Mitratza 2022 systematic review, Temple 2023 influenza challenge, Phipps 2024 Oura-ring algorithms; alerts not specific to infection. Needs the proposed sidebar link below |
 
 Each has an en and a zh-cn version.
 
@@ -99,6 +100,7 @@ link('Stress & cortisol tracking', '压力与皮质醇追踪', 'การติ�
 link('Smart rings vs smartwatches', '智能戒指与智能手表', 'แหวนอัจฉริยะเทียบกับนาฬิกาอัจฉริยะ', 'quantified-self/smart-rings-vs-smartwatches'),
 link('Continuous ketone monitoring', '连续酮体监测', 'การตรวจคีโตนต่อเนื่อง', 'quantified-self/continuous-ketone-monitoring'),
 link('Wearable data privacy', '可穿戴数据隐私', 'ความเป็นส่วนตัวของข้อมูลสวมใส่', 'quantified-self/wearable-health-data-privacy'),
+link('Wearable illness detection', '可穿戴设备疾病检测', 'อุปกรณ์สวมใส่ตรวจจับการเจ็บป่วย', 'quantified-self/wearable-illness-detection'),
 ```
 
 Proposed new top-level groups: none required. Optional later split: "Environmental signals" (light, heat, cold, hypoxia, pressure) from generic "Lifestyle" — owner's layout decision.
@@ -125,6 +127,7 @@ Proposed new top-level groups: none required. Optional later split: "Environment
 | Afamelanotide (melanotan I) | 阿法诺肽（melanotan I） | Alpha-MSH analogue, melanocortin 1 receptor agonist; approved implant for erythropoietic protoporphyria. | see `peptides/afamelanotide` |
 | Greenspace exposure | 绿地暴露 | Contact with parks, forests and other green areas, studied for stress and health outcomes. | see `lifestyle/nature-exposure` |
 | Digital detox | 数字排毒 | Deliberate reduction of smartphone or social media use. | see `lifestyle/screen-time-digital-detox` |
+| Wearable illness detection | 可穿戴设备疾病检测 | Use of wearable signals (heart rate, temperature, activity) to flag possible infection, sometimes before symptoms. | see `quantified-self/wearable-illness-detection` |
 
 Earlier glossary suggestions (pulse oximetry, occult hypoxemia, HRV, VO2max, zone 2, time-restricted eating, circadian rhythm, brown adipose tissue, peptide, SPPS, GLP-1 agonist, kisspeptin, 503A compounding, evidence level, maturity, CoA, De Novo) are unchanged.
 

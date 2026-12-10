@@ -159,6 +159,7 @@ sources:
 - [周期追踪](/zh-cn/quantified-self/cycle-tracking/)
 - [Oura](/zh-cn/companies/oura/)
 - [压力与皮质醇追踪](/zh-cn/quantified-self/stress-cortisol-tracking/)
+- [可穿戴设备疾病检测](/zh-cn/quantified-self/wearable-illness-detection/)
 
 [^mi]: Miller DJ、Sargent C、Roach GD，Sensors 2022;22:6317。
 [^ka]: Kainec KA 等，Sensors 2024;24:635。

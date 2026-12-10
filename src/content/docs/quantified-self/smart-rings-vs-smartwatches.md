@@ -159,6 +159,7 @@ This page does not recommend a product, quotes no prices and cannot say which de
 - [Cycle tracking](/quantified-self/cycle-tracking/)
 - [Oura](/companies/oura/)
 - [Stress and cortisol tracking](/quantified-self/stress-cortisol-tracking/)
+- [Wearable illness detection](/quantified-self/wearable-illness-detection/)
 
 [^mi]: Miller DJ, Sargent C, Roach GD, Sensors 2022;22:6317.
 [^ka]: Kainec KA et al., Sensors 2024;24:635.

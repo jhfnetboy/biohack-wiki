@@ -1,0 +1,94 @@
+---
+title: "Wearable illness detection (infection early warning)"
+titleZh: "可穿戴设备疾病检测（感染早期预警）"
+description: "Can smartwatches and rings warn of infection before symptoms? Studies found early signals in heart rate and temperature, but detection rates vary widely and alerts have other triggers."
+entityType: "topic"
+domain: "quantified-self"
+domains:
+  - "quantified-self"
+aliases:
+  - "illness detection"
+  - "infection early warning"
+  - "wearable infection detection"
+evidenceLevel: "C"
+layer: "observe"
+goals:
+  - restore
+maturity: "research"
+regulatoryStatus: "This page found no regulatory clearance source for consumer illness-detection features; it does not assess device authorisation."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33208926/"
+    title: "Mishra T et al. (2020). Pre-symptomatic detection of COVID-19 from smartwatch data. Nat Biomed Eng 4:1208-1220"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34845389/"
+    title: "Alavi A et al. (2022). Real-time alerting system for COVID-19 and other stress events using wearable data. Nat Med 28:175-184"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35461692/"
+    title: "Mitratza M et al. (2022). The performance of wearable sensors in the detection of SARS-CoV-2 infection: a systematic review. Lancet Digit Health 4:e370-e383"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38783001/"
+    title: "Phipps J et al. (2024). Early adverse physiological event detection using commercial wearables: challenges and opportunities. NPJ Digit Med 7:136"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35759279/"
+    title: "Temple DS et al. (2023). Wearable Sensor-Based Detection of Influenza in Presymptomatic and Asymptomatic Individuals. J Infect Dis 227:864-872"
+    accessed: "2026-12-10"
+    type: "primary"
+---
+
+Some smartwatches and smart rings offer "illness" or "readiness" alerts based on changes in resting heart rate, heart rate variability, skin temperature and activity. The idea is that infections change these signals before symptoms appear. This page summarises studies of wearable-based early detection of respiratory infections. It is not medical advice, and a wearable alert is not a diagnosis.
+
+## At a glance
+
+| Question | Short answer | Source basis |
+| --- | --- | --- |
+| Can wearables detect infection before symptoms? | Often, in research settings: in one prospective study, alerts were generated for 67 of 84 infected participants (80%), with pre-symptomatic signals a median of 3 days before symptom onset. | Alavi 2022 |
+| How consistent are results? | Not very: a systematic review found detection accuracy (AUC) from 0.52 to 0.92, and pre-symptomatic detection from 20% to 88% of cases. | Mitratza 2022 |
+| Which signals change? | Increased heart rate most frequently, along with increased skin temperature and respiratory rate. | Mitratza 2022 |
+| Are alerts specific to infection? | No: stress, alcohol consumption and travel could also trigger alerts, at a lower mean frequency. | Alavi 2022 |
+
+## Key studies
+
+| Study | Design | Result as reported | Main limits |
+| --- | --- | --- | --- |
+| Mishra 2020 (*Nat Biomed Eng*) | Retrospective analysis of smartwatch data; 32 individuals infected with COVID-19 from a cohort of nearly 5,300 | 26 of 32 (81%) had alterations in heart rate, daily steps or time asleep; of 25 with symptom information, 22 were detected before or at symptom onset; a two-tiered warning system could have detected 63% of cases before symptom onset in real time.[^mis] | Retrospective; few infected cases. |
+| Alavi 2022 (*Nat Med*) | Prospective real-time smartwatch alerting system, 3,318 participants, 84 infected with SARS-CoV-2 | Alerts for pre-symptomatic and asymptomatic infection in 67 of 84 (80%); pre-symptomatic signals median 3 days before symptom onset; other infections, stress, alcohol and travel also triggered alerts.[^ala] | Alerts not specific; self-reported events. |
+| Mitratza 2022 (*Lancet Digit Health*) | Systematic review of wearable sensors for detecting SARS-CoV-2 infection | Accuracy of algorithmic models AUC 0.52–0.92; pre-symptomatic detection 20% to 88% of cases, from 14 days to 1 day before symptom onset; evidence still at an early stage.[^mit] | Limited number of studies; several authors employed by a wearable company. |
+| Temple 2023 (*J Infect Dis*) | Controlled influenza A (H3N2) challenge, 20 healthy adults, wearable ECG and activity sensors | Algorithm correctly identified 16 of 17 (94%) positive pre-symptomatic and asymptomatic individuals, on average 23 hours before symptom onset.[^tem] | Small, controlled challenge; needs validation in real-world cohorts. |
+| Phipps 2024 (*npj Digit Med*) | Algorithm study on Oura smart-ring data, 8,000+ participants, 1.3+ million hours | Pre-symptomatic COVID-19 detection ROC AUC 0.725 to 0.777 depending on correction techniques; detection of self-reported fever AUC 0.919 to 0.994; shortness of breath 0.574 to 0.635; early detection improved from an average of 3.5 to 4.1 days before a reported positive test.[^phi] | Self-reported labels; algorithm development study. |
+
+[^mis]: Mishra T et al., Nat Biomed Eng 2020;4:1208–1220.
+[^ala]: Alavi A et al., Nat Med 2022;28:175–184.
+[^mit]: Mitratza M et al., Lancet Digit Health 2022;4:e370–e383.
+[^tem]: Temple DS et al., J Infect Dis 2023;227:864–872.
+[^phi]: Phipps J et al., npj Digit Med 2024;7:136.
+
+## Controversies and open questions
+
+- **Non-specific alerts.** Alerts can be triggered by stress, alcohol and travel, so an alert does not mean infection.
+- **Wide range of accuracy.** Reported accuracy varies from near chance to high, depending on study, algorithm and population.
+- **Few controlled studies.** Mitratza 2022 noted that all 12 protocols described prospective studies not yet completed or published, including two randomised trials.
+- **Industry involvement.** Some review authors are employed by wearable companies; device-maker claims should be read with that in mind.
+- **Not a diagnosis.** These studies evaluate detection of physiological change, not clinical diagnosis.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Wearables can flag physiological changes around infection onset | C | Several observational and prospective studies |
+| Wearables detect infection before symptoms reliably | D | Detection rates vary widely (20% to 88%) |
+| Alerts are specific to infection | Not supported | Non-infection triggers reported |
+
+Grades follow the wiki's [evidence levels](/overview/evidence-and-safety/).
+
+## See also
+
+- [HRV](/quantified-self/hrv/)
+- [Consumer wearables: Oura, WHOOP, Apple Watch](/quantified-self/consumer-wearables/)
+- [Sleep tracking](/quantified-self/sleep-tracking/)
+- [Smart rings versus smartwatches](/quantified-self/smart-rings-vs-smartwatches/)
