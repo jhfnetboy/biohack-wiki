@@ -72,14 +72,14 @@ In this wiki, **grinder** refers to the DIY electronic body-modification communi
 | Question | Short answer | Evidence |
 | --- | --- | --- |
 | Who are grinders? | Practitioners of DIY electronic body modification; related to “insertables” research language. | Heffernan 2022; WIRED 2012 |
-| Signature project | Circadia 1.0 temperature/Bluetooth implant in Tim Cannon’s forearm (Oct 2013–Jan 2014). | Powerhouse; Guinness |
+| Signature project | Circadia 1.0 forearm temperature implant (Oct 2013–Jan 2014; Powerhouse **2019/27/1**). | Powerhouse; Guinness |
 | Community | Grindfest meetups (ABC 2025) showcase chips, magnets, prosthetics. | ABC |
 | Evidence for health benefit | Anecdotal / absent in controlled trials found for this page. | — |
 | Legal caution | Serious body mods by non-clinicians can be criminal despite consent (R v BM). | EWCA 2018 |
 
 ## Culture and milestones
 
-WIRED UK (2012) portrayed Lepht Anonym’s early self-surgery narratives and Grindhouse Wetware’s attempt to professionalise open-source implants (magnets, planned LED/compass projects). Powerhouse Museum documents **Circadia 1.0**, designed in Pittsburgh and implanted in Essen by Steve Haworth; Guinness recognises Cannon’s 2013 bio-monitoring implant. ABC News (2025) covers Grindfest in California, including practitioners with dozens of implants and clinicians warning about infection, MRI loss, and removal.
+WIRED UK (2012) portrayed Lepht Anonym’s early self-surgery narratives and Grindhouse Wetware’s attempt to professionalise open-source implants (magnets, planned LED/compass projects). Powerhouse Museum documents **Circadia 1.0** (object **2019/27/1**): designed in Pittsburgh, implanted in Cannon’s forearm in Essen (Oct 2013) by Steve Haworth, removed Jan 2014 after ~**three months** of body-temperature telemetry to a phone/iPad app with under-skin LEDs—museum text frames open-source DIY biosensing, not a regulated CGM. Guinness recognises Cannon’s 2013 bio-monitoring implant. ABC News (2025) covers Grindfest in California, including practitioners with dozens of implants and clinicians warning about infection, MRI loss, and removal.
 
 Heffernan et al. (2022) analyse why insertables provoke social pushback. Gangadharbatla (2020) surveys adoption factors for embedded tech (N=1063).
 
@@ -105,7 +105,7 @@ Neural interfaces such as Neuralink are **not** grinder toys; see [neurotech](/n
 
 ## Risks and regulation
 
-Infection, migration, coating failure, burns from batteries, and MRI incompatibility dominate clinician comments (ABC 2025; Fram 2020 for chips). [Biocompatibility and regulation](/cyborg/implant-biocompatibility-regulation/) summarises ISO 10993, EU Annex XVI, and R v BM. This wiki’s hard rule: **no how-to**.
+Infection, migration, coating failure, burns from batteries, and MRI incompatibility dominate clinician comments (ABC 2025; Fram 2020 for chips). [Biocompatibility and regulation](/cyborg/implant-biocompatibility-regulation/) summarises ISO 10993, EU Annex XVI, and **R v BM [2018] EWCA Crim 560** (22 Mar 2018): a Wolverhampton tattooist/body piercer who added “body modification” faced Section **18** Offences Against the Person Act 1861 counts for **ear removal**, **nipple removal**, and **tongue splitting**; customer consent was accepted as fact, but the Court of Appeal (Lord Burnett LCJ) held consent was **no defence** to those GBH charges and **dismissed** the appeal—new exceptions would need Parliament. The judgment notes the Crown had considered adding counts about **transdermal scalp implants** and inserting an object under the skin of a hand—procedures adjacent to grinder culture. This wiki’s hard rule: **no how-to**.
 
 
 

@@ -26,7 +26,7 @@ link('Sensory augmentation', '感官增强', 'เสริมประสาท�
 Existing: Overview + Grinder implants (upgraded from stub).
 
 Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
-`crispr-cas9`, `base-and-prime-editing`, `casgevy`, `aav-gene-therapy`, `in-vivo-editing`, `germline-editing-ethics`, `diy-gene-therapy`, `polygenic-scores`, `epigenetic-clocks`, `rna-therapeutics`, `zinc-finger-talens`, `editing-safety`, `gene-therapy-safety-history`, `epigenome-editing`, `mitochondrial-replacement-therapy`, `gene-doping`.
+`crispr-cas9`, `base-and-prime-editing`, `casgevy`, `aav-gene-therapy`, `in-vivo-editing`, `germline-editing-ethics`, `diy-gene-therapy`, `polygenic-scores`, `epigenetic-clocks`, `rna-therapeutics`, `zinc-finger-talens`, `editing-safety`, `gene-therapy-safety-history`, `epigenome-editing`, `mitochondrial-replacement-therapy`, `gene-doping`, `stem-cell-embryo-models`.
 
 ## Suggested company pages (optional, under `companies/`)
 

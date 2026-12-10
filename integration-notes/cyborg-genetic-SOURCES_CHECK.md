@@ -1,6 +1,6 @@
 # Sources check — enrich/cyborg-genetic
 
-Generated: 2026-12-10 18:39:37  (wave4 UK NEJM MRT births)
+Generated: 2026-12-10 18:47:13  (url sweep notes)
 
 Scope: genetic/, cyborg/, and company pages written in this enrichment (en + zh-cn).
 Method: HTTP HEAD/GET; PubMed ESummary for PMIDs; ClinicalTrials.gov API v2 for NCTs; Crossref for DOIs when present.
@@ -1410,3 +1410,147 @@ New/updated domain pages (EN+zh-cn): gene-therapy-safety-history, epigenome-edit
 
 - `genetic/mitochondrial-replacement-therapy` (+zh): McFarland PMID 40689593 + Hyslop PMID 40673696 — 22 PNT pathway, 8 live births, heteroplasmy undetectable–16%; US FDA bar retained. PubMed HTTP 203.
 
+
+
+## Wave6 append
+
+- Epigenome: Qian 2023 MECP2 Xi reactivation preclinical (PMID 36652535, Sci Transl Med)
+- Prior wave fixes: EN AAV EMBARK +4.39 NSAA body; PGT-P Lencz modeling restored; FDA DIY kit illegality quote
+
+
+
+## Wave7 append
+
+- MRT: NHMRC Australia phased introduction Oct 2022 (Maeve’s Law amendments overview) — WebFetch verified
+- AAV Luxturna: Maguire 2021 PMID 33798654 MLMT 1.7/2.4 at 4y/3y; 71% lowest-light pass
+- CRISPR pages: link to gene-therapy-safety-history
+
+
+
+## Wave8 append
+
+- Casgevy: Frangoul 2026 PMID 42274009 — ages 5–11; 8/8 TI and 8/8 VOC-free among ≥16 mo evaluable; all grade 3/4 AEs; 2 busulfan-related severe VOD, 1 death
+- Implant biocompatibility: sensory-augmentation see-also
+
+
+
+## Wave9 append — stem-cell embryo models
+
+- NEW `genetic/stem-cell-embryo-models` (+zh): Yanagida 2021 blastoid PMID 33957081; Oldak 2023 day-14 SEM PMID 37673118; Liu/Polo 2022; ISSCR 2021. All sources HTTP 200/203.
+
+
+
+## URL sweep notes (focus pages)
+
+- NHMRC mitochondrial-donation: curl egress 000; content verified via WebFetch tool (keep citation).
+- Intermittent FDA 401 / EurekAlert+ipscell 403 / some Wayback 000 — known; PubMed/DOI/primary regulators preferred when swapping.
+
+
+
+## Wave10 append — lentiviral safety history + gene-doping detection (2026-12-10 ~19:20 +07)
+
+- `genetic/gene-therapy-safety-history` (+zh): Cartier 2009 ALD lentiviral (PMID 19892975); Cavazzana-Calvo 2010 β-thalassaemia HMGA2 clone (PMID 20844535); Braun 2014 WAS γ-retroviral leukemias 7/10 (PMID 24622513); Aiuti 2013 lentiviral WAS polyclonal (PMID 23845947). All PubMed HTTP 203.
+- `genetic/gene-doping` (+zh): Baoutina 2010 EPO exon/exon-junction PCR (PMID 20463760); Beiter 2011 AAV blood detection 20 µl/56 d mouse, 200 µl human, n=327 field samples (PMID 20811468). PubMed HTTP 203. Deduped redundant Mesonzhnik paragraphs.
+
+
+## Wave11 append — SCID-X1 long-term cohorts (2026-12-10 ~19:25 +07)
+
+- `genetic/gene-therapy-safety-history` (+zh): Hacein-Bey-Abina *NEJM* 2010 PMID 20660403 — French n=9, median 9y, leukemia in 4 (1 death), sustained reconstitution in 7; Howe *JCI* 2008 PMID 18688286 — UK n=10 LMO2 T-ALL + NOTCH1/CDKN2A/STIL-TAL1. PubMed HTTP 203.
+
+
+## Wave12 append — WI Act 482 + CRISPRi foundation (2026-12-10 ~19:30 +07)
+
+- Merged `origin/main`; kept genetic `epigenetic-clocks` as Cellular pointer (EN+zh).
+- `cyborg/workplace-microchipping` (+zh): primary **2005 Wis. Act 482** PDF (WebFetch; curl egress 000) — §146.25 text, ≤$10,000/day forfeit.
+- `cyborg/verichip-and-medical-id` (+zh): same Act 482 primary + timeline/ethics cross-link.
+- `genetic/epigenome-editing` (+zh): Qi 2013 PMID 23452860 + Gilbert 2013 PMID 23849981 CRISPRi foundation (PubMed HTTP 203).
+
+
+## Wave13 append — PGT-P Karavani + payment adoption + DIY safety critique (2026-12-10 ~19:35 +07)
+
+- `genetic/polygenic-scores` (+zh): Karavani *Cell* 2019 PMID 31761530 — ≈2.5 cm / ≈2.5 IQ mean embryo-selection gains; top score ≠ tallest in most large families (PubMed 203).
+- `cyborg/payment-implants` (+zh): Gangadharbatla *Heliyon* 2020 PMID 32426543 — N=1,063 risk/privacy predictors for embedded-tech adoption.
+- `genetic/diy-gene-therapy` (+zh): explicit Gelsinger/SCID-X1 contrast via gene-therapy-safety-history + Raper PMID 14567964.
+
+
+## Wave14 append — Turley ESPS + North Sense detail + magnet framing (2026-12-10 ~19:40 +07)
+
+- `genetic/polygenic-scores` (+zh): Turley *NEJM* 2021 PMID 34192436 — ESPS predictive limits + unintended consequences (PubMed 203).
+- `cyborg/sensory-augmentation` (+zh): New Atlas 11 Jan 2017 verified detail — USB, bar piercings, no GPS/network, Haworth ~6 mo adaptation as press claim (HTTP 200; no prices listed).
+- `cyborg/magnet-implants` (+zh): Wishnitzer/Hameed/Harrison lineage framed as engineering/cultural not medical clearance.
+
+
+## Wave15 append — Hordeaux high-dose AAV NHP sinusoid injury (2026-12-10 ~19:35 +07)
+
+- `genetic/aav-gene-therapy` (+zh): Hordeaux *Mol Ther* 2024 PMID 38327046 — macaque ≥1×10¹⁴ GC/kg IV AAV: day-3 transaminitis/thrombocytopenia/complement; sinusoidal endothelial injury (PubMed 203).
+
+
+## Wave16 append — WHO DG Jul 2019 germline statement (2026-12-10 ~19:50 +07)
+
+- `genetic/germline-editing-ethics` (+zh): WHO news 26 Jul 2019 (HTTP 200) — Committee interim “irresponsible at this time” + DG Tedros acceptance; health-topics page restates; position paper listed as **6 pages** (ISBN 9789240030404).
+
+
+## Wave17 append — SIN SCID + Zolgensma TMA (2026-12-10 ~20:15 +07)
+
+- `genetic/gene-therapy-safety-history` (+zh): Hacein-Bey-Abina *NEJM* 2014 PMID 25295500 — SIN γ-retroviral SCID-X1 n=9; 7/8 T-cell recovery; leukemogenesis unknown at 12–39 mo; prior ~25% leukemia contrast (PubMed 203).
+- `genetic/aav-gene-therapy` (+zh): Day *Drug Safety* 2021 PMID 34383289 — 4 postmarketing TMA cases days 6–11; Chand *J Pediatr* 2021 PMID 33259859 — 3 infants TMA as of 1 Jul 2020 (PubMed 203).
+
+
+## Wave18 append — MRI ASTM/FDA + patisiran OLE (2026-12-10 ~20:20 +07)
+
+- `cyborg/mri-and-implants` (+zh): Shellock *Radiology* 2009 PMID 19789253; FDA guidance media/74201 (HTTP 200, ~1 MB) — ASTM F2503 MR Safe/Conditional/Unsafe.
+- `genetic/rna-therapeutics` (+zh): Adams *Lancet Neurol* 2021 PMID 33212063 — global OLE 12-mo interim mNIS+7 −4.0; AE/death counts (PubMed 203).
+
+
+## Wave19 append — RFID Fram clinic + Act 482; Urnov ZFN rates (2026-12-10 ~20:25 +07)
+
+- `cyborg/rfid-nfc-implants` (+zh): Fram 2020 dorsal first-web placement + fracture vignette; Wis. Act 482 primary.
+- `genetic/zinc-finger-talens` (+zh): Urnov *Nature* 2005 PMID 15806097 — >18% modified / ~7% biallelic IL2RG (PubMed 203).
+
+
+## Wave20 append — cochlear FDA MRI pathway detail (2026-12-10 ~20:35 +07)
+
+- `cyborg/cochlear-implants` (+zh): FDA CI MRI safety page (HTTP 200) — MR Conditional card; magnet reorient vs surgical removal vs bandaging kits; example field strengths 0.2/1.5/3.0T; contrast to unlabelled lifestyle implants.
+
+
+## Wave21 append — Elevidys FDA timeline + Bach-y-Rita + ISSCR Clark SEM (2026-12-10 ~20:40 +07)
+
+- `genetic/aav-gene-therapy` (+zh): FDA Jun 24 / Jul 18 / Nov 14 2025 Elevidys path — 2 non-ambulatory fatal ALF → 3 deaths + AAVrh74 platform revoke + LGMD hold → boxed warning ambulatory-only + ~200-patient PMR (FDA pages HTTP 200).
+- `cyborg/sensory-augmentation` (+zh): Bach-y-Rita et al. *Nature* 1969 PMID 5818337 tactile vision substitution; Bach-y-Rita & Kercel *Trends Cogn Sci* 2003 DOI 10.1016/j.tics.2003.10.013 (PubMed/Crossref).
+- `genetic/stem-cell-embryo-models` (+zh): Clark et al. *Stem Cell Reports* 2021 PMID 34048690 / PMC8190666 — Category 1B/2 integrated vs non-integrated; 14-day removed from blanket Cat 3; Cat 3B uterine transfer of human SEMs prohibited.
+
+
+## Wave22 append — GUIDE-seq detail + CRISPRoff specs + VeriChip vet sarcoma cases (2026-12-10 ~20:45 +07)
+
+- `genetic/editing-safety` (+zh): Tsai *Nat Biotechnol* 2015 PMID 25513782 — GUIDE-seq on 13 RGNs / 2 cell lines; most OT sites missed by then-computational/ChIP-seq; truncated gRNAs reduce OT DSBs (PubMed 203).
+- `genetic/epigenome-editing` (+zh): Nuñez *Cell* 2021 PMID 33838111 — single dCas9 fusion; DNA methylation + repressive histones; stem→neuron maintenance; silencing beyond CGIs (PubMed 203).
+- `cyborg/verichip-and-medical-id` (+zh): Vascellari *Vet Pathol* 2006 PMID 16846997 dog fibrosarcoma at microchip; Daly *J Feline Med Surg* 2008 PMID 18313963 cat adjacent fibrosarcoma (causation unclear) — framed as biocompatibility vigilance, not human cancer proof (PubMed 203).
+
+
+## Wave23 append — Warwick 2002 array + Circadia museum + ISO 10993 FDA 2023 (2026-12-10 ~20:45 +07)
+
+- `cyborg/cyborg-history` (+zh): Warwick *Arch Neurol* 2003 PMID 14568806 — median-nerve array Mar–Jun 2002; prosthetic force/slip feedback; NY↔Reading Internet control; wheelchair via hand open/close; explant for percutaneous fatigue (PubMed 203). Powerhouse Circadia 1.0 object 2019/27/1 — forearm temperature ~3 mo, LEDs, Essen Oct 2013 / Jan 2014 removal (HTTP 200).
+- `cyborg/implant-biocompatibility-regulation` (+zh): FDA Sept 2023 ISO 10993-1 guidance (Docket FDA-2013-D-0350) — risk-based testing decisions, chemical assessment, nanotech/absorbable, intact-skin (FDA page HTTP 200).
+
+
+## Wave24 append — Circadia object detail + R v BM judgment facts (2026-12-10 ~20:50 +07)
+
+- `cyborg/grinder-implants` (+zh): Powerhouse Circadia 1.0 object 2019/27/1 temperature/~3 mo/LEDs (HTTP 200); R v BM [2018] EWCA Crim 560 — ear/nipple/tongue; s.18 OAPA; consent no defence; appeal dismissed; scalp/hand implant counts considered (caselaw.nationalarchives.gov.uk HTTP 200).
+- `cyborg/implant-biocompatibility-regulation` (+zh): same R v BM primary judgment detail (Lord Burnett LCJ 22 Mar 2018).
+
+
+## Wave25 append — Jinek HNH/RuvC + Martin PRS disparities (2026-12-10 ~20:55 +07)
+
+- `genetic/crispr-cas9` (+zh): Jinek *Science* 2012 PMID 22745249 — crRNA:tracrRNA; HNH complementary / RuvC-like noncomplementary strand cleavage; single-guide chimera (PubMed 203).
+- `genetic/polygenic-scores` (+zh): Martin *Nat Genet* 2019 PMID 30926966 — clinical PRS several-fold more accurate in European ancestry; Eurocentric GWAS disparity risk (PubMed 203).
+
+
+## Wave26 append — Cong/Mali 2013 mammalian editing numbers (2026-12-10 ~20:55 +07)
+
+- `genetic/crispr-cas9` (+zh): Cong PMID 23287718 multiplex/nickase human+mouse; Mali PMID 23287722 AAVS1 rates 10–25%/8–13%/2–4% + ~190k gRNA resource (PubMed 203).
+
+
+## Wave27 append — PRECISE II Clarke + CRYSTAL-AF/CHAMPION numbers + Barrangou spacers (2026-12-10 ~21:00 +07)
+
+- `cyborg/implantable-sensors` (+zh): Christiansen PRECISE II Clarke 99.3% A+B; Sanna CRYSTAL-AF 8.9% vs 1.4% AF at 6 mo (PMID 24963567); Abraham CHAMPION HF hosp HR 0.70 / 39% reduction (PMID 21315441) (PubMed 203).
+- `genetic/crispr-cas9` (+zh): Barrangou *Science* 2007 PMID 17379808 spacer acquisition/specificity (PubMed 203).

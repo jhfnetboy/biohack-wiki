@@ -64,7 +64,7 @@ sidebar:
 
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
-| ZFN 突破 | Urnov 等（2005）展示设计型 ZFN 高效纠正内源人类基因。 | *Nature* |
+| ZFN 突破 | Urnov 2005：*IL2RG* ZFN HDR **>18%** 修饰细胞（无选择）；约 **7%** 双等位 | *Nature* |
 | TALEN 架构 | Miller 等（2011）报告高效 TALE 核酸酶架构；Hockemeyer 2011 用于人类多能细胞。 | *Nat Biotechnol* |
 | 人体 ZFN 试验 | Tebas 等（2014）：HIV 患者自体 CCR5-ZFN CD4 细胞；修饰细胞持久（估计半衰期 48 周）。 | *NEJM* |
 | 相对 CRISPR | 每个靶点需蛋白质再设计 vs 共用 Cas9 + 新向导 RNA。 | 领域史 |
@@ -75,7 +75,7 @@ ZFN 将工程化 Cys2His2 锌指 DNA 结合阵列与 FokI 核酸酶结构域融�
 
 ## 标志论文与临床笔记
 
-1. **Urnov 2005** — 设计型 ZFN 实现高效内源人类基因纠正（*Nature*）。
+1. **Urnov 2005** — 针对 *IL2RG* SCID-X1 突变的 ZFN 在无选择条件下使 **>18%** 人类细胞获得基因修饰；约 **7%** 在**两条** X 染色体上获得目标编辑（《Nature》；PMID 15806097）。该报告称人类 T 细胞中频率同样高。
 2. **Miller 2011** — 高效基因组编辑的 TALE 核酸酶架构（*Nat Biotechnol*）。
 3. **Hockemeyer 2011** — TALEN 工程改造人类多能细胞。
 4. **Tebas 2014（CCR5 ZFN，HIV）。** 输注 ZFN 修饰的自体 CD4 T 细胞：第 1 周中位 CD4 从 **448** 升至 **1517**/mm³（P&lt;0.001）；CCR5 修饰细胞占循环 CD4 的 **13.9%**，估计平均半衰期 **48 周**。治疗中断期间，修饰细胞下降慢于未修饰（−1.81 vs −7.25 细胞/天；P=0.02）。1 例严重不良事件归因于输血反应。该报告窗口内 4 例可评估患者中 1 例 HIV RNA 不可检出。
@@ -105,7 +105,7 @@ ZFN 与 TALEN 每个新靶点都需重新设计蛋白；CRISPR 用向导 RNA 重
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| ZFN 可在细胞中纠正内源人类基因 | A/D 桥接 | Urnov 2005 |
+| ZFN 可在无选择下高频纠正内源人类基因（Urnov SCID 模型 >18%） | A/D 桥接 | Urnov 2005 |
 | TALEN 实现高效基因组编辑架构 | A/方法 | Miller 2011；Hockemeyer 2011 |
 | CCR5-ZFN 修饰 T 细胞可在 HIV 感染者中持久 | A | Tebas 2014 |
 | CRISPR 后 ZFN/TALEN 完全过时 | 过强 | 仍有 niche 使用 |

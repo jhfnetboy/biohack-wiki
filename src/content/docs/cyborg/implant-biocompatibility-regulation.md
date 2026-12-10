@@ -21,7 +21,7 @@ lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
   - url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and"
-    title: "FDA. Use of International Standard ISO 10993-1, Biological evaluation of medical devices - Part 1 (guidance)"
+    title: "FDA (Sept 2023). Use of International Standard ISO 10993-1, Biological evaluation of medical devices - Part 1 (guidance; Docket FDA-2013-D-0350)"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and"
@@ -78,7 +78,7 @@ Putting hardware in the body raises materials, infection, imaging, and legal que
 
 ## Biocompatibility (ISO 10993)
 
-ISO 10993-1:2018 sets a framework for biological evaluation of medical devices based on nature and duration of body contact. FDA’s guidance explains how sponsors should use that standard in US submissions. Tests may include cytotoxicity, sensitisation, implantation effects, and others selected by risk analysis. **Passing a coating anecdote on a forum is not ISO 10993.**
+ISO 10993-1:2018 sets a framework for biological evaluation of medical devices based on nature and duration of body contact. FDA’s guidance *Use of International Standard ISO 10993-1…* (updated **September 2023**, Docket FDA-2013-D-0350) explains how sponsors should use that standard in US **PMA / HDE / IDE / 510(k) / De Novo** submissions for devices with direct or indirect body contact—aiming to judge whether materials pose an unacceptable adverse biological response. The 2023 update emphasises **risk-based** decisions on whether biocompatibility testing is needed, **chemical assessment** recommendations, test-article preparation for **submicron/nanotechnology** components and for **in situ polymerising / absorbable** materials, and recommendations when materials contact **intact skin** only. Tests may include cytotoxicity, sensitisation, implantation effects, and others selected by risk analysis. **Passing a coating anecdote on a forum is not ISO 10993.**
 
 ## Device regulation vs lifestyle chips
 
@@ -93,7 +93,7 @@ EU MDR **Annex XVI** lists product groups without an intended medical purpose th
 
 ## Consent and criminal law (England & Wales example)
 
-Commentaries on **R v BM [2018] EWCA Crim 560** explain that the Court of Appeal treated serious body modifications (ear removal, nipple removal, tongue splitting) performed by a tattooist as grievous bodily harm to which consent was no defence—unlike tattooing/piercing within recognised exceptions. Grinders should not assume “consent makes it legal” for invasive procedures outside medical practice.
+**R v BM [2018] EWCA Crim 560** (22 Mar 2018; Lord Burnett LCJ): a Wolverhampton tattooist and body piercer who added “body modification” faced Offences Against the Person Act 1861 **Section 18** counts for **ear removal**, **nipple removal**, and **tongue splitting**. The Crown accepted customer consent as fact; the legal question was whether consent could be a defence. The Court of Appeal held it could **not**, dismissed the appeal, and said creating a new exception for such procedures would be for **Parliament**—not a “natural extension” of tattooing/piercing. The judgment also records that prosecutors considered counts about **transdermal scalp implants** and inserting an object under the skin of a hand. Grinders should not assume “consent makes it legal” for invasive elective procedures outside medical practice.
 
 ## Coercion law (US example)
 
@@ -119,7 +119,7 @@ Clinicians quoted in ABC’s Grindfest coverage emphasise infection, inflammatio
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
-| Medical implants require structured biocompatibility evaluation | Regulatory standard | ISO 10993; FDA guidance |
+| Medical implants require structured biocompatibility evaluation | Regulatory standard | ISO 10993; FDA Sept 2023 guidance |
 | Some US states prohibit forced implants | Legal fact | Wisconsin 2006 |
 | Consent always legalises serious DIY surgery in England & Wales | False per R v BM commentaries | Case law summaries |
 
@@ -145,6 +145,8 @@ EU MDR **Annex XVI** can pull some non-medical products into device-like rules w
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It is not legal advice.
 
 ## See also
+
+- [Sensory augmentation](/cyborg/sensory-augmentation/)
 
 - [RFID and NFC implants](/cyborg/rfid-nfc-implants/)
 - [Grinder implants](/cyborg/grinder-implants/)

@@ -21,7 +21,7 @@ lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
   - url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and"
-    title: "FDA. Use of International Standard ISO 10993-1, Biological evaluation of medical devices - Part 1 (guidance)"
+    title: "FDA (Sept 2023). Use of International Standard ISO 10993-1, Biological evaluation of medical devices - Part 1 (guidance; Docket FDA-2013-D-0350)"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/use-international-standard-iso-10993-1-biological-evaluation-medical-devices-part-1-evaluation-and"
@@ -76,7 +76,7 @@ sidebar:
 
 ## 生物相容性（ISO 10993）
 
-医疗器械制造商按接触类型与时长映射试验。消费级植入卖家未必发表同等数据包。
+ISO 10993-1:2018 按与身体接触的性质与时长建立医疗器械生物学评价框架。FDA 指导《Use of International Standard ISO 10993-1…》（**2023 年 9 月**更新，Docket FDA-2013-D-0350）说明申办方在美国 **PMA / HDE / IDE / 510(k) / De Novo** 申报中，对直接或间接接触人体的器械如何使用该标准——判断材料是否可能导致不可接受的不良生物学反应。2023 更新强调以**风险为基础**决定是否需要生物相容性测试、**化学评估**建议、**亚微米/纳米技术**组件与**原位聚合/可吸收**材料的试样制备，以及仅接触**完整皮肤**时的建议。测试可包括细胞毒性、致敏、植入效应等，由风险分析选定。**论坛上的涂层轶事不等于 ISO 10993。**
 
 ## 器械监管 vs 生活方式芯片
 
@@ -89,7 +89,7 @@ FDA II 类路径存在于患者识别应答器（21 CFR 880.6300）。欧盟 MDR
 
 ## 同意与刑法（英格兰与威尔士例）
 
-R v BM 确认某些严重身体改造即使有同意也可起诉——对非临床植入师与顾客是关键信号。
+**R v BM [2018] EWCA Crim 560**（2018-03-22；首席法官 Burnett）：伍尔弗汉普顿纹身/穿刺师增设“身体改造”后，因**割耳**、**割乳头**与**分舌**面临 1861 年《侵害人身罪法》第 **18** 条控罪。检方接受顾客同意为事实；法律争点是同意能否抗辩。上诉法院裁定**不能**，驳回上诉，并称为此类程序创设新例外须由**议会**——并非纹身/穿刺的“自然延伸”。判决还记载检方曾考虑就**头皮透皮植入**与手部皮下置入物追加罪状。Grinder 不应假设“有同意就合法”适用于医疗执业外的侵入性选修操作。
 
 ## 胁迫法（美国例）
 
@@ -138,6 +138,8 @@ R v BM 确认某些严重身体改造即使有同意也可起诉——对非临�
 本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
 
 ## 另见
+
+- [感官增强](/zh-cn/cyborg/sensory-augmentation/)
 
 - [赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)
 - [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)

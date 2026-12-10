@@ -71,14 +71,14 @@ Grinders 是 DIY 身体黑客，植入非神经装置——磁体、NFC 芯片�
 | 问题 | 简答 | 证据 |
 | --- | --- | --- |
 | 谁是 grinders？ | DIY 电子身体改造实践者；与 “insertables” 研究用语相关。 | Heffernan 2022；WIRED 2012 |
-| 标志项目 | Circadia 1.0 温度/蓝牙植入，Tim Cannon 前臂（2013-10 至 2014-01）。 | Powerhouse；吉尼斯 |
+| 标志项目 | Circadia 1.0 前臂体温植入（2013-10 至 2014-01；Powerhouse **2019/27/1**）。 | Powerhouse；吉尼斯 |
 | 社区 | Grindfest 聚会（ABC 2025）展示芯片、磁体、假肢。 | ABC |
 | 健康获益证据 | 逸事性 / 本页未找到对照试验。 | — |
 | 法律警示 | 非临床人员的严重身体改造即使有同意也可能构成犯罪（R v BM）。 | EWCA 2018 |
 
 ## 文化与节点
 
-WIRED UK（2012）描绘 Lepht Anonym 早期自我手术叙事，以及 Grindhouse Wetware 试图把开源植入专业化（磁体、计划中的 LED/指南针项目）。Powerhouse 博物馆记录 **Circadia 1.0**，于匹兹堡设计、由 Steve Haworth 在埃森植入；吉尼斯认定 Cannon 2013 生物监测植入。ABC News（2025）报道加州 Grindfest，包括拥有数十枚植入的实践者，以及临床医生对感染、MRI 损失与取出的警告。
+WIRED UK（2012）描绘 Lepht Anonym 早期自我手术叙事，以及 Grindhouse Wetware 试图把开源植入专业化（磁体、计划中的 LED/指南针项目）。Powerhouse 博物馆记录 **Circadia 1.0**（藏品 **2019/27/1**）：匹兹堡设计，2013 年 10 月由 Steve Haworth 在埃森植入 Cannon 前臂，约 **三个月**体温遥测至手机/iPad 并有皮下 LED，2014 年 1 月取出——博物馆文本定位开源 DIY 生物传感，而非受监管 CGM。吉尼斯认定 Cannon 2013 生物监测植入。ABC News（2025）报道加州 Grindfest，包括拥有数十枚植入的实践者，以及临床医生对感染、MRI 损失与取出的警告。
 
 Heffernan 等（2022）分析 insertables 为何引发社会反弹。Gangadharbatla（2020）调查嵌入技术接受因素（N=1063）。
 
@@ -104,7 +104,7 @@ Neuralink 等神经接口**不是** grinder 玩具；见[神经科技](/zh-cn/ne
 
 ## 风险与监管
 
-感染、游走、涂层失效、电池灼伤与 MRI 不相容主导临床医生评论（ABC 2025；芯片见 Fram 2020）。[生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)汇总 ISO 10993、欧盟附件 XVI 与 R v BM。本站硬规则：**无操作说明**。
+感染、游走、涂层失效、电池灼伤与 MRI 不相容主导临床医生评论（ABC 2025；芯片见 Fram 2020）。[生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)汇总 ISO 10993、欧盟附件 XVI 与 **R v BM [2018] EWCA Crim 560**（2018-03-22）：伍尔弗汉普顿纹身/穿刺师增设“身体改造”服务后，因**切除耳朵**、**切除乳头**与**分舌**面临 1861 年《侵害人身罪法》第 **18** 条故意重伤罪控；顾客同意作为事实被接受，但上诉法院（首席法官 Burnett）裁定同意**不能**作为这些重伤罪的抗辩，并**驳回**上诉——新例外须由议会创设。判决提及检方曾考虑追加**头皮透皮植入**与手部皮下置入物相关罪状——与 grinder 文化相邻。本站硬规则：**无操作说明**。
 
 
 

@@ -89,10 +89,13 @@ ASO 结合转录本以调节剪接或促进降解。siRNA（RNAi）利用 RISC �
 | --- | --- | --- | --- |
 | Nusinersen ENDEAR | 婴儿型 SMA vs 假手术 | 最终运动里程碑应答 **37/73（51%）** vs **0/37**；死亡/永久通气 HR **0.53**（P=0.005）；死亡 HR **0.37**（P=0.004） | Finkel *NEJM* 2017 |
 | Patisiran APOLLO | hATTR 多神经病；n=225（148/77） | 18 月 mNIS+7 LS 均值 **−6.0** vs **+28.0**（差 **−34.0**；P&lt;0.001）；Norfolk QOL-DN 差 **−21.1**（P&lt;0.001） | Adams *NEJM* 2018 |
+| Patisiran 全球 OLE | 开放标签延长期；12 月中期 | APOLLO-patisiran 相对原研究基线 mNIS+7 均值变化 **−4.0**（95% CI −7.7 至 −0.3）；输液反应常见；原安慰剂亚组疾病负担更高、死亡更多 | Adams *Lancet Neurol* 2021 |
 | Inclisiran ORION-10 / 11 | 最大他汀下高 LDL-C；n=1561 / 1617 | 第 510 天 LDL-C ↓ **52.3%**（95% CI 48.8–55.7）/ **49.9%**（46.6–53.1）对安慰剂 | Ray *NEJM* 2020 |
 
 EMA 对 Spinraza、Onpattro 与 Leqvio 的 EPAR 记录了这些模态的欧洲上市许可（2026-12-10 打开）。
 
+
+Adams 等（《Lancet Neurol》2021；PMID 33212063）报告全球开放标签延长期 **12 个月**中期结果：从 APOLLO 继续用 patisiran 者，相对原研究基线的 mNIS+7 均值变化为 **−4.0**（95% CI −7.7 至 −0.3）；原安慰剂组转入活性药后也有改善。**204/211（97%）** 报告不良事件；**82（39%）** 严重不良事件；**23（11%）** 死亡——原安慰剂组进入时疾病负担更高、死亡更频繁。最常见治疗相关 AE 为轻中度输液相关反应。作者将中期结果表述为在可接受安全谱下维持疗效，仍需更长随访——不是 DIY RNAi 配方。
 
 ## 模态对比（高层）
 
@@ -121,6 +124,7 @@ Alnylam（RNAi）、Ionis（ASO）以及 Novartis（inclisiran）等伙伴主导
 | --- | --- | --- |
 | Nusinersen 相对假手术改善婴儿 SMA 运动里程碑与生存 | A | Finkel 2017 |
 | Patisiran 相对安慰剂改善 hATTR 神经病变评分 | A | Adams 2018 |
+| Patisiran OLE 中期在 12 个月维持 mNIS+7 改善 | A | Adams 2021 |
 | Inclisiran 在第 510 天使 LDL-C 相对安慰剂约降 50% | A | Ray 2020 |
 | 获批 RNA 药等同基因组编辑器 | 错误 | 机制 / 标签 |
 

@@ -41,6 +41,10 @@ sources:
     title: "FDA. Advisory on Legal Restrictions on the Use of Mitochondrial Replacement Techniques…"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://www.nhmrc.gov.au/mitochondrial-donation"
+    title: "NHMRC. Mitochondrial donation — Australia phased introduction (Maeve’s Law era overview)"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/40689593/"
     title: "McFarland R et al. (2025). Mitochondrial Donation in a Reproductive Care Pathway for mtDNA Disease. N Engl J Med 393(5):461-468"
     accessed: "2026-12-10"
@@ -118,6 +122,12 @@ McFarland et al. and Hyslop et al. (July 2025; PMID 40689593 / 40673696) reporte
 | Follow-up events | One child: hyperlipidemia + arrhythmia (mother had gestational hyperlipidemia; both responded to treatment); one: infant myoclonic epilepsy with spontaneous remission; normal developmental progress at report | McFarland 2025 |
 
 That moves MRT from “preclinical + single case report” to **series live-birth evidence under a national licence**—still not a zero-risk guarantee, and still contrasting with the US appropriations bar on clinical MRT research.
+
+
+
+## Australia — phased introduction (2022 amendments)
+
+NHMRC’s mitochondrial donation overview states that in **October 2022** the Australian Parliament amended the *Research Involving Human Embryos Act 2002* and the *Prohibition of Human Cloning for Reproduction Act 2002* to allow **phased** introduction: first research/training including a clinical research trial, then human reproductive use subject to trial outcomes and further regulatory amendments, under a licensing scheme. NHMRC cites Australian severe mitochondrial disease incidence of about **1 in 5,000 to 1 in 10,000** people over a lifetime. This is a third national model alongside UK HFEA licensing and the US FDA appropriations bar—not a DIY pathway.
 
 ## United States — clinical MRT research barred by appropriations rider
 

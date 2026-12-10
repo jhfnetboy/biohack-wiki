@@ -43,6 +43,10 @@ sources:
     title: "Frangoul H et al. (2024). Exagamglogene Autotemcel for Severe Sickle Cell Disease. N Engl J Med 390(18):1649-1662"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42274009/"
+    title: "Frangoul H et al. (2026). Exa-cel in Children with TDT or SCD (ages 5–11). N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38657265/"
     title: "Locatelli F et al. (2024). Exagamglogene Autotemcel for Transfusion-Dependent β-Thalassemia. N Engl J Med 390(18):1663-1676"
     accessed: "2026-12-10"
@@ -110,6 +114,12 @@ MHRA’s November 2023 interim figures were 28/29 (97%) SCD patients free of sev
 ## Conditioning and residual risk
 
 Exa-cel efficacy comes with **myeloablative busulfan** conditioning risks familiar from autologous transplant: cytopenias, infection, infertility counselling themes, and secondary malignancy vigilance. Frangoul 2024 and Locatelli 2024 reported safety resembling myeloablative autologous transplant and no cancers in those reports’ windows—but long-term registries remain essential. Bluebird’s Lyfgenia carries a boxed warning for hematologic malignancy (lentiviral integrating vector)—a distinct modality risk highlighted in the same FDA SCD announcement day.
+
+
+### Children 5–11 years (CLIMB THAL-141 / SCD-151)
+
+Frangoul et al. (*NEJM* 2026; PMID 42274009) reported ongoing Phase 3 open-label studies of exa-cel in children **5 to 11** years after PK-adjusted busulfan myeloablation. **15** children with TDT and **11** with SCD received exa-cel (median follow-up **16.0** and **16.9** months). Among those followed ≥16 months, **8/8** TDT children were transfusion-independent and **8/8** SCD children were free of vaso-occlusive crises (remaining participants not yet evaluable). **All** children had ≥1 grade 3 or 4 adverse event; **2** TDT children had severe veno-occlusive liver disease assessed as related to busulfan, **1 of whom died**. Efficacy signals in evaluable children sit beside conditioning-dominant toxicity—including a fatal VOD case—in the same report.
+
 ## Controversies and risks
 
 - **Myeloablation toxicity** (cytopenias, mucositis, infection risk) dominates acute safety.
