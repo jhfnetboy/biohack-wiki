@@ -115,9 +115,9 @@ Grindhouse’s Circadia 1.0 (2013) was an open-source temperature/Bluetooth expe
 
 ## Open questions
 
-- How do long-term accuracy and replacement-cycle data for implantable CGMs compare with factory-calibrated transcutaneous sensors in real-world use?
-- Will multi-analyte implants (beyond glucose) clear regulators before consumer “grinder” multi-sensors claim similar functions without evidence?
-- What privacy rules should apply when an implant streams continuous physiologic data to a vendor cloud?
+- Will fully implantable CGM accuracy at day 90+ continue to match outpatient fingerstick/reference performance in broader populations?
+- How should radiology workflows flag fluorescence/electronics implants differently from passive NFC glass tags?
+- Can post-market registries quantify explant rates for Eversense-class sensors without becoming marketing?
 
 
 ## Limits
