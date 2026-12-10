@@ -70,6 +70,14 @@ sources:
     title: "Metzger SL et al. (2022). Generalizable spelling using a speech neuroprosthesis in an individual with severe limb and vocal paralysis. Nat Commun"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20416377/"
+    title: "Repantis D et al. (2010). Modafinil and methylphenidate for neuroenhancement in healthy individuals: A systematic review. Pharmacol Res"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25591060/"
+    title: "Ilieva IP et al. (2015). Prescription Stimulants' Effects on Healthy Inhibitory Control, Working Memory, and Episodic Memory: A Meta-analysis. J Cogn Neurosci"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/19211469/"
     title: "Kuiken TA et al. (2009). Targeted muscle reinnervation for real-time myoelectric control of multifunction artificial arms. JAMA"
     accessed: "2026-12-10"
@@ -96,6 +104,14 @@ sources:
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/24066744/"
     title: "Hargrove LJ et al. (2013). Robotic leg control with EMG decoding in an amputee with nerve transfers. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25830889/"
+    title: "Collins SH et al. (2015). Reducing the energy cost of human walking using an unpowered exoskeleton. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36224415/"
+    title: "Slade P et al. (2022). Personalizing exoskeleton assistance while walking in the real world. Nature"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/14568806/"
@@ -534,10 +550,18 @@ sources:
     title: "Kox M et al. (2014). Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans. Proc Natl Acad Sci U S A"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29754952/"
+    title: "Sutton EF et al. (2018). Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes. Cell Metab"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32986097/"
+    title: "Lowe DA et al. (2020). Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial. JAMA Intern Med"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
-本页是跨领域的里程碑研究库，目前收录 **131 篇** 研究，覆盖 11 个领域。每条都给出作者、年份、期刊、PMID 与 DOI（均可点击核实）、设计、一段结果、意义和证据等级。数字只来自 2026-12-10 打开过的 PubMed 摘要，写成原文的样子。本页不给剂量、疗程、植入或注射操作，也不提供购买渠道。
+本页是跨领域的里程碑研究库，目前收录 **137 篇** 研究，覆盖 11 个领域。每条都给出作者、年份、期刊、PMID 与 DOI（均可点击核实）、设计、一段结果、意义和证据等级。数字只来自 2026-12-10 打开过的 PubMed 摘要，写成原文的样子。本页不给剂量、疗程、植入或注射操作，也不提供购买渠道。
 
 ## 怎么读这一页
 
@@ -547,7 +571,7 @@ sidebar:
 
 领域页：[神经黑客与脑机接口](/zh-cn/neurohacking/)。
 
-深度页面：[BrainGate：皮层内脑机接口](/zh-cn/studies/braingate/)；[语音神经假体，2021–2025](/zh-cn/studies/speech-neuroprostheses/)；[用于行走的脑脊接口（Lorach 2023）](/zh-cn/studies/lorach-brain-spine-interface/)
+深度页面：[BrainGate：皮层内脑机接口](/zh-cn/studies/braingate/)；[语音神经假体，2021–2025](/zh-cn/studies/speech-neuroprostheses/)；[用于行走的脑脊接口（Lorach 2023）](/zh-cn/studies/lorach-brain-spine-interface/)；[健康成人的认知增强：兴奋剂、莫达非尼、肌酸、咖啡因加茶氨酸与脑训练](/zh-cn/studies/cognitive-enhancement-healthy-adults/)
 
 - **Hochberg LR et al. (2006).** Neuronal ensemble control of prosthetic devices by a human with tetraplegia. *Nature* 442:164–71.  
   [PMID 16838014](https://pubmed.ncbi.nlm.nih.gov/16838014/) · [DOI](https://doi.org/10.1038/nature04970) · 证据等级 B（人体观察性或无对照）
@@ -684,11 +708,29 @@ sidebar:
 
   意义：脑机接口交流的拼写途径；仅一名参与者。
 
+- **Repantis D et al. (2010).** Modafinil and methylphenidate for neuroenhancement in healthy individuals: A systematic review. *Pharmacol Res* 62:187–206.  
+  [PMID 20416377](https://pubmed.ncbi.nlm.nih.gov/20416377/) · [DOI](https://doi.org/10.1016/j.phrs.2010.04.002) · 证据等级 A（人体随机试验）
+
+  设计：健康个体中莫达非尼和哌甲酯的系统综述与荟萃分析
+
+  结果：预期高于实际效果。哌甲酯改善记忆；莫达非尼改善休息良好者的注意力，并在睡眠剥夺者中维持清醒和执行功能，但无法阻止更长时间睡眠剥夺后的表现下降。
+
+  意义：对“聪明药”的冷静起点；这些是处方药。
+
+- **Ilieva IP et al. (2015).** Prescription Stimulants' Effects on Healthy Inhibitory Control, Working Memory, and Episodic Memory: A Meta-analysis. *J Cogn Neurosci* 27:1069–89.  
+  [PMID 25591060](https://pubmed.ncbi.nlm.nih.gov/25591060/) · [DOI](https://doi.org/10.1162/jocn_a_00776) · 证据等级 A（人体随机试验）
+
+  设计：对 48 项研究、1,409 名参与者的荟萃分析：健康人使用哌甲酯和苯丙胺
+
+  结果：对抑制控制和短期情景记忆有小而显著的效应，对延迟情景记忆有中等效应；工作记忆和长期记忆结果存在发表偏倚。
+
+  意义：总体效应可能不大；使用者获得的可能更多是精力和动力，而不是认知。
+
 ## 仿生与外骨骼
 
 领域页：[仿生与外骨骼](/zh-cn/bionic/)。
 
-深度页面：[靶向肌肉神经移植：用于假肢控制与疼痛的神经转移](/zh-cn/studies/targeted-muscle-reinnervation/)；[仿生肢体中的感觉反馈](/zh-cn/studies/sensory-feedback-bionic-limbs/)
+深度页面：[靶向肌肉神经移植：用于假肢控制与疼痛的神经转移](/zh-cn/studies/targeted-muscle-reinnervation/)；[仿生肢体中的感觉反馈](/zh-cn/studies/sensory-feedback-bionic-limbs/)；[外骨骼与动力假肢：研究测量了什么](/zh-cn/studies/exoskeletons-and-powered-prostheses/)
 
 - **Kuiken TA et al. (2009).** Targeted muscle reinnervation for real-time myoelectric control of multifunction artificial arms. *JAMA* 301:619–28.  
   [PMID 19211469](https://pubmed.ncbi.nlm.nih.gov/19211469/) · [DOI](https://doi.org/10.1001/jama.2009.116) · 证据等级 B（人体观察性或无对照）
@@ -753,11 +795,29 @@ sidebar:
 
   意义：说明神经转移也适用于腿部假肢。仅一名患者。
 
+- **Collins SH et al. (2015).** Reducing the energy cost of human walking using an unpowered exoskeleton. *Nature* 522:212–5.  
+  [PMID 25830889](https://pubmed.ncbi.nlm.nih.gov/25830889/) · [DOI](https://doi.org/10.1038/nature14288) · 证据等级 B（人体观察性或无对照）
+
+  设计：健康使用者无动力踝外骨骼的实验室研究
+
+  结果：该离合器加弹簧装置使步行代谢成本降低 7.2 ± 2.6%，且没有电或化学能源。
+
+  意义：说明无需电池也可节能；仅限健康志愿者。
+
+- **Slade P et al. (2022).** Personalizing exoskeleton assistance while walking in the real world. *Nature* 610:277–282.  
+  [PMID 36224415](https://pubmed.ncbi.nlm.nih.gov/36224415/) · [DOI](https://doi.org/10.1038/s41586-022-05191-1) · 证据等级 B（人体观察性或无对照）
+
+  设计：便携式踝外骨骼的实验：用可穿戴传感器在真实世界行走中优化
+
+  结果：一小时优化使自选速度提高 9 ± 4%，每段距离的能量消耗比普通鞋降低 17 ± 5%；跑步机上降低 23 ± 8%。
+
+  意义：最大的效应来自个体化调校，而不是设备本身。
+
 ## 植入与赛博格
 
 领域页：[植入与赛博格](/zh-cn/cyborg/)。
 
-深度页面：[人工耳蜗：最成功的神经假体](/zh-cn/studies/cochlear-implants/)；[视网膜假体：Argus II、Alpha AMS 与 PRIMA](/zh-cn/studies/retinal-prostheses/)
+深度页面：[人工耳蜗：最成功的神经假体](/zh-cn/studies/cochlear-implants/)；[视网膜假体：Argus II、Alpha AMS 与 PRIMA](/zh-cn/studies/retinal-prostheses/)；[闭环胰岛素输注（人工胰腺）与连续血糖监测：随机试验证据](/zh-cn/studies/closed-loop-insulin-delivery/)
 
 - **Warwick K et al. (2003).** The application of implant technology for cybernetic systems. *Arch Neurol* 60:1369–73.  
   [PMID 14568806](https://pubmed.ncbi.nlm.nih.gov/14568806/) · [DOI](https://doi.org/10.1001/archneur.60.10.1369) · 证据等级 B（人体观察性或无对照）
@@ -1633,7 +1693,7 @@ sidebar:
 
 领域页：[生活方式：运动、睡眠、热、断食与饮食](/zh-cn/lifestyle/)。
 
-深度页面：[Laukkanen 2015：桑拿与死亡率](/zh-cn/studies/laukkanen-2015-sauna/)；[FINGER 与 U.S. POINTER：多领域生活方式试验](/zh-cn/trials/finger-us-pointer/)；[睡眠时长、死亡率与代谢](/zh-cn/studies/sleep-duration-and-health/)；[冷暴露试验](/zh-cn/studies/cold-exposure-trials/)
+深度页面：[Laukkanen 2015：桑拿与死亡率](/zh-cn/studies/laukkanen-2015-sauna/)；[FINGER 与 U.S. POINTER：多领域生活方式试验](/zh-cn/trials/finger-us-pointer/)；[睡眠时长、死亡率与代谢](/zh-cn/studies/sleep-duration-and-health/)；[冷暴露试验](/zh-cn/studies/cold-exposure-trials/)；[限时进食：进食时间窗的随机试验](/zh-cn/studies/time-restricted-eating/)
 
 - **Laukkanen T et al. (2015).** Association between sauna bathing and fatal cardiovascular and all-cause mortality events. *JAMA Intern Med* 175:542–8.  
   [PMID 25705824](https://pubmed.ncbi.nlm.nih.gov/25705824/) · [DOI](https://doi.org/10.1001/jamainternmed.2014.8187) · 证据等级 B（人体观察性或无对照）
@@ -1787,6 +1847,24 @@ sidebar:
   结果：训练组在内毒素后肾上腺素更高，IL-10 升高更快更高，TNF-α、IL-6 和 IL-8 更低。
 
   意义：关于该组合方法的小型机制实验；无法区分冷暴露与呼吸、冥想的各自作用。
+
+- **Sutton EF et al. (2018).** Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes. *Cell Metab* 27:1212–1221.e3.  
+  [PMID 29754952](https://pubmed.ncbi.nlm.nih.gov/29754952/) · [DOI](https://doi.org/10.1016/j.cmet.2018.04.010) · 证据等级 A（人体随机试验）
+
+  设计：糖尿病前期男性随机交叉受控喂养试验：早期限时进食（6 小时窗）对 12 小时窗，各 5 周
+
+  结果：早期限时进食改善了胰岛素敏感性、β 细胞反应性、血压、氧化应激和食欲，且喂养量维持体重。
+
+  意义：在小型受控喂养试验中显示了不依赖体重下降的效应。
+
+- **Lowe DA et al. (2020).** Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial. *JAMA Intern Med* 180:1491–1499.  
+  [PMID 32986097](https://pubmed.ncbi.nlm.nih.gov/32986097/) · [DOI](https://doi.org/10.1001/jamainternmed.2020.4153) · 证据等级 A（人体随机试验）
+
+  设计：TREAT 随机临床试验，116 名超重或肥胖成人
+
+  结果：限时进食组体重下降（−0.94 kg），但组间无差异（−0.26 kg；95% CI −1.30 至 0.78；P = .63）。TRE 组四肢瘦体重指数较低（−0.16 kg/m²；P = .005）。
+
+  意义：TRE 单独作为减重方法的阴性结果。
 
 ## 局限
 

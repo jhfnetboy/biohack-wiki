@@ -5,8 +5,8 @@ Branch: `enrich/studies-trials` (repo jhfnetboy/biohack-wiki). Nothing here edit
 ## 1. Pages (each exists in en and in `zh-cn/`; no Thai pages)
 
 Libraries (rewritten):
-- `src/content/docs/studies/index.md`: 131 landmark studies across the domains
-- `src/content/docs/trials/index.md`: 76 trials, every NCT and status checked on clinicaltrials.gov API v2 on 2026-12-10
+- `src/content/docs/studies/index.md`: 137 landmark studies across the domains
+- `src/content/docs/trials/index.md`: 78 trials, every NCT and status checked on clinicaltrials.gov API v2 on 2026-12-10
 - zh-cn mirrors: `src/content/docs/zh-cn/studies/index.md`, `src/content/docs/zh-cn/trials/index.md`
 
 Deep dives, studies (first batch, 10): `studies/braingate`, `studies/speech-neuroprostheses`, `studies/lorach-brain-spine-interface`, `studies/jinek-2012-crispr`, `studies/yamanaka-2006`, `studies/human-microbiome-project-2012`, `studies/van-nood-2013-fmt`, `studies/itp-rapamycin-2009`, `studies/horvath-2013-epigenetic-clock`, `studies/laukkanen-2015-sauna`
@@ -15,11 +15,11 @@ Deep dives, trials (first batch, 8): `trials/casgevy-climb`, `trials/ntla-2001-a
 
 Every deep dive has 8 or more sources in frontmatter.
 
-Deep dives, second batch (16 pages, en and zh-cn; 11 studies, 5 trials; all have 8 or more sources):
-- studies: `studies/targeted-muscle-reinnervation`, `studies/sensory-feedback-bionic-limbs`, `studies/cochlear-implants`, `studies/retinal-prostheses`, `studies/daily-steps-and-mortality`, `studies/personalized-glycemic-responses`, `studies/sleep-duration-and-health`, `studies/cold-exposure-trials`, `studies/gut-microbiome-and-obesity`, `studies/diet-fermented-foods-probiotics`, `studies/partial-reprogramming`
+Deep dives, second batch (20 pages, en and zh-cn; 15 studies, 5 trials; all have 8 or more sources):
+- studies: `studies/targeted-muscle-reinnervation`, `studies/sensory-feedback-bionic-limbs`, `studies/cochlear-implants`, `studies/retinal-prostheses`, `studies/daily-steps-and-mortality`, `studies/personalized-glycemic-responses`, `studies/sleep-duration-and-health`, `studies/cold-exposure-trials`, `studies/gut-microbiome-and-obesity`, `studies/diet-fermented-foods-probiotics`, `studies/partial-reprogramming`, `studies/time-restricted-eating`, `studies/cognitive-enhancement-healthy-adults`, `studies/exoskeletons-and-powered-prostheses`, `studies/closed-loop-insulin-delivery`
 - trials: `trials/whi-hormone-therapy`, `trials/diabetes-prevention-program`, `trials/surpass-2-and-weight-maintenance`, `trials/retatrutide-phase-2-3`, `trials/car-t-pivotal-trials`
 
-Domain coverage of deep dives (studies and trials together): neurohacking 3, bionics 2, cyborg 2, genetic 3, cellular 3, microbiome 4, biochemical 3, peptides 3, longevity 4, quantified self 3, lifestyle 4.
+Domain coverage of deep dives (studies and trials together): neurohacking 4, bionics 3, cyborg 3, genetic 3, cellular 3, microbiome 4, biochemical 3, peptides 3, longevity 4, quantified self 3, lifestyle 5.
  The same slugs exist under `zh-cn/`.
 
 ## 2. Sidebar
@@ -70,6 +70,10 @@ link('WHI hormone therapy trials', 'WHI 激素治疗试验', 'การทดล
 link('Diabetes Prevention Program', '糖尿病预防计划', 'โครงการป้องกันเบาหวาน', 'trials/diabetes-prevention-program'),
 link('SURPASS-2 and weight maintenance', 'SURPASS-2 与体重维持', 'SURPASS-2 และการคงน้ำหนัก', 'trials/surpass-2-and-weight-maintenance'),
 link('Retatrutide phase 2 and 3', 'retatrutide 2 期与 3 期', 'Retatrutide เฟส 2 และ 3', 'trials/retatrutide-phase-2-3'),
+link('Time-restricted eating', '限时进食', 'การกินแบบจำกัดเวลา', 'studies/time-restricted-eating'),
+link('Cognitive enhancement in healthy adults', '健康成人的认知增强', 'การเสริมสมรรถภาพทางปัญญาในผู้ใหญ่สุขภาพดี', 'studies/cognitive-enhancement-healthy-adults'),
+link('Exoskeletons and powered prostheses', '外骨骼与动力假肢', 'เอ็กโซสเกเลตันและขาเทียมมีกำลัง', 'studies/exoskeletons-and-powered-prostheses'),
+link('Closed-loop insulin delivery', '闭环胰岛素输注', 'การให้อินซูลินแบบวงปิด', 'studies/closed-loop-insulin-delivery'),
 link('CAR-T pivotal trials', 'CAR-T 关键试验', 'การทดลองหลักของ CAR-T', 'trials/car-t-pivotal-trials'),
 ```
 
@@ -107,6 +111,10 @@ Format: English | 中文 | definition | source
 28. Teratoma | 畸胎瘤 | A tumour with tissues from several germ layers, seen when reprogramming factors are expressed in vivo. | Abad 2013, https://pubmed.ncbi.nlm.nih.gov/24025773/
 29. Incretin agonist (GLP-1, GIP) | 肠促胰素激动剂（GLP-1、GIP） | A drug that activates incretin hormone receptors, used for type 2 diabetes and weight management; retatrutide also hits the glucagon receptor. | Coskun 2022, https://pubmed.ncbi.nlm.nih.gov/35985340/
 30. Colonisation resistance | 定植抵抗 | The ability of a gut community to resist establishment of newly introduced microbes such as probiotics. | Zmora 2018, https://pubmed.ncbi.nlm.nih.gov/30193112/
+31. Time-restricted eating (TRE) | 限时进食 | Limiting food intake to a set daily window without prescribing what is eaten. | Lowe 2020 (TREAT), https://pubmed.ncbi.nlm.nih.gov/32986097/
+32. Closed-loop insulin delivery | 闭环胰岛素输注 | A system in which a continuous glucose monitor and an algorithm automatically adjust insulin from a pump. | Brown 2019, https://pubmed.ncbi.nlm.nih.gov/31618560/
+33. Time in range | 目标范围内时间 | The percentage of time sensor glucose stays within a target band, usually 70 to 180 mg/dL. | Breton 2020, https://pubmed.ncbi.nlm.nih.gov/32846062/
+34. Metabolic cost of walking | 步行代谢成本 | The energy used to walk, measured by oxygen consumption; used to test exoskeletons. | Collins 2015, https://pubmed.ncbi.nlm.nih.gov/25830889/
 
 ## 4. Notes for the owner
 
@@ -114,4 +122,4 @@ Format: English | 中文 | definition | source
 - TAME has no ClinicalTrials.gov record (title search 2026-12-10); the page says so. A website cited an NCT number for TAME that resolves to an unrelated withdrawn study; it is not used.
 - NCT04380415 (Fitbit) and MAGNITUDE (NCT06128629): the registry and company releases differ on status; both are shown on the pages.
 - External sites that returned 403 to curl (biopharmadive.com, sec.gov) were not re-fetched; they are cited for the hold-lifted statement only.
-- Second batch: NCT03479866 (PREDICT 1) has registry status UNKNOWN; NCT07290244 (ER-100) is the first registered partial-reprogramming trial found and has no results. Registry facts were read on 2026-12-10. All 56 DOIs added in the second batch resolve on doi.org (HTTP 302).
+- Second batch: NCT03479866 (PREDICT 1) has registry status UNKNOWN; NCT07290244 (ER-100) is the first registered partial-reprogramming trial found and has no results. Registry facts were read on 2026-12-10. All DOIs added in the second batch (101 checked) resolve on doi.org (HTTP 302).

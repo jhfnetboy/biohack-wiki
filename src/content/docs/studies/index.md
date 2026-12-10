@@ -70,6 +70,14 @@ sources:
     title: "Metzger SL et al. (2022). Generalizable spelling using a speech neuroprosthesis in an individual with severe limb and vocal paralysis. Nat Commun"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20416377/"
+    title: "Repantis D et al. (2010). Modafinil and methylphenidate for neuroenhancement in healthy individuals: A systematic review. Pharmacol Res"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25591060/"
+    title: "Ilieva IP et al. (2015). Prescription Stimulants' Effects on Healthy Inhibitory Control, Working Memory, and Episodic Memory: A Meta-analysis. J Cogn Neurosci"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/19211469/"
     title: "Kuiken TA et al. (2009). Targeted muscle reinnervation for real-time myoelectric control of multifunction artificial arms. JAMA"
     accessed: "2026-12-10"
@@ -96,6 +104,14 @@ sources:
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/24066744/"
     title: "Hargrove LJ et al. (2013). Robotic leg control with EMG decoding in an amputee with nerve transfers. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25830889/"
+    title: "Collins SH et al. (2015). Reducing the energy cost of human walking using an unpowered exoskeleton. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36224415/"
+    title: "Slade P et al. (2022). Personalizing exoskeleton assistance while walking in the real world. Nature"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/14568806/"
@@ -534,10 +550,18 @@ sources:
     title: "Kox M et al. (2014). Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans. Proc Natl Acad Sci U S A"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29754952/"
+    title: "Sutton EF et al. (2018). Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes. Cell Metab"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32986097/"
+    title: "Lowe DA et al. (2020). Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial. JAMA Intern Med"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
-This page is a cross-domain library of landmark studies. It holds **131 studies** across 11 domains. Each entry gives the authors, year, journal, PMID and DOI (all clickable), the design, a one-paragraph finding, why it matters, and an evidence level. Figures come only from PubMed abstracts opened on 10 December 2026 and are stated as published. This page gives no doses, regimens, implantation or injection technique, and no places to buy anything.
+This page is a cross-domain library of landmark studies. It holds **137 studies** across 11 domains. Each entry gives the authors, year, journal, PMID and DOI (all clickable), the design, a one-paragraph finding, why it matters, and an evidence level. Figures come only from PubMed abstracts opened on 10 December 2026 and are stated as published. This page gives no doses, regimens, implantation or injection technique, and no places to buy anything.
 
 ## How to read this page
 
@@ -547,7 +571,7 @@ Evidence levels follow this wiki's [evidence scale](/overview/evidence-and-safet
 
 Section page: [Neurohacking and brain-computer interfaces](/neurohacking/).
 
-Deep dives: [BrainGate: intracortical brain-computer interfaces](/studies/braingate/); [Speech neuroprostheses, 2021–2025](/studies/speech-neuroprostheses/); [Brain–spine interface for walking (Lorach 2023)](/studies/lorach-brain-spine-interface/)
+Deep dives: [BrainGate: intracortical brain-computer interfaces](/studies/braingate/); [Speech neuroprostheses, 2021–2025](/studies/speech-neuroprostheses/); [Brain–spine interface for walking (Lorach 2023)](/studies/lorach-brain-spine-interface/); [Cognitive enhancement in healthy adults: stimulants, modafinil, creatine, caffeine with L-theanine, brain training](/studies/cognitive-enhancement-healthy-adults/)
 
 - **Hochberg LR et al. (2006).** Neuronal ensemble control of prosthetic devices by a human with tetraplegia. *Nature* 442:164–71.  
   [PMID 16838014](https://pubmed.ncbi.nlm.nih.gov/16838014/) · [DOI](https://doi.org/10.1038/nature04970) · Evidence B (human observational or uncontrolled)
@@ -684,11 +708,29 @@ Deep dives: [BrainGate: intracortical brain-computer interfaces](/studies/braing
 
   Why it matters: A spelling approach to BCI communication; one participant.
 
+- **Repantis D et al. (2010).** Modafinil and methylphenidate for neuroenhancement in healthy individuals: A systematic review. *Pharmacol Res* 62:187–206.  
+  [PMID 20416377](https://pubmed.ncbi.nlm.nih.gov/20416377/) · [DOI](https://doi.org/10.1016/j.phrs.2010.04.002) · Evidence A (human randomised trial)
+
+  Design: Systematic review and meta-analysis of modafinil and methylphenidate in healthy individuals
+
+  Finding: Expectations exceeded actual effects. Methylphenidate improved memory; modafinil improved attention in rested people and maintained wakefulness and executive function in sleep-deprived people, but did not prevent deterioration over longer sleep deprivation.
+
+  Why it matters: A sober starting point on smart drugs; these are prescription medicines.
+
+- **Ilieva IP et al. (2015).** Prescription Stimulants' Effects on Healthy Inhibitory Control, Working Memory, and Episodic Memory: A Meta-analysis. *J Cogn Neurosci* 27:1069–89.  
+  [PMID 25591060](https://pubmed.ncbi.nlm.nih.gov/25591060/) · [DOI](https://doi.org/10.1162/jocn_a_00776) · Evidence A (human randomised trial)
+
+  Design: Meta-analysis of 48 studies, 1,409 participants: methylphenidate and amphetamine in healthy people
+
+  Finding: Small significant effects on inhibitory control and short-term episodic memory, medium effects on delayed episodic memory; working and long-term memory results showed publication bias.
+
+  Why it matters: Effects are probably modest overall; users may gain energy and motivation more than cognition.
+
 ## Bionics and exoskeletons
 
 Section page: [Bionics and exoskeletons](/bionic/).
 
-Deep dives: [Targeted muscle reinnervation: nerve transfers for prosthesis control and pain](/studies/targeted-muscle-reinnervation/); [Sensory feedback in bionic limbs](/studies/sensory-feedback-bionic-limbs/)
+Deep dives: [Targeted muscle reinnervation: nerve transfers for prosthesis control and pain](/studies/targeted-muscle-reinnervation/); [Sensory feedback in bionic limbs](/studies/sensory-feedback-bionic-limbs/); [Exoskeletons and powered prostheses: what the studies measure](/studies/exoskeletons-and-powered-prostheses/)
 
 - **Kuiken TA et al. (2009).** Targeted muscle reinnervation for real-time myoelectric control of multifunction artificial arms. *JAMA* 301:619–28.  
   [PMID 19211469](https://pubmed.ncbi.nlm.nih.gov/19211469/) · [DOI](https://doi.org/10.1001/jama.2009.116) · Evidence B (human observational or uncontrolled)
@@ -753,11 +795,29 @@ Deep dives: [Targeted muscle reinnervation: nerve transfers for prosthesis contr
 
   Why it matters: Shows that nerve transfers extend to leg prostheses. One patient only.
 
+- **Collins SH et al. (2015).** Reducing the energy cost of human walking using an unpowered exoskeleton. *Nature* 522:212–5.  
+  [PMID 25830889](https://pubmed.ncbi.nlm.nih.gov/25830889/) · [DOI](https://doi.org/10.1038/nature14288) · Evidence B (human observational or uncontrolled)
+
+  Design: Laboratory study of an unpowered ankle exoskeleton in healthy users
+
+  Finding: The clutch-and-spring device reduced the metabolic cost of walking by 7.2 ± 2.6%, with no electrical or chemical energy source.
+
+  Why it matters: Shows energy savings are possible without a battery; healthy volunteers only.
+
+- **Slade P et al. (2022).** Personalizing exoskeleton assistance while walking in the real world. *Nature* 610:277–282.  
+  [PMID 36224415](https://pubmed.ncbi.nlm.nih.gov/36224415/) · [DOI](https://doi.org/10.1038/s41586-022-05191-1) · Evidence B (human observational or uncontrolled)
+
+  Design: Experiments with a portable ankle exoskeleton optimised with wearable sensors in real-world walking
+
+  Finding: One hour of optimisation increased self-selected speed by 9 ± 4% and reduced energy per distance by 17 ± 5% compared with normal shoes; on a treadmill the reduction was 23 ± 8%.
+
+  Why it matters: Personalised tuning, not the device alone, produced the largest effect.
+
 ## Implants and cyborg technology
 
 Section page: [Implants and cyborg technology](/cyborg/).
 
-Deep dives: [Cochlear implants: the most successful neural prosthesis](/studies/cochlear-implants/); [Retinal prostheses: Argus II, Alpha AMS and PRIMA](/studies/retinal-prostheses/)
+Deep dives: [Cochlear implants: the most successful neural prosthesis](/studies/cochlear-implants/); [Retinal prostheses: Argus II, Alpha AMS and PRIMA](/studies/retinal-prostheses/); [Closed-loop insulin delivery (artificial pancreas) and CGM: the randomised evidence](/studies/closed-loop-insulin-delivery/)
 
 - **Warwick K et al. (2003).** The application of implant technology for cybernetic systems. *Arch Neurol* 60:1369–73.  
   [PMID 14568806](https://pubmed.ncbi.nlm.nih.gov/14568806/) · [DOI](https://doi.org/10.1001/archneur.60.10.1369) · Evidence B (human observational or uncontrolled)
@@ -1633,7 +1693,7 @@ Deep dives: [Apple Heart Study and wearable atrial fibrillation screening](/tria
 
 Section page: [Lifestyle: exercise, sleep, heat, fasting and diet](/lifestyle/).
 
-Deep dives: [Laukkanen 2015: sauna bathing and mortality](/studies/laukkanen-2015-sauna/); [FINGER and U.S. POINTER: multidomain lifestyle trials](/trials/finger-us-pointer/); [Sleep duration, mortality and metabolism](/studies/sleep-duration-and-health/); [Cold exposure trials](/studies/cold-exposure-trials/)
+Deep dives: [Laukkanen 2015: sauna bathing and mortality](/studies/laukkanen-2015-sauna/); [FINGER and U.S. POINTER: multidomain lifestyle trials](/trials/finger-us-pointer/); [Sleep duration, mortality and metabolism](/studies/sleep-duration-and-health/); [Cold exposure trials](/studies/cold-exposure-trials/); [Time-restricted eating: randomised trials of eating windows](/studies/time-restricted-eating/)
 
 - **Laukkanen T et al. (2015).** Association between sauna bathing and fatal cardiovascular and all-cause mortality events. *JAMA Intern Med* 175:542–8.  
   [PMID 25705824](https://pubmed.ncbi.nlm.nih.gov/25705824/) · [DOI](https://doi.org/10.1001/jamainternmed.2014.8187) · Evidence B (human observational or uncontrolled)
@@ -1787,6 +1847,24 @@ Deep dives: [Laukkanen 2015: sauna bathing and mortality](/studies/laukkanen-201
   Finding: The trained group had higher epinephrine, faster and higher IL-10, and lower TNF-α, IL-6 and IL-8 after endotoxin.
 
   Why it matters: A small mechanistic experiment on the combined method; it cannot separate cold from breathing and meditation.
+
+- **Sutton EF et al. (2018).** Early Time-Restricted Feeding Improves Insulin Sensitivity, Blood Pressure, and Oxidative Stress Even without Weight Loss in Men with Prediabetes. *Cell Metab* 27:1212–1221.e3.  
+  [PMID 29754952](https://pubmed.ncbi.nlm.nih.gov/29754952/) · [DOI](https://doi.org/10.1016/j.cmet.2018.04.010) · Evidence A (human randomised trial)
+
+  Design: Randomised crossover controlled-feeding trial of early time-restricted feeding (6-hour window) vs 12-hour window, men with prediabetes, 5 weeks each
+
+  Finding: Early time-restricted feeding improved insulin sensitivity, β-cell responsiveness, blood pressure, oxidative stress and appetite, with food given to maintain weight.
+
+  Why it matters: Shows effects independent of weight loss in a small controlled-feeding trial.
+
+- **Lowe DA et al. (2020).** Effects of Time-Restricted Eating on Weight Loss and Other Metabolic Parameters in Women and Men With Overweight and Obesity: The TREAT Randomized Clinical Trial. *JAMA Intern Med* 180:1491–1499.  
+  [PMID 32986097](https://pubmed.ncbi.nlm.nih.gov/32986097/) · [DOI](https://doi.org/10.1001/jamainternmed.2020.4153) · Evidence A (human randomised trial)
+
+  Design: TREAT randomised clinical trial, 116 adults with overweight or obesity
+
+  Finding: Weight fell with time-restricted eating (−0.94 kg) but not between groups (−0.26 kg; 95% CI −1.30 to 0.78; P = .63). Appendicular lean mass index was lower with TRE (−0.16 kg/m²; P = .005).
+
+  Why it matters: A negative result for TRE alone as a weight-loss method.
 
 ## Limits
 

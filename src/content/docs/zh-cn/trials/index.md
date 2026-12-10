@@ -314,10 +314,18 @@ sources:
     title: "NCT03479866: Personalised Responses to Dietary Composition Trial"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03533023"
+    title: "NCT03533023: The Healthy Heroes Study"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03844789"
+    title: "NCT03844789: A Study of t:Slim X2 With Control-IQ Technology"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
-本页汇总 **76 项** 关键临床试验。每个 NCT 编号、申办方、分期、状态、入组人数和日期，都在 2026-12-10 从 ClinicalTrials.gov 的 API 读取，与注册库上显示的一致。“主要终点”是对注册库主要结局的概括；“已发表结果”只写我们打开并读过摘要的论文。没有写的地方，是因为没有打开过结果论文，不代表试验没有结果。本页不提供剂量或疗程。
+本页汇总 **78 项** 关键临床试验。每个 NCT 编号、申办方、分期、状态、入组人数和日期，都在 2026-12-10 从 ClinicalTrials.gov 的 API 读取，与注册库上显示的一致。“主要终点”是对注册库主要结局的概括；“已发表结果”只写我们打开并读过摘要的论文。没有写的地方，是因为没有打开过结果论文，不代表试验没有结果。本页不提供剂量或疗程。
 
 ## 怎么读这一页
 
@@ -355,6 +363,7 @@ sidebar:
 | Orion 视觉皮层假体早期可行性研究 ([NCT03344848](https://clinicaltrials.gov/study/NCT03344848)) | Second Sight Medical Products | 不适用； n = 6（估计） | 进行中（不再招募）；2017-11-20 至 2025-03-31 | 与设备或手术相关的不良事件发生率 | 注册库未发布结果，也未打开同行评议结果。 |
 | iDCL：国际糖尿病闭环试验 ([NCT03563313](https://clinicaltrials.gov/study/NCT03563313)) | University of Virginia | 不适用； n = 168 | 已完成；2018-06-28 至 2019-04-08 | 血糖目标范围内时间 | Brown 2019：目标范围内时间闭环组 71±12%，对照组 59±14%；校正差值 11 个百分点（95% CI 9–14）。 论文：[Brown 2019](https://pubmed.ncbi.nlm.nih.gov/31618560/) |
 | PRIMAvera（地图样萎缩中的 PRIMA 视网膜下植入物） ([NCT04676854](https://clinicaltrials.gov/study/NCT04676854)) | Science Corporation | 不适用； n = 38（估计） | 进行中（不再招募）；2020-11-24 至 2029-03 | 视力有意义改善的比例；严重不良事件 | Holz 2026：32 名接受评估者中 26 人（81%）在 12 个月时视力有临床意义的改善。 论文：[Holz 2026](https://pubmed.ncbi.nlm.nih.gov/41124203/) |
+| iDCL 儿科试验（1 型糖尿病儿童的闭环控制） ([NCT03844789](https://clinicaltrials.gov/study/NCT03844789)) | University of Virginia | 不适用； n = 101 | 已完成；2019-06-06 至 2020-03-20 | 血糖在 70 至 180 mg/dL 目标范围内的时间百分比 | Breton 2020：16 周内目标范围时间 67% 对 55%（差 11 个百分点；95% CI 7 至 14）；无严重低血糖。 论文：[Breton 2020](https://pubmed.ncbi.nlm.nih.gov/32846062/) |
 
 ## 基因编辑与基因疗法
 
@@ -470,6 +479,7 @@ sidebar:
 | U.S. POINTER（结构化对比自我引导生活方式干预） ([NCT03688126](https://clinicaltrials.gov/study/NCT03688126)) | Wake Forest University Health Sciences | 不适用； n = 2,000 | 已完成；2019-01-08 至 2025-05-16 | 整体认知功能综合评分（至 2 年） | Baker 2025：结构化组每年上升 0.243 个标准差，自我引导组 0.213（差值 0.029；95% CI 0.008–0.050；P=0.008）。注册库列 2000 人；论文报告入组 2111 人。 论文：[Baker 2025](https://pubmed.ncbi.nlm.nih.gov/40720610/) |
 | TREATY：限时进食对比热量限制 ([NCT03745612](https://clinicaltrials.gov/study/NCT03745612)) | Nanfang Hospital, Southern Medical University | 不适用； n = 139 | 已完成；2018-11-30 至 2021-07-28 | 12 个月体重变化 | Liu 2022：−8.0 公斤对 −6.3 公斤，差值 −1.8 公斤（95% CI −4.0 至 0.4；P=0.11）。 论文：[Liu 2022](https://pubmed.ncbi.nlm.nih.gov/35443107/) |
 | Look AHEAD（2 型糖尿病生活方式干预） ([NCT00017953](https://clinicaltrials.gov/study/NCT00017953)) | Wake Forest University Health Sciences | 不适用； n = 5,145 | 已完成；2001-06 至 2020-06-30 | 首次严重心血管事件 | 注册库列有结果；本页没有打开 Look AHEAD 论文。 |
+| Healthy Heroes（消防员 10 小时限时进食） ([NCT03533023](https://clinicaltrials.gov/study/NCT03533023)) | University of California, San Diego | 不适用； n = 153 | 已完成；2018-05-08 至 2021-03-04 | TRE 对葡萄糖稳态的影响；可行性和依从性 | Manoogian 2022：12 周 10 小时 TRE 可行，与标准治疗相比 VLDL 颗粒大小降低。 论文：[Manoogian 2022](https://pubmed.ncbi.nlm.nih.gov/36198291/) |
 
 ## 局限
 

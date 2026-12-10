@@ -314,10 +314,18 @@ sources:
     title: "NCT03479866: Personalised Responses to Dietary Composition Trial"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03533023"
+    title: "NCT03533023: The Healthy Heroes Study"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT03844789"
+    title: "NCT03844789: A Study of t:Slim X2 With Control-IQ Technology"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
-This page lists **76 key clinical trials**. Each NCT ID, sponsor, phase, status, enrolment and date was read from the ClinicalTrials.gov API on 10 December 2026 and matches the registry. 'Primary endpoint' summarises the registry's primary outcome; 'Published result' only states papers whose abstracts we opened. A blank result means we did not open a results paper, not that the trial has no results. This page gives no doses or regimens.
+This page lists **78 key clinical trials**. Each NCT ID, sponsor, phase, status, enrolment and date was read from the ClinicalTrials.gov API on 10 December 2026 and matches the registry. 'Primary endpoint' summarises the registry's primary outcome; 'Published result' only states papers whose abstracts we opened. A blank result means we did not open a results paper, not that the trial has no results. This page gives no doses or regimens.
 
 ## How to read this page
 
@@ -355,6 +363,7 @@ This page lists **76 key clinical trials**. Each NCT ID, sponsor, phase, status,
 | Orion visual cortical prosthesis early feasibility study ([NCT03344848](https://clinicaltrials.gov/study/NCT03344848)) | Second Sight Medical Products | N/A; n = 6 (est.) | Active, not recruiting; 2017-11-20 to 2025-03-31 | Rate of device- or procedure-related adverse events | No results posted on the registry; no peer-reviewed results opened. |
 | iDCL: International Diabetes Closed-Loop trial ([NCT03563313](https://clinicaltrials.gov/study/NCT03563313)) | University of Virginia | N/A; n = 168 | Completed; 2018-06-28 to 2019-04-08 | Time in target glucose range | Brown 2019: time in range 71±12% (closed loop) vs 59±14% (control); adjusted difference 11 percentage points (95% CI 9–14). Papers: [Brown 2019](https://pubmed.ncbi.nlm.nih.gov/31618560/) |
 | PRIMAvera (PRIMA subretinal implant in geographic atrophy) ([NCT04676854](https://clinicaltrials.gov/study/NCT04676854)) | Science Corporation | N/A; n = 38 (est.) | Active, not recruiting; 2020-11-24 to 2029-03 | Proportion with meaningful improvement of visual acuity; serious adverse events | Holz 2026: 26 of 32 assessed (81%) had clinically meaningful acuity improvement at 12 months. Papers: [Holz 2026](https://pubmed.ncbi.nlm.nih.gov/41124203/) |
+| iDCL pediatric trial (closed-loop control in children with type 1 diabetes) ([NCT03844789](https://clinicaltrials.gov/study/NCT03844789)) | University of Virginia | N/A; n = 101 | Completed; 2019-06-06 to 2020-03-20 | Percentage of time in the glucose target range of 70 to 180 mg/dL | Breton 2020: time in range 67% vs 55% over 16 weeks (difference 11 points; 95% CI 7 to 14); no severe hypoglycaemia. Papers: [Breton 2020](https://pubmed.ncbi.nlm.nih.gov/32846062/) |
 
 ## Genetic engineering and gene therapy
 
@@ -470,6 +479,7 @@ Deep dives: [FINGER and U.S. POINTER: multidomain lifestyle trials](/trials/fing
 | U.S. POINTER (structured vs self-guided lifestyle) ([NCT03688126](https://clinicaltrials.gov/study/NCT03688126)) | Wake Forest University Health Sciences | N/A; n = 2,000 | Completed; 2019-01-08 to 2025-05-16 | Global cognitive function composite score (up to 2 years) | Baker 2025: structured group rose 0.243 SD per year vs 0.213 for self-guided (difference 0.029; 95% CI 0.008–0.050; P=0.008). The registry lists 2000 participants; the paper reports 2111 enrolled. Papers: [Baker 2025](https://pubmed.ncbi.nlm.nih.gov/40720610/) |
 | TREATY: time-restricted eating vs calorie restriction ([NCT03745612](https://clinicaltrials.gov/study/NCT03745612)) | Nanfang Hospital, Southern Medical University | N/A; n = 139 | Completed; 2018-11-30 to 2021-07-28 | Change in body weight over 12 months | Liu 2022: −8.0 kg vs −6.3 kg, difference −1.8 kg (95% CI −4.0 to 0.4; P=0.11). Papers: [Liu 2022](https://pubmed.ncbi.nlm.nih.gov/35443107/) |
 | Look AHEAD (lifestyle intervention in type 2 diabetes) ([NCT00017953](https://clinicaltrials.gov/study/NCT00017953)) | Wake Forest University Health Sciences | N/A; n = 5,145 | Completed; 2001-06 to 2020-06-30 | First occurrence of a severe cardiovascular event | Registry lists results; no Look AHEAD paper was opened for this page. |
+| Healthy Heroes (10-hour time-restricted eating in firefighters) ([NCT03533023](https://clinicaltrials.gov/study/NCT03533023)) | University of California, San Diego | N/A; n = 153 | Completed; 2018-05-08 to 2021-03-04 | Impact of TRE on glucose homeostasis; feasibility and adherence | Manoogian 2022: 12 weeks of 10-hour TRE was feasible, with lower VLDL particle size versus standard of care. Papers: [Manoogian 2022](https://pubmed.ncbi.nlm.nih.gov/36198291/) |
 
 ## Limits
 
