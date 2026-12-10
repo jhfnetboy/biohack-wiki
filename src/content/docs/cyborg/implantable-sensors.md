@@ -94,6 +94,17 @@ Grindhouse’s Circadia 1.0 (2013) was an open-source temperature/Bluetooth expe
 - Cost and clinic access (prices not listed here).
 - Confusing medical sensors with RFID lifestyle implants.
 
+
+## Regulated vs DIY sensors
+
+| Dimension | Eversense-class CGM | DIY “grinder” sensor experiments |
+| --- | --- | --- |
+| Evidence | Prospective accuracy trials (e.g. PRECISE II) | Anecdote / demos |
+| Oversight | FDA device pathway | Often none |
+| MRI / imaging | Labelled conditions where applicable | Usually unknown |
+| Wiki stance | Clinical contrast case | Risk/culture only, no how-to |
+
+
 ## Evidence summary
 
 | Claim | Grade | Basis |

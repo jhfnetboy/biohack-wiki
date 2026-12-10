@@ -97,6 +97,11 @@ Consumer NFC/RFID and neodymium magnet implants rarely carry ASTM/ISO MR Conditi
 | DIY magnets/chips can preclude MRI access | E + clinical caution | ABC; Fram |
 | All NFC implants are formally MR Conditional at 3 T | No evidence found | — |
 
+
+## Screening themes (non-protocol)
+
+Radiology intake that only asks about “pacemakers and aneurysm clips” can miss hand NFC chips and fingertip magnets. Themes that appear in clinician commentary and device labelling practice include: declare all implants; distinguish labelled MR Conditional medical devices from unlabelled lifestyle hardware; expect possible exam cancellation when composition is unknown. This page does not provide scanner parameters or clearance algorithms.
+
 ## Open questions
 
 - Can manufacturers of lifestyle NFC implants publish ASTM-style MRI test reports without implying medical clearance?
