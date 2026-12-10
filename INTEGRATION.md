@@ -18,11 +18,13 @@ link('Deep brain stimulation', '脑深部电刺激', 'การกระตุ�
 link('Responsive neurostimulation', '响应式神经刺激', 'การกระตุ้นประสาทแบบตอบสนอง', 'neurohacking/neuromodulation/responsive-neurostimulation'),
 link('Focused ultrasound', '聚焦超声', 'อัลตราซาวด์แบบโฟกัส', 'neurohacking/neuromodulation/focused-ultrasound'),
 link('tACS, tRNS and TI', 'tACS、tRNS 与时间干涉', 'tACS, tRNS และ TI', 'neurohacking/neuromodulation/tacs-trns'),
+link('Cranial electrotherapy (CES)', '颅电刺激', 'การกระตุ้นไฟฟ้าทางกะโหลก', 'neurohacking/neuromodulation/cranial-electrotherapy'),
 ```
 
 ### Neurotech → Non-invasive (`neurohacking/noninvasive`)
 ```js
 link('Neurofeedback', '神经反馈', 'นิวโรฟีดแบ็ก', 'neurohacking/noninvasive/neurofeedback'),
+link('OPM-MEG', 'OPM 脑磁图', 'OPM-MEG', 'neurohacking/noninvasive/opm-meg'),
 ```
 
 ### Bionics (`bionic`) — new entries (append after the existing four)
