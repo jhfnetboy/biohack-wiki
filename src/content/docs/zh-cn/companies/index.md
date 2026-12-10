@@ -66,6 +66,11 @@ sidebar:
 
 - [GenSight Biologics](/zh-cn/companies/gensight-biologics/)
 
+- [Taysha Gene Therapies](/zh-cn/companies/taysha-gene-therapies/)
+- [Atsena Therapeutics](/zh-cn/companies/atsena-therapeutics/)
+- [SparingVision](/zh-cn/companies/sparingvision/)
+- [AviadoBio](/zh-cn/companies/aviadobio/)
+
 ## 神经技术 stubs（既有）
 
 - [Neuralink](/zh-cn/companies/neuralink/)

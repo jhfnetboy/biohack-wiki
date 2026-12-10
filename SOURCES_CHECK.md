@@ -1235,3 +1235,7 @@ Summary: `notes-cyborg-genetic/urlcheck_domain_sweep_summary.md`
 | --- | --- | --- | --- |
 | Gillmore PMID 41002250 | n=36; mean FU 27 mo; TTR −90% day 28, −92% month 24; infusion reactions in 21; 1 death cardiac amyloidosis; 1 withdrawal progressive motor decline | Matches RESULTS | **Match** |
 | Sheth PMID 42252696 | Apr 2025 cut: 55/56 (98%) TI ≥12 mo; 38/56 (68%) off iron-removal/chelation | Matches ABS | **Match** |
+
+### Batch — Taysha / Atsena / SparingVision / AviadoBio
+
+Registry-only company pages (en+zh). Primary anchors: NCT06152237, NCT05878860, NCT05748873, NCT06064890 (+ companion NCTs). No efficacy invented.

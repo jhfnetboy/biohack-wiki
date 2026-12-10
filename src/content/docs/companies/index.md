@@ -66,6 +66,11 @@ Company pages separate peer-reviewed and regulatory records from corporate marke
 
 - [GenSight Biologics](/companies/gensight-biologics/)
 
+- [Taysha Gene Therapies](/companies/taysha-gene-therapies/)
+- [Atsena Therapeutics](/companies/atsena-therapeutics/)
+- [SparingVision](/companies/sparingvision/)
+- [AviadoBio](/companies/aviadobio/)
+
 ## Neurotech stubs (pre-existing)
 
 - [Neuralink](/companies/neuralink/)
