@@ -75,8 +75,9 @@ sidebar:
 | --- | --- | --- |
 | 谁创造了 “cyborg”？ | Manfred Clynes 与 Nathan Kline（1960）论太空中的人工适应。 | 领域史来源 |
 | 早期人体芯片演示 | Kevin Warwick 1998 年 RFID 风格手臂植入。 | CNN |
-| 神经边界 | Warwick 2003 正中神经阵列——方法归神经科技，此处作历史。 | *Arch Neurol* |
+| 神经边界 | Warwick 2003 正中神经阵列（假肢反馈、跨洋遥控、轮椅）——方法归神经科技，此处作历史。 | *Arch Neurol* PMID 14568806 |
 | 艺术/身份 | Neil Harbisson 的颜色–声音天线（护照叙事；NatGeo）。 | 二级报道 |
+| Circadia 1.0 | 2013–2014 前臂体温生物传感器（Powerhouse 2019/27/1） |
 | Grinder 时代 | 2010 年代磁体/芯片/传感器 DIY 文化。 | WIRED；博物馆 |
 
 
@@ -86,11 +87,15 @@ Clynes 与 Kline 于 1960 年创造 “cyborg”，指适应极端环境（航�
 
 ## 学术与文化渊源
 
-Clynes 与 Kline 的宇航员控制论写作把赛博格定为扩展稳态的人机系统。此后数十年，假肢、起搏器与感官假体（见[人工耳蜗边界词条](/zh-cn/cyborg/cochlear-implants/)）在医学中常态化，而选修式植入仍边缘。
+Manfred Clynes 与 Nathan Kline 于 1960 年在航天文献中引入 “cyborg”，指为地外环境增强的人类。此后大众文化大幅扩展该词。假肢、起搏器与感官假体（见[人工耳蜗边界词条](/zh-cn/cyborg/cochlear-implants/)）在医学中常态化，而选修式植入仍边缘。
+
+**Kevin Warwick（雷丁大学）** 于 1998 年 8 月植入 RFID 式应答器，使门与电脑对其在场作出反应（CNN）。Warwick 等（《Arch Neurol》2003；PMID 14568806）随后报告一项**正中神经微电极阵列**研究（**2002-03-14 至 06-18**，英/美）于健康志愿者：蒙眼接收假肢手力/滑觉反馈；抓取未见物体；受试者在纽约、假肢手在雷丁的**互联网远程**控制；以及经解码植入信号（手开合）控制电动轮椅方向。无感染、无明显手感觉/运动控制损失；因**经皮连接机械疲劳**取出植入物，取出后未报告可测长期缺陷。这些神经接口属于赛博历史，但在本站归入[神经技术](/zh-cn/neurohacking/)归档。
+
+**Neil Harbisson** 植入将颜色波长转为颅骨振动的天线，自称赛博格；《国家地理》（2017）记述英国护照照片认可其天线以及紫外/红外升级。
 
 ## Grinder 时代
 
-2010 年代见证磁体、NFC 与实验传感器的社区实践（见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)），以及职场/支付芯片报道。受监管传感器如 Eversense（2018）提供对照案例。
+WIRED UK（2012）记录了磁体植入与 Grindhouse Wetware 对开源身体黑客的推动。Powerhouse 博物馆收藏 Cannon 的 **Circadia 1.0**（藏品 **2019/27/1**）：2013 年 10 月于埃森由身体改造艺术家 Steve Haworth 植入前臂，约 **三个月**测量体温并发送至手机/iPad 应用，皮下 LED 指示工作，**2014 年 1 月**取出。博物馆将其定位为开源、廉价元件 DIY 生物传感器里程碑（不是受监管医用 CGM）。吉尼斯认定 Cannon 为首位植入生物监测计算机者（2013）。ABC News（2025）描述 Grindfest 聚会与重度植入实践者——仍是小众文化。受监管传感器如 Eversense（2018）提供对照案例（见 [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)）。
 
 
 

@@ -62,6 +62,18 @@ sources:
     title: "Kreider RB et al. (2017). ISSN position stand: safety and efficacy of creatine in exercise, sport, and medicine. J Int Soc Sports Nutr 14:18"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35267907/"
+    title: "Forbes SC et al. (2022). Effects of creatine supplementation on brain function and health. Nutrients 14(5):921"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34199420/"
+    title: "Forbes SC et al. (2021). Meta-analysis: creatine ingestion strategies, lean mass and strength in older adults. Nutrients 13(6)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34662902/"
+    title: "Ostojic SM, Forbes SC. (2022). Perspective: creatine, a conditionally essential nutrient. Adv Nutr 13(1):34-37"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -85,11 +97,16 @@ Rae et al. (2003) describe creatine as a temporal and spatial buffer for ATP and
 
 - **Rae et al. (2003)**, a double-blind, placebo-controlled crossover trial in 45 young vegetarian adults, found significant gains on backward digit span (working memory) and Raven's Advanced Progressive Matrices (p < 0.0001).
 - **Avgerinos et al. (2018)** systematically reviewed 6 RCTs (281 people). Short-term memory and intelligence/reasoning may improve; other domains were conflicting; young people showed no change; vegetarians responded better on memory.
+- **Forbes et al. (2022).** Narrative review of creatine supplementation effects on brain function and health (co-authored with Prokopidis/Candow among others). Maps bioenergetic rationale and human cognitive literature that Prokopidis 2023 later meta-analysed — useful mechanistic/context companion, not an independent pooled estimate.
 - **Prokopidis et al. (2023)** pooled 8 RCTs in healthy people: memory SMD 0.29 (95% CI 0.04 to 0.53; I² = 66%). In adults aged 66–76 the SMD was 0.88 (0.22 to 1.55); in ages 11–31 it was 0.03 (−0.14 to 0.20).
 - **Xu et al. (2024)** pooled 16 RCTs (492 participants, ages 20.8–76.4, healthy and diseased): memory SMD 0.31 (0.18 to 0.44), attention time SMD −0.31, processing speed time SMD −0.51, but no significant effect on overall cognition or executive function. GRADE certainty was moderate for memory and low for other outcomes. A corrigendum was published in 2025.
 - **EFSA (2024)** weighed 21 plus 2 intervention studies for an applicant's claim. An acute working-memory effect appeared in two studies with a high intake for under a week but not at lower intakes or with continuous use; a response-inhibition finding was isolated; the three studies in patients did not support an effect. The Panel concluded that "a cause-and-effect relationship has not been established".
 - **Depression.** Lyoo et al. (2012) randomised women with major depressive disorder starting an SSRI to creatine or placebo augmentation; the creatine group improved more on the HAM-D from week 2 through week 8, with no difference in adverse-event frequency. This is one trial.
-- **Umbrella view.** Almeida et al. (2026) published an umbrella review across health and performance outcomes; it was opened at abstract level only.
+- **Almeida et al. (2026).** Umbrella of SRs/MAs across health and performance: outcome-specific signals (selected strength/power/lean-mass/physical-function and some cognition); endurance/recovery/inflammation/mental-health mixed. Authors stress **no high AMSTAR-2 confidence reviews**, substantial primary-study reuse across syntheses, and limited long-term renal-safety evidence despite neutral short-term GFR/injury-marker signals in the synthesised literature.
+
+- **Forbes et al. (2021).** Updated meta-analyses of creatine vs placebo **during resistance training** in older adults: overall, creatine augments lean-tissue mass and strength gains from RT versus placebo (independent of ingestion strategy in the primary pooled contrast). Subanalyses suggest strategy-dependent strength signals, and training-day-only protocols also favoured creatine for lean mass/strength in their models. **Muscle/strength lane** complementary to the cognition metas (Avgerinos/Prokopidis) on this page — not a loading or “brain-boost” recipe; amounts omitted (PMID: 34199420).
+
+- **Ostojic & Forbes (2022).** Perspective arguing creatine may be a **conditionally essential nutrient**: endogenous synthesis plus diet may not always meet needs for growth/development/health across skeletal muscle, brain and heart contexts. Frames dietary creatine adequacy questions rather than proving cognitive or longevity outcomes — companion to Forbes 2021 RT lean-mass meta and Prokopidis cognition metas on this page (PMID: 34662902).
 
 ## Regulation
 
@@ -107,7 +124,10 @@ Rae et al. (2003) describe creatine as a temporal and spatial buffer for ATP and
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Creatine may be conditionally essential (perspective) | C (opinion) | Ostojic 2022 |
+| Creatine + RT augments lean mass/strength in older adults | A | Forbes 2021 |
 | Improves memory in healthy adults | A, moderate certainty, heterogeneous | Prokopidis 2023; Xu 2024 |
+| Umbrella confidence high across creatine domains | Not supported (AMSTAR-2) | Almeida 2026 |
 | Improves overall cognition or executive function | A, not supported | Xu 2024; EFSA 2024 |
 | Larger effect in older adults | A, subgroup analysis | Prokopidis 2023 |
 | Speeds SSRI response in women with depression | A, single trial | Lyoo 2012 |

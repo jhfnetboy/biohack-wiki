@@ -64,6 +64,7 @@ Payment implants put a contactless NFC or RFID element under the skin so a hand 
 | Walletmor | British–Polish firm; BBC 2022: company said it sold **>500** payment implants | BBC |
 | BioTeq | UK firm; founder told BBC **>500** implants performed in the UK | BBC |
 | Survey openness | BBC cites 2021 UK/EU survey of **>4,000** people: **51%** would consider an implant | BBC |
+| Adoption predictors | N=1,063: usefulness, ease, self-efficacy, **risk**, **privacy**, age, gender predict embedded-tech intent | Gangadharbatla 2020 |
 | Physics | Short-range magnetic coupling; not GPS tracking like a phone | BBC interview physics |
 | Spoofing heritage | Earlier medical RFID IDs were cloneable | Halamka 2006 |
 
@@ -74,6 +75,8 @@ Medical implantable RF transponders (21 CFR 880.6300) store a pointer to health 
 ## Adoption snapshots
 
 BBC (2022) profiles users paying in shops with a wave of the hand and quotes Walletmor’s CEO on beach-to-grocery universality wherever contactless works. Independent (2018) covered Swedish lifestyle RFID including rail tickets via Biohax. Workplace snack payments (AP 2017) were an earlier organisational use case.
+
+Gangadharbatla (*Heliyon* 2020; PMID 32426543) surveyed **N=1,063** respondents on factors influencing adoption of **embedded** (in-body) technologies. Age, gender, perceived usefulness, perceived ease of use, embedded-technology self-efficacy, **risk**, and **privacy concerns** all predicted adoption intent in that revised Technology Acceptance Model. Journalism “51% would consider an implant” figures (BBC-cited 2021 survey) should be read beside this peer-reviewed finding that **risk and privacy** are not side notes—they are statistically linked predictors of whether people say yes.
 
 ## Timeline
 

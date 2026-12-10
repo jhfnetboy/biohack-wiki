@@ -139,3 +139,6 @@ sidebar:
 - [Zone 2 与 VO2max 训练](/zh-cn/lifestyle/zone-2-training/)
 - [身体成分：DEXA 与 BIA](/zh-cn/quantified-self/body-composition/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [营养基础](/zh-cn/lifestyle/nutrition-basics/)
+- [久坐行为与打断久坐](/zh-cn/lifestyle/sedentary-behaviour/)
+- [太极](/zh-cn/lifestyle/tai-chi/)

@@ -145,6 +145,12 @@ The FDA's 2013 announcement described the 3-month pivotal comparison in its own 
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Will the FDA accept further evidence for idiopathic generalised epilepsy after finding the submission not approvable as filed?
+- How much of the benefit seen in open-label years reflects the device rather than other changes over time?
+- How are the brain recordings stored by the device governed and protected?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no detection or stimulation settings.

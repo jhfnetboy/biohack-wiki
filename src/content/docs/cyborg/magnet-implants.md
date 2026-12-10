@@ -85,10 +85,12 @@ Wishnitzer (1981) is a medical case note, not an efficacy trial for a “new sen
 
 ## Research and demos
 
-- Wishnitzer et al. (1981) case report on gamblers’ fingertip magnets.
-- Hameed, Harrison, Gasson & Warwick (2010) IEEE paper on magnet-based human–machine interface.
-- Harrison, Warwick & Ruiz (2018) experimental study of subdermal magnetic implants in *Cybernetics and Systems*.
-- Cultural reporting (WIRED 2012; BBC 2022; ABC Grindfest 2025) describes community practice and caution from clinicians about infection, scarring, and imaging.
+- Wishnitzer et al. (1981) is a short *Journal of Hand Surgery* **case report** on subcutaneous fingertip magnets in professional gamblers—not a sensory-efficacy trial.
+- Hameed, Harrison, Gasson & Warwick (2010) IEEE UKRICIS paper frames subdermal magnets as a **human–machine interface** (engineering demo lineage; Crossref 10.1109/UKRICIS.2010.5898141).
+- Harrison, Warwick & Ruiz (2018) experimental study of subdermal magnetic implants in *Cybernetics and Systems* (doi:10.1080/01969722.2018.1448223)—HCI methods, not a medical clearance dossier.
+- Cultural reporting (WIRED 2012; BBC 2022; ABC Grindfest 2025) describes community practice and clinician cautions about infection, scarring, and imaging.
+
+Together these sources support “people can feel some EM fields via implanted magnets” as an **engineering/cultural** claim—not a regulated sensory prosthesis indication.
 
 ## Risks (non-instructional)
 

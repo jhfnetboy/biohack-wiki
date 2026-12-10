@@ -27,6 +27,10 @@ sources:
     title: "Network World (12 Jun 2006). Wisconsin forced RFID implant ban"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://docs.legis.wisconsin.gov/2005/related/acts/482.pdf"
+    title: "2005 Wisconsin Act 482 (enacted 30 May 2006; pub. 13 Jun 2006) — creates Wis. Stat. §146.25; forfeit ≤$10,000/day"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/18802863/"
     title: "Foster KR, Jaeger J (2008). Ethical implications of implantable RFID tags in humans"
     accessed: "2026-12-10"
@@ -64,7 +68,7 @@ Workplace microchipping means employers offering (or hypothetically requiring) s
 | Three Square Market | River Falls, WI; “chip party” 1 Aug 2017; **>50** of about **85** staff volunteered; BioHax partner | AP |
 | Partner / cost | BioHax; company-paid chips (AP) | AP |
 | Stated uses | Doors, computers, break-room purchases; no GPS per company | AP |
-| Forced implants | Wisconsin 2006 ban; **$10,000/day** fines until removal | Network World |
+| Forced implants | **2005 Wis. Act 482** creates §**146.25**: no person may require microchip implant; forfeit **not more than $10,000**; each day a separate offense | Act 482 PDF; Network World |
 | Security | Static RFID IDs can be spoofed | Halamka 2006 |
 
 ## What happened in 2017
@@ -87,7 +91,9 @@ Those figures are journalism, not a clinical trial.
 
 ## Law and ethics
 
-Wisconsin’s early ban on forced implantation shows legislatures separated **voluntary** from **compelled** chipping. Foster & Jaeger (2008) flagged coercion and privacy for VeriChip-era tags. Gangadharbatla (2020) found age, gender, usefulness, ease, self-efficacy, risk and privacy all predicted embedded-tech adoption intent.
+**2005 Wisconsin Act 482** (enacted **30 May 2006**, published **13 June 2006**) created Wis. Stat. **§146.25**: “(1) No person may require an individual to undergo the implanting of a microchip. (2) Any person who violates sub. (1) may be required to forfeit not more than **$10,000**. Each day of continued violation constitutes a separate offense.” Contemporaneous Network World coverage framed Wisconsin among the first US states to bar **forced** RFID implants. That primary text—not press paraphrase alone—is why this page treats the fine and daily-offense structure as legal fact.
+
+The statute separates **voluntary** from **compelled** chipping; it does not ban consensual workplace programmes like Three Square Market. Foster & Jaeger (2008) flagged coercion and privacy for VeriChip-era tags. Gangadharbatla (2020) found age, gender, usefulness, ease, self-efficacy, risk and privacy all predicted embedded-tech adoption intent.
 
 
 ## VeriChip-to-workplace arc
@@ -122,7 +128,7 @@ These are governance red flags, not proof that every workplace programme is coer
 | Claim | Grade | Basis |
 | --- | --- | --- |
 | Dozens of US employees voluntarily took workplace chips in 2017 | Documented | AP |
-| Forced microchipping banned in some states | Legal fact | WI 2006 |
+| Forced microchipping banned in Wisconsin with ≤$10,000/day forfeiture | Legal fact | Wis. Act 482 / §146.25 |
 | Workplace chips improve productivity in RCTs | No evidence found | — |
 
 ## Open questions

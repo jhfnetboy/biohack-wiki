@@ -135,6 +135,12 @@ Visual prostheses try to give some sight back to blind people by electrically st
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Who maintains implanted visual prostheses, their parts and software if the manufacturer stops supporting them?
+- Can acuity be improved beyond the low, often grey-scale vision reported so far?
+- Can serious adverse events such as erosion over the implant be reduced?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no stimulation settings or surgical steps.

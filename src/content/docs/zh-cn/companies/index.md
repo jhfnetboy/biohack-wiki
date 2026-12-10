@@ -13,7 +13,7 @@ sidebar:
   order: 0
 ---
 
-本页列出全部 **72 个**公司档案，按领域分组。每份档案把企业自述与独立的监管和同行评审记录分开。标为“草稿”的条目尚未完成审校。
+本页列出全部 **78 个**公司档案，按领域分组。每份档案把企业自述与独立的监管和同行评审记录分开。标为“草稿”的条目尚未完成审校。
 
 ## 量化自我与可穿戴设备
 
@@ -33,6 +33,15 @@ sidebar:
 - [Paradromics](/zh-cn/companies/paradromics/)
 - [Precision Neuroscience](/zh-cn/companies/precision-neuroscience/) （草稿）
 - [Synchron](/zh-cn/companies/synchron/)
+
+## 仿生与假肢
+
+- [Cochlear Limited](/zh-cn/companies/cochlear-ltd/)
+- [Ekso Bionics](/zh-cn/companies/ekso-bionics/)
+- [Lifeward (ReWalk)](/zh-cn/companies/lifeward-rewalk/)
+- [ONWARD Medical](/zh-cn/companies/onward-medical/)
+- [Ottobock](/zh-cn/companies/ottobock/)
+- [Össur / Embla Medical](/zh-cn/companies/ossur-embla-medical/)
 
 ## 植入与赛博格技术
 

@@ -23,6 +23,14 @@ regulatoryStatus: "Consumer sensory anchors (e.g. North Sense titanium piercings
 lastReviewed: "2026-12-10"
 status: "reviewed"
 sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/5818337/"
+    title: "Bach-y-Rita P et al. (1969). Vision substitution by tactile image projection. Nature 221:963-964"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://doi.org/10.1016/j.tics.2003.10.013"
+    title: "Bach-y-Rita P, Kercel SW (2003). Sensory substitution and the human–machine interface. Trends Cogn Sci 7(12):541-546"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://newatlas.com/cyborg-nest-north-sense/47282/"
     title: "New Atlas (11 Jan 2017). Cyborg Nest North Sense — magnetic north vibration"
     accessed: "2026-12-10"
@@ -65,19 +73,29 @@ sidebar:
 
 | 项目 | 宣称的感官 | 来源类型 |
 | --- | --- | --- |
-| North Sense（Cyborg Nest，约 2017） | 火柴盒大小的硅胶模块朝向磁北时振动；经锁骨下**钛条穿孔**锚定；USB 充电；设计上无 GPS/网络 | New Atlas; WIRED |
+| Bach-y-Rita 触觉视觉替代是奠基性感官替代演示 | B（经典方法） | 《Nature》1969 |
+| North Sense（Cyborg Nest，2017-01） | 火柴盒防水模块朝磁北振动；锁骨下**穿孔杆**；USB；**无 GPS/网络**；Haworth 新闻称约 **6 个月**适应 | New Atlas; WIRED |
 | Neil Harbisson / Eyeborg | 天线将颜色频率转为声音；自称赛博格艺术家 | cyborgarts.com; Alfaro 2015 |
 | Moon Ribas | 在线地震传感器在手臂振动；表演艺术 | WIRED 2017 |
 | Alfaro 等 2015 | 连续使用约 8 年后色盲 Eyeborg 使用者的 fMRI/DTI/MRS 个案——讨论可塑性信号 | *Front Syst Neurosci* |
+| Bach-y-Rita TVSS（1969） | 触觉视觉替代——摄像头→皮肤阵列；感官替代奠基论文 | 《Nature》PMID 5818337 |
 | 指尖磁体 | 相关 DIY 磁感应谱系 | Wishnitzer 1981; Harrison 2018 |
 
 ## North Sense（Cyborg Nest）
 
-New Atlas（2017-01）与 WIRED（2017-03）描述 North Sense 为 Cyborg Nest 首款产品：防水、约火柴盒大小的罗盘模块，朝北时振动。附着使用**两根钛穿孔条**；模块本身可取下，但创始人主张需持续佩戴才能形成知觉适应。联合创始人 Liviu Babitz 与 Scott Cohen 是早期佩戴者；艺术家 **Neil Harbisson** 与 **Moon Ribas** 在报道中与 Nest/Cyborg Foundation 生态相关。设计有意省略 GPS 与网络——把定向当作*感官*而非被追踪的小工具。当代报道引用过发售价；**本维基不把价格或商家列为购物指南**。
+New Atlas（2017-01-11）与 WIRED（2017-03）描述 North Sense 为 Cyborg Nest 首款产品：**防水**、约**火柴盒**大小、经 **USB** 充电的罗盘模块，朝北时振动。优先附着于锁骨下方，由身体穿孔师使用**两根穿孔杆**固定，把装置当作感官器官而非偶尔使用的小工具——创始人主张持续佩戴才利于适应。New Atlas 引述身体改造联合创始人 **Steve Haworth** 称大脑大约需要 **六个月** 建立理解该信号的网络——这是**新闻引述的推测**，不是磁感应训练的 RCT。CEO **Liviu Babitz** 发稿时约已测试三周；艺术家 **Neil Harbisson** 与 **Moon Ribas** 出现在 Nest/Cyborg Foundation 生态报道中，另有音乐高管 Scott Cohen。设计有意**省略 GPS 与网络**——把定向当作*感官*而非被追踪的小工具。当代报道引用过发售价；**本维基不把价格或商家列为购物指南**。
 
 ## Harbisson、Ribas 与 Cyborg Foundation / Arts
 
 Harbisson 的天线（Eyeborg）把颜色映射为可听频率；Ribas 的实践以感受地震为中心。其公开站点与访谈把赛博格身份与扩展感官的文化/法律推动放在一起。Alfaro 等（2015）对连续使用约**八年**的色盲 Eyeborg 使用者做多模态神经影像，讨论可能的适应性脑变化。这是 **n≈1 可塑性个案**，不是消费级临床获益或安全证明。
+
+Alfaro 等用 **fMRI**、**DTI** 与 **¹H-MRS** 将该长期 Eyeborg 使用者与对照比较，报告视觉与听觉皮层的功能模式、结构连接与皮层拓扑变化，并明确写明**不能声称**持续使用 Eyeborg 是唯一原因。对把单例影像论文当作消费级「第六感」产品证明的读者，这一保留很重要。
+
+
+
+## 感官替代谱系（Bach-y-Rita）
+
+在 North Sense 营销之前很久，**Paul Bach-y-Rita** 等人就提出**感官替代**：让一条感觉通道承载另一条的信息。Bach-y-Rita 等（《Nature》1969；PMID 5818337）描述了**触觉图像投影的视觉替代**——把摄像头图像映射到皮肤触觉阵列，使盲人受试者可解读空间结构。Bach-y-Rita 与 Kercel（《Trends in Cognitive Sciences》2003；DOI 10.1016/j.tics.2003.10.013）将感官替代综述为**人机接口**问题（脑可塑性 + 仪器）。该谱系属于**实验室 / 辅助技术研究**，并非消费级“第六感”植入的通关证明。North Sense / Eyeborg 借用可塑性叙事；它们**并不**继承 Bach-y-Rita 的实验对照或医疗器械路径。
 
 ## 与磁体植入、磨床文化的关系
 

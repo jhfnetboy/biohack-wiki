@@ -31,6 +31,10 @@ sources:
     title: "Moqri M et al. (2023). Biomarkers of aging for identification and evaluation of longevity interventions. Cell 186(18):3758-3775"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42399672/"
+    title: "Cipriano A et al. (2026). Immune aging biomarkers for clinical trials. Nat Med 32(7):2368-2382"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/36277076/"
     title: "Higgins-Chen AT et al. (2022). Computational solution for epigenetic-clock reliability; implications for trials and longitudinal tracking. Nat Aging 2(7):644-661"
     accessed: "2026-12-10"
@@ -83,9 +87,17 @@ Treat these as **self-reports and marketing-adjacent documentation**, not as pee
 
 ## Independent critique — biomarkers and clocks
 
+### Cipriano et al. 2026 (Nature Medicine)
+
+Cipriano and colleagues propose a translational framework for **immune aging biomarkers** in clinical trials (evaluation criteria; preference for multidimensional immune-function metrics, inflammaging scores and functional assays over single noisy clocks). Framed partly against healthspan-competition trial design needs. Reinforces Moqri’s point that consumer dashboards are not automatically trial-grade endpoints.
+
 ### Moqri et al. 2023 (Cell)
 
 Moqri and colleagues argue that biomarkers of aging are essential to evaluate longevity interventions on realistic timescales, but that the field still lacks standards and consensus on what makes a biomarker reliable for clinical use. They propose terminology, classification and validation steps. **Implication for Blueprint-style dashboards:** a large pile of improving lab numbers is not automatically a validated aging endpoint.
+
+### Belsky et al. 2022 — DunedinPACE
+
+Belsky and colleagues describe DunedinPACE, a DNA-methylation biomarker trained to measure *pace* of aging rather than a static “biological age.” Public longevity dashboards often cite pace clocks. They remain biomarkers under validation — not lifespan outcomes.
 
 ### Higgins-Chen et al. 2022 (Nature Aging)
 

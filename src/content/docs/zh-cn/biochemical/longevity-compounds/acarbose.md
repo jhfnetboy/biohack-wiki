@@ -1,7 +1,7 @@
 ---
 title: "阿卡波糖（ITP 与代谢衰老）"
 titleZh: "阿卡波糖（ITP 与代谢衰老）"
-description: "α-葡萄糖苷酶抑制剂，在 NIA ITP 中延长小鼠寿命（雄性效应更大），并有剂量与健康寿命随访——另有已批准的 2 型糖尿病适应症。无超适应症长寿方案。"
+description: "α-葡萄糖苷酶抑制剂：NIA ITP 延长小鼠寿命（雄性更大），另有已批准的 2 型糖尿病适应症。无超适应症长寿方案。"
 entityType: "compound"
 domain: "biochemical"
 domains:
@@ -24,6 +24,22 @@ status: "reviewed"
 sources:
   - url: "https://pubmed.ncbi.nlm.nih.gov/24245565/"
     title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31195972/"
+    title: "Smith BJ et al. (2019). Gut microbiome and fermentation products with enhanced longevity in acarbose-treated mice. BMC Microbiol 19(1):130"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12086760/"
+    title: "Chiasson JL et al. (2002). Acarbose for prevention of type 2 diabetes (STOP-NIDDM). Lancet 359(9323):2072-7"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/16627376/"
+    title: "Chiasson JL (2006). STOP-NIDDM overview: diabetes, hypertension, CVD prevention in IGT. Endocr Pract 12 Suppl 1:25-30"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36179270/"
+    title: "Strong R et al. (2022). Rapamycin plus acarbose combination and captopril lifespan in HET3 mice. Aging Cell 21(12):e13724"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/30688027/"
@@ -54,54 +70,90 @@ sources:
     title: "DailyMed search: acarbose (FDA labeling for diabetes indication)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12876091/"
+    title: "Chiasson JL et al. (2003). Acarbose and risk of CVD and hypertension in IGT (STOP-NIDDM). JAMA 290(4):486-94"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28917545/"
+    title: "Holman RR et al. (2017). Acarbose CV and diabetes outcomes in CHD+IGT (ACE). Lancet Diabetes Endocrinol 5(11):877-886"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22573126/"
+    title: "Hanefeld M et al. (2012). IGT-to-diabetes conversion and incident hypertension (STOP-NIDDM post-hoc). J Hypertens 30(7):1366-1371"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 31
 ---
+阿卡波糖是获批用于 2 型糖尿病的 α-葡萄糖苷酶抑制剂。另方面，NIA 干预测试计划发现膳食阿卡波糖延长遗传异质小鼠寿命，雄性效应更大。本页分开这些证据车道。不提供超适应症长寿方案；标签糖尿病用途应与临床医生及官方说明书进行。
 
-阿卡波糖是批准用于 2 型糖尿病的 α-葡萄糖苷酶抑制剂。另一方面，NIA 干预测试计划发现膳食阿卡波糖延长遗传异质小鼠寿命，雄性效应更大。本页分开这两条证据链。不给超适应症长寿方案；标签内糖尿病用途应遵医嘱与官方说明书。
+## 机制
+- **Smith 等（2019）。** 跨 ITP 站点，阿卡波糖处理小鼠粪便微生物组与短链脂肪酸谱不同于对照；Muribaculaceae（Bacteroidales）暴发是最明显的共享反应，且与丙酸强相关。作者将发酵产物变化与寿命表型联系——ITP 寿命数据的**动物**微生物组机制伴侣，非人体益生菌主张。**不复述方案用量。**
+
+
+阿卡波糖经 α-葡萄糖苷酶抑制减慢肠道碳水消化，钝化餐后血糖峰。ITP 论文围绕该代谢作用框定小鼠寿命效应（Harrison 2014；2019）。
 
 ## 一览
 
-| 问题 | 简答 | 证据 |
+| 问题 | 简短答案 | 证据 |
 | --- | --- | --- |
-| 雄鼠中位寿命（2014 ITP）？ | +22%（P&lt;0.0001）；雌性 +5%（P=0.01）。 | 多中心 ITP |
-| 剂量随访（2019）？ | 三个膳食浓度均改变生存（log-rank）；较高剂量约雄性中位 16–17%、雌性 4–5%。 | ITP |
-| 批准用于治疗人体衰老？ | 否。按标签批准的降糖药。 | 标签 / 监管 |
-| 人体衰老 RCT 定论？ | 本页来源未见（CT.gov “acarbose aging” 很少）。 | 缺口 |
+| 雄鼠中位寿命（2014 ITP）？ | +22%（P&lt;0.0001）；雌性 +5%（P=0.01）。 | 多站点 ITP |
+| 剂量随访（2019）？ | 三种饲料浓度均改变生存（log-rank）；较高剂量雄性中位约 16–17%，雌性约 4–5%。 | ITP |
+| STOP-NIDDM 糖尿病预防（IGT）？ | 相对安慰剂发病相对危险度 0.75。 | 大型 RCT |
+| STOP-NIDDM CVD/高血压次要终点？ | 报告较低 CVD 与高血压风险；次要终点有争议。 | RCT 次要 |
+| 获批治疗人类衰老？ | 否。按标签为抗糖尿病药。 | 标签 / 监管 |
+| 人体衰老 RCT 定论？ | 本页打开来源未见（CT.gov “acarbose aging” 命中少）。 | 缺口 |
 
 ## ITP 寿命结果
 
 | 研究 | 发现 |
 | --- | --- |
-| Harrison 等 2014 | 阿卡波糖使雄性中位寿命 +22%；雌性 +5%。雄性最大寿命（第 90 百分位）+11%；雌性 +9%。性别差异不能简单用体重解释。 |
-| Harrison 等 2019 | 测试三个剂量；剂量间无显著差别。两个较高剂量：雄性中位 +16% 或 +17%；雌性 +4% 或 +5%。雄性第 90 百分位 +8–11%；雌性仅在中间剂量显著 +3%。体重/脂肪在雌性下降更多，故肥胖本身不能解释雄性延寿偏倚。肺病理等健康寿命读数见原文。 |
+| Harrison 等 2014 | 阿卡波糖提高雄性中位寿命 22%；雌性 5%。雄性最大寿命（第 90 百分位）+11%；雌性 +9%。性别差异不能简单用体重解释。 |
+| Harrison 等 2019 | 测试三种剂量；剂量间无显著差异。两个较高剂量：雄性中位 +16% 或 +17%；雌性 +4% 或 +5%。雄性第 90 百分位 +8–11%；雌性仅在中间剂量显著 +3%。体重/脂肪雌性下降更多，故肥胖本身不能解释雄性延寿偏倚。论文中有肺病理与其他健康寿命读数。 |
 
-Herrera 等（2023）考察生命早期 vs 晚期阿卡波糖（与雷帕霉素）对体能与心脏结构的影响——有助于时机假说，仍属小鼠。
+Herrera 等（2023）考察早 vs 晚生命阿卡波糖（与雷帕霉素）对体能与心脏结构——有助于时机假说，仍为小鼠。
+
+## 组合 ITP 备注
+
+- **Strong 等（2022）。** ITP 报告遗传异质性小鼠中**雷帕霉素联合阿卡波糖**（以及卡托普利）的寿命获益——组合老年科学信号，仍为动物多站点工作。**不**构成人体长寿适应证或叠加方案。
 
 ## 人体语境
 
-- **糖尿病照护：** 阿卡波糖的批准角色是按标签控制 2 型糖尿病血糖（胃肠道副作用临床上熟悉）。该适应症与声称延寿无关。
-- **老年科学兴趣：** 餐后血糖峰是候选衰老杠杆（ITP 框架）。把小鼠 ITP 效应量转化到人需要结局试验，而非 n-of-1 模仿。
-- **管线语境：** Barzilai 等（2016）讨论二甲双胍作为靶向衰老工具；阿卡波糖有时出现在同一“代谢老年治疗”对话中，但本页来源中缺少对等的人体衰老大型试验。
+- **糖尿病照护：** 阿卡波糖获批角色是按标签控制 2 型糖尿病血糖（胃肠副作用临床熟悉）。该适应症与声称延寿无关。
+- **老年科学兴趣：** 餐后血糖峰是候选衰老杠杆（ITP 框架）。把小鼠 ITP 效应量翻译到人类需要结局试验，而非 n-of-1 模仿。
+- **管线语境：** Barzilai 等（2016）讨论二甲双胍作为靶向衰老的工具；阿卡波糖有时出现在同一“代谢老年治疗”对话中，但本页来源中缺少对等的已资助人体衰老大型试验。
+
+## 人体证据（STOP-NIDDM）
+
+- **ACE（Holman 等 2017）。** 中国 6,522 名 CHD 合并 IGT 的随机双盲安慰剂对照 4 期试验（中位随访 5.0 年）。主要五点 MACE 复合**未**降低（HR 0.98，0.86–1.11）。阿卡波糖组糖尿病发病率更低（率比 0.82，0.71–0.94）。GI 不适导致更多停药/剂量变更。大型获批用途 CVOT：**否定**硬终点心血管获益同时确认延缓糖尿病信号——对 STOP-NIDDM 次要 CVD 声称的必要对冲。**无方案用量**（PMID: 28917545）。
+- **Hanefeld 等（2012；STOP-NIDDM 事后）。** 基线血压正常者中，新发高血压与腹型肥胖及糖耐量恶化相关；该事后分析中阿卡波糖与较低高血压发病相关（HR 0.59，0.39–0.90）——与 Chiasson 2003 并列的“共同土壤”机制框定，仍次于糖尿病预防主终点。**无方案用量**（PMID: 22573126）。
+
+- **Chiasson 等（2002）。** 糖耐量受损多中心 RCT（随机 714 阿卡波糖 / 715 安慰剂；小幅排除后改良 ITT）。平均约 3 年，糖尿病发生 32% vs 42%（相对危险度 0.75，95% CI 0.63–0.90；p=0.0015）；阿卡波糖亦增加逆转为正常糖耐量。早期停药在阿卡波糖组更常见（胀气/腹泻）。IGT 中的标志性**糖尿病预防**证据——标签抗糖尿病药理，非寿命试验。**不复述方案用量。**
+- **Chiasson 等（2003）。** STOP-NIDDM 关于 IGT 中 CVD 与高血压的二次分析（改良 ITT n=1368；平均随访约 3.3 年）。报告阿卡波糖相对安慰剂心血管事件风险较低（HR 0.51，95% CI 0.28–0.95）及新发高血压较低（HR 0.66，0.49–0.89）；心肌梗死驱动大部分 CVD 信号。后续评论对这些次要终点有争议——视为糖尿病预防主终点旁的支持性/有争议 CV 信号，**不是**人类寿命声称。
+- **Chiasson（2006）。** 面向临床的 STOP-NIDDM 糖尿病、高血压与 CVD 发现概述。
 
 ## 争议与未决问题
 
-- **性别二态性**在 ITP 代谢命中中反复出现（阿卡波糖、17α-雌二醇、相关工作中的卡格列净）——机制未定。
-- **胃肠道耐受**可能限制未来人体衰老试验依从性。
-- **与其他 ITP 赢家联用**（如雷帕霉素）实验上有趣、临床上不简单。
-- 开放：CGM 验证的餐后控制是否介导值得推进的人体生物标志物变化。
+- **性别二态** 在 ITP 代谢阳性中反复出现（阿卡波糖、17α-雌二醇、相关工作中的卡格列净）——机制未定。
+- **胃肠耐受性** 可能限制未来任何人体衰老试验依从性。
+- **与其他 ITP 赢家组合**（如雷帕霉素）实验上有趣、临床上不简单。
+- 开放：CGM 验证的餐后控制是否介导值得追求的人体生物标志变化。
 
 ## 证据摘要
 
-| 声称 | 等级 | 依据 |
+| 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| 延长 HET3 小鼠寿命（雄 &gt; 雌） | D→C（ITP 重复） | Harrison 2014、2019 |
-| 批准的 T2D 药物（标签用途） | A（监管） | DailyMed / 标签 |
-| 已证实的人体长寿疗法 | 不支持 | — |
+| ACE：CHD+IGT 中 MACE 未降；糖尿病发病更低 | A | Holman 2017 |
+| STOP-NIDDM 事后：阿卡波糖降低新发高血压 | B（事后） | Hanefeld 2012 |
+| 阿卡波糖延缓 IGT 糖尿病（STOP-NIDDM） | A | Chiasson 2002 |
+| STOP-NIDDM 次要 CVD/高血压获益 | B（次要；有争议） | Chiasson 2003 |
+| 延长 HET3 小鼠寿命（雄性 &gt; 雌性） | D→C（重复 ITP） | Harrison 2014、2019 |
+| 获批 T2D 药（标签用途） | A（监管） | DailyMed / 标签 |
+| 已证明的人体长寿疗法 | 不支持 | — |
 
-## 界限
+## 限度
 
-无超适应症长寿剂量。糖尿病处方遵循标签与合格临床医师。
+无超适应症长寿给药。糖尿病处方遵循标签与合格临床医生。
 
 ## 另见
 

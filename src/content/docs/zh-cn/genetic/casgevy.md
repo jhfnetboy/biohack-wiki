@@ -43,6 +43,10 @@ sources:
     title: "Frangoul H et al. (2024). Exagamglogene Autotemcel for Severe Sickle Cell Disease. N Engl J Med 390(18):1649-1662"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42274009/"
+    title: "Frangoul H et al. (2026). Exa-cel in Children with TDT or SCD (ages 5–11). N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38657265/"
     title: "Locatelli F et al. (2024). Exagamglogene Autotemcel for Transfusion-Dependent β-Thalassemia. N Engl J Med 390(18):1663-1676"
     accessed: "2026-12-10"
@@ -123,6 +127,12 @@ MHRA 2023 年 11 月中期数字为 28/29（97%）SCD 患者严重疼痛危象�
 ## 清髓与残留风险
 
 exa-cel 疗效伴随自体移植熟悉的**清髓白消安**调理风险：血细胞减少、感染、生育咨询主题与继发恶性肿瘤监测。Frangoul 2024 与 Locatelli 2024 报告安全性类似清髓自体移植，且在报告窗口内无癌症——但长期登记仍关键。bluebird 的 Lyfgenia 因整合慢病毒载体带有血液恶性肿瘤黑框警告——同一 FDA SCD 公告日强调的不同模态风险。
+
+
+### 5–11 岁儿童（CLIMB THAL-141 / SCD-151）
+
+Frangoul 等（《NEJM》2026；PMID 42274009）报告 5–11 岁儿童接受 PK 调整白消安清髓后的 exa-cel 开放标签 Phase 3：**15** 例 TDT 与 **11** 例 SCD（中位随访 **16.0** / **16.9** 月）。随访 ≥16 个月者中，TDT **8/8** 输血独立，SCD **8/8** 无血管闭塞危象（其余尚未可评估）。**所有**儿童至少有 1 次 3 或 4 级不良事件；**2** 例 TDT 发生与白消安相关的严重肝静脉闭塞病，**其中 1 例死亡**。可评估儿童的疗效信号与清髓主导毒性（含致命 VOD）同文并存。
+
 ## 争议与风险
 
 - **清髓毒性**（血细胞减少、黏膜炎、感染风险）主导急性安全性。

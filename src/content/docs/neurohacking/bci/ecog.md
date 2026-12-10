@@ -134,6 +134,12 @@ Electrocorticography (ECoG) records electrical activity from electrodes placed o
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Can results from one type of ECoG array (temporary grids, chronic epidural implants, thin-film arrays) be reproduced with another?
+- Do single-participant chronic ECoG results hold up in larger cohorts?
+- For which decoding tasks does the pooled activity recorded at the surface limit performance compared with single-neuron recording?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.

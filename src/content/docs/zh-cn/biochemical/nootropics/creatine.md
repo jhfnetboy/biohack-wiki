@@ -63,6 +63,18 @@ sources:
     title: "Kreider RB et al. (2017). ISSN position stand: safety and efficacy of creatine in exercise, sport, and medicine. J Int Soc Sports Nutr 14:18"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35267907/"
+    title: "Forbes SC et al. (2022). Effects of creatine supplementation on brain function and health. Nutrients 14(5):921"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34199420/"
+    title: "Forbes SC et al. (2021). Meta-analysis: creatine ingestion strategies, lean mass and strength in older adults. Nutrients 13(6)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34662902/"
+    title: "Ostojic SM, Forbes SC. (2022). Perspective: creatine, a conditionally essential nutrient. Adv Nutr 13(1):34-37"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -86,11 +98,16 @@ Rae 等（2003）把肌酸描述为胞质和线粒体中 ATP 与 ADP 的时间�
 
 - **Rae 等（2003）**在 45 名年轻素食成人中做了双盲、安慰剂对照交叉试验，发现倒背数字（工作记忆）和瑞文高级推理测验成绩显著提高（p < 0.0001）。
 - **Avgerinos 等（2018）**系统综述了 6 项 RCT（281 人）：短期记忆和智力/推理可能改善；其他领域结果矛盾；年轻人无变化；素食者在记忆任务上反应更好。
+- **Forbes 等（2022）。** 肌酸补充对脑功能与健康影响的叙事综述（合著者含 Prokopidis/Candow 等）。梳理生物能量学理由及随后由 Prokopidis 2023 荟萃的人体认知文献——有用的机制/背景伴侣，非独立合并估计。
 - **Prokopidis 等（2023）**汇总了健康人群的 8 项 RCT：记忆 SMD 0.29（95% CI 0.04–0.53；I² = 66%）。66–76 岁人群 SMD 为 0.88（0.22–1.55）；11–31 岁人群为 0.03（−0.14 至 0.20）。
 - **Xu 等（2024）**汇总了 16 项 RCT（492 名受试者，20.8–76.4 岁，含健康人和患者）：记忆 SMD 0.31（0.18–0.44），注意时间 SMD −0.31，处理速度时间 SMD −0.51，但对整体认知或执行功能无显著作用。GRADE 证据确定性：记忆为中等，其他结局为低。2025 年发表了一则更正。
 - **EFSA（2024）**为申请方的声称评估了 21 项加 2 项干预研究。急性工作记忆效应只在两项短期高摄入研究中出现，在较低摄入或持续服用时未见；反应抑制的发现是孤立的；三项患者研究不支持有作用。专家组结论是“因果关系尚未确立”。
 - **抑郁。** Lyoo 等（2012）将开始服用 SSRI 的女性重度抑郁症患者随机分到肌酸或安慰剂增效组；肌酸组从第 2 周到第 8 周 HAM-D 改善更多，不良事件频率无差别。这只是一项试验。
-- **伞式综述。** Almeida 等（2026）发表了涵盖健康和运动表现结局的伞式综述，本页只查阅了摘要。
+- **Almeida 等（2026）。** 健康与表现领域系统评价/荟萃的伞状综述：结局特异信号（含部分力量/功率/瘦体重/体能与部分认知）；耐力/恢复/炎症/心理健康混杂。作者强调**无高 AMSTAR-2 信心综述**、综合间原发研究大量复用，以及长期肾脏安全证据有限（尽管所综合文献中短期 GFR/损伤标志偏中性）。
+
+- **Forbes 等（2021）。** 老年成人抗阻训练期间肌酸 vs 安慰剂的更新荟萃：总体而言，肌酸增强 RT 带来的瘦组织质量与力量增益（主汇总不依赖摄入策略）。亚分析提示力量信号与策略相关；仅训练日使用的方案在其模型中亦有利于瘦组织/力量。属**肌肉/力量路径**，与本页认知荟萃（Avgerinos/Prokopidis）互补——非负荷或“脑增强”配方；不列用量（PMID: 34199420）。
+
+- **Ostojic 与 Forbes（2022）。** 观点文章主张肌酸可能是**条件必需营养素**：内源合成加膳食未必总能满足骨骼肌、脑与心脏相关生长/发育/健康需求。框定膳食肌酸充足性问题，而非证明认知或长寿结局——与本页 Forbes 2021 RT 瘦组织荟萃及 Prokopidis 认知荟萃互补（PMID: 34662902）。
 
 ## 监管
 
@@ -108,6 +125,7 @@ Rae 等（2003）把肌酸描述为胞质和线粒体中 ATP 与 ADP 的时间�
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 肌酸可能为条件必需营养素（观点） | C（观点） | Ostojic 2022 |
 | 改善健康成人的记忆 | A，中等确定性，异质 | Prokopidis 2023；Xu 2024 |
 | 改善整体认知或执行功能 | A，不支持 | Xu 2024；EFSA 2024 |
 | 老年人效应更大 | A，亚组分析 | Prokopidis 2023 |

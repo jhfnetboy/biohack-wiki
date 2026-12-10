@@ -30,6 +30,14 @@ sources:
     title: "Ferracioli-Oda E, Qawasmi A, Bloch MH (2013). Meta-analysis: melatonin for the treatment of primary sleep disorders. PLoS One 8(5):e63773"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37434463/"
+    title: "Maruani J et al. (2023). Melatonin and ramelteon for insomnia disorder: SR/MA. J Sleep Res 32(6):e13939"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33417003/"
+    title: "Fatemeh G et al. (2022). Melatonin supplementation and sleep quality (PSQI): SR/MA of RCTs. J Neurol 269(1):205-216"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/27998379/"
     title: "Sateia MJ et al. (2017). Clinical practice guideline for the pharmacologic treatment of chronic insomnia in adults: an AASM guideline. J Clin Sleep Med 13(2):307-349"
     accessed: "2026-12-10"
@@ -62,6 +70,18 @@ sources:
     title: "Herxheimer A, Petrie KJ (2002). Melatonin for preventing and treating jet lag. Cochrane Database Syst Rev (1):CD001520"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29939763/"
+    title: "Maruani J et al. (2018). Neurobiology of adaptation to seasons: relevance in bipolar disorders. Chronobiol Int 35(10):1335-1353"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15649737/"
+    title: "Brzezinski A et al. (2005). Effects of exogenous melatonin on sleep: a meta-analysis. Sleep Med Rev 9(1):41-50"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29397794/"
+    title: "Posadzki PP et al. (2018). Melatonin and health: umbrella review of outcomes and mechanisms. BMC Med 16(1):18"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -79,8 +99,12 @@ Melatonin is a hormone made by the pineal gland at night that helps time the sle
 | Any safety signal? | US paediatric ingestions reported to poison centres rose 530% from 2012 to 2021. | CDC MMWR |
 
 ## Human evidence
+- **Maruani et al. (2018).** Narrative review linking seasonal/circadian adaptation biology to bipolar-disorder course (seasonal pattern in a substantial minority of mood episodes). Frames melatonin/circadian systems as disease-relevant physiology — **not** evidence that OTC melatonin treats bipolar disorder; pairs with the 2023 insomnia SR/MA from the same first author.
+- **Maruani et al. (2023).** Systematic review/meta-analysis of melatonin and ramelteon vs placebo for insomnia disorder (22 studies, 4 875 participants). Prolonged-release melatonin showed small-to-medium effects on subjective and objective sleep-onset latency and a small objective sleep-efficiency gain vs placebo; in the subgroup with mean age ≥55, objective sleep-efficiency effect was larger. Ramelteon showed larger short-term total-sleep-time and SOL signals in pooled analyses. Complements Fatemeh PSQI meta — still modest absolute latency shifts; **no regimen amounts reproduced.**
+
 
 - **Ferracioli-Oda, Qawasmi and Bloch (2013).** 19 RCTs, 1,683 people with primary sleep disorders: melatonin reduced sleep onset latency by 7.06 minutes (95% CI 4.37 to 9.75), increased total sleep time by 8.25 minutes (1.74 to 14.75) and improved sleep quality (SMD 0.22). The authors call the effects "modest" but say they did not fade with continued use, and that the absolute benefit is smaller than other insomnia drugs, with a relatively benign side-effect profile.
+- **Fatemeh et al. (2022).** Meta-analysis of 23 RCTs of melatonin on sleep quality by Pittsburgh Sleep Quality Index (PSQI) in adults with various diseases: pooled improvement WMD −1.24 PSQI points (95% CI −1.77 to −0.71) with substantial heterogeneity (I² ~81%). Complements the primary-insomnia latency/meta of Ferracioli-Oda — still modest absolute effects; not a dosing guide.
 - **AASM guideline (Sateia et al. 2017).** Recommendation 12: "We suggest that clinicians not use melatonin as a treatment for sleep onset or sleep maintenance insomnia (versus no treatment) in adults" (weak). The remarks note that it is based on trials of one low dose.
 
 On 10 December 2026, ClinicalTrials.gov returned 437 records for "melatonin insomnia".
@@ -116,7 +140,10 @@ Lelak et al. (2022, CDC MMWR) reported 260,435 paediatric melatonin ingestions t
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Melatonin: modest latency/efficiency/duration gains (earlier meta) | A | Brzezinski 2005 |
+| Melatonin health claims: umbrella of mostly low-quality reviews | B | Posadzki 2018 |
 | Shortens sleep onset and slightly lengthens sleep in primary sleep disorders | A, modest | Ferracioli-Oda 2013 |
+| Improves PSQI sleep quality (mixed adult populations) | A, modest; heterogeneous | Fatemeh 2022 |
 | Reduces jet lag after long-haul east/west travel (5+ zones) | A | Herxheimer Cochrane 2002 |
 | Recommended for chronic insomnia in adults | Guideline suggests against (weak) | AASM 2017 |
 | Supplement labels match content | Not supported | Erland 2017; Cohen 2023 |

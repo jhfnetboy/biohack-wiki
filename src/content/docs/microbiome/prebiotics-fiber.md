@@ -86,7 +86,7 @@ SCFAs are a central way the microbiome affects the host (Makki et al., 2018). Lo
 ## Human evidence
 
 - **Fiber and health (strong).** Reynolds et al. (2019), a Lancet series of meta-analyses, found that higher dietary fiber intake was associated with lower all-cause and cardiovascular mortality and lower incidence of coronary disease, type 2 diabetes and colorectal cancer, with a dose-response relationship. This is about dietary fiber broadly, much of it mediated by the microbiome.
-- **Fermented foods (controlled trial).** Wastyk et al. (2021) randomized healthy adults to a high-fiber or a high-fermented-food diet for 10 weeks. The fermented-food diet increased microbiome diversity and decreased markers of inflammation; the high-fiber diet's effects depended on the person's starting microbiome. This is a small but well-controlled human study.
+- **Fermented foods (controlled trial).** Wastyk et al. (2021) randomized healthy adults to a high-fiber or a high-fermented-food diet in a 17-week study. The fermented-food diet increased microbiome diversity and decreased markers of inflammation; the high-fiber diet's effects depended on the person's starting microbiome. This is a small but well-controlled human study.
 
 On 10 December 2026, ClinicalTrials.gov listed 884 studies for "prebiotic" and 451 for "dietary fiber microbiome".
 
@@ -102,6 +102,15 @@ On 10 December 2026, ClinicalTrials.gov listed 884 studies for "prebiotic" and 4
 - **Gas and tolerance.** Fermentable fibers commonly cause bloating and gas, and can worsen symptoms in some gut conditions.
 - **SCFA pills.** Taking butyrate or SCFA supplements is not the same as producing them in the colon from fiber; evidence for supplements is weaker.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Gibson 2017 | Expert consensus (ISAPP) | Prebiotic: "a substrate that is selectively utilized by host microorganisms conferring a health benefit" | Definition |
+| Koh 2016 | Review | Short-chain fatty acids activate G-protein-coupled receptors, inhibit histone deacetylases and serve as energy substrates | Mechanism review |
+| Makki 2018 | Review | Dietary fiber interacts with gut microbes and yields metabolites such as short-chain fatty acids | Review |
+| Reynolds 2019 | Systematic reviews and meta-analyses of prospective studies and RCTs | Quantifies how carbohydrate quality, including fiber, relates to disease and mortality | Mostly observational |
+| Wastyk 2021 | Randomized, 17 weeks, 18 per arm | High-fiber diet: effects on immunity depended on baseline microbiota diversity; diversity of the community was stable | Small |
 ## Evidence summary
 
 | Claim | Grade | Basis |

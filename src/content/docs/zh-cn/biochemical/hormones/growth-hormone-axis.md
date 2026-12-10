@@ -26,6 +26,14 @@ sources:
     title: "Rudman D et al. (1990). Effects of human growth hormone in men over 60 years old. N Engl J Med 323(1):1-6"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39371653/"
+    title: "Dutta D et al. (2024). GH therapy in MASLD: systematic review and meta-analysis of RCTs. Indian J Endocrinol Metab 28(4):336-342"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18940879/"
+    title: "Mekala KC, Tritos NA (2009). rhGH therapy in adult obesity: meta-analysis. J Clin Endocrinol Metab 94(1):130-7"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/17227934/"
     title: "Liu H et al. (2007). Systematic review: the safety and efficacy of growth hormone in the healthy elderly. Ann Intern Med 146(2):104-15"
     accessed: "2026-12-10"
@@ -58,6 +66,14 @@ sources:
     title: "Ho KK et al. (2023). Physiology of GH in adults: translational journey to GH replacement. J Endocrinol 257(2)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35158212/"
+    title: "Dutta D et al. (2022). Long-acting GH in adult GH deficiency: SR/MA of efficacy and safety. Diabetes Metab Syndr 16(2):102421"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12425705/"
+    title: "Blackman MR et al. (2002). GH and/or sex steroids in healthy aged adults: RCT. JAMA 288(18):2282-2292"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -76,6 +92,8 @@ sidebar:
 ## 历史
 
 - **Rudman 等（1990）。** 在 IGF-1 低的 60 岁以上男性中，六个月 GH 使 IGF-1 升至青年水平，并伴有瘦体重增加 8.8%、脂肪组织减少 14.4%、腰椎骨密度增加 1.6%。作者将部分年龄相关体成分改变归因于 GH 减少。
+- **Dutta 等（2024）。** MASLD 中 GH 治疗 RCT 的系统综述/荟萃（3 项 RCT，120 人）。约 6 个月后，GH 相对安慰剂在 MRS 肝内脂肪百分比降幅与 DXA 内脏脂肪面积降幅更大，并有预期的 IGF-1 升高。特定适应症代谢信号——**不是**抗衰老 GH 背书；健康老年的 Liu 2007“不能推荐为抗衰老疗法”仍成立。**不复述方案用量。**
+- **Mekala 与 Tritos（2009）。** 成人肥胖 rhGH 荟萃：脂肪量与内脏脂肪小幅下降、瘦体重增加但无明显减重；平均血脂有利变化；较短研究中空腹血糖/胰岛素升高；关节痛、水肿与感觉异常更常见。身体成分药理学——非长寿证明。
 - **Liu 等（2007）** 综述健康老年人 RCT：GH 引起体成分小幅改变与更高不良事件率，且“不能推荐为抗衰老治疗”。
 - **Liu 等（2008）** 发现 GH 增强体能表现的主张“不被支持”；可能升高瘦体重而不改善力量，并可能恶化运动能力。
 - **Perls、Reisman 与 Olshansky（2005）** 阐述为“抗衰老”提供 GH 的临床与法律问题。
@@ -99,6 +117,8 @@ Guevara-Aguirre 等（2011）随访 22 年厄瓜多尔携带生长激素受体�
 
 如何把成人 GHD 的生理替代与“优化”营销分开；标签外用途的长期肿瘤监测；促泌剂/肽营销 vs 标签生长激素证据。
 
+- **Dutta 等（2022）。** 成人 GH 缺乏中长效（每周）GH vs 每日 GH/安慰剂的荟萃（5 项；n=648；24–34 周）。瘦/脂肪质量变化与每日 GH 相当；其模型中长效 GH 内脏脂肪更低、gynoid 脂肪略高；不良事件率未见明确升高。属**获批 AGHD 剂型比较**——非抗衰老或养生 GH 背书（PMID: 35158212）。
+
 ## 争议与风险
 
 - **抗衰老诊所 vs 法律。** 在无获批适应证下为“低 IGF-1”或“年龄管理”销售 GH，落入 333(e)。
@@ -109,6 +129,8 @@ Guevara-Aguirre 等（2011）随访 22 年厄瓜多尔携带生长激素受体�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| AGHD 中长效 GH ≈ 每日 GH 身体组成 | A/B | Dutta 2022 |
+| GH±性激素升瘦体重/降脂；不良事件常见（健康老年 RCT） | A | Blackman 2002 |
 | GH 适度改善健康老年人的体成分 | A，小效应 | Liu 2007 |
 | GH 是有益的抗衰老治疗 | A，不支持 | Liu 2007 |
 | GH 增强运动表现 | A，不支持 | Liu 2008 |

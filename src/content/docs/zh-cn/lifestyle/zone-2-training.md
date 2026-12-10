@@ -160,3 +160,4 @@ Generation 100（Stensvold 等 2020，《BMJ》）把挪威特隆赫姆 1,567 �
 - [抗阻训练](/zh-cn/lifestyle/resistance-training/)
 - [心率变异性](/zh-cn/quantified-self/hrv/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [久坐行为与打断久坐](/zh-cn/lifestyle/sedentary-behaviour/)

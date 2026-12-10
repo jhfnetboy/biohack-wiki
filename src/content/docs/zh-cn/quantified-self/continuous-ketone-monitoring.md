@@ -64,6 +64,10 @@ sources:
     title: "Chow E et al. (2023). Euglycemic diabetic ketoacidosis in the era of SGLT-2 inhibitors. BMJ Open Diabetes Res Care 11:e003666"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41381175/"
+    title: "Dhatariya K et al. (2026). Continuous ketone monitoring for people with diabetes: international expert recommendations on the application of a new technology. Lancet Diabetes Endocrinol 14:82-92"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -85,6 +89,7 @@ sidebar:
 | Alva 2021 | 酮体传感器的首次人体可行性研究，12 名低碳水饮食的健康人，14 天，对照毛细血管酮体试纸 | 单次校准下，82.4% 的数据对落在参照值 0.225 mM 或 20% 以内，91.4% 落在 0.3 mM 或 30% 以内。作者称在酮症和 DKA 中的表现仍需研究。作者为雅培员工 |
 | Lawton 2026 | 单个病例报告，1 型糖尿病，使用 SGLT2 抑制剂、低碳水饮食和运动 | CKM 显示酮体高于 1.0 mmol/L 持续 14 小时（最高 2.9 mmol/L），而 CGM 上血糖正常 |
 | Chow 2023 | SGLT2 抑制剂相关正常血糖 DKA 的综述 | 酮症酸中毒可在血糖接近正常时发生，因此仅看血糖会漏掉 |
+| Dhatariya 2026 | 国际专家建议（个人观点），获 ISPAD 认可 | CKM 可在生病日提醒用户急性 DKA 风险较高，但目前尚无充分证据确定应触发行动的酮体阈值；专家组提醒避免不必要的焦虑和警报疲劳。许多作者声明与包括 Abbott 在内的设备厂商有关联。[^dhat] |
 
 这些支持的是医疗用途：在糖尿病患者中发现血糖传感器看不到的酮症。它们规模小，且多与厂商有关。本页没有找到同行评议试验表明健康人在生酮饮食时佩戴 CKM 能改善结局。
 
@@ -103,6 +108,7 @@ sidebar:
 - **生物黑客用法与证据。** 传感器显示的是酮体水平，而不是饮食是否有效。酮体更高本身不是目标，上面的运动表现试验也互相矛盾。
 - **风险。** 在本页来源中，用补充剂或严格饮食追求高酮体，对健康人没有已证实的获益。糖尿病患者，尤其是使用 SGLT2 抑制剂者，可能在血糖正常时发生危险的酮症酸中毒；传感器不能代替医疗建议。
 - **准确性与校准。** 早期传感器数据来自小型研究，作者与厂商有关，对照的是指尖酮体试纸而不是实验室参照。
+- **阈值尚未确定。** 专家建议（Dhatariya 2026）指出，目前缺乏为 CKM 用户设定酮体阈值的充分证据，因此警报水平不应被当作经过验证的临界值。
 - **数据隐私。** 见[可穿戴健康数据隐私](/zh-cn/quantified-self/wearable-health-data-privacy/)。
 
 ## 开放问题
@@ -114,3 +120,5 @@ sidebar:
 ## 局限
 
 本页不给饮食、禁食、补充剂或剂量方案，也不是医疗建议。另见 [CGM 公司](/zh-cn/companies/dexcom/)、[家用血检](/zh-cn/quantified-self/home-blood-tests/)和[消费级可穿戴设备](/zh-cn/quantified-self/consumer-wearables/)。
+
+[^dhat]: Dhatariya K 等，Lancet Diabetes Endocrinol 2026;14:82–92。

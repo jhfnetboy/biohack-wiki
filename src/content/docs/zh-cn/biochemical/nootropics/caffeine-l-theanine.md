@@ -60,6 +60,18 @@ sources:
     title: "ClinicalTrials.gov search: L-theanine (60 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/21040626/"
+    title: "Giesbrecht T et al. (2010). L-theanine and caffeine improve cognitive performance and subjective alertness. Nutr Neurosci 13(6):283-90"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20182035/"
+    title: "Nehlig A. (2010). Is caffeine a cognitive enhancer? J Alzheimers Dis 20 Suppl 1:S85-94"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26677204/"
+    title: "Nehlig A. (2016). Effects of coffee/caffeine on brain health and disease: what should I tell my patients? Pract Neurol 16(2):89-95"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -86,9 +98,13 @@ sidebar:
 - **Owen 等（2008）**（n = 27，交叉设计）发现，组合在 60 分钟时同时提高了注意切换任务的速度和准确率，并减少了记忆任务中的分心；单用咖啡因提高了主观警觉和稍后的准确率。
 - **Kahathuduwa 等（2018）**在 9 名健康男性中做了四臂交叉 fMRI 研究。L-茶氨酸和组合都让对目标的反应更快；作者将此与走神网络活动减少联系起来。样本非常小。
 - **Nawarathna 等（2025）**在 37 名通宵剥夺睡眠的成人中，用交通场景注意任务、反应时间和 P3b 事件相关电位测试了组合。论文标题报告选择性注意得到改善。
-- **Payne 等（2025）**对健康人群 RCT 做了系统综述和荟萃分析，结论是茶氨酸加咖啡因、以及单用茶氨酸，“可能有益于”认知和情绪结局，并呼吁用相当于饮茶的量、在自由生活人群中开展研究。
+- **Payne 等（2025）。** 健康参与者中茶/茶氨酸/茶氨酸+咖啡因的 50 项 RCT 系统评价（≥1 项荟萃 15 项）。茶氨酸+咖啡因相对安慰剂在部分急性认知/情绪对比上呈小到中等优势（如选择反应时、数字警觉准确度、注意切换准确度、总体情绪），**置信区间常跨越方向/幅度不确定性**；单独茶氨酸在一项汇总对比中利于选择反应时。作者认为可能有认知/情绪获益并呼吁接近茶当量的自由生活研究——非产品叠加指南。
 
 2026 年 12 月 10 日，ClinicalTrials.gov 检索“L-theanine”返回 60 条记录。
+- **Giesbrecht 等（2010）。** 随机对照实验室研究：L-茶氨酸 + 咖啡因组合相对对照改善认知表现并提高主观警觉——常被消费“聪明咖啡”叙事引用的经典组合试验。小样本急性实验室信号；不确立慢性健康获益，也不能替代睡眠。
+
+
+- **Nehlig（2010；2016）。** 咖啡因与认知/脑健康的叙事综合：咖啡因通常不改变学习/记忆总体——主要在被动呈现材料或警觉不足时促进；工作记忆效应混合；反应时常见改善；长期记忆大体不受影响。较低暴露可改善快感/降低焦虑，而较高暴露可在敏感者中增加焦虑。2016 面向实践的综述指出食品监管机构认为指导范围内的典型咖啡/咖啡因摄入不视为有害，列出警觉/专注/情绪获益、敏感亚群睡眠干扰与焦虑，以及终身咖啡与较低认知下降及帕金森/阿尔茨海默风险的观察性关联——**观察性**，非痴呆预防证明。与本页 Giesbrecht 咖啡因+茶氨酸 RCT 互补（PMID: 20182035；26677204）。**不复述杯数或毫克用量。**
 
 ## 监管
 
@@ -110,6 +126,7 @@ sidebar:
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 咖啡因总体可靠增强学习/记忆 | 不支持（叙事） | Nehlig 2010 |
 | 咖啡因改善警觉、警戒和反应时间 | A | 大量 RCT，见 McLellan 2016 综述 |
 | 咖啡因改善记忆和复杂决策 | A，不一致 | 同一综述 |
 | 咖啡因 + L-茶氨酸急性提高注意任务准确率，优于安慰剂 | A，小型试验 | Haskell 2008、Owen 2008、Payne 2025 荟萃分析 |

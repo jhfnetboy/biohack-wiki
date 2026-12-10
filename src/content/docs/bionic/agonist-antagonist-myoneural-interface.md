@@ -58,6 +58,10 @@ sources:
     title: "Herr HM et al. (2012). Bionic ankle-foot prosthesis normalizes walking gait for persons with leg amputation. Proc Biol Sci 279(1728):457-64 doi:10.1098/rspb.2011.1194"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38862558/"
+    title: "Chicos LA et al. (2024). Resting state neurophysiology of agonist-antagonist myoneural interface in persons with transtibial amputation. Sci Rep 14(1):13456 doi:10.1038/s41598-024-63134-4"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -92,6 +96,7 @@ In a conventional amputation, the muscles that once moved the lost joint are cut
 | Song 2024, *Nat Med* | 7 AMI vs matched amputees | Residual muscle afferents augmented to 18% of intact values; maximum walking speed 41% higher, matching people without amputation; adapted to slopes, stairs and obstacles. |
 | Berger 2026, *Arch Phys Med Rehabil* | 22 patients, 26 Ewing amputations | All fitted with a prosthesis; significant gains on functional tests vs their own pre-amputation scores. |
 | Carty 2026, *Plast Reconstr Surg* | 7 upper-limb amputations (5 transradial, 2 transhumeral) | Residual limb volume preserved; 83% reported resolution of preoperative limb pain and functional phantom perception. |
+| Chicos 2024, *Sci Rep* | Resting-state fMRI, 12 transtibial AMI vs 7 traditional amputations | AMI subjects showed brain-network connectivity that differed from traditional amputation, including less coupling with regions involved in selecting where to focus attention. |
 
 ## Regulation
 
@@ -117,6 +122,12 @@ AMI is a surgical procedure, which is not cleared or approved as a device. The b
 | AMI reduces phantom or residual limb pain | B, preliminary | Case series and small cohorts |
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
+
+## Open questions
+
+- Will independent groups replicate the functional and pain results?
+- Can AMI be offered after trauma or vascular amputation, not only elective amputation?
+- Do the brain-network differences seen at rest (Chicos 2024) translate into better prosthetic control?
 
 ## Limits
 

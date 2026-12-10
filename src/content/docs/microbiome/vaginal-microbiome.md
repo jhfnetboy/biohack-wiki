@@ -64,6 +64,10 @@ sources:
     title: "ClinicalTrials.gov NCT05022212. Phase 2 trial of LACTIN-V in women at high risk of HIV acquisition (UCSF)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42565380"
+    title: "Yang S et al. (2026). The efficacy of microbiome transplantation in treating vaginosis and its impact on vaginosis recurrence: a meta-analysis of randomized controlled trials. Ginekol Pol 97:952-963"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -90,7 +94,7 @@ BV affects an estimated 15 to 50% of women of reproductive age, according to Coh
 
 - **Live *L. crispatus* (Lactin-V).** In a randomized, double-blind, placebo-controlled phase 2b trial (228 women with BV who had completed vaginal metronidazole), Lactin-V applied vaginally for 11 weeks led to recurrence by week 12 in 30% versus 45% on placebo (risk ratio 0.66), with similar adverse-event rates. The product was detected in 79% of participants at week 12. It is a single phase 2b trial and the product is investigational (NCT02766023; a further trial in women at high risk of HIV acquisition is registered as NCT05022212).
 - **Treating the male partner.** In an open-label randomized trial of 164 couples (Vodstrcil et al., 2025), adding oral and topical antimicrobial treatment of the male partner to the woman's treatment lowered 12-week recurrence (35% versus 63%), and the trial was stopped early because treating only the woman was inferior. Adverse events in men included nausea, headache and metallic taste. This changed the picture of BV as at least partly sexually exchanged, though it is one open-label trial.
-- **Vaginal microbiome transplantation.** Lev-Sagie et al. (2019) transferred vaginal fluid from healthy donors to five women with intractable BV; four reached long-term remission with a *Lactobacillus*-dominated community, and no adverse effects were observed, but three needed repeated transplants. It is an uncontrolled case series and the authors called for randomized trials.
+- **Vaginal microbiome transplantation.** Lev-Sagie et al. (2019) transferred vaginal fluid from healthy donors to five women with intractable BV; four reached long-term remission with a *Lactobacillus*-dominated community, and no adverse effects were observed, but three needed repeated transplants. It is an uncontrolled case series and the authors called for randomized trials. A meta-analysis of randomized controlled trials (Yang et al., 2026) found that microbiome transplantation reduced short-term vaginosis recurrence (pooled risk ratio 0.628, 95% CI 0.543 to 0.726), but after sensitivity adjustments the long-term effect was no longer significant (pooled risk ratio 0.865, 0.735 to 1.019).
 
 ## Pregnancy and preterm birth
 
@@ -111,6 +115,7 @@ BV affects an estimated 15 to 50% of women of reproductive age, according to Coh
 - **Self-treatment.** Do not use unregulated vaginal products or transplant to treat symptoms; seek diagnosis, since other infections cause similar symptoms.
 
 ## Key studies
+| Yang 2026 | Meta-analysis of randomized trials | Short-term recurrence reduced (RR 0.628); long-term effect not significant after sensitivity adjustment | Moderate-high heterogeneity |
 
 | Study | Design | Finding | Limits |
 | --- | --- | --- | --- |

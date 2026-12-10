@@ -26,6 +26,14 @@ sources:
     title: "Harrison DE et al. (2014). Acarbose, 17-α-estradiol, and NDGA extend mouse lifespan preferentially in males. Aging Cell 13(2):273-82"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26809497/"
+    title: "Stout MB et al. (2017). 17α-Estradiol alleviates age-related metabolic and inflammatory dysfunction in male mice without feminization. J Gerontol A 72(1):3-15"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31353414/"
+    title: "Mau T et al. (2020). ITP lifespan drugs and adipose tissue inflammation in aging (rapamycin, acarbose, 17α-estradiol). J Gerontol A 75(1):89-98"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/27312235/"
     title: "Strong R et al. (2016). Longer lifespan in male mice treated with a weakly estrogenic agonist, antioxidant, α-glucosidase inhibitor or Nrf2-inducer. Aging Cell 15(5):872-84"
     accessed: "2026-12-10"
@@ -54,6 +62,10 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging: an expanding universe. Cell 186(2):243-278"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33788371/"
+    title: "Harrison DE et al. (2021). Late-life 17α-estradiol extends lifespan in aging UM-HET3 males; NR and three others do not. Aging Cell 20(5):e13337"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 30
 ---
@@ -83,8 +95,14 @@ Santín-Márquez et al. (2026) review 17α-E2 as a mildly feminising estrogen wi
 | --- | --- | --- |
 | Harrison et al. 2014 | Heterogeneous mice, three sites; EST among four agents | Male median lifespan +12% (P=0.002); max lifespan not significantly increased; **no** female lifespan change |
 | Strong et al. 2016 | Higher and lower EST doses vs prior ITP | Threefold higher dose: robust male median **and** maximal lifespan extension; still males only |
+| Harrison et al. 2021 | Late-life start (16 or 20 mo) in UM-HET3 | Male median +19% / +11%; NR and three other agents null in both sexes |
 
 Site-to-site heterogeneity mattered in 2014 (stronger benefit at one site). Body-weight changes did not fully explain the sex difference.
+
+- **Harrison et al. (2021; late-life ITP).** In UM-HET3 mice, 17α-E2 started at 16 or 20 months extended **male** median lifespan by 19% and 11% respectively; 90th-percentile lifespan +7% (significant) when started at 16 months (+5% NS at 20 months). Body weight fell ~20% after diet start. Nicotinamide riboside, candesartan cilexetil, geranylgeranylacetone, and MIF098 did **not** extend lifespan in either sex at the concentrations tested. Confirms male-biased benefit even with late-life start — still **animal ITP**, not human use. **No human regimen amounts** (PMID: 33788371).
+
+- **Stout et al. (2017).** Male mice: 17α-E2 reduced body mass, visceral adiposity and ectopic lipid without losing lean mass; improved fasting glucose/insulin/HbA1c and clamp glucose disposal; lowered visceral/circulating inflammatory mediators; activated AMPKα and reduced mTORC1 in visceral fat (not liver/quadriceps) — tissue-selective vs generalised caloric restriction. Authors report **no feminization or cardiac dysfunction** in this model. Mechanistic/metabolic companion to ITP lifespan results — still **animal** evidence, not a human therapeutic.
+- **Mau et al. (2020).** Compared ITP lifespan drugs’ effects on gonadal white-adipose inflammation in HET3 mice. Rapamycin increased adipose leukocytes/M1 ATMs; **acarbose and 17α-estradiol did not strongly alter** the age-associated adipose-inflammation phenotypes measured — suggesting those two agents may extend lifespan through mechanisms other than damping gWAT inflammation. Useful mechanistic contrast beside Stout 2017’s metabolic improvements.
 
 ## Controversies and open questions
 
@@ -97,7 +115,9 @@ Site-to-site heterogeneity mattered in 2014 (stronger benefit at one site). Body
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Late-life 17α-E2 still extends male median lifespan; NR null | D (animal) | Harrison 2021 |
 | Extends male HET3 mouse lifespan (ITP) | D (animal multi-site) | Harrison 2014; Strong 2016 |
+| Stout 2017: male metabolic/inflammatory improvements without feminization | C (animal) | Stout 2017 |
 | Extends female mouse lifespan | Not supported in ITP reports above | Harrison 2014 |
 | Proven human longevity drug | Not supported | — |
 

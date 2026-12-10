@@ -182,6 +182,12 @@ Earlier, Kennedy and Bakay (1998) reported a person with paralysis controlling a
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Can fully implanted wireless systems remove the percutaneous pedestal and its infection risk?
+- How well do arrays keep useful signal across many years and many participants, beyond headline single-participant results?
+- Who supports participants after a feasibility study ends, and under what rules?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It does not rank devices for purchase.

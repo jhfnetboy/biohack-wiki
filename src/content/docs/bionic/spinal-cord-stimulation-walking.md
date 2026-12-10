@@ -150,6 +150,12 @@ After a spinal cord injury, the circuits in the lower spinal cord that generate 
 
 Grades follow this wiki's [evidence scale](/overview/evidence-and-safety/).
 
+## Open questions
+
+- Would benefits hold in sham-controlled trials, given that implanted-stimulation studies so far are small and unblinded?
+- How much of the gain comes from stimulation and how much from the hundreds of training sessions?
+- Can results in selected participants be reproduced in broader groups of people with spinal cord injury?
+
 ## Limits
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product. It gives no stimulation settings, electrode placements or session lengths.

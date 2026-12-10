@@ -123,7 +123,7 @@ Suggested additions for the glossary page (NOT applied; glossary page left untou
 - I did NOT edit src/data/domains.ts or astro.config.mjs to avoid merge conflicts with the 4 other parallel writers. If desired, the microbiome and cellular domain cards in domains.ts could have their descriptions refreshed to point at the new flagship entries (FMT, iPSC); propose as a follow-up.
 
 ## 8. Skipped / not done (by design)
-- No dedicated "senescent cells" page (covered within partial-reprogramming and car-t senolytic section; link to existing longevity pages instead).
+- (SUPERSEDED by §10: a senescence-sasp page now exists.)
 - No vendor prices, no dosing protocols for unapproved interventions.
 - No edits to studies/ or trials/ (owned by another writer), glossary page, layout, components, menus, or astro.config.mjs.
 - Thai pages not created (labels only).
@@ -131,3 +131,132 @@ Suggested additions for the glossary page (NOT applied; glossary page left untou
 
 ## 9. Source verification
 Every PubMed citation was verified via PubMed E-utilities (esummary) to confirm the PMID matches the cited paper. FDA/EMA/WHO/Nobel/ClinicalTrials/company URLs checked to resolve (200). A few news/company/legal URLs (FT, science.org, eurekalert, biopharmadive, genengnews, lifebiosciences, answers.and-pro, justia, medpagetoday) return 403 bot-blocks to automated fetches but are confirmed real via WebSearch; kept per the 403≠nonexistence rule.
+
+
+## 10. UPDATE (Dec 2026 deepening round) — supersedes §6 and parts of §8
+
+### 10.1 Company pages (written; en + zh-cn). §6 "proposals only" is now done
+Paths: companies/<slug>.md and zh-cn/companies/<slug>.md for slugs:
+akkermansia-company (domain microbiome), altos-labs, humacyte, life-biosciences, mesoblast, newlimit, retro-biosciences, sumitomo-pharma (domain cellular), seres-therapeutics (covers Seres and Ferring; microbiome).
+I did NOT edit companies/index.md. Ready block to add under "Seeded stubs" (or a new list), en:
+- [Mesoblast](/companies/mesoblast/)
+- [Humacyte](/companies/humacyte/)
+- [Sumitomo Pharma (AMCHEPRY)](/companies/sumitomo-pharma/)
+- [Altos Labs](/companies/altos-labs/)
+- [NewLimit](/companies/newlimit/)
+- [Retro Biosciences](/companies/retro-biosciences/)
+- [Life Biosciences](/companies/life-biosciences/)
+- [Seres Therapeutics and Ferring (microbiome drugs)](/companies/seres-therapeutics/)
+- [The Akkermansia Company (formerly A-Mansia Biotech)](/companies/akkermansia-company/)
+zh-cn: same list with /zh-cn/ prefix (titleZh values in each page's frontmatter).
+No prices on any company page.
+
+### 10.2 New topic entries (en + zh-cn, all with Evidence summary tables, >=8 sources)
+microbiome/: phage-therapy (13), postbiotics (14), vaginal-microbiome (15), infant-microbiome (16), microbiome-and-aging (17), fermented-foods (18)
+cellular/: senescence-sasp (13), xenotransplantation (14), organoids (15)
+All are already listed in the "Key concepts" lists of cellular/index.mdx and microbiome/index.mdx (+ zh-cn). Ready link() lines (Thai is a transliteration suggestion):
+- link('Phage therapy','噬菌体疗法','ฟาจบำบัด','/microbiome/phage-therapy/')
+- link('Postbiotics','后生元','โพสต์ไบโอติก','/microbiome/postbiotics/')
+- link('Vaginal microbiome','阴道微生物组','ไมโครไบโอมช่องคลอด','/microbiome/vaginal-microbiome/')
+- link('Infant gut microbiome','婴儿肠道微生物组','ไมโครไบโอมในลำไส้ทารก','/microbiome/infant-microbiome/')
+- link('Microbiome and aging','微生物组与衰老','ไมโครไบโอมกับการแก่ชรา','/microbiome/microbiome-and-aging/')
+- link('Fermented foods','发酵食品','อาหารหมักดอง','/microbiome/fermented-foods/')
+- link('Senescence and SASP','衰老细胞与 SASP','เซลล์ชราและ SASP','/cellular/senescence-sasp/')
+- link('Xenotransplantation','异种移植','การปลูกถ่ายข้ามสปีชีส์','/cellular/xenotransplantation/')
+- link('Organoids','类器官','ออร์แกนอยด์','/cellular/organoids/')
+Glossary suggestions (NOT edited): SASP (senescence-associated secretory phenotype); organoid; xenotransplantation; bacteriophage; postbiotic (ISAPP definition); synbiotic.
+
+### 10.3 Epigenetic clocks duplicate (item 4)
+cellular/epigenetic-clocks.md (+ zh-cn) duplicates the page written by the genetic writer. I left mine untouched; the INTEGRATOR WILL DEDUPE (keep one canonical slug; redirect/remove the other and fix inbound links from telomeres, partial-reprogramming, senescence-sasp, microbiome-and-aging).
+
+### 10.4 Other changes
+- Every cellular and microbiome entry now has >= 8 verified sources and an Evidence summary table; 6 microbiome pages plus all new pages also have Key-studies tables.
+- microbiome/fmt.md: Rebyota FDA source URL changed to the verified FDA page.
+- noindex: no page frontmatter touches robots; site-wide meta robots noindex,nofollow confirmed in built en and zh-cn pages (including the new ones).
+- Proposed new top-level groups: none needed.
+- Known 403 bot-blocks kept (real pages): bmj.com/content/352/bmj.i227 (infant-microbiome).
+
+
+### 10.5 Later additions (same round)
+- microbiome/antibiotics-and-microbiome (+ zh-cn), sidebar order 19, 13 sources. Index bullet added in microbiome/index.mdx (+ zh-cn).
+- cellular/islet-replacement (+ zh-cn), sidebar order 16, 13 sources: donor islets / Edmonton protocol, Lantidra (FDA 28 Jun 2023), zimislecel (VX-880, NCT04786262). Index bullet added in cellular/index.mdx (+ zh-cn).
+- Mitochondrial donation / mitochondrial replacement therapy: SKIPPED. The genetic writer already has genetic/mitochondrial-replacement-therapy.md (+ zh-cn) on branch enrich/cyborg-genetic, so no duplicate was created.
+- Key-studies tables added (en + zh) to the older pages: microbiome probiotics, prebiotics-fiber, microbiome-testing, human-microbiome-project, fmt, skin-microbiome; cellular car-t, exosomes, hsct, ipsc, msc-therapy, partial-reprogramming, plasma-exchange, prp, stem-cell-clinics, telomeres, tissue-engineering.
+- Fix: prebiotics-fiber said Wastyk 2021 ran 10 weeks; corrected to a 17-week study (en + zh).
+- Ready link() lines:
+- link('Antibiotics and the microbiome','抗生素与微生物组','ยาปฏิชีวนะกับไมโครไบโอม','/microbiome/antibiotics-and-microbiome/')
+- link('Islet replacement','胰岛替代','การทดแทนเซลล์เกาะตับอ่อน','/cellular/islet-replacement/')
+
+
+### 10.6 Further additions (same round, continued)
+- microbiome/drugs-and-microbiome (+ zh-cn), order 20, 9 sources.
+- microbiome/gut-virome-mycobiome (+ zh-cn), order 21, 12 sources.
+- microbiome/engineered-probiotics (+ zh-cn), order 22, 10 sources. Notes the SYNPHENY-3 phase 3 termination (NCT05764239).
+- cellular/epigenetic-clocks (+ zh-cn): Key-studies table added; still the duplicate of the genetic writer's genetic/epigenetic-clocks.md (integrator dedupes; see 10.3).
+- All three microbiome entries are listed in the Key concepts lists of microbiome/index.mdx (+ zh-cn).
+- Ready link() lines:
+- link('Drugs and the gut microbiome','药物与肠道微生物组','ยากับไมโครไบโอมในลำไส้','/microbiome/drugs-and-microbiome/')
+- link('Gut virome and mycobiome','肠道病毒组与真菌组','ไวโรมและไมโคไบโอมในลำไส้','/microbiome/gut-virome-mycobiome/')
+- link('Engineered probiotics','工程益生菌','โปรไบโอติกที่ผ่านการดัดแปลงพันธุกรรม','/microbiome/engineered-probiotics/')
+- Key-studies tables now exist on every cellular and microbiome entry (en + zh), including epigenetic-clocks.
+
+### 10.7 Organs-on-chips
+- cellular/organs-on-chips (+ zh-cn), order 17, 10 sources. Index bullet added in cellular/index.mdx (+ zh-cn).
+- link('Organs-on-chips','器官芯片','อวัยวะบนชิป','/cellular/organs-on-chips/')
+
+### 10.8 Metformin and the microbiome
+- microbiome/metformin-and-microbiome (+ zh-cn), order 23, 8 sources. Index bullet added in microbiome/index.mdx (+ zh-cn). Scoped to the microbiome only. The biochem-longevity writer has biochemical/longevity-compounds/metformin.md; I checked it for microbiome/gut mentions and found none, so no duplication seen, but the integrator may want to cross-link the two pages.
+- link('Metformin and the gut microbiome','二甲双胍与肠道微生物组','เมตฟอร์มินกับไมโครไบโอมในลำไส้','/microbiome/metformin-and-microbiome/')
+
+### 10.9 Immunosenescence and inflammaging
+- cellular/immunosenescence-inflammaging (+ zh-cn), order 18, 9 sources. Index bullet added in cellular/index.mdx (+ zh-cn). No other writer's branch has a dedicated page on this topic (checked by git grep for inflammaging/immunosenescence).
+- link('Immunosenescence and inflammaging','免疫衰老与炎症性衰老','ภูมิคุ้มกันเสื่อมและการอักเสบจากวัย','/cellular/immunosenescence-inflammaging/')
+
+### 10.10 Respiratory microbiome
+- microbiome/respiratory-microbiome (+ zh-cn), order 24, 9 sources (raised from 6 by adding Dickson 2013, Budden 2019, Kumpitsch 2019, verified).
+- link('Respiratory microbiome','呼吸道微生物组','ไมโครไบโอมทางเดินหายใจ','/microbiome/respiratory-microbiome/')
+
+### 10.11 TMAO and bile acids (new entries, en+zh)
+- microbiome/tmao-and-microbiome, order 25, 12 sources.
+  link('TMAO and the microbiome','TMAO 与微生物组','TMAO และไมโครไบโอม','/microbiome/tmao-and-microbiome/')
+- microbiome/bile-acids-and-microbiome, order 26, 9 sources.
+  link('Bile acids and the gut microbiome','胆汁酸与肠道微生物组','กรดน้ำดีและไมโครไบโอมในลำไส้','/microbiome/bile-acids-and-microbiome/')
+- cellular/car-nk-cell-therapy, order 19, 9 sources.
+  link('CAR-NK and natural killer cell therapy','CAR-NK 与自然杀伤细胞疗法','CAR-NK และการบำบัดด้วยเซลล์ NK','/cellular/car-nk-cell-therapy/')
+- cellular/personalized-cancer-vaccines, order 20, 9 sources.
+  link('Personalized neoantigen cancer vaccines','个性化新抗原癌症疫苗','วัคซีนมะเร็งเฉพาะบุคคล','/cellular/personalized-cancer-vaccines/')
+- cellular/3d-bioprinting, order 21, 8 sources.
+  link('3D bioprinting of tissues','组织的 3D 生物打印','การพิมพ์ชีวภาพ 3 มิติ','/cellular/3d-bioprinting/')
+- cellular/til-therapy, order 22, 9 sources.
+  link('Tumor-infiltrating lymphocyte (TIL) therapy','肿瘤浸润淋巴细胞（TIL）疗法','การบำบัดด้วย TIL','/cellular/til-therapy/')
+- cellular/regulatory-t-cell-therapy, order 23, 9 sources.
+  link('Regulatory T cell (Treg) therapy','调节性 T 细胞（Treg）疗法','การบำบัดด้วยเซลล์ Treg','/cellular/regulatory-t-cell-therapy/')
+- microbiome/sleep-and-microbiome, order 27, 9 sources.
+  link('Sleep, circadian rhythms and the gut microbiome','睡眠、昼夜节律与肠道微生物组','การนอนหลับ จังหวะชีวภาพ และไมโครไบโอมในลำไส้','/microbiome/sleep-and-microbiome/')
+- microbiome/exercise-and-microbiome, order 28, 9 sources.
+  link('Exercise and the gut microbiome','运动与肠道微生物组','การออกกำลังกายและไมโครไบโอมในลำไส้','/microbiome/exercise-and-microbiome/')
+- cellular/clonal-hematopoiesis, order 24, 10 sources.
+  link('Clonal hematopoiesis (CHIP) and aging','克隆性造血（CHIP）与衰老','การสร้างเม็ดเลือดแบบโคลน (CHIP) และความชรา','/cellular/clonal-hematopoiesis/')
+- microbiome/microplastics-and-microbiome, order 29, 10 sources.
+  link('Microplastics and the gut microbiome','微塑料与肠道微生物组','ไมโครพลาสติกและไมโครไบโอมในลำไส้','/microbiome/microplastics-and-microbiome/')
+
+### 10.12 Summary of this segment's new pages (all en+zh, each with Key-studies and Evidence summary tables)
+| Page | Order | Sources |
+| --- | --- | --- |
+| microbiome/respiratory-microbiome | 24 | 9 |
+| microbiome/tmao-and-microbiome | 25 | 12 |
+| microbiome/bile-acids-and-microbiome | 26 | 9 |
+| microbiome/sleep-and-microbiome | 27 | 9 |
+| microbiome/exercise-and-microbiome | 28 | 9 |
+| microbiome/microplastics-and-microbiome | 29 | 10 |
+| cellular/car-nk-cell-therapy | 19 | 9 |
+| cellular/personalized-cancer-vaccines | 20 | 9 |
+| cellular/3d-bioprinting | 21 | 8 |
+| cellular/til-therapy | 22 | 9 |
+| cellular/regulatory-t-cell-therapy | 23 | 9 |
+| cellular/clonal-hematopoiesis | 24 | 10 |
+
+### 10.13 Deepening of existing pages (en+zh)
+- cellular/exosomes: new "Clinical trial evidence" section + 2 Key-studies rows (Mizenko 2024, Van Delen 2024).
+- microbiome/microbiome-testing: new "How reliable are the results?" section + 4 Key-studies rows (Salter 2014, Eisenhofer 2019, Servetas 2026, Rodriguez 2024).
+- microbiome/vaginal-microbiome: added Yang 2026 RCT meta-analysis on vaginal microbiome transplantation (text + Key-studies row).

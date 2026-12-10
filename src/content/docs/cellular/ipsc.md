@@ -153,6 +153,19 @@ No market-size estimate from a named research firm was opened for this page.
 - **Conditional approval debate.** Japan's route approves on early data and confirms later. Jun Takahashi, director of Kyoto University's CiRA, told Nikkei that there is international debate about how to evaluate the scientific evidence and "no right answer".
 - **Clinic marketing.** Clinics that market "stem cells" for aging are not offering iPSC products. See [Stem cell clinics](/cellular/stem-cell-clinics/).
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Takahashi 2006 | Mouse fibroblasts, laboratory | Four factors (Oct3/4, Sox2, c-Myc, Klf4) induce pluripotent stem cells | Mouse; in vitro |
+| Takahashi 2007 | Adult human dermal fibroblasts | Same four factors generate human iPSCs | In vitro |
+| Yu 2007 | Human somatic cells | A different four-factor set (OCT4, SOX2, NANOG, LIN28) also reprograms | In vitro |
+| Nakagawa 2008 | Mouse and human fibroblasts | iPSCs can be generated without c-Myc | In vitro |
+| Mandai 2017 | First transplant, one patient, neovascular AMD | Autologous iPSC-derived RPE sheet intact at 1 year; vision neither better nor worse | n = 1 |
+| Sawamoto 2025 | Phase I/II, 7 patients, Parkinson's | No serious adverse events; no graft overgrowth on MRI | Small; uncontrolled |
+| Tabar 2025 | Open-label phase I, 12 patients, hES-cell-derived product | No adverse events related to the cell product | Small; uncontrolled; not iPSC |
+| Morizane 2025 | Immune monitoring of the Kyoto allogeneic iPSC trial | No clinically significant immune reaction with tacrolimus alone | Small |
+| Wang 2024 | First-in-human phase I, one patient, autologous CiPSC islets | Insulin independence from day 75 | n = 1; interim |
 ## Evidence summary
 
 | Claim | Grade | Basis |

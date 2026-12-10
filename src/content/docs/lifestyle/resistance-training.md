@@ -139,3 +139,6 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Zone 2 and VO2max training](/lifestyle/zone-2-training/)
 - [Body composition: DEXA vs BIA](/quantified-self/body-composition/)
 - [Evidence and safety](/overview/evidence-and-safety/)
+- [Nutrition basics](/lifestyle/nutrition-basics/)
+- [Sedentary behaviour and sitting breaks](/lifestyle/sedentary-behaviour/)
+- [Tai chi](/lifestyle/tai-chi/)

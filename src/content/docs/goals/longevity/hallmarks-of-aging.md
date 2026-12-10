@@ -20,6 +20,14 @@ sources:
     title: "López-Otín C et al. (2023). Hallmarks of aging: An expanding universe. Cell (PMID 36599349)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36374766/"
+    title: "Qiu Y et al. (2023). Exercise sustains the hallmarks of health (with López-Otín/Kroemer). J Sport Health Sci 12(1):8-35"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36599298/"
+    title: "López-Otín C et al. (2023). Meta-hallmarks of aging and cancer. Cell Metab 35(1):12-35"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/40773213/"
     title: "Kritchevsky SB et al. (2025). Geroscience: a translational review. JAMA 334(12):1094-1102"
     accessed: "2026-12-10"
@@ -48,12 +56,21 @@ sources:
     title: "NIA Interventions Testing Program"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42794511/"
+    title: "Chmielewski PP, Strzelec B. (2026). The hallmarks of aging: from molecular mechanisms to clinical translation. Int J Mol Sci 27(18)"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 2
 pmid: "36599349"
 ---
 
 PubMed record 36599349 is the review titled “Hallmarks of aging: An expanding universe.” The twelve names below are copied from that abstract. They are a proposed framework, not a menu of treatments.
+
+
+## How to read the framework
+
+López-Otín et al. (2023) state three premises for calling something a hallmark: age-associated manifestation; experimentally accentuating it accelerates aging; intervening on it can decelerate, stop, or reverse aging. The twelve named processes are **interconnected** with each other and with proposed “hallmarks of health” (spatial compartmentalization, maintenance of homeostasis, adequate stress responses). Disabled macroautophagy and chronic inflammation/dysbiosis are among the expansions relative to the 2013 nine-hallmark framing — but this page stays with the 2023 abstract’s names rather than reconstructing full-text taxonomies.
 
 ## What the opened sources say
 
@@ -89,7 +106,16 @@ The rows below are an editorial map for navigation. The 2023 paper does not sort
 | Autophagy | [Spermidine](/biochemical/longevity-compounds/spermidine/), [Intermittent fasting](/biochemical/metabolic/intermittent-fasting/) |
 | Framework limits | Mapping is pedagogical — one drug ≠ one hallmark |
 
+- **Chmielewski & Strzelec (2026).** Translational review of all twelve López-Otín 2023 hallmarks: affirms the framework’s experimental tractability, notes that model-organism work supports causal roles for several hallmarks, yet stresses unresolved **causal priority, necessity, sufficiency and tissue specificity**, and discusses RNA-processing defects and extracellular-matrix remodeling as candidate processes **without** elevating them to new hallmarks. Useful clinical-translation caution beside Meta-hallmarks and Qiu exercise framing on this page (PMID: 42794511).
+
+## Limits of hallmark-to-pill mapping
+
+Wiki compound pages (rapamycin, senolytics, NAD precursors, etc.) illustrate **possible** experimental touchpoints. They are not proof that taking a named compound “fixes” the matching hallmark in humans. Geroscience translational reviews (e.g. Kritchevsky 2025) stress hard clinical endpoints over biomarker scoreboards.
+
 ## Controversies
+- **López-Otín et al. (2023) — Meta-hallmarks.** *Cell Metabolism* companion piece analysing overlap between aging hallmarks and cancer hallmarks (e.g. genomic instability, epigenetic alterations, chronic inflammation, dysbiosis as shared “meta-hallmarks”). Clarifies why some aging interventions can have oncology trade-offs — framework essay, **not** a treatment checklist.
+- **Qiu et al. (2023).** Narrative synthesis (co-authored with López-Otín and Kroemer among others) arguing that exercise sustains proposed “hallmarks of health” / counters aging hallmarks across organ systems. Useful bridge from the Cell hallmarks framework to a non-pharmacologic intervention with far stronger outcome evidence than most compounds on this wiki — **not** a compound stack substitute.
+
 
 - **Checklist thinking:** treating hallmarks as a shopping list of pills is not what López-Otín et al. argue.
 - **Biomarker scoreboards** for hallmark "reversal" inherit clock noise and validation gaps ([Blueprint critique](/goals/longevity/blueprint-bryan-johnson/); Moqri 2023).

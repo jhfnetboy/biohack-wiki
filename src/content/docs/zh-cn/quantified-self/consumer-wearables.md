@@ -74,6 +74,10 @@ sources:
     title: "openFDA 510(k)/De Novo API: Apple, Inc. records (checked 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39080098/"
+    title: "Doherty C et al. (2024). Keeping Pace with Wearables: A Living Umbrella Review of Systematic Reviews Evaluating the Accuracy of Consumer Wearable Technologies in Health Measurement. Sports Med 54:2907-2926"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 4
 ---
@@ -109,6 +113,7 @@ sidebar:
 - **运动时心率与能量消耗。** Shcherbina 等（2017）在 60 人中测试了七款腕戴设备。Apple Watch 总体误差最低，但没有设备的能量消耗误差在 20% 以内。Fuller 等（2020）综述了九个品牌的 158 篇论文，结论是"能量消耗方面没有品牌是准确的"。Bent 等（2020）在其样本中没有发现心率准确性随肤色有显著差异，但运动时的绝对误差平均比静息时高 30%。
 - **疾病信号。** Mishra 等（2020）分析了约 5,300 人队列中 32 名新冠感染者的智能手表数据；26 人（81%）的心率、步数或睡眠出现变化，往往早于症状。这是小样本的回顾性分析。
 - **月经周期追踪。** 一项与 Oura 有关的分析纳入 1,155 个周期，以排卵试纸为参照，报告排卵检出率 96.4%，平均误差 1.26 天（Thigpen 2025）。没有找到独立重复研究。
+- **跨综述的准确性。** Doherty 等（2024）是一项对 24 项系统综述的动态伞形综述，涵盖 249 项验证研究和 430,465 名参与者。研究发现，迄今发布的商用可穿戴设备中约 11% 至少针对一项生物指标进行过验证，而已进行的验证研究仅占全面评估这些设备所需数量的约 3.5%。心率的平均偏倚为 ±3%；VO2max 在静息测试中被高估约 15%，运动测试中约 10%；步数大多被低估（平均绝对百分比误差 −9% 到 12%）；睡眠测量倾向于高估总睡眠时间。（Doherty 2024，*Sports Med*）
 
 ## 监管
 
@@ -155,3 +160,7 @@ sidebar:
 - [可穿戴心电图与房颤检测](/zh-cn/quantified-self/wearable-ecg-afib/)
 - [可穿戴设备估算最大摄氧量](/zh-cn/quantified-self/vo2max-estimation/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
+- [智能戒指与智能手表](/zh-cn/quantified-self/smart-rings-vs-smartwatches/)
+- [压力与皮质醇追踪](/zh-cn/quantified-self/stress-cortisol-tracking/)
+- [可穿戴设备疾病检测](/zh-cn/quantified-self/wearable-illness-detection/)
+- [可穿戴活动追踪器干预](/zh-cn/quantified-self/wearable-activity-interventions/)

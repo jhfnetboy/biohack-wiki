@@ -241,3 +241,140 @@ Propose (do not create layout changes without permission). Sourced anchors only:
 - Longevity-compounds: 13 (incl. acarbose, 17α-E, lithium)
 - Goals/longevity: 5 (incl. Blueprint)
 - SOURCES_CHECK.md present on branch
+
+## Evening deepen continues (past 18:30 +07)
+
+SELECT, Newhouse, SmartAge null, Whitfield runners, Martin Cochrane KD, etc. See git log on enrich/biochem-longevity.
+
+## Evening note 19:23 +07
+
+Merged `origin/main` (integrator maturity/type/description fixes). Deepened thin pages: HOMA history, GuidAge numbers, SYDNEY 2 ALA (no regimen amounts), nicotine framing, Bacopa Brimson critique, hallmarks reading guide. Gap pages (citicoline, lion’s mane, rhodiola) already on branch. Continue deepen; no `astro.config` / studies / trials / deploy.
+
+## Evening note 19:24 +07
+
+Deepened senolytics (Hickson DKD), apoB physiology (Glavinovic), GLP-1 bridge (Sattar SURPASS CV meta; Kosiborod HFpEF pool). No dosing strings from abstracts.
+
+## Evening note 19:25 +07
+
+Rhodiola Olsson SHR-5 added with Punja negative contrast retained. Thin ZH magnesium and CALERIE pages expanded to match EN. Continuing ZH twin catch-up and EN deepen; no deploy.
+
+## Evening note 19:26 +07
+
+ZH catch-up: ketosis, intermittent fasting, NIA ITP, berberine, SGLT2, taurine expanded to EN depth. EN ITP glance +canagliflozin row. npm check OK.
+
+## Evening note 19:27 +07
+
+NAD precursors: Orr MCI (null cognition) + NICE PAD walk benefit. ZH adrenal / apoB / lion’s mane / NAD expanded. Gap pages citicoline & lion’s mane already substantive EN+ZH.
+## Evening note 19:29 +07
+
+Urolithin: Whitfield TT-null + Zhao athletic RCT added. Continues deepen/ZH catch-up; head advancing on enrich/biochem-longevity.
+
+## Evening note 19:32 +07
+
+Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, lion’s mane, rhodiola) done. Large ZH twin catch-up + EN deepen (HOMA, GuidAge, ALA SYDNEY IV/oral, Hickson, GLP-1 CV/HFpEF, Olsson, NAD Orr/NICE, Urolithin Whitfield/Zhao, AKG Pabis, Mannick 2021, Forlenza ZH). Frequent `npm run check` + push. No astro/studies/trials/deploy. Target report ~05:00.
+
+- 2026-12-10: Couto-Alfonso 2026 IF older adults (PMID 42124054); CREDENCE Perkovic 2019 (PMID 30990260) on SGLT2.
+
+- 2026-12-10 19:35 Asia/Bangkok: ALA Shen 2026 NMA (PMID 42643396)+SYDNEY; GlyNAC Lizzo 2022 null primary (PMID 35821844)+ZH rewrite; AKG Gyanwali 2022 (PMID 34952764); SGLT2 CREDENCE human bullets EN+ZH.
+
+- 2026-12-10 19:36 Asia/Bangkok: Bacopa/Ginkgo Tiemtad 2026 NMA (PMID 41678913, no dose tiers); Spermidine Alsaleh 2026 vaccine pilot (PMID 42169618, no mg); Mg Chan 2022; AKG ZH human section + Gyanwali.
+
+- 2026-12-10 19:37 Asia/Bangkok: Ketone esters Bonnechère 2026 cognition meta (PMID 42063954), Graybeal 2025, Stubbs 2025 OA null pilot (no grams); nicotine Heishman 2010; CALERIE Dorling expand EN+ZH.
+
+- 2026-12-10 19:38 Asia/Bangkok: apoB Sniderman 2024 UKB residual detail + Richardson 2020 multivariable MR (PMID 32203549); spermidine/metformin/rapamycin/urolithin ZH English cleanup.
+
+- 2026-12-10 19:39 Asia/Bangkok: Berberine Zhao 2023 sex-specific meta (PMID 37598753); acarbose Strong 2022 rapamycin+acarbose ITP combo (PMID 36179270); ZH metformin/rapamycin/urolithin limits polish.
+
+- 2026-12-10 19:39 Asia/Bangkok: Lions mane Menon 2025 SR (PMID 40959699); acarbose EN Combination ITP Strong 2022 section fixed.
+
+- 2026-12-10 19:40 Asia/Bangkok: Taurine Nie 2026 cardiometabolic meta (PMID 41275513), Guan 2020, Acharjee 2023 commentary; no dose ranges.
+
+- 2026-12-10 19:40 Asia/Bangkok: Omega-3 Bassuk 2023 VITAL update (PMID 36378553, no g/day); 17a Mau 2020 adipose ITP (PMID 31353414); DHEA Maggio 2015 cognition review (PMID 24794824).
+
+- 2026-12-10 19:42 Asia/Bangkok: Melatonin Fatemeh 2022 PSQI meta (PMID 33417003); lithium Damiano 2023 long-term recall (PMID 36049127; maturity clinical-partial unchanged); GLP-1 Lee 2025 long-acting injectable+oral CV/kidney/mortality meta (PMID 40156846).
+
+- 2026-12-10 19:43 Asia/Bangkok: Creatine Xu 2024 cognition MA (PMID 39070254) + Almeida 2026 umbrella (PMID 43092893); caffeine/theanine Payne 2025 detail deepen; AKG Cui earlier.
+
+- 2026-12-10 19:45 Asia/Bangkok: Miller 2024 ITP (PMID 38753230) late-start canagliflozin male↑/female↓ + AKG null; CITP overview Driscoll 2025 (PMID 40178707). Added to nia-itp, sglt2, AKG EN+ZH.
+
+- 2026-12-10 19:45 Asia/Bangkok: Rhodiola Wang 2025 endurance meta (PMID 41080184).
+
+- 2026-12-10 19:47 Asia/Bangkok: Mg Basit 2026 prediabetes meta (PMID 41641401); GlyNAC Sekhar 2021 narrative (PMID 34587244); metformin/rapamycin ZH rewrite earlier.
+
+- 2026-12-10 19:48 Asia/Bangkok: Ginkgo Tan 2021 warfarin–herb interaction SR (PMID 32478963); ALA Han; Bacopa Feng; Mg Basit; GlyNAC Sekhar.
+
+- 2026-12-10 19:49 Asia/Bangkok: NAD NOPARK Brakedal 2026 NR early PD phase 3 null/worse (PMID 42848371, no mg); D-Health Neale 2025; Farhat stimulants.
+
+## Overnight continue (2026-12-10 evening → target 05:00 +07)
+
+Branch `enrich/biochem-longevity` remains based on merged origin/main (integrator frontmatter fixes preserved: acarbose/lithium `clinical-partial`, Blueprint `topic`/`cross-cutting`).
+Writer constraints unchanged: no doses; no astro.config / studies / trials / deploy edits; `npm run check` before each push.
+Priority gaps citicoline / lion's mane / rhodiola already present and further deepened; thin pages continue receiving verified PubMed deepenings + ZH parity bullets.
+
+### Continue session note (2026-12-10 20:17 +07)
+
+Deepened EN+ZH with verified PubMed only (GlyNAC Lizzo/Sekhar parity; Madeo 2018 spermidine; Chen Mg cognition; Baicus ALA Cochrane; PEARL body; Deanfield SELECT HF; lions-mane Saitsu/Li/ALSUntangled; UKPDS 91; Meta-hallmarks; Sherratt omega-3; Kasper rhodiola; IDEALE citicoline; Mau 17α; Prokopidis NAD muscle null; Yousefzadeh fisetin; Wanner SGLT2 safety; Richardson apoB MR; Petersen TRE; Forbes creatine; Lindson nicotine cessation). No dosing/prices; cgm/glossary/astro/layout untouched. `npm run check` passed before pushes.
+
+### Session continue (2026-12-10 20:24 +07)
+
+Deepened many biochem/longevity EN+ZH pages with verified PubMed only; `npm run check` before each push; MAIN_OK maintained; no cgm/glossary/astro/layout/dosing/prices.
+
+Notable restores/adds this leg: GlyNAC Lizzo/Sekhar EN parity; Madeo 2018 spermidine; Chen Mg cognition U-shape; Baicus ALA Cochrane; PEARL rapamycin body; Deanfield SELECT HF; lions-mane Saitsu/Li/ALSUntangled; UKPDS 91 metformin; Meta-hallmarks; Sherratt/RESPECT-EPA/Sheppard omega-3; Kasper rhodiola; IDEALE citicoline; Mau 17α; Prokopidis NAD muscle null; Yousefzadeh fisetin; Wanner SGLT2 safety; Richardson apoB MR; Petersen TRE; Forbes creatine; Lindson nicotine; Pencina TRAVERSE sexual; Chlebowski MHT estrogen-alone BC; T-women Islam/Sultana; Giesbrecht caffeine; Malykh racetams; Maruani melatonin; van Vliet thyroid; Saffati clomiphene; Dutta/Mekala GH; Deng IR NMA; Huffman CR; Khan SARM; STOP-NIDDM restore on acarbose; Elraiyah DHEA; Repantis moda.
+
+Integrator: no new glossary term requests identified this leg (used existing TRAVERSE/VITAL/ITP/etc.).
+
+## Enrichment progress — 2026-12-10 ~20:33 +07
+
+Branch `enrich/biochem-longevity` continues post-995bcc1 deepenings. Recent EN+ZH body+YAML adds (no dosing/prices; MAIN_OK; `npm run check` before each push):
+
+- Longevity compounds: rapamycin Bitto 2016; metformin Bannister 2014; senolytics Zhu 2015; lithium Forlenza 2011/2016; taurine Waldron 2018; urolithin Andreux 2019; hallmarks Chmielewski 2026
+- Nootropics: ginkgo Birks 2009; bacopa Downey 2013; creatine Forbes 2021; nicotine Hartmann-Boyce 2018
+- Metabolic: berberine Dong 2012; GLP-1 Badve 2025; apoB Sniderman Circ Res 2019; IF Trepanowski 2017; ALA Ziegler 2023; magnesium Barbagallo/Dominguez; ketones Myette-Côté/Croteau
+- Goals: calorie-restriction Ravussin 2015
+
+**Glossary terms for integrator:** none new identified this segment (no glossary.md edits).
+
+**Frontmatter preserved:** acarbose/lithium `maturity: clinical-partial`; Blueprint topic/cross-cutting untouched this segment.
+
+## Enrichment progress — 2026-12-10 ~20:37 +07
+
+Additional EN+ZH deepen pushes since ~20:33 note: AAS Warrier 2024; IR Zhao 2021 PCOS NMA; spermidine Eisenberg 2016; citicoline Prinz 2023 + Icel 2026; T-in-women Sultana/Hemachandra; GH Dutta 2022 long-acting AGHD; clomiphene Habous 2018.
+
+**Glossary for integrator:** still none new (glossary.md not edited).
+
+## Enrichment progress — 2026-12-10 ~20:46 +07 (head bffe14f)
+
+Continued deepen from 995bcc1 with frequent `npm run check` + push. MAIN_OK throughout. EN/ZH PubMed URL parity 0 mismatches. Unique EN biochemical+longevity PMIDs ~410+.
+
+**Pages deepened this evening segment (EN+ZH):** rapamycin (Bitto, Mannick 2023, Blagosklonny), metformin (Bannister, Justice TAME design), senolytics (Zhu), ginkgo (Birks), bacopa (Downey), berberine (Dong, Lan), GLP-1 (Badve, SELECT/FLOW/SOUL pooled, FLOW Tuttle), CR (Ravussin), apoB (Sniderman Circ Res), IF (Trepanowski), ALA (Ziegler), magnesium (Barbagallo/Dominguez), ketones (Myette-Côté/Croteau), creatine (Forbes, Ostojic), nicotine (Hartmann-Boyce), lithium (Forlenza 2011/2016), hallmarks (Chmielewski), taurine (Waldron), urolithin (Andreux), AAS (Warrier), IR (Zhao), spermidine (Eisenberg), citicoline (Prinz, Icel), T-in-women (Sultana/Hemachandra), GH (Dutta), microdosing (Cavanna), stimulants (Cortese, Radonjić), thyroid (Jonklaas), caffeine (Nehlig), ITP (Miller 2007), vitamin D (Bolland), testosterone (Bhasin, Cunningham), DHEA (Genazzani), modafinil (Caldwell), clomiphene (Habous), SGLT2 (Cherney), MHT (Chlebowski 2023).
+
+**Glossary terms for integrator:** none new (glossary.md not edited).
+
+**Frontmatter preserved:** acarbose/lithium clinical-partial; Blueprint topic/cross-cutting.
+
+**Forbidden untouched:** cgm.md, glossary, astro.config, layout, studies/, trials/, deploy.
+
+## Enrichment progress — 2026-12-10 ~20:54 +07 (head continuing)
+
+Post-995bcc1 continue: SGLT2 EMPEROR/DAPA-HF/DAPA-CKD/DELIVER/DECLARE/CANVAS; GLP-1 FLOW primary; omega-3 JELIS; CR Colman/Mattison/Most; clomiphene Wheeler; T Budoff/Resnick; racetams Zhang aphasia; rhodiola Hung/Darbinyan; GlyNAC Kumar HIV; acarbose ACE/Hanefeld; melatonin Brzezinski/Posadzki; 17α-E2 late-life Harrison 2021; AAS Kanayama/Pope/Kaufman.
+
+**Glossary terms for integrator:** none (glossary.md not edited).
+**Unique EN biochemical+longevity PMIDs:** ~441.
+
+## Enrichment progress — 2026-12-10 ~20:58 +07 (head post-urolithin)
+
+Continued deepen through GH Blackman, lion's mane Vigna, citicoline Fioravanti, nicotine Gandelman, modafinil Caldwell 2004, vitamin D Bolland 2014 methods, urolithin Ryu/D'Amico. Unique EN biochemical+longevity PMIDs ~449.
+
+**Glossary terms for integrator:** none new.
+**Forbidden untouched:** cgm.md, glossary, astro.config, layout, studies/, trials/, deploy.
+**Frontmatter preserved:** acarbose/lithium clinical-partial; Blueprint topic/cross-cutting.
+
+## Stop report — 2026-12-10 ~20:58 +07 (head 17fcc46)
+
+Stopped on **well-covered** criterion (unique EN biochemical+longevity PMIDs ~451; high-value unused PubMed increasingly scarce). Branch clean, MAIN_OK, npm run check passing throughout. Glossary.md not edited — **no new glossary terms for integrator**.
+
+### Pages deepened this resume (post-995bcc1, EN+ZH unless noted)
+SGLT2 (EMPEROR-Preserved/Reduced, DAPA-HF, DAPA-CKD, DELIVER, DECLARE, CANVAS); GLP-1 overview (FLOW primary Perkovic); omega-3 (JELIS); calorie-restriction (Colman WNPRC, Mattison NIA, Most 2017/2018); clomiphene (Wheeler); testosterone (Budoff CCTA, Resnick cognition); racetams (Zhang aphasia); rhodiola (Hung, Darbinyan); GlyNAC (Kumar HIV pilot); acarbose (ACE Holman, Hanefeld); melatonin (Brzezinski, Posadzki); 17α-estradiol (Harrison 2021 late-life); AAS (Kanayama, Pope, Kaufman); GH axis (Blackman); lion's mane (Vigna); citicoline (Fioravanti); nicotine (Gandelman); modafinil (Caldwell 2004); vitamin D (Bolland 2014 methods); urolithin A (Ryu, D'Amico); testosterone-in-women (Davis consensus); MHT (Chlebowski 2020 WHI BC long-term).
+
+Forbidden untouched: cgm.md, glossary, astro.config, layout, studies/, trials/, deploy.
+Frontmatter preserved: acarbose/lithium clinical-partial; Blueprint topic/cross-cutting.

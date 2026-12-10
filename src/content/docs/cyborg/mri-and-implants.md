@@ -50,6 +50,14 @@ sources:
     title: "FDA. Cochlear Implants and MRI Safety (regulated contrast case)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19789253/"
+    title: "Shellock FG, Woods TO, Crues JV 3rd (2009). MR labeling information for implants and devices: explanation of terminology. Radiology 253(1):26-30"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/media/74201/download"
+    title: "FDA (updated 10 Oct 2023). Testing and Labeling Medical Devices for Safety in the MR Environment — guidance; ASTM F2503 terminology"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 9
 ---
@@ -95,23 +103,22 @@ Consumer NFC/RFID and neodymium magnet implants rarely carry ASTM/ISO MR Conditi
 | Passive RFID chips experience force/torque in 1 T MRI | C (animal devices) | Baker 2011 |
 | Capsule formation may mitigate force/torque after ~3 months (1 T vet chips) | C | Baker 2011 |
 | DIY magnets/chips can preclude MRI access | E + clinical caution | ABC; Fram |
+| ASTM F2503 / FDA guidance define MR Safe / Conditional / Unsafe labeling | Regulatory | Shellock 2009; FDA 74201 |
 | All NFC implants are formally MR Conditional at 3 T | No evidence found | — |
 
 
 
 ## Labelling vocabulary (ASTM / device practice)
 
-Medical implant MRI discussions commonly use:
+Shellock, Woods & Crues (*Radiology* 2009; PMID 19789253) explain why ASTM **F2503** replaced older ambiguous “MRI compatible” wording with three terms—**MR Safe**, **MR Conditional**, and **MR Unsafe**—and associated icons. FDA’s 2023 guidance *Testing and Labeling Medical Devices for Safety in the MR Environment* (media/74201) likewise recommends those ASTM F2503 terms for submissions and clarifies that **MR Conditional** means demonstrated safety only under **defined** static-field, gradient, and RF/SAR conditions.
 
 | Label | Meaning (plain language) |
 | --- | --- |
-| **MR Safe** | No known hazards in MRI environments (rare for conductive implants) |
-| **MR Conditional** | Safe only under specified conditions (field strength, sequences, etc.) |
-| **MR Unsafe** | Poses unacceptable hazards |
+| **MR Safe** | No known hazards in all MR environments (classically nonconducting, nonmetallic, nonmagnetic items) |
+| **MR Conditional** | Safe only under specified conditions (field strength, gradients, RF/SAR, configuration) |
+| **MR Unsafe** | Poses unacceptable hazards in the MR environment |
 
-Lifestyle NFC chips and fingertip magnets usually **lack** these labelled pathways. Baker (2011) veterinary RFID data at ~1 T is **not** a human 3 T clearance. See FDA cochlear MRI materials for what a labelled medical pathway looks like—and do not copy those assumptions onto grinder hardware.
-
-
+Lifestyle NFC chips and fingertip magnets usually **lack** these labelled pathways. Baker (2011) veterinary RFID data at ~1 T is **not** a human 3 T clearance. Fram et al. (2020) note common dorsal first-web-space placement and list FDA-era risks including **MRI incompatibility**. See FDA cochlear MRI materials for what a labelled medical pathway looks like—and do not copy those assumptions onto grinder hardware.
 
 North Sense–class **titanium piercing anchors** can also conflict with MRI even if the compass module is removable. See [Sensory augmentation](/cyborg/sensory-augmentation/).
 
