@@ -24,6 +24,10 @@ sources:
     title: "Sniderman AD et al. (2019). Apolipoprotein B particles and cardiovascular disease: a narrative review. JAMA Cardiol 4(12):1287-1295"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34729547/"
+    title: "Richardson TG et al. (2021). ApoB, lifespan and major disease risks: MR using first-degree relatives. Lancet Healthy Longev 2(6):e317-e326"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32203549/"
     title: "Richardson TG et al. (2020). Lipoprotein lipids/apolipoproteins and CHD: multivariable Mendelian randomisation. PLoS Med 17(3):e1003062"
     accessed: "2026-12-10"
@@ -82,6 +86,8 @@ sidebar:
 每个致动脉粥样硬化 apoB 颗粒（乳糜微粒残粒、VLDL、LDL）携带一个 apoB 分子，故血浆 apoB 近似颗粒数。颗粒内胆固醇质量（LDL-C / non-HDL-C）可与颗粒数独立变动——因此出现不一致分析（Sniderman 2024；Glavinovic 2022）。
 
 ## 证据
+- **Richardson 等（2021）。** 用一级亲属结局的孟德尔随机化：遗传性较高 apoB 与父母寿命较短相关（单变量模型每 SD 约损失 0.5–0.9 年；多变量更强）及更高心脏病风险；校正 LDL-C 的多变量分析还将 apoB 与更高糖尿病风险相连。遗传因果框架补充 Sehayek 不一致流行病学——仍**不是**消费者 apoB“优化方案”。
+
 
 - **FOURIER（Sabatine 等 2017）。** PCSK9 抑制剂 evolocumab 降低 LDL-C（48 周相对安慰剂约 59%）与主要 CV 终点（9.8% vs 11.3%，HR 0.85）——积极降低 apoB 颗粒的结局试验示例（报告血脂指标为 LDL-C）。不是“apoB 补充剂”研究。
 - **Sniderman 等（2019）。** 叙事综述结论：apoB“统一、放大并简化”传统血脂标志关于 apoB 脂蛋白致动脉粥样硬化风险的信息。

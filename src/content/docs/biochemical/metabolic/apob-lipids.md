@@ -24,6 +24,10 @@ sources:
     title: "Sniderman AD et al. (2019). Apolipoprotein B particles and cardiovascular disease: a narrative review. JAMA Cardiol 4(12):1287-1295"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34729547/"
+    title: "Richardson TG et al. (2021). ApoB, lifespan and major disease risks: MR using first-degree relatives. Lancet Healthy Longev 2(6):e317-e326"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32203549/"
     title: "Richardson TG et al. (2020). Lipoprotein lipids/apolipoproteins and CHD: multivariable Mendelian randomisation. PLoS Med 17(3):e1003062"
     accessed: "2026-12-10"
@@ -79,6 +83,8 @@ Apolipoprotein B (apoB) sits on atherogenic lipoprotein particles (LDL, VLDL, re
 | Does lowering TG always cut events? | Depends on agent (REDUCE-IT vs STRENGTH). | Large RCTs |
 
 ## Evidence
+- **Richardson et al. (2021).** Mendelian randomisation using first-degree-relative outcomes: genetically higher apoB associated with shorter parental lifespan (~0.5–0.9 years of life lost per SD in univariable models; stronger in multivariable MR) and higher heart-disease risk; multivariable analyses accounting for LDL-C also linked apoB to higher diabetes risk. Genetic causal framing complementary to Sehayek discordance epidemiology — still **not** a consumer apoB “optimisation protocol”.
+
 
 - **FOURIER (Sabatine et al. 2017).** PCSK9 inhibitor evolocumab reduced LDL-C (≈59% vs placebo at 48 weeks) and the primary CV endpoint (9.8% vs 11.3%, HR 0.85, 95% CI 0.79–0.92) — an outcome-trial example of aggressive apoB-particle lowering (LDL-C is the reported lipid metric). Not an "apoB supplement" study.
 - **Sniderman et al. (2019).** Narrative review concludes apoB "unifies, amplifies, and simplifies" information from conventional lipid markers for atherogenic risk attributable to apoB lipoproteins.
