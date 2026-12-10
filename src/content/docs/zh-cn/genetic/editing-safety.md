@@ -79,6 +79,8 @@ sidebar:
 
 ## 递送与系统安全
 
+Assaf（2024）综述高剂量全身 rAAV（**>1×10¹⁴ vg/kg** 主题）可急性或延迟出现肝毒性、与补体/内皮损伤相关的血栓性微血管病及人–NHP 不完全一致——有助于解读 AAV 肝警告与体内编辑器递送相关暂停。
+
 体外 CRISPR（Casgevy）继承移植毒性。体内 LNP CRISPR 在 2025 年 ATTR-CM 工作中显示肝信号（见[体内编辑](/zh-cn/genetic/in-vivo-editing/)）。AAV 有自身的肝与免疫问题。
 
 ## DIY 角度

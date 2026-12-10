@@ -77,6 +77,17 @@ WIRED UK（2012）描绘 Lepht Anonym 早期自我手术叙事，以及 Grindhou
 
 Heffernan 等（2022）分析 insertables 为何引发社会反弹。Gangadharbatla（2020）调查嵌入技术接受因素（N=1063）。
 
+
+## 时间线快照
+
+| 年份 | 备注 | 来源 |
+| --- | --- | --- |
+| 2012 | WIRED UK 记录 Lepht Anonym / Grindhouse Wetware 磁体文化 | WIRED |
+| 2013–2014 | Circadia 1.0 植入 Tim Cannon（埃森；匹兹堡设计） | Powerhouse；Guinness |
+| 2020 | Gangadharbatla 嵌入技术采纳因素调查（N=1063） | PMID 32426543 |
+| 2022 | Heffernan 等 “insertables” 社会技术分析 | Front Psychol |
+| 2025 | ABC Grindfest 报道；临床医师 MRI/感染警示 | ABC |
+
 ## 典型装置类别（仅描述）
 
 - [RFID/NFC 芯片](/zh-cn/cyborg/rfid-nfc-implants/)：门禁或支付。

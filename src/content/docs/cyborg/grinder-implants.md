@@ -78,6 +78,17 @@ WIRED UK (2012) portrayed Lepht Anonym’s early self-surgery narratives and Gri
 
 Heffernan et al. (2022) analyse why insertables provoke social pushback. Gangadharbatla (2020) surveys adoption factors for embedded tech (N=1063).
 
+
+## Timeline snapshot
+
+| Year | Note | Source |
+| --- | --- | --- |
+| 2012 | WIRED UK documents Lepht Anonym / Grindhouse Wetware magnet culture | WIRED |
+| 2013–2014 | Circadia 1.0 implanted in Tim Cannon (Essen; designed Pittsburgh) | Powerhouse; Guinness |
+| 2020 | Gangadharbatla survey of embedded-tech adoption factors (N=1063) | PMID 32426543 |
+| 2022 | Heffernan et al. “insertables” socio-technical analysis | Front Psychol |
+| 2025 | ABC Grindfest coverage; clinician MRI/infection cautions | ABC |
+
 ## Typical device classes (descriptive only)
 
 - [RFID/NFC chips](/cyborg/rfid-nfc-implants/) for access or payment.
@@ -102,6 +113,7 @@ Infection, migration, coating failure, burns from batteries, and MRI incompatibi
 
 - Can community complication registries reach publishable quality without becoming how-to manuals?
 - How should emergency clinicians screen for undeclared insertables before MRI?
+- Do adoption surveys (Gangadharbatla 2020) predict who later seeks implant removal after MRI conflicts?
 
 
 ## Limits

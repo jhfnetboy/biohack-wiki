@@ -1012,3 +1012,11 @@ Some FDA URLs return 401 to certain clients intermittently while `curl` from thi
 | genetic/editing-safety | Tsai GUIDE-seq 25513782 title/year OK; Kosicki 30010673 title/year OK; Assaf 39576022 added | OK |
 | genetic/diy-gene-therapy | OQ deepen only (Zettler 31273115 already on page) | editorial |
 | cyborg/cyborg-ethics | Medical vs lifestyle boundary; Heffernan/Foster already sourced | editorial |
+
+## 2026-12-10 ~17:54 UTC+7 — Novartis/Leqvio + grinder timeline + ZH Assaf prose
+
+| Page | Sources checked | Result |
+| --- | --- | --- |
+| companies/novartis-leqvio | Ray 32187462 (1561/1617; LDL −52.3%/−49.9%; site AE 2.6%/4.7%); EMA Leqvio 200 | OK |
+| cyborg/grinder-implants | Gangadharbatla 32426543 (N=1063); WIRED story 200; Powerhouse 200; Frontiers Heffernan 200 | OK |
+| zh-cn/genetic/editing-safety | Assaf prose paragraph added under 递送与系统安全 | editorial |

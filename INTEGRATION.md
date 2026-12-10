@@ -39,6 +39,7 @@ Genetic (`group('Genetic', …)` autogenerate): no sidebar lines required for:
 | Prime Medicine | PM359 p47-CGD Gori 2026 | `companies/prime-medicine.md` (**written**) |
 | Alnylam | Onpattro / patisiran | `companies/alnylam.md` (**written**) |
 | Ionis | Spinraza / nusinersen ENDEAR | `companies/ionis.md` (**written**) |
+| Novartis (Leqvio) | Inclisiran ORION-10/11 | `companies/novartis-leqvio.md` (**written**) |
 | Sangamo Therapeutics | Tebas CCR5 ZFN | `companies/sangamo-therapeutics.md` (**written**) |
 | Sarepta Therapeutics | Elevidys 2025 liver label | `companies/sarepta-therapeutics.md` (**written**) |
 | Editas Medicine | EDIT-101 LCA10 Pierce 2024 | `companies/editas-medicine.md` (**written**) |
