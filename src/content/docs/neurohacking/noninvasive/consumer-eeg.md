@@ -1,19 +1,44 @@
 ---
 title: "Consumer EEG devices"
 titleZh: "消费级脑电设备"
-description: "Stub page reserved for Consumer EEG devices. No checked facts yet. Not medical advice or a buying guide."
+description: "Consumer EEG headsets sold for wellness, meditation and research: how their signal compares with medical-grade systems, what sleep-tracking validation shows, and where regulation draws the line."
 entityType: "comparison"
 domain: "neurohacking"
 domains:
   - "neurohacking"
-evidenceLevel: "unrated"
+evidenceLevel: "C"
 layer: "observe"
 goals:
   - restore
   - enhance
-maturity: "unknown"
-lastReviewed: "2026-11-20"
-status: "stub"
+maturity: "commercial"
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28824402/"
+    title: "Ratti E et al. (2017). Comparison of Medical and Consumer Wireless EEG Systems for Use in Clinical Trials. Front Hum Neurosci 11:398 doi:10.3389/fnhum.2017.00398"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38446762/"
+    title: "Sabio J et al. (2024). A scoping review on the use of consumer-grade EEG devices for research. PLoS One 19(3):e0291186 doi:10.1371/journal.pone.0291186"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39771843/"
+    title: "Mikhaylov D et al. (2024). Comparison of EEG Signal Spectral Characteristics Obtained with Consumer- and Research-Grade Devices. Sensors 24(24):8108 doi:10.3390/s24248108"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42032002/"
+    title: "Markov K et al. (2025). Evaluating the performance of wearable EEG sleep monitoring devices: a meta-analysis approach. npj Biomed Innov 2(1):33 doi:10.1038/s44385-025-00034-w"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices"
+    title: "FDA guidance: General Wellness: Policy for Low Risk Devices (January 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.neurorightsfoundation.org/research/reports"
+    title: "Neurorights Foundation (Genser, Damianos, Yuste), Safeguarding Brain Data: privacy practices of consumer neurotechnology companies (1 Apr 2024)"
+    accessed: "2026-12-10"
+    type: "primary"
 noindex: true
 head:
   - tag: "meta"
@@ -22,20 +47,53 @@ head:
       content: "noindex, follow"
 sidebar:
   order: 3
-  badge:
-    text: "Stub"
-    variant: "caution"
+regulatoryStatus: "Depends on claims: FDA's general-wellness guidance (January 2026) covers low-risk products that promote a healthy lifestyle; a device making diagnostic or treatment claims is regulated as a medical device."
 ---
+Consumer EEG devices are headbands, headsets and earbuds that record electrical brain activity from a few electrodes and connect to a phone or computer. They are sold for meditation feedback, sleep tracking, gaming and research. They are cheaper and easier to use than clinical EEG, but signal quality and what the apps claim vary. This page compares what independent studies found and explains the regulatory boundary. It is not a buying guide and gives no prices.
 
-:::caution[Stub — needs sourcing]
-Stub, needs sourcing. The outline below is not a set of findings.
-:::
+## At a glance
 
-OpenBCI (https://openbci.com/) and Emotiv (https://www.emotiv.com/) are named as companies to profile. Channel counts, wellness-versus-device status, and head-to-head accuracy are not stated.
+| Item | What the sources say |
+| --- | --- |
+| What they are | Low-channel-count EEG systems with dry or gel electrodes, often worn as a headband. |
+| Signal quality | In head-to-head tests, consumer systems were more prone to eye-blink and muscle artefacts than medical-grade systems (Ratti 2017). |
+| Research use | 916 studies used consumer-grade EEG; the most common use was brain-computer interfaces (Sabio 2024). |
+| Regulation | Depends on intended claims; FDA's general-wellness guidance (January 2026) addresses low-risk lifestyle products. |
+| Evidence level | C (small validation studies and reviews) |
 
-## Outline
+## How they record
 
-- What a later comparison needs
+EEG measures voltage changes on the scalp caused by synchronised activity of large groups of cortical neurons. Consumer devices usually use a small number of electrodes, often at the forehead, and dry electrodes that need no gel. Fewer electrodes and dry contact make the recordings more sensitive to movement, blinking and poor contact.
+
+## Evidence
+
+| Study | Devices and design | Result |
+| --- | --- | --- |
+| Ratti 2017, *Front Hum Neurosci* | Two medical-grade (B-Alert, Enobio) and two consumer (Muse, Mindwave) systems; 5 healthy subjects, two visits | Spectra of three systems were similar; Muse showed a broadband increase and the highest test-retest variation; consumer systems were more prone to blink and muscle artefacts; medical systems offered advantages in data quality and reliability. |
+| Sabio 2024, *PLoS One* | Scoping review | 916 studies used consumer-grade EEG (531 journal articles, 385 conference papers); Emotiv devices were used most, followed by NeuroSky MindWave, OpenBCI, Muse and MyndPlay; BCI was the most common application. |
+| Mikhaylov 2024, *Sensors* | Three consumer devices versus a research-grade amplifier, resting state | All devices showed higher low-frequency power, characteristic of dry electrodes; one consumer headband matched the research amplifier most closely; Muse showed the poorest alignment. |
+| Markov 2025, *npj Biomed Innov* | Meta-analysis of 43 validation studies of wearable EEG sleep monitors against polysomnography | Moderate to substantial agreement overall; the light-sleep N1 stage was hardest to classify; deep sleep (N3) was most reliably detected; more electrodes improved N3 classification. |
+
+## Regulation
+
+FDA's general-wellness guidance (January 2026) describes its compliance policy for low-risk products that promote a healthy lifestyle. It notes that the 21st Century Cures Act (2016) removed certain software functions intended for maintaining or encouraging a healthy lifestyle, and unrelated to diagnosing, treating or preventing disease, from the definition of a device. A headset marketed only for relaxation or meditation feedback is treated differently from one marketed to diagnose or treat a condition. Which category a given product falls into depends on its claims and was not assessed product by product here.
+
+## Controversies and risks
+
+- **Claims versus validation.** Marketing often implies measurement of attention, stress or sleep quality that independent validation may not support.
+- **Device-to-device differences.** Consumer devices differed from each other and from research amplifiers in the studies above.
+- **Data privacy.** Brain-signal data can be sensitive; the Neurorights Foundation's 2024 review of consumer neurotechnology companies' privacy practices is summarised on the [neurorights page](/neurohacking/neuroethics/neurorights-and-neural-data/).
+- **Conflicts of interest.** Some authors of the scoping review had fellowship funding co-funded by a consumer EEG company.
+
+## Open questions
+
+- How well do consumer EEG measures of attention or relaxation agree with validated clinical measures?
+- Can dry-electrode artefacts be reduced enough for reliable everyday use?
+- Should consumer brain-data devices be regulated for privacy separately from medical devices?
+
+## Not verified for this page
+
+Product-by-product regulatory classification, accuracy of specific branded apps, and long-term reliability.
 
 ## Limits
 
@@ -43,6 +101,7 @@ This page does not give doses, titration schedules, injection or implantation te
 
 ## See also
 
-- [EEG paradigms](/neurohacking/noninvasive/eeg-paradigms/)
-- [Editorial policy](/policies/editorial/)
+- [EEG control paradigms](/neurohacking/noninvasive/eeg-paradigms/)
+- [fNIRS and Kernel](/neurohacking/noninvasive/fnirs-kernel/)
+- [Neurorights and neural-data privacy](/neurohacking/neuroethics/neurorights-and-neural-data/)
 - [Medical disclaimer](/disclaimer/)

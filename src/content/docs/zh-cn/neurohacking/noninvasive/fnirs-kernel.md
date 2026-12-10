@@ -1,19 +1,40 @@
 ---
 title: "fNIRS 与 Kernel"
 titleZh: "fNIRS 与 Kernel"
-description: "为「fNIRS 与 Kernel」预留的存根页。尚无核对过的事实。不是医疗建议或购买指南。"
+description: "功能性近红外光谱（fNIRS）用光测量皮层血氧变化；Kernel 的时域 Flow 头戴设备、其研究用途状态，以及 fNIRS 脑机接口能做什么。本页不是医疗建议。"
 entityType: "topic"
 domain: "neurohacking"
 domains:
   - "neurohacking"
-evidenceLevel: "unrated"
+evidenceLevel: "C"
 layer: "observe"
 goals:
   - restore
   - enhance
-maturity: "unknown"
-lastReviewed: "2026-11-20"
-status: "stub"
+maturity: "research"
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35043610/"
+    title: "Ban HY et al. (2022). Kernel Flow: a high channel count scalable time-domain functional near-infrared spectroscopy system. J Biomed Opt 27(7):074710 doi:10.1117/1.JBO.27.7.074710"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25674060/"
+    title: "Naseer N, Hong KS (2015). fNIRS-based brain-computer interfaces: a review. Front Hum Neurosci 9:3 doi:10.3389/fnhum.2015.00003"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27429995/"
+    title: "Mihara M, Miyai I (2016). Review of functional near-infrared spectroscopy in neurorehabilitation. Neurophotonics 3(3):031414 doi:10.1117/1.NPh.3.3.031414"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32164869/"
+    title: "Vansteensel MJ, Jarosiewicz B (2020). Brain-computer interfaces for communication. Handb Clin Neurol 168:67-85 doi:10.1016/B978-0-444-63934-9.00007-X"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.kernel.com/products/flow-2"
+    title: "Kernel: Flow 2 technical specifications (\"For research use only\")"
+    accessed: "2026-12-10"
+    type: "secondary"
 noindex: true
 head:
   - tag: "meta"
@@ -22,21 +43,52 @@ head:
       content: "noindex, follow"
 sidebar:
   order: 4
-  badge:
-    text: "存根"
-    variant: "caution"
+regulatoryStatus: "Kernel 的 Flow 2 规格页写明\"仅供研究使用\"；在所用的来源中未核实或发现 Kernel 设备的 FDA 许可。"
 ---
+功能性近红外光谱（fNIRS）把近红外光照射到头皮，测量光穿过组织时被吸收或散射的程度。由于含氧和脱氧血红蛋白对光的吸收不同，该信号能追踪外层皮层血氧的变化，而这种变化随局部脑活动升降。Kernel 制造可穿戴的时域 fNIRS 系统。本页解释该方法、Kernel Flow 系统及证据。本页不是购买指南，也不提供价格。
 
-:::caution[存根，需要来源]
-存根，需要来源。下面的提纲不是研究结论。
-:::
+## 一览
 
-功能性近红外光谱和 Kernel（https://www.kernel.com/）是预留主题。不写成像性能。
+| 项目 | 来源所述 |
+| --- | --- |
+| 原理 | 近红外光测量皮层中含氧和脱氧血红蛋白的变化。 |
+| 时域 fNIRS | 发出短光脉冲并测量光子到达时间；被认为是非侵入式光学脑成像设备中的金标准，但传统上昂贵且笨重（Ban 2022）。 |
+| Kernel Flow | 一种小型化、模块化的时域 fNIRS 系统，覆盖密集；在仿体测试中性能与台式系统相似（Ban 2022，公司作者）。 |
+| 监管状态 | Kernel 的 Flow 2 规格页写明"仅供研究使用"。 |
+| 证据等级 | C（设备表征和综述论文） |
 
-## 提纲
+## 与脑电的区别
 
-- 测量原理
-- 监管状态
+脑电直接测量电活动，具有毫秒级时间分辨率。fNIRS 测量神经活动之后较慢的血流反应，有数秒的延迟。fNIRS 对电噪声不太敏感，并且可用于没有头发的部位，如前额（Naseer 2015）。代价是速度和深度：光只能到达外层皮层。
+
+## Kernel Flow
+
+Kernel 作者 2022 年的论文把 Flow 描述为一种时域 fNIRS 系统，旨在保持研究级性能，同时把组件集成到小型模块化设备中，模块可组装成对整个头部的密集覆盖。它报告在标准化仿体方案和人体神经科学结果中性能与台式系统相似。Kernel 目前的 Flow 2 规格页描述了第二代系统，有 40 个光学模块，并在同一头戴设备上集成脑电，标注"仅供研究使用"。
+
+## 已研究的用途
+
+| 领域 | 综述所述 |
+| --- | --- |
+| 脑机接口 | fNIRS 脑机接口主要使用运动皮层（运动想象）和前额叶皮层（心理任务）；常用带通滤波去除生理噪声（Naseer 2015）。 |
+| 神经康复 | 近红外光谱可监测恢复机制，并用于脑机接口和神经反馈方法（Mihara 2016）。 |
+| 闭锁综合征的沟通 | fNIRS 是沟通脑机接口综述中的几种非侵入式信号来源之一（Vansteensel 2020）。 |
+
+## 争议与风险
+
+- **公司作者的证据。** 主要的 Kernel Flow 论文由公司作者撰写。
+- **间接测量。** fNIRS 从血氧变化推断脑活动，这种变化较慢，并受头皮和全身生理的影响。
+- **研究用途标注。** "仅供研究使用"的标注意味着该设备不作为诊断或治疗用途销售。
+- **深度限制。** 只能到达外层皮层。
+
+## 开放问题
+
+- 可穿戴时域 fNIRS 能否在实验室之外提供可靠的测量？
+- 在日常使用中，fNIRS 与脑电在脑机接口控制方面相比如何？
+- 这些设备的大型开放数据集能否支持可推广的脑状态模型？
+
+## 本页未核实
+
+Kernel 系统的临床验证研究、美国以外的监管状态，以及与其他成像方法的直接比较。
 
 ## 边界
 
@@ -44,6 +96,7 @@ sidebar:
 
 ## 另见
 
+- [消费级脑电设备](/zh-cn/neurohacking/noninvasive/consumer-eeg/)
+- [OPM-MEG](/zh-cn/neurohacking/noninvasive/opm-meg/)
 - [非侵入式神经技术](/zh-cn/neurohacking/noninvasive/)
-- [编辑政策](/zh-cn/policies/editorial/)
 - [医疗免责声明](/zh-cn/disclaimer/)
