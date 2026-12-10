@@ -128,6 +128,19 @@ On 10 December 2026 a ClinicalTrials.gov search for "epigenetic clock aging" ret
 - **Interpretation for individuals.** Bernabeu et al. (2023) note prediction improves with better models, but group-level accuracy does not translate into a precise personal "age".
 - **Marketing ahead of evidence.** Selling a clock reading as actionable "biological age" runs ahead of what the outcome data support.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Horvath 2013 | 8,000 samples, 82 datasets, 51 tissues | Multi-tissue DNA-methylation age predictor; near zero in embryonic and iPS cells | Predicts chronological age |
+| Hannum 2013 | Whole blood, 656 people aged 19-101 | Quantitative model of aging rate from methylation | Blood only |
+| Marioni 2015 | Four longitudinal cohorts of older people | 5-year higher methylation-age difference: 21% higher mortality risk | Observational |
+| Levine 2018 (PhenoAge) | Blood-based | DNAm PhenoAge outperforms earlier measures for mortality and healthspan outcomes | Blood-trained |
+| Lu 2019 (GrimAge) | Large validation sets | GrimAge strongly predicts time-to-death, coronary heart disease and cancer | Observational |
+| Belsky 2022 (DunedinPACE) | Dunedin cohort, two decades | Single-time-point blood test of pace of aging; high test-retest reliability | Biomarker |
+| Higgins-Chen 2022 | Computational re-analysis | Technical noise causes deviations up to 9 years between replicates; principal-component versions agree within 1.5 years | Method |
+| Fahy 2019 (TRIIM) | Small trial, thymus-regeneration protocol | Mean epigenetic age about 1.5 years below baseline after 1 year (about 2.5 years lower than a no-treatment comparison at the end) | Small (9 men); uncontrolled |
+| Waziry 2023 (CALERIE) | Post hoc analysis of RCT, 220 adults, 2 years | Caloric restriction slowed pace of aging (DunedinPACE) | Post hoc |
 ## Evidence summary
 
 | Claim | Grade | Basis |
