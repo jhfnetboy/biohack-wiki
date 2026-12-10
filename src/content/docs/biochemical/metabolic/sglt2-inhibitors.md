@@ -81,6 +81,10 @@ sources:
     title: "Wanner C et al. (2024). Safety of empagliflozin: IPD meta-analysis from four large trials. Adv Ther 41(7):2826-2844"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28666775/"
+    title: "Cherney DZI et al. (2017). Empagliflozin and UACR in T2DM with CVD: EMPA-REG OUTCOME exploratory analysis. Lancet Diabetes Endocrinol 5(8):610-621"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -106,6 +110,8 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 - **CREDENCE (Perkovic et al. 2019).** Canagliflozin vs placebo in type 2 diabetes with albuminuric chronic kidney disease: reduced the primary kidney composite (end-stage kidney disease, doubling of serum creatinine, or renal/CV death). Landmark labelled kidney-outcome trial for the class — details sit on the DailyMed/label pathway rather than a longevity claim.
 - **Neuen et al. (2019).** Systematic review and meta-analysis of SGLT2 inhibitors for preventing kidney failure in T2DM — class synthesis around CREDENCE-era evidence.
 - Class reviews spanning CANVAS, DECLARE-TIMI 58, CREDENCE and EMPA-REG discuss cardiorenal consistency and heterogeneity (Kluger 2018; Yu 2021).
+
+- **Cherney et al. (2017; EMPA-REG exploratory).** Exploratory UACR analysis in EMPA-REG OUTCOME (T2DM + established CVD). Among treated patients with baseline UACR data (~6,953), empagliflozin vs placebo reduced urinary albumin excretion in short-term (week 12) and longer-term observation across baseline normo-, micro- and macroalbuminuria strata (placebo-adjusted geometric-mean UACR changes favouring empagliflozin in each stratum as published). Authors interpret short- and long-term albuminuria benefits irrespective of baseline albuminuria status — **kidney-marker companion** to the primary CV outcome, not a longevity claim. **No regimen amounts** (PMID: 28666775).
 
 ## Regulation
 
@@ -134,6 +140,7 @@ Miller et al. (2020) reported that canagliflozin extended lifespan in geneticall
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Empagliflozin lowers UACR across albuminuria strata (EMPA-REG) | A/B (exploratory) | Cherney 2017 |
 | Empagliflozin reduces major CV events / CV death in high-risk T2DM | A | EMPA-REG 2015 |
 | Class kidney protection in T2DM | A | Neuen 2019 |
 | Benefit proven in healthy non-diabetic adults for longevity | Not supported | — |

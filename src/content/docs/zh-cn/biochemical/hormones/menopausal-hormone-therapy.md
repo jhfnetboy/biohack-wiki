@@ -68,6 +68,10 @@ sources:
     title: "Chlebowski RT et al. (2024). Randomized trials of estrogen-alone and breast cancer incidence: a meta-analysis. Breast Cancer Res Treat 206(1):177-184"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36727752/"
+    title: "Chlebowski RT et al. (2023). WHI randomised trials of menopausal hormone therapy and breast cancer: findings in context. Menopause 30(4):454-461"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 11
 ---
@@ -96,6 +100,8 @@ sidebar:
 
 2026 年 12 月 10 日，ClinicalTrials.gov 对“menopausal hormone therapy”返回 5,728 条记录。
 
+- **Chlebowski 等（2023）。** 将 WHI 随机 MHT 试验与观察性队列在乳腺癌上的结果置于语境：指出不一致——队列常将雌激素单用与雌+孕均与更高发病率联系，而 WHI 显示雌+孕增加发病率（其框架中可持续约二十年），子宫切除后雌激素单用则**降低**乳腺癌发病率与死亡。作者审阅约 30 篇质疑 WHI 的评论并逐点回应；结论是考虑雌+孕治疗血管舒缩症状的女性应理解乳腺癌风险（PMID: 36727752）。与本页 Chlebowski 2024 雌激素单用荟萃及 Manson WHI 总结互补——**非**长寿适应证。
+
 ## 监管
 
 - **2025 年 11 月 10 日。** HHS 与 FDA 宣布启动删除黑框警告中关于心血管疾病、乳腺癌与可能痴呆的表述，保留全身单用雌激素产品的子宫内膜癌黑框警告。FDA 称说明书将建议在绝经开始后 10 年内或 60 岁前开始全身治疗。FDA 还批准了一种结合雌激素仿制药。
@@ -114,6 +120,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| WHI vs 队列：雌激素单用↓乳腺癌；雌+孕↑（语境综述） | A/B | Chlebowski 2023 |
 | 血管舒缩症状最有效治疗 | A | NAMS 2022（RCT 证据） |
 | 雌孕激素升高乳腺癌风险 | A | WHI 2002；Manson 2013 |
 | 预防骨折 | A | WHI 2002；NAMS 2022 |

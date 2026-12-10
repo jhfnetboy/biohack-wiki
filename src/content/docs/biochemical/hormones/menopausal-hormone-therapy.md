@@ -72,6 +72,10 @@ sources:
     title: "Chlebowski RT et al. (2024). Randomized trials of estrogen-alone and breast cancer incidence: a meta-analysis. Breast Cancer Res Treat 206(1):177-184"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36727752/"
+    title: "Chlebowski RT et al. (2023). WHI randomised trials of menopausal hormone therapy and breast cancer: findings in context. Menopause 30(4):454-461"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 11
 ---
@@ -101,6 +105,8 @@ Menopausal hormone therapy (MHT, often called HRT) uses estrogen, with a progest
 
 On 10 December 2026, ClinicalTrials.gov returned 5,728 records for "menopausal hormone therapy".
 
+- **Chlebowski et al. (2023).** Contextual review of WHI randomised MHT trials vs observational cohorts on breast cancer: notes discordance — cohorts often link both estrogen-alone and estrogen+progestin to higher incidence, while WHI found estrogen+progestin increases incidence (persisting ~two decades in their framing) whereas estrogen-alone after hysterectomy **decreased** breast-cancer incidence and mortality. Authors review ~30 commentaries challenging WHI and respond point-by-point; conclude women considering estrogen+progestin for vasomotor symptoms should understand breast-cancer risk (PMID: 36727752). Complements Chlebowski 2024 estrogen-alone meta and Manson WHI summaries on this page — **not** a longevity indication.
+
 ## Regulation
 
 - **10 November 2025.** HHS and FDA announced they were initiating removal of boxed-warning references to cardiovascular disease, breast cancer and probable dementia, keeping the endometrial cancer boxed warning for systemic estrogen-alone products. FDA said labels will recommend starting systemic therapy within 10 years of menopause onset or before age 60. FDA also approved a generic conjugated estrogens product.
@@ -125,6 +131,7 @@ On 10 December 2026, ClinicalTrials.gov returned 5,728 records for "menopausal h
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| WHI vs cohorts: E-alone ↓ BC; E+P ↑ BC (contextual review) | A/B | Chlebowski 2023 |
 | Most effective treatment for vasomotor symptoms | A | NAMS 2022 (RCT evidence) |
 | Estrogen plus progestin increases breast cancer risk | A | WHI 2002; Manson 2013 |
 | Prevents fractures | A | WHI 2002; NAMS 2022 |

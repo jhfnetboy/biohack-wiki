@@ -81,6 +81,10 @@ sources:
     title: "Wanner C et al. (2024). Safety of empagliflozin: IPD meta-analysis from four large trials. Adv Ther 41(7):2826-2844"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28666775/"
+    title: "Cherney DZI et al. (2017). Empagliflozin and UACR in T2DM with CVD: EMPA-REG OUTCOME exploratory analysis. Lancet Diabetes Endocrinol 5(8):610-621"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -106,6 +110,8 @@ SGLT2 抑制剂（“flozin”类）使肾脏经尿排出更多葡萄糖。结�
 - **Neuen 等（2019）。** SGLT2 抑制剂预防 T2DM 肾衰竭的系统评价与荟萃——围绕 CREDENCE 时代证据的类别综合。
 - 覆盖 CANVAS、DECLARE-TIMI 58、CREDENCE 与 EMPA-REG 的类别综述讨论心肾一致性与异质性（Kluger 2018；Yu 2021）。
 
+- **Cherney 等（2017；EMPA-REG 探索性分析）。** EMPA-REG OUTCOME（2 型糖尿病 + 已确立 CVD）中的 UACR 探索性分析。有基线 UACR 数据的治疗者（约 6,953）中，恩格列净相对安慰剂在短期（第 12 周）与更长观察中降低尿白蛋白排泄，横跨基线正常、微量与大量白蛋白尿分层（各分层安慰剂校正几何均数 UACR 变化均有利于恩格列净，如发表）。作者解读为无论基线白蛋白尿状态均有短长期白蛋白尿获益——属主要心血管结局的**肾脏标志伴随分析**，非长寿主张。**无方案用量**（PMID: 28666775）。
+
 ## 监管
 
 Jardiance（恩格列净）DailyMed 适应症包括：降低心衰成人的心血管死亡与心衰住院；降低伴已确立心血管疾病的 2 型糖尿病成人的心血管死亡；以及与饮食运动一起改善 2 型糖尿病成人的血糖控制。同类其他成员标签重叠但不完全相同。均为处方药。
@@ -130,6 +136,7 @@ Miller 等（2020）报告卡格列净延长遗传异质**雄性**而非雌性�
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 恩格列净跨白蛋白尿分层降低 UACR（EMPA-REG） | A/B（探索性） | Cherney 2017 |
 | 恩格列净降低高危 T2DM 主要 CV 事件 / CV 死亡 | A | EMPA-REG 2015 |
 | 类别在 T2DM 中肾脏保护 | A | Neuen 2019 |
 | 在健康非糖尿病成人中证明长寿获益 | 不支持 | — |
