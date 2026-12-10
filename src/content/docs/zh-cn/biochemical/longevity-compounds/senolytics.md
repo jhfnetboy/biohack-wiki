@@ -68,6 +68,10 @@ sources:
     title: "Yousefzadeh MJ et al. (2018). Fisetin is a senotherapeutic that extends health and lifespan. EBioMedicine 36:18-28"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25754370/"
+    title: "Zhu Y et al. (2015). The Achilles' heel of senescent cells: from transcriptome to senolytic drugs. Aging Cell 14(4):644-58"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -81,6 +85,10 @@ sidebar:
 | 安慰剂对照 IPF 预试验？ | 2023 年发表 I 期可行性/耐受性试验。 | I 期 RCT |
 | 糖尿病肾病衰老细胞清除信号？ | Hickson 2019 开放标签：短程 D+Q 后组织/SASP 标记下降。 | 预试验 |
 | 已证明延长人类寿命？ | 否。 | — |
+
+## 奠基性临床前识别
+
+Zhu 等（2015）通过靶向衰老细胞抗凋亡通路（SCAPs）鉴定达沙替尼联合槲皮素（D+Q）为首个衰老细胞清除剂组合，并在体外与老龄小鼠中显示清除效应（PMID: 25754370）。后续人体试点研究（Justice、Nacarelli 等）建立在这一 SCAP 机理之上，而非仅从临床观察发明该类别。
 
 ## 人体证据
 - **Yousefzadeh 等（2018）。** 小鼠/细胞工作将非瑟酮鉴定为可延长报告模型健康与寿命的衰老治疗剂——奠定后续临床兴趣。**动物证据**；Sandoval-Caballero 2026 有限/异质的人体试验图谱是当前临床清醒检查。**此处不复述方案用量。**
@@ -101,6 +109,7 @@ sidebar:
 
 | 研究 | 设计 | 焦点 |
 | --- | --- | --- |
+| D+Q 作为 SCAP 靶向衰老细胞清除剂被鉴定（临床前） | B（机理） | Zhu 2015 |
 | Justice 2019 | 开放标签预试验，IPF | 首个人体 D+Q 功能/可行性信号 |
 | Hickson 2019 | 开放标签 I 期，DKD（N=9） | 组织衰老细胞 / SASP 下降信号 |
 | Nambiar 2023 | I 期 RCT 预试验，IPF | 相对安慰剂的可行性与耐受性 |

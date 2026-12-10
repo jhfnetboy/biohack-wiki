@@ -68,6 +68,10 @@ sources:
     title: "Yousefzadeh MJ et al. (2018). Fisetin is a senotherapeutic that extends health and lifespan. EBioMedicine 36:18-28"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25754370/"
+    title: "Zhu Y et al. (2015). The Achilles' heel of senescent cells: from transcriptome to senolytic drugs. Aging Cell 14(4):644-58"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -82,6 +86,10 @@ Senolytics are agents proposed to selectively clear senescent cells — a hallma
 | Placebo-controlled IPF pilot? | Phase I feasibility/tolerability trial published 2023. | Phase I RCT |
 | Senescent-cell clearance signal (DKD)? | Hickson 2019 open-label: tissue/SASP markers fell after short D+Q. | Pilot |
 | Proven to extend human lifespan? | No. | — |
+
+## Foundational preclinical identification
+
+Zhu et al. (2015) identified dasatinib plus quercetin (D+Q) as the first senolytic combination by targeting senescent-cell anti-apoptotic pathways (SCAPs), showing clearance of senescent cells in vitro and in aged mice (PMID: 25754370). Later human pilot work (Justice, Nacarelli and others) builds on this SCAP rationale rather than inventing the class from clinical observation alone.
 
 ## Human evidence
 - **Yousefzadeh et al. (2018).** Mouse/cell programme identifying fisetin as a senotherapeutic that extended health and lifespan in the reported models — foundational for later fisetin clinical interest. **Animal evidence**; Sandoval-Caballero 2026’s limited/heterogeneous human trial map is the current clinical sobriety check. **No regimen amounts reproduced.**
@@ -124,6 +132,7 @@ Senescent cells can secrete a senescence-associated secretory phenotype (SASP) t
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| D+Q identified as SCAP-targeted senolytic (preclinical) | B (mech) | Zhu 2015 |
 | D+Q is feasible to study in IPF | B/A (pilots) | Justice 2019; Nambiar 2023 |
 | D+Q can reduce some senescence markers in humans (small open-label) | C | Hickson 2019 |
 | Senolytics proven anti-aging therapy in healthy adults | Not supported | — |
