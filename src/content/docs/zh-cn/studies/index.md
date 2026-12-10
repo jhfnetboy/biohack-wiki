@@ -58,6 +58,18 @@ sources:
     title: "Nitsche MA & Paulus W (2000). Excitability changes induced in the human motor cortex by weak transcranial direct current stimulation. J Physiol"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39141853/"
+    title: "Card NS et al. (2024). An Accurate and Rapidly Calibrating Speech Neuroprosthesis. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40506548/"
+    title: "Wairagkar M et al. (2025). An instantaneous voice-synthesis neuroprosthesis. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36347863/"
+    title: "Metzger SL et al. (2022). Generalizable spelling using a speech neuroprosthesis in an individual with severe limb and vocal paralysis. Nat Commun"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/19211469/"
     title: "Kuiken TA et al. (2009). Targeted muscle reinnervation for real-time myoelectric control of multifunction artificial arms. JAMA"
     accessed: "2026-12-10"
@@ -78,6 +90,14 @@ sources:
     title: "Esquenazi A et al. (2012). The ReWalk powered exoskeleton to restore ambulatory function to individuals with thoracic-level motor-complete spinal cord injury. Am J Phys Med Rehabil"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17276777/"
+    title: "Kuiken TA et al. (2007). Targeted reinnervation for enhanced prosthetic arm function in a woman with a proximal amputation: a case study. Lancet"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24066744/"
+    title: "Hargrove LJ et al. (2013). Robotic leg control with EMG decoding in an amputee with nerve transfers. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/14568806/"
     title: "Warwick K et al. (2003). The application of implant technology for cybernetic systems. Arch Neurol"
     accessed: "2026-12-10"
@@ -92,6 +112,18 @@ sources:
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/1857418/"
     title: "Wilson BS et al. (1991). Better speech recognition with cochlear implants. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20407059/"
+    title: "Niparko JK et al. (2010). Spoken language development in children following cochlear implantation. JAMA"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22244176/"
+    title: "Humayun MS et al. (2012). Interim results from the international trial of Second Sight's visual prosthesis. Ophthalmology"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26162233/"
+    title: "Ho AC et al. (2015). Long-Term Results from an Epiretinal Prosthesis to Restore Sight to the Blind. Ophthalmology"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/22745249/"
@@ -182,6 +214,26 @@ sources:
     title: "Sawamoto N et al. (2025). Phase I/II trial of iPS-cell-derived dopaminergic cells for Parkinson's disease. Nature"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24025773/"
+    title: "Abad M et al. (2013). Reprogramming in vivo produces teratomas and iPS cells with totipotency features. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37118377/"
+    title: "Browder KC et al. (2022). In vivo partial reprogramming alters age-associated molecular changes during physiological aging in mice. Nat Aging"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35235716/"
+    title: "Chondronasiou D et al. (2022). Multi-omic rejuvenation of naturally aged tissues by a single cycle of transient reprogramming. Aging Cell"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35390271/"
+    title: "Gill D et al. (2022). Multi-omic rejuvenation of human cells by maturation phase transient reprogramming. Elife"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36638792/"
+    title: "Yang JH et al. (2023). Loss of epigenetic information as a cause of mammalian aging. Cell"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/22699609/"
     title: "Human Microbiome Project Consortium (2012). Structure, function and diversity of the healthy human microbiome. Nature"
     accessed: "2026-12-10"
@@ -222,6 +274,34 @@ sources:
     title: "Hill C et al. (2014). Expert consensus document. The International Scientific Association for Probiotics and Prebiotics consensus statement on the scope and appropriate use of the term probiotic. Nat Rev Gastroenterol Hepatol"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17183309/"
+    title: "Ley RE et al. (2006). Microbial ecology: human gut microbes associated with obesity. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24009397/"
+    title: "Ridaura VK et al. (2013). Gut microbiota from twins discordant for obesity modulate metabolism in mice. Science"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24336217/"
+    title: "David LA et al. (2014). Diet rapidly and reproducibly alters the human gut microbiome. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20686513/"
+    title: "Walker AW et al. (2011). Dominant and diet-responsive groups of bacteria within the human colonic microbiota. ISME J"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34256014/"
+    title: "Wastyk HC et al. (2021). Gut-microbiota-targeted diets modulate human immune status. Cell"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30193112/"
+    title: "Zmora N et al. (2018). Personalized Gut Mucosal Colonization Resistance to Empiric Probiotics Is Associated with Unique Host and Microbiome Features. Cell"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30193113/"
+    title: "Suez J et al. (2018). Post-Antibiotic Gut Mucosal Microbiome Reconstitution Is Impaired by Probiotics and Improved by Autologous FMT. Cell"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/12117397/"
     title: "Rossouw JE et al. (2002). Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial. JAMA"
     accessed: "2026-12-10"
@@ -246,6 +326,22 @@ sources:
     title: "Sesso HD et al. (2022). Effect of cocoa flavanol supplementation for the prevention of cardiovascular disease events: the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial. Am J Clin Nutr"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20592293/"
+    title: "Basaria S et al. (2010). Adverse events associated with testosterone administration. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24489673/"
+    title: "Finkle WD et al. (2014). Increased risk of non-fatal myocardial infarction following testosterone therapy prescription in men. PLoS One"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/11333990/"
+    title: "Tuomilehto J et al. (2001). Prevention of type 2 diabetes mellitus by changes in lifestyle among subjects with impaired glucose tolerance. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/9096977/"
+    title: "Pan XR et al. (1997). Effects of diet and exercise in preventing NIDDM in people with impaired glucose tolerance. The Da Qing IGT and Diabetes Study. Diabetes Care"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/33567185/"
     title: "Wilding JPH et al. (2021). Once-Weekly Semaglutide in Adults with Overweight or Obesity. N Engl J Med"
     accessed: "2026-12-10"
@@ -260,6 +356,10 @@ sources:
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/37366315/"
     title: "Jastreboff AM et al. (2023). Triple-Hormone-Receptor Agonist Retatrutide for Obesity - A Phase 2 Trial. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35985340/"
+    title: "Coskun T et al. (2022). LY3437943, a novel triple glucagon, GIP, and GLP-1 receptor agonist for glycemic control and weight loss: From discovery to clinical proof of concept. Cell Metab"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/23746838/"
@@ -354,6 +454,18 @@ sources:
     title: "Haghayegh S et al. (2019). Accuracy of Wristband Fitbit Models in Assessing Sleep: Systematic Review and Meta-Analysis. J Med Internet Res"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37555441/"
+    title: "Banach M et al. (2023). The association between daily step count and all-cause and cardiovascular mortality: a meta-analysis. Eur J Prev Cardiol"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36216933/"
+    title: "Master H et al. (2022). Association of step counts over time with the risk of chronic disease in the All of Us Research Program. Nat Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40713949/"
+    title: "Ding D et al. (2025). Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis. Lancet Public Health"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/25705824/"
     title: "Laukkanen T et al. (2015). Association between sauna bathing and fatal cardiovascular and all-cause mortality events. JAMA Intern Med"
     accessed: "2026-12-10"
@@ -402,10 +514,30 @@ sources:
     title: "Ngandu T et al. (2015). A 2 year multidomain intervention of diet, exercise, cognitive training, and vascular risk monitoring versus control to prevent cognitive decline in at-risk elderly people (FINGER): a randomised controlled trial. Lancet"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/10543671/"
+    title: "Spiegel K et al. (1999). Impact of sleep debt on metabolic and endocrine function. Lancet"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20585000/"
+    title: "Buxton OM et al. (2010). Sleep restriction for 1 week reduces insulin sensitivity in healthy men. Diabetes"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20921542/"
+    title: "Nedeltcheva AV et al. (2010). Insufficient sleep undermines dietary efforts to reduce adiposity. Ann Intern Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19357405/"
+    title: "van Marken Lichtenbelt WD et al. (2009). Cold-activated brown adipose tissue in healthy men. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24799686/"
+    title: "Kox M et al. (2014). Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans. Proc Natl Acad Sci U S A"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
-本页是跨领域的里程碑研究库，目前收录 **98 篇** 研究，覆盖 11 个领域。每条都给出作者、年份、期刊、PMID 与 DOI（均可点击核实）、设计、一段结果、意义和证据等级。数字只来自 2026-12-10 打开过的 PubMed 摘要，写成原文的样子。本页不给剂量、疗程、植入或注射操作，也不提供购买渠道。
+本页是跨领域的里程碑研究库，目前收录 **131 篇** 研究，覆盖 11 个领域。每条都给出作者、年份、期刊、PMID 与 DOI（均可点击核实）、设计、一段结果、意义和证据等级。数字只来自 2026-12-10 打开过的 PubMed 摘要，写成原文的样子。本页不给剂量、疗程、植入或注射操作，也不提供购买渠道。
 
 ## 怎么读这一页
 
@@ -525,9 +657,38 @@ sidebar:
 
   意义：现代 tDCS 研究的起点。它证明的是生理效应，不等于消费级 tDCS 能提升认知。
 
+- **Card NS et al. (2024).** An Accurate and Rapidly Calibrating Speech Neuroprosthesis. *N Engl J Med* 391:609–618.  
+  [PMID 39141853](https://pubmed.ncbi.nlm.nih.gov/39141853/) · [DOI](https://doi.org/10.1056/NEJMoa2314132) · 证据等级 B（人体观察性或无对照）
+
+  设计：BrainGate2 一名 ALS 和重度构音障碍参与者，皮层内语音神经假体
+
+  结果：第一天 50 词词汇量准确率 99.6%；第二天 125,000 词词汇量准确率 90.2%；8.4 个月内维持 97.5% 的准确率，速度约每分钟 32 个词。
+
+  意义：显示植入式脑机接口可恢复对话交流；仅一名参与者。
+
+- **Wairagkar M et al. (2025).** An instantaneous voice-synthesis neuroprosthesis. *Nature* 644:145–152.  
+  [PMID 40506548](https://pubmed.ncbi.nlm.nih.gov/40506548/) · [DOI](https://doi.org/10.1038/s41586-025-09127-3) · 证据等级 B（人体观察性或无对照）
+
+  设计：脑到语音神经假体，一名 ALS 男性植入 256 个微电极
+
+  结果：即时语音合成并带闭环音频反馈，解码出的副语言特征使参与者能改变语调并唱短旋律。
+
+  意义：从文字发展到有表现力的语音；可行性演示。
+
+- **Metzger SL et al. (2022).** Generalizable spelling using a speech neuroprosthesis in an individual with severe limb and vocal paralysis. *Nat Commun* 13:6510.  
+  [PMID 36347863](https://pubmed.ncbi.nlm.nih.gov/36347863/) · [DOI](https://doi.org/10.1038/s41467-022-33611-3) · 证据等级 B（人体观察性或无对照）
+
+  设计：一名严重瘫痪的临床试验参与者（NCT03698149），从皮层解码无声拼写
+
+  结果：从 1,152 词词汇量解码句子，字符错误率中位数 6.13%，速度每分钟 29.4 个字符；离线模拟 9,000 多词时为 8.23%。
+
+  意义：脑机接口交流的拼写途径；仅一名参与者。
+
 ## 仿生与外骨骼
 
 领域页：[仿生与外骨骼](/zh-cn/bionic/)。
+
+深度页面：[靶向肌肉神经移植：用于假肢控制与疼痛的神经转移](/zh-cn/studies/targeted-muscle-reinnervation/)；[仿生肢体中的感觉反馈](/zh-cn/studies/sensory-feedback-bionic-limbs/)
 
 - **Kuiken TA et al. (2009).** Targeted muscle reinnervation for real-time myoelectric control of multifunction artificial arms. *JAMA* 301:619–28.  
   [PMID 19211469](https://pubmed.ncbi.nlm.nih.gov/19211469/) · [DOI](https://doi.org/10.1001/jama.2009.116) · 证据等级 B（人体观察性或无对照）
@@ -574,9 +735,29 @@ sidebar:
 
   意义：动力外骨骼的早期临床数据。它显示的是有限的社区步行速度，不是正常步态。
 
+- **Kuiken TA et al. (2007).** Targeted reinnervation for enhanced prosthetic arm function in a woman with a proximal amputation: a case study. *Lancet* 369:371–80.  
+  [PMID 17276777](https://pubmed.ncbi.nlm.nih.gov/17276777/) · [DOI](https://doi.org/10.1016/S0140-6736(07)60193-7) · 证据等级 B（人体观察性或无对照）
+
+  设计：一名肩部水平截肢女性的病例研究，靶向肌肉神经移植
+
+  结果：积木和盒子测试得分从传统假肢的 4.0（SD 1.0）升至新假肢的 15.6（1.5）。运动与过程技能评估得分从 0.30 升至 1.98（运动）、从 0.90 升至 1.98（过程）。去神经的胸部皮肤被尺神经和正中神经重新支配，触摸该处会感觉像触摸手。
+
+  意义：现代仿生手臂控制背后手术的早期报告。仅一名患者，说明可行性而非典型获益。
+
+- **Hargrove LJ et al. (2013).** Robotic leg control with EMG decoding in an amputee with nerve transfers. *N Engl J Med* 369:1237–42.  
+  [PMID 24066744](https://pubmed.ncbi.nlm.nih.gov/24066744/) · [DOI](https://doi.org/10.1056/NEJMoa1300126) · 证据等级 B（人体观察性或无对照）
+
+  设计：一名膝离断后接受神经转移的患者使用肌电模式识别控制机器人腿的单例报告
+
+  结果：来自天然支配和手术再支配的大腿肌肉的肌电信号，经模式识别解码并结合假肢传感器数据，实现了对平地、楼梯和斜坡行走的稳健直观控制，转换流畅，并可在坐位时调整腿的位置。
+
+  意义：说明神经转移也适用于腿部假肢。仅一名患者。
+
 ## 植入与赛博格
 
 领域页：[植入与赛博格](/zh-cn/cyborg/)。
+
+深度页面：[人工耳蜗：最成功的神经假体](/zh-cn/studies/cochlear-implants/)；[视网膜假体：Argus II、Alpha AMS 与 PRIMA](/zh-cn/studies/retinal-prostheses/)
 
 - **Warwick K et al. (2003).** The application of implant technology for cybernetic systems. *Arch Neurol* 60:1369–73.  
   [PMID 14568806](https://pubmed.ncbi.nlm.nih.gov/14568806/) · [DOI](https://doi.org/10.1001/archneur.60.10.1369) · 证据等级 B（人体观察性或无对照）
@@ -613,6 +794,33 @@ sidebar:
   结果：连续交错采样（CIS）策略向每个电极依次给出短而不重叠的脉冲，与标准压缩模拟处理器相比，7 名受试者的言语接收得分都大幅提高。
 
   意义：现代人工耳蜗背后的信号处理思路，人工耳蜗是临床应用广泛的神经假体。
+
+- **Niparko JK et al. (2010).** Spoken language development in children following cochlear implantation. *JAMA* 303:1498–506.  
+  [PMID 20407059](https://pubmed.ncbi.nlm.nih.gov/20407059/) · [DOI](https://doi.org/10.1001/jama.2010.451) · 证据等级 B（人体观察性或无对照）
+
+  设计：接受人工耳蜗的儿童纵向队列，随访 3 年
+
+  结果：植入后口语进步比根据植入前得分的预测更快（理解每年 10.4 分，表达 8.4 分，对比预测的 5.4 和 5.8），但 3 年后得分仍未达到与年龄相称的水平。植入年龄越小，进步越陡。
+
+  意义：量化了语言获益以及早期植入的价值。
+
+- **Humayun MS et al. (2012).** Interim results from the international trial of Second Sight's visual prosthesis. *Ophthalmology* 119:779–88.  
+  [PMID 22244176](https://pubmed.ncbi.nlm.nih.gov/22244176/) · [DOI](https://doi.org/10.1016/j.ophtha.2011.09.028) · 证据等级 B（人体观察性或无对照）
+
+  设计：Argus II 国际试验中期结果，受试者自身对照（系统开启对关闭）
+
+  结果：系统开启时受试者在物体定位（96%）、运动辨别（57%）和光栅辨别（23%）上表现更好。最佳记录视力为 20/1260。70% 没有严重不良事件；最常见的是结膜糜烂或裂开。
+
+  意义：展示了视网膜前假体使用者能做什么、不能做什么。
+
+- **Ho AC et al. (2015).** Long-Term Results from an Epiretinal Prosthesis to Restore Sight to the Blind. *Ophthalmology* 122:1547–54.  
+  [PMID 26162233](https://pubmed.ncbi.nlm.nih.gov/26162233/) · [DOI](https://doi.org/10.1016/j.ophtha.2015.04.032) · 证据等级 B（人体观察性或无对照）
+
+  设计：Argus II 临床试验 3 年随访，30 名受试者
+
+  结果：30 名受试者中 29 人在 3 年时植入仍在工作。11 人发生共 23 起严重的器械或手术相关不良事件，均经标准眼科处理。所有视觉功能测试中，开启系统优于关闭。
+
+  意义：首个获批视网膜植入物的长期安全性记录。
 
 ## 基因编辑与基因疗法
 
@@ -732,7 +940,7 @@ sidebar:
 
 领域页：[细胞与再生医学](/zh-cn/cellular/)。
 
-深度页面：[Takahashi 与 Yamanaka 2006：诱导多能性](/zh-cn/studies/yamanaka-2006/)
+深度页面：[Takahashi 与 Yamanaka 2006：诱导多能性](/zh-cn/studies/yamanaka-2006/)；[部分重编程：老年小鼠中的 OSK/OSKM 与首个人体试验](/zh-cn/studies/partial-reprogramming/)；[CAR-T 细胞疗法：关键试验与早期自身免疫数据](/zh-cn/trials/car-t-pivotal-trials/)
 
 - **Thomson JA et al. (1998).** Embryonic stem cell lines derived from human blastocysts. *Science* 282:1145–7.  
   [PMID 9804556](https://pubmed.ncbi.nlm.nih.gov/9804556/) · [DOI](https://doi.org/10.1126/science.282.5391.1145) · 证据等级 D（体外）
@@ -824,11 +1032,56 @@ sidebar:
 
   意义：异体 iPS 来源神经元用于帕金森病的首个临床报告。样本极小，无对照。
 
+- **Abad M et al. (2013).** Reprogramming in vivo produces teratomas and iPS cells with totipotency features. *Nature* 502:340–5.  
+  [PMID 24025773](https://pubmed.ncbi.nlm.nih.gov/24025773/) · [DOI](https://doi.org/10.1038/nature12586) · 证据等级 C（动物）
+
+  设计：在可重编程小鼠中短暂诱导 Oct4、Sox2、Klf4 和 c-Myc
+
+  结果：多个器官出现畸胎瘤，血液中出现循环 iPS 细胞，体内 iPS 细胞比标准 iPS 细胞更接近胚胎干细胞。
+
+  意义：说明部分重编程必须避免的肿瘤风险。
+
+- **Browder KC et al. (2022).** In vivo partial reprogramming alters age-associated molecular changes during physiological aging in mice. *Nat Aging* 2:243–253.  
+  [PMID 37118377](https://pubmed.ncbi.nlm.nih.gov/37118377/) · [DOI](https://doi.org/10.1038/s43587-022-00183-2) · 证据等级 C（动物）
+
+  设计：生理性衰老野生型小鼠的长期部分重编程方案
+
+  结果：肾脏和皮肤等组织出现年轻化效应，表观遗传时钟逆转，炎症、衰老和应激反应基因表达降低；较长方案比较短方案更有效。
+
+  意义：在正常衰老而不仅是早衰中检验部分重编程。
+
+- **Chondronasiou D et al. (2022).** Multi-omic rejuvenation of naturally aged tissues by a single cycle of transient reprogramming. *Aging Cell* 21:e13578.  
+  [PMID 35235716](https://pubmed.ncbi.nlm.nih.gov/35235716/) · [DOI](https://doi.org/10.1111/acel.13578) · 证据等级 C（动物）
+
+  设计：自然衰老小鼠单次短暂 OSKM 表达及多组学分析
+
+  结果：胰腺、肝脏、脾脏和血液中与衰老相关的 DNA 甲基化变化被逆转，转录及部分血清代谢物也朝年轻状态变化。
+
+  意义：显示单个周期有广泛的分子效应，但仅为分子标志物。
+
+- **Gill D et al. (2022).** Multi-omic rejuvenation of human cells by maturation phase transient reprogramming. *Elife* 11.  
+  [PMID 35390271](https://pubmed.ncbi.nlm.nih.gov/35390271/) · [DOI](https://doi.org/10.7554/eLife.71624) · 证据等级 D（体外）
+
+  设计：对中年人类供体成纤维细胞做成熟期瞬时重编程
+
+  结果：按转录组时钟，转录组年轻化约 30 岁，表观基因组有相似变化，胶原蛋白产生恢复年轻水平，迁移速度部分恢复。
+
+  意义：体外人类数据；效应大小取决于所用时钟。
+
+- **Yang JH et al. (2023).** Loss of epigenetic information as a cause of mammalian aging. *Cell* 186:305–326.e27.  
+  [PMID 36638792](https://pubmed.ncbi.nlm.nih.gov/36638792/) · [DOI](https://doi.org/10.1016/j.cell.2022.12.027) · 证据等级 C（动物）
+
+  设计：具有可诱导表观基因组变化的 ICE 小鼠系统及 OSK 年轻化
+
+  结果：忠实的 DNA 修复在生理、认知和分子层面推进衰老，包括 DNA 甲基化时钟，OSK 年轻化可将其逆转，与衰老的信息理论一致。
+
+  意义：理论驱动的小鼠研究；该理论仍有争议。
+
 ## 微生物组
 
 领域页：[微生物组](/zh-cn/microbiome/)。
 
-深度页面：[人类微生物组计划 2012](/zh-cn/studies/human-microbiome-project-2012/)；[van Nood 2013：粪菌移植试验](/zh-cn/studies/van-nood-2013-fmt/)
+深度页面：[人类微生物组计划 2012](/zh-cn/studies/human-microbiome-project-2012/)；[van Nood 2013：粪菌移植试验](/zh-cn/studies/van-nood-2013-fmt/)；[肠道微生物组会导致肥胖吗？从小鼠移植到人体 FMT 试验](/zh-cn/studies/gut-microbiome-and-obesity/)；[饮食、发酵食品与益生菌](/zh-cn/studies/diet-fermented-foods-probiotics/)
 
 - **Human Microbiome Project Consortium (2012).** Structure, function and diversity of the healthy human microbiome. *Nature* 486:207–14.  
   [PMID 22699609](https://pubmed.ncbi.nlm.nih.gov/22699609/) · [DOI](https://doi.org/10.1038/nature11234) · 证据等级 B（人体观察性或无对照）
@@ -920,11 +1173,74 @@ sidebar:
 
   意义：评估产品宣称时应采用的定义：活菌、足够数量、有证据的获益。
 
+- **Ley RE et al. (2006).** Microbial ecology: human gut microbes associated with obesity. *Nature* 444:1022–3.  
+  [PMID 17183309](https://pubmed.ncbi.nlm.nih.gov/17183309/) · [DOI](https://doi.org/10.1038/4441022a) · 证据等级 B（人体观察性或无对照）
+
+  设计：瘦人与肥胖者及减重饮食的比较
+
+  结果：肥胖者的拟杆菌门比例低于瘦人，并随两种低热量饮食减重而上升。
+
+  意义：肥胖与微生物组假说背后最初的人体观察。
+
+- **Ridaura VK et al. (2013).** Gut microbiota from twins discordant for obesity modulate metabolism in mice. *Science* 341:1241214.  
+  [PMID 24009397](https://pubmed.ncbi.nlm.nih.gov/24009397/) · [DOI](https://doi.org/10.1126/science.1241214) · 证据等级 C（动物）
+
+  设计：把肥胖不一致的成年女性双胞胎的菌群移植到无菌小鼠
+
+  结果：体重、脂肪量增加及肥胖相关代谢表型可以传递；与带有瘦双胞胎菌群的小鼠同笼可预防，并依赖饮食。
+
+  意义：肥胖可通过菌群传递的小鼠证据。
+
+- **David LA et al. (2014).** Diet rapidly and reproducibly alters the human gut microbiome. *Nature* 505:559–63.  
+  [PMID 24336217](https://pubmed.ncbi.nlm.nih.gov/24336217/) · [DOI](https://doi.org/10.1038/nature12820) · 证据等级 B（人体观察性或无对照）
+
+  设计：志愿者受控喂养动物性或植物性饮食
+
+  结果：仅含动物性或植物性食物的短期饮食改变了群落结构，并压过了个体间微生物基因表达的差异。动物性饮食增加了 Alistipes、Bilophila 和 Bacteroides。
+
+  意义：显示饮食改变肠道微生物组的速度之快。
+
+- **Walker AW et al. (2011).** Dominant and diet-responsive groups of bacteria within the human colonic microbiota. *ISME J* 5:220–30.  
+  [PMID 20686513](https://pubmed.ncbi.nlm.nih.gov/20686513/) · [DOI](https://doi.org/10.1038/ismej.2010.118) · 证据等级 B（人体观察性或无对照）
+
+  设计：14 名超重男性 10 周受控饮食研究
+
+  结果：饮食改变后特定细菌群迅速增加，下一种饮食中又逆转。反应差异大：两名志愿者超过 60% 的抗性淀粉未被发酵，另外 12 人不足 4%。
+
+  意义：显示饮食效应取决于起始微生物组。
+
+- **Wastyk HC et al. (2021).** Gut-microbiota-targeted diets modulate human immune status. *Cell* 184:4137–4153.e14.  
+  [PMID 34256014](https://pubmed.ncbi.nlm.nih.gov/34256014/) · [DOI](https://doi.org/10.1016/j.cell.2021.06.019) · 证据等级 A（人体随机试验）
+
+  设计：17 周随机研究，每组 18 名健康成人：高纤维对比高发酵食品饮食
+
+  结果：发酵食品组微生物多样性稳步增加，炎症指标下降。高纤维组聚糖降解酶增加，但主要结局细胞因子反应评分未变。
+
+  意义：少见的带免疫分析的随机饮食试验；样本小。
+
+- **Zmora N et al. (2018).** Personalized Gut Mucosal Colonization Resistance to Empiric Probiotics Is Associated with Unique Host and Microbiome Features. *Cell* 174:1388–1405.e21.  
+  [PMID 30193112](https://pubmed.ncbi.nlm.nih.gov/30193112/) · [DOI](https://doi.org/10.1016/j.cell.2018.08.041) · 证据等级 B（人体观察性或无对照）
+
+  设计：11 菌株益生菌对安慰剂的人体侵入性多组学研究，并有小鼠实验
+
+  结果：人体中黏膜定植因人、因部位、因菌株而异，由基线特征预测，从粪便中看不出来；益生菌只有短暂、个体化的影响。
+
+  意义：挑战了益生菌能可靠定植的假设。
+
+- **Suez J et al. (2018).** Post-Antibiotic Gut Mucosal Microbiome Reconstitution Is Impaired by Probiotics and Improved by Autologous FMT. *Cell* 174:1406–1423.e16.  
+  [PMID 30193113](https://pubmed.ncbi.nlm.nih.gov/30193113/) · [DOI](https://doi.org/10.1016/j.cell.2018.08.047) · 证据等级 B（人体观察性或无对照）
+
+  设计：抗生素后黏膜采样研究：益生菌、自体 FMT 与自发恢复对比
+
+  结果：与自发恢复相比，益生菌使微生物组和宿主转录组恢复延迟且不完全，而自体 FMT 在几天内带来快速、近乎完全的恢复。
+
+  意义：提示抗生素后服用益生菌可能无助于恢复。
+
 ## 生化：激素、促智与代谢
 
 领域页：[生化：激素、促智与代谢](/zh-cn/biochemical/)。
 
-深度页面：[TRAVERSE：睾酮治疗与心血管安全性](/zh-cn/trials/traverse/)
+深度页面：[TRAVERSE：睾酮治疗与心血管安全性](/zh-cn/trials/traverse/)；[妇女健康倡议（WHI）激素治疗试验与 ELITE](/zh-cn/trials/whi-hormone-therapy/)；[糖尿病预防计划：生活方式对比二甲双胍](/zh-cn/trials/diabetes-prevention-program/)
 
 - **Rossouw JE et al. (2002).** Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial. *JAMA* 288:321–33.  
   [PMID 12117397](https://pubmed.ncbi.nlm.nih.gov/12117397/) · [DOI](https://doi.org/10.1001/jama.288.3.321) · 证据等级 A（人体随机试验）
@@ -980,11 +1296,47 @@ sidebar:
 
   意义：一项大型食源性补充剂试验，主要结局为中性，次要信号尚待证实。
 
+- **Basaria S et al. (2010).** Adverse events associated with testosterone administration. *N Engl J Med* 363:109–22.  
+  [PMID 20592293](https://pubmed.ncbi.nlm.nih.gov/20592293/) · [DOI](https://doi.org/10.1056/NEJMoa1000485) · 证据等级 A（人体随机试验）
+
+  设计：对 209 名行动受限老年男性的睾酮凝胶随机安慰剂对照试验（TOM 试验），提前终止
+
+  结果：睾酮组有 23 人、安慰剂组有 5 人发生心血管相关不良事件。睾酮组的力量和负重爬楼梯改善更多。作者指出规模小、人群特殊，不能作更广泛推论。
+
+  意义：小型试验中的早期安全信号；规模更大的 TRAVERSE 试验随后检验了心血管安全性。
+
+- **Finkle WD et al. (2014).** Increased risk of non-fatal myocardial infarction following testosterone therapy prescription in men. *PLoS One* 9:e85805.  
+  [PMID 24489673](https://pubmed.ncbi.nlm.nih.gov/24489673/) · [DOI](https://doi.org/10.1371/journal.pone.0085805) · 证据等级 B（人体观察性或无对照）
+
+  设计：睾酮处方男性队列研究，与 PDE5 抑制剂处方对比
+
+  结果：睾酮处方后与处方前非致死性心肌梗死的发生率比总体为 1.36（1.03 至 1.81），65 岁及以上男性为 2.19（1.27 至 3.77）；65 岁以下男性中，额外风险仅限于有心脏病史者。
+
+  意义：为观察性研究，易受混杂影响；报告的是关联，而不是伤害的证明。
+
+- **Tuomilehto J et al. (2001).** Prevention of type 2 diabetes mellitus by changes in lifestyle among subjects with impaired glucose tolerance. *N Engl J Med* 344:1343–50.  
+  [PMID 11333990](https://pubmed.ncbi.nlm.nih.gov/11333990/) · [DOI](https://doi.org/10.1056/NEJM200105033441801) · 证据等级 A（人体随机试验）
+
+  设计：芬兰糖尿病预防研究：糖耐量受损成人的随机生活方式干预
+
+  结果：第 1 年平均体重下降 4.2 kg 对 0.8 kg，第 2 年为 3.5 kg 对 0.8 kg。四年累计糖尿病发病率干预组为 11%，对照组为 23%，风险降低 58%。
+
+  意义：一项显示生活方式改变降低糖尿病发病率的随机试验；可与美国糖尿病预防计划对照阅读。
+
+- **Pan XR et al. (1997).** Effects of diet and exercise in preventing NIDDM in people with impaired glucose tolerance. The Da Qing IGT and Diabetes Study. *Diabetes Care* 20:537–44.  
+  [PMID 9096977](https://pubmed.ncbi.nlm.nih.gov/9096977/) · [DOI](https://doi.org/10.2337/diacare.20.4.537) · 证据等级 A（人体随机试验）
+
+  设计：大庆 IGT 与糖尿病研究：饮食、运动或两者对比对照诊所，随访 6 年
+
+  结果：6 年累计糖尿病发病率对照组为 67.7%，饮食组 43.8%，运动组 41.1%，饮食加运动组 46.0%。校正后的风险降低分别为 31%、46% 和 42%。
+
+  意义：一项早期的生活方式预防试验；相对获益在偏瘦和超重参与者中相似。
+
 ## 多肽与肠促胰素类药物
 
 领域页：[多肽与肠促胰素类药物](/zh-cn/peptides/)。
 
-深度页面：[STEP、SURMOUNT 与 SELECT：肠促胰素类药物肥胖试验](/zh-cn/trials/step-surmount/)
+深度页面：[STEP、SURMOUNT 与 SELECT：肠促胰素类药物肥胖试验](/zh-cn/trials/step-surmount/)；[SURPASS-2 与替尔泊肽停药后的体重维持](/zh-cn/trials/surpass-2-and-weight-maintenance/)；[retatrutide（瑞他鲁肽）：2 期与 3 期项目](/zh-cn/trials/retatrutide-phase-2-3/)
 
 - **Wilding JPH et al. (2021).** Once-Weekly Semaglutide in Adults with Overweight or Obesity. *N Engl J Med* 384:989–1002.  
   [PMID 33567185](https://pubmed.ncbi.nlm.nih.gov/33567185/) · [DOI](https://doi.org/10.1056/NEJMoa2032183) · 证据等级 A（人体随机试验）
@@ -1021,6 +1373,15 @@ sidebar:
   结果：48 周时，retatrutide 各剂量组最小二乘平均体重变化为 −8.7%、−17.1%、−22.8% 和 −24.2%，安慰剂为 −2.1%。最高剂量组 100% 的人体重下降至少 5%，93% 至少 10%，83% 至少 15%。胃肠道事件与剂量相关；心率随剂量上升，在 24 周达峰后回落。
 
   意义：仅为 2 期。Retatrutide 仍在研发中，确定性数据要看其 3 期项目。
+
+- **Coskun T et al. (2022).** LY3437943, a novel triple glucagon, GIP, and GLP-1 receptor agonist for glycemic control and weight loss: From discovery to clinical proof of concept. *Cell Metab* 34:1234–1247.e9.  
+  [PMID 35985340](https://pubmed.ncbi.nlm.nih.gov/35985340/) · [DOI](https://doi.org/10.1016/j.cmet.2022.07.013) · 证据等级 C（动物）
+
+  设计：LY3437943（retatrutide）的临床前表征及 1 期单次递增剂量研究
+
+  结果：在肥胖小鼠中，三重激动剂降低体重并改善血糖控制。在 1 期研究中，安全性和耐受性与其他肠促胰素类药物相似，药代动力学支持每周一次给药，单次给药后体重下降持续到第 43 天。
+
+  意义：retatrutide 的发现论文；后续 2 期和 3 期结果见 retatrutide 深度解读页。
 
 ## 长寿科学
 
@@ -1176,7 +1537,7 @@ sidebar:
 
 领域页：[量化自我与可穿戴设备](/zh-cn/quantified-self/)。
 
-深度页面：[Apple Heart Study 与可穿戴设备房颤筛查](/zh-cn/trials/apple-heart-study/)
+深度页面：[Apple Heart Study 与可穿戴设备房颤筛查](/zh-cn/trials/apple-heart-study/)；[每日步数与死亡率](/zh-cn/studies/daily-steps-and-mortality/)；[个体化血糖反应与非糖尿病人群的 CGM](/zh-cn/studies/personalized-glycemic-responses/)
 
 - **Perez MV et al. (2019).** Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation. *N Engl J Med* 381:1909–1917.  
   [PMID 31722151](https://pubmed.ncbi.nlm.nih.gov/31722151/) · [DOI](https://doi.org/10.1056/NEJMoa1901183) · 证据等级 B（人体观察性或无对照）
@@ -1241,11 +1602,38 @@ sidebar:
 
   意义：说明为什么睡眠追踪器的“睡眠得分”只能当作估计值。
 
+- **Banach M et al. (2023).** The association between daily step count and all-cause and cardiovascular mortality: a meta-analysis. *Eur J Prev Cardiol* 30:1975–1985.  
+  [PMID 37555441](https://pubmed.ncbi.nlm.nih.gov/37555441/) · [DOI](https://doi.org/10.1093/eurjpc/zwad229) · 证据等级 B（人体观察性或无对照）
+
+  设计：对 17 项队列研究的荟萃分析，226,889 名参与者，中位随访 7.1 年
+
+  结果：每天每多走 1000 步，全因死亡风险低 15%（HR 0.85；95% CI 0.81 至 0.91）；每多 500 步，心血管死亡风险低 7%（HR 0.93；95% CI 0.91 至 0.95）。剂量反应关系为非线性。
+
+  意义：步数目标背后的汇总证据；仅为关联。
+
+- **Master H et al. (2022).** Association of step counts over time with the risk of chronic disease in the All of Us Research Program. *Nat Med* 28:2301–2308.  
+  [PMID 36216933](https://pubmed.ncbi.nlm.nih.gov/36216933/) · [DOI](https://doi.org/10.1038/s41591-022-02012-w) · 证据等级 B（人体观察性或无对照）
+
+  设计：All of Us 研究项目：6,042 名参与者的 Fitbit 步数与健康记录关联
+
+  结果：中位每天 7,731 步，中位监测 4.0 年。每天约 8,200 步以上与肥胖、睡眠呼吸暂停、反流和抑郁的发病保护相关；糖尿病和高血压在 8,000 至 9,000 步以上不再进一步降低。样本中 84% 为白人。
+
+  意义：使用与医疗记录关联的消费级可穿戴数据；作者呼吁在更多样化的样本中验证。
+
+- **Ding D et al. (2025).** Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis. *Lancet Public Health* 10:e668–e681.  
+  [PMID 40713949](https://pubmed.ncbi.nlm.nih.gov/40713949/) · [DOI](https://doi.org/10.1016/S2468-2667(25)00164-1) · 证据等级 B（人体观察性或无对照）
+
+  设计：对来自 35 个队列的 57 项研究的系统综述和剂量反应荟萃分析
+
+  结果：与每天 2000 步相比，每天 7000 步与全因死亡率低 47%（HR 0.53；0.46 至 0.60）、心血管病发病低 25%、痴呆低 38%、2 型糖尿病风险低 14% 相关。拐点约在 5000 至 7000 步。
+
+  意义：支持一个适度、可达到的步数目标；属于观察性研究。
+
 ## 生活方式：运动、睡眠、热、断食与饮食
 
 领域页：[生活方式：运动、睡眠、热、断食与饮食](/zh-cn/lifestyle/)。
 
-深度页面：[Laukkanen 2015：桑拿与死亡率](/zh-cn/studies/laukkanen-2015-sauna/)；[FINGER 与 U.S. POINTER：多领域生活方式试验](/zh-cn/trials/finger-us-pointer/)
+深度页面：[Laukkanen 2015：桑拿与死亡率](/zh-cn/studies/laukkanen-2015-sauna/)；[FINGER 与 U.S. POINTER：多领域生活方式试验](/zh-cn/trials/finger-us-pointer/)；[睡眠时长、死亡率与代谢](/zh-cn/studies/sleep-duration-and-health/)；[冷暴露试验](/zh-cn/studies/cold-exposure-trials/)
 
 - **Laukkanen T et al. (2015).** Association between sauna bathing and fatal cardiovascular and all-cause mortality events. *JAMA Intern Med* 175:542–8.  
   [PMID 25705824](https://pubmed.ncbi.nlm.nih.gov/25705824/) · [DOI](https://doi.org/10.1001/jamainternmed.2014.8187) · 证据等级 B（人体观察性或无对照）
@@ -1354,6 +1742,51 @@ sidebar:
   结果：2 年时神经心理测试总 z 分的平均变化，多领域干预组为 0.20（SE 0.02），对照组为 0.16（SE 0.01）；每年变化的组间差值为 0.022（95% CI 0.002–0.042；p=0.030）。干预组 7%、对照组 1% 出现不良事件，主要为肌肉骨骼疼痛。
 
   意义：首个大型随机证据，表明综合生活方式干预可以减缓认知下降。效应较小。
+
+- **Spiegel K et al. (1999).** Impact of sleep debt on metabolic and endocrine function. *Lancet* 354:1435–9.  
+  [PMID 10543671](https://pubmed.ncbi.nlm.nih.gov/10543671/) · [DOI](https://doi.org/10.1016/S0140-6736(99)01376-8) · 证据等级 B（人体观察性或无对照）
+
+  设计：健康志愿者睡眠限制与充分休息对比的实验室研究
+
+  结果：睡眠不足条件下葡萄糖耐量较低（p<0.02），促甲状腺激素水平也较低（p<0.01）。晚间皮质醇升高（p=0.0001），交感神经活动增加（p<0.02）。
+
+  意义：将短睡眠与代谢和内分泌改变联系起来的经典实验。
+
+- **Buxton OM et al. (2010).** Sleep restriction for 1 week reduces insulin sensitivity in healthy men. *Diabetes* 59:2126–33.  
+  [PMID 20585000](https://pubmed.ncbi.nlm.nih.gov/20585000/) · [DOI](https://doi.org/10.2337/db09-0699) · 证据等级 B（人体观察性或无对照）
+
+  设计：健康男性 1 周睡眠限制（每晚 5 小时）的对照实验室研究
+
+  结果：静脉葡萄糖耐量试验测得的胰岛素敏感性下降 20% ± 24%（P=0.001），钳夹法下降 11% ± 5.5%（P<0.04）。莫达非尼没有改变这些结果。变化与皮质醇变化无相关。
+
+  意义：一周短睡眠会降低胰岛素敏感性的直接证据。
+
+- **Nedeltcheva AV et al. (2010).** Insufficient sleep undermines dietary efforts to reduce adiposity. *Ann Intern Med* 153:435–41.  
+  [PMID 20921542](https://pubmed.ncbi.nlm.nih.gov/20921542/) · [DOI](https://doi.org/10.7326/0003-4819-153-7-201010050-00006) · 证据等级 B（人体观察性或无对照）
+
+  设计：8.5 与 5.5 小时睡眠机会下节食的对照研究
+
+  结果：睡 5.5 小时时，以脂肪形式减掉的体重比例下降 55%（1.4 对 0.6 kg；P=0.043），去脂体重丢失增加 60%（1.5 对 2.4 kg；P=0.002），同时饥饿感增加。
+
+  意义：提示睡眠会影响节食时减掉的是什么，而不只是减多少。
+
+- **van Marken Lichtenbelt WD et al. (2009).** Cold-activated brown adipose tissue in healthy men. *N Engl J Med* 360:1500–8.  
+  [PMID 19357405](https://pubmed.ncbi.nlm.nih.gov/19357405/) · [DOI](https://doi.org/10.1056/NEJMoa0808718) · 证据等级 B（人体观察性或无对照）
+
+  设计：24 名健康男性棕色脂肪的冷暴露研究
+
+  结果：24 名受试者中 23 人（96%）在寒冷中出现棕色脂肪活动，热中性条件下没有。超重或肥胖男性活动较低（P=0.007），与 BMI 和体脂呈负相关。
+
+  意义：确立了成年男性有对寒冷有反应的棕色脂肪；并不能说明冷暴露有减重益处。
+
+- **Kox M et al. (2014).** Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans. *Proc Natl Acad Sci U S A* 111:7379–84.  
+  [PMID 24799686](https://pubmed.ncbi.nlm.nih.gov/24799686/) · [DOI](https://doi.org/10.1073/pnas.1322174111) · 证据等级 A（人体随机试验）
+
+  设计：随机研究，24 名健康志愿者（每组 12 人），10 天冥想、呼吸和冷暴露训练后接受内毒素激发
+
+  结果：训练组在内毒素后肾上腺素更高，IL-10 升高更快更高，TNF-α、IL-6 和 IL-8 更低。
+
+  意义：关于该组合方法的小型机制实验；无法区分冷暴露与呼吸、冥想的各自作用。
 
 ## 局限
 

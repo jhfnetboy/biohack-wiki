@@ -58,6 +58,18 @@ sources:
     title: "Nitsche MA & Paulus W (2000). Excitability changes induced in the human motor cortex by weak transcranial direct current stimulation. J Physiol"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39141853/"
+    title: "Card NS et al. (2024). An Accurate and Rapidly Calibrating Speech Neuroprosthesis. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40506548/"
+    title: "Wairagkar M et al. (2025). An instantaneous voice-synthesis neuroprosthesis. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36347863/"
+    title: "Metzger SL et al. (2022). Generalizable spelling using a speech neuroprosthesis in an individual with severe limb and vocal paralysis. Nat Commun"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/19211469/"
     title: "Kuiken TA et al. (2009). Targeted muscle reinnervation for real-time myoelectric control of multifunction artificial arms. JAMA"
     accessed: "2026-12-10"
@@ -78,6 +90,14 @@ sources:
     title: "Esquenazi A et al. (2012). The ReWalk powered exoskeleton to restore ambulatory function to individuals with thoracic-level motor-complete spinal cord injury. Am J Phys Med Rehabil"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17276777/"
+    title: "Kuiken TA et al. (2007). Targeted reinnervation for enhanced prosthetic arm function in a woman with a proximal amputation: a case study. Lancet"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24066744/"
+    title: "Hargrove LJ et al. (2013). Robotic leg control with EMG decoding in an amputee with nerve transfers. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/14568806/"
     title: "Warwick K et al. (2003). The application of implant technology for cybernetic systems. Arch Neurol"
     accessed: "2026-12-10"
@@ -92,6 +112,18 @@ sources:
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/1857418/"
     title: "Wilson BS et al. (1991). Better speech recognition with cochlear implants. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20407059/"
+    title: "Niparko JK et al. (2010). Spoken language development in children following cochlear implantation. JAMA"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/22244176/"
+    title: "Humayun MS et al. (2012). Interim results from the international trial of Second Sight's visual prosthesis. Ophthalmology"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/26162233/"
+    title: "Ho AC et al. (2015). Long-Term Results from an Epiretinal Prosthesis to Restore Sight to the Blind. Ophthalmology"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/22745249/"
@@ -182,6 +214,26 @@ sources:
     title: "Sawamoto N et al. (2025). Phase I/II trial of iPS-cell-derived dopaminergic cells for Parkinson's disease. Nature"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24025773/"
+    title: "Abad M et al. (2013). Reprogramming in vivo produces teratomas and iPS cells with totipotency features. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37118377/"
+    title: "Browder KC et al. (2022). In vivo partial reprogramming alters age-associated molecular changes during physiological aging in mice. Nat Aging"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35235716/"
+    title: "Chondronasiou D et al. (2022). Multi-omic rejuvenation of naturally aged tissues by a single cycle of transient reprogramming. Aging Cell"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35390271/"
+    title: "Gill D et al. (2022). Multi-omic rejuvenation of human cells by maturation phase transient reprogramming. Elife"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36638792/"
+    title: "Yang JH et al. (2023). Loss of epigenetic information as a cause of mammalian aging. Cell"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/22699609/"
     title: "Human Microbiome Project Consortium (2012). Structure, function and diversity of the healthy human microbiome. Nature"
     accessed: "2026-12-10"
@@ -222,6 +274,34 @@ sources:
     title: "Hill C et al. (2014). Expert consensus document. The International Scientific Association for Probiotics and Prebiotics consensus statement on the scope and appropriate use of the term probiotic. Nat Rev Gastroenterol Hepatol"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17183309/"
+    title: "Ley RE et al. (2006). Microbial ecology: human gut microbes associated with obesity. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24009397/"
+    title: "Ridaura VK et al. (2013). Gut microbiota from twins discordant for obesity modulate metabolism in mice. Science"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24336217/"
+    title: "David LA et al. (2014). Diet rapidly and reproducibly alters the human gut microbiome. Nature"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20686513/"
+    title: "Walker AW et al. (2011). Dominant and diet-responsive groups of bacteria within the human colonic microbiota. ISME J"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34256014/"
+    title: "Wastyk HC et al. (2021). Gut-microbiota-targeted diets modulate human immune status. Cell"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30193112/"
+    title: "Zmora N et al. (2018). Personalized Gut Mucosal Colonization Resistance to Empiric Probiotics Is Associated with Unique Host and Microbiome Features. Cell"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30193113/"
+    title: "Suez J et al. (2018). Post-Antibiotic Gut Mucosal Microbiome Reconstitution Is Impaired by Probiotics and Improved by Autologous FMT. Cell"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/12117397/"
     title: "Rossouw JE et al. (2002). Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial. JAMA"
     accessed: "2026-12-10"
@@ -246,6 +326,22 @@ sources:
     title: "Sesso HD et al. (2022). Effect of cocoa flavanol supplementation for the prevention of cardiovascular disease events: the COcoa Supplement and Multivitamin Outcomes Study (COSMOS) randomized clinical trial. Am J Clin Nutr"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20592293/"
+    title: "Basaria S et al. (2010). Adverse events associated with testosterone administration. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24489673/"
+    title: "Finkle WD et al. (2014). Increased risk of non-fatal myocardial infarction following testosterone therapy prescription in men. PLoS One"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/11333990/"
+    title: "Tuomilehto J et al. (2001). Prevention of type 2 diabetes mellitus by changes in lifestyle among subjects with impaired glucose tolerance. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/9096977/"
+    title: "Pan XR et al. (1997). Effects of diet and exercise in preventing NIDDM in people with impaired glucose tolerance. The Da Qing IGT and Diabetes Study. Diabetes Care"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/33567185/"
     title: "Wilding JPH et al. (2021). Once-Weekly Semaglutide in Adults with Overweight or Obesity. N Engl J Med"
     accessed: "2026-12-10"
@@ -260,6 +356,10 @@ sources:
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/37366315/"
     title: "Jastreboff AM et al. (2023). Triple-Hormone-Receptor Agonist Retatrutide for Obesity - A Phase 2 Trial. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35985340/"
+    title: "Coskun T et al. (2022). LY3437943, a novel triple glucagon, GIP, and GLP-1 receptor agonist for glycemic control and weight loss: From discovery to clinical proof of concept. Cell Metab"
     accessed: "2026-12-10"
     type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/23746838/"
@@ -354,6 +454,18 @@ sources:
     title: "Haghayegh S et al. (2019). Accuracy of Wristband Fitbit Models in Assessing Sleep: Systematic Review and Meta-Analysis. J Med Internet Res"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37555441/"
+    title: "Banach M et al. (2023). The association between daily step count and all-cause and cardiovascular mortality: a meta-analysis. Eur J Prev Cardiol"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36216933/"
+    title: "Master H et al. (2022). Association of step counts over time with the risk of chronic disease in the All of Us Research Program. Nat Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40713949/"
+    title: "Ding D et al. (2025). Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis. Lancet Public Health"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/25705824/"
     title: "Laukkanen T et al. (2015). Association between sauna bathing and fatal cardiovascular and all-cause mortality events. JAMA Intern Med"
     accessed: "2026-12-10"
@@ -402,10 +514,30 @@ sources:
     title: "Ngandu T et al. (2015). A 2 year multidomain intervention of diet, exercise, cognitive training, and vascular risk monitoring versus control to prevent cognitive decline in at-risk elderly people (FINGER): a randomised controlled trial. Lancet"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/10543671/"
+    title: "Spiegel K et al. (1999). Impact of sleep debt on metabolic and endocrine function. Lancet"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20585000/"
+    title: "Buxton OM et al. (2010). Sleep restriction for 1 week reduces insulin sensitivity in healthy men. Diabetes"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20921542/"
+    title: "Nedeltcheva AV et al. (2010). Insufficient sleep undermines dietary efforts to reduce adiposity. Ann Intern Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19357405/"
+    title: "van Marken Lichtenbelt WD et al. (2009). Cold-activated brown adipose tissue in healthy men. N Engl J Med"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24799686/"
+    title: "Kox M et al. (2014). Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans. Proc Natl Acad Sci U S A"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
-This page is a cross-domain library of landmark studies. It holds **98 studies** across 11 domains. Each entry gives the authors, year, journal, PMID and DOI (all clickable), the design, a one-paragraph finding, why it matters, and an evidence level. Figures come only from PubMed abstracts opened on 10 December 2026 and are stated as published. This page gives no doses, regimens, implantation or injection technique, and no places to buy anything.
+This page is a cross-domain library of landmark studies. It holds **131 studies** across 11 domains. Each entry gives the authors, year, journal, PMID and DOI (all clickable), the design, a one-paragraph finding, why it matters, and an evidence level. Figures come only from PubMed abstracts opened on 10 December 2026 and are stated as published. This page gives no doses, regimens, implantation or injection technique, and no places to buy anything.
 
 ## How to read this page
 
@@ -525,9 +657,38 @@ Deep dives: [BrainGate: intracortical brain-computer interfaces](/studies/braing
 
   Why it matters: The paper that started modern tDCS research. It shows a physiological effect, not that consumer tDCS improves cognition.
 
+- **Card NS et al. (2024).** An Accurate and Rapidly Calibrating Speech Neuroprosthesis. *N Engl J Med* 391:609–618.  
+  [PMID 39141853](https://pubmed.ncbi.nlm.nih.gov/39141853/) · [DOI](https://doi.org/10.1056/NEJMoa2314132) · Evidence B (human observational or uncontrolled)
+
+  Design: BrainGate2 participant with ALS and severe dysarthria, intracortical speech neuroprosthesis
+
+  Finding: On the first day, 99.6% accuracy with a 50-word vocabulary; on day 2, 90.2% with a 125,000-word vocabulary; 97.5% accuracy sustained over 8.4 months at about 32 words per minute.
+
+  Why it matters: Shows implanted BCIs can restore conversational communication; one participant.
+
+- **Wairagkar M et al. (2025).** An instantaneous voice-synthesis neuroprosthesis. *Nature* 644:145–152.  
+  [PMID 40506548](https://pubmed.ncbi.nlm.nih.gov/40506548/) · [DOI](https://doi.org/10.1038/s41586-025-09127-3) · Evidence B (human observational or uncontrolled)
+
+  Design: Brain-to-voice neuroprosthesis, 256 microelectrodes in one man with ALS
+
+  Finding: Instantaneous voice synthesis with closed-loop audio feedback, with decoded paralinguistic features that let the participant change intonation and sing short melodies.
+
+  Why it matters: Moves from text to expressive speech; a feasibility demonstration.
+
+- **Metzger SL et al. (2022).** Generalizable spelling using a speech neuroprosthesis in an individual with severe limb and vocal paralysis. *Nat Commun* 13:6510.  
+  [PMID 36347863](https://pubmed.ncbi.nlm.nih.gov/36347863/) · [DOI](https://doi.org/10.1038/s41467-022-33611-3) · Evidence B (human observational or uncontrolled)
+
+  Design: Clinical-trial participant (NCT03698149) with severe paralysis, silent spelling decoded from cortex
+
+  Finding: Sentences from a 1,152-word vocabulary were decoded at a median character error rate of 6.13% and 29.4 characters per minute; offline simulation with over 9,000 words gave 8.23%.
+
+  Why it matters: A spelling approach to BCI communication; one participant.
+
 ## Bionics and exoskeletons
 
 Section page: [Bionics and exoskeletons](/bionic/).
+
+Deep dives: [Targeted muscle reinnervation: nerve transfers for prosthesis control and pain](/studies/targeted-muscle-reinnervation/); [Sensory feedback in bionic limbs](/studies/sensory-feedback-bionic-limbs/)
 
 - **Kuiken TA et al. (2009).** Targeted muscle reinnervation for real-time myoelectric control of multifunction artificial arms. *JAMA* 301:619–28.  
   [PMID 19211469](https://pubmed.ncbi.nlm.nih.gov/19211469/) · [DOI](https://doi.org/10.1001/jama.2009.116) · Evidence B (human observational or uncontrolled)
@@ -574,9 +735,29 @@ Section page: [Bionics and exoskeletons](/bionic/).
 
   Why it matters: An early clinical dataset for a powered exoskeleton. It shows limited community walking speed, not normal gait.
 
+- **Kuiken TA et al. (2007).** Targeted reinnervation for enhanced prosthetic arm function in a woman with a proximal amputation: a case study. *Lancet* 369:371–80.  
+  [PMID 17276777](https://pubmed.ncbi.nlm.nih.gov/17276777/) · [DOI](https://doi.org/10.1016/S0140-6736(07)60193-7) · Evidence B (human observational or uncontrolled)
+
+  Design: Case study of one woman with a shoulder-level amputation, targeted muscle reinnervation
+
+  Finding: Blocks and box test scores rose from 4.0 (SD 1.0) with the conventional prosthesis to 15.6 (1.5) with the new one. Assessment of Motor and Process Skills scores rose from 0.30 to 1.98 (motor) and from 0.90 to 1.98 (process). Denervated chest skin was reinnervated by ulnar and median nerves, and touching it felt like touch on the hand.
+
+  Why it matters: An early report of the surgery behind modern bionic arm control. One patient, so it shows feasibility rather than typical benefit.
+
+- **Hargrove LJ et al. (2013).** Robotic leg control with EMG decoding in an amputee with nerve transfers. *N Engl J Med* 369:1237–42.  
+  [PMID 24066744](https://pubmed.ncbi.nlm.nih.gov/24066744/) · [DOI](https://doi.org/10.1056/NEJMoa1300126) · Evidence B (human observational or uncontrolled)
+
+  Design: Single-patient report of a robotic leg controlled by EMG pattern recognition after knee amputation with nerve transfers
+
+  Finding: EMG signals from natively innervated and surgically reinnervated thigh muscles, decoded with pattern recognition and combined with prosthesis sensor data, gave robust, intuitive control of walking on level ground, stairs and ramps, with seamless transitions, and of leg repositioning while seated.
+
+  Why it matters: Shows that nerve transfers extend to leg prostheses. One patient only.
+
 ## Implants and cyborg technology
 
 Section page: [Implants and cyborg technology](/cyborg/).
+
+Deep dives: [Cochlear implants: the most successful neural prosthesis](/studies/cochlear-implants/); [Retinal prostheses: Argus II, Alpha AMS and PRIMA](/studies/retinal-prostheses/)
 
 - **Warwick K et al. (2003).** The application of implant technology for cybernetic systems. *Arch Neurol* 60:1369–73.  
   [PMID 14568806](https://pubmed.ncbi.nlm.nih.gov/14568806/) · [DOI](https://doi.org/10.1001/archneur.60.10.1369) · Evidence B (human observational or uncontrolled)
@@ -613,6 +794,33 @@ Section page: [Implants and cyborg technology](/cyborg/).
   Finding: The continuous interleaved sampling (CIS) strategy, which presents brief non-overlapping pulses to each electrode, produced large improvements in speech-reception scores for all seven subjects compared with the standard compressed-analogue processor.
 
   Why it matters: The processing idea behind modern cochlear implants, a neural prosthesis in wide clinical use.
+
+- **Niparko JK et al. (2010).** Spoken language development in children following cochlear implantation. *JAMA* 303:1498–506.  
+  [PMID 20407059](https://pubmed.ncbi.nlm.nih.gov/20407059/) · [DOI](https://doi.org/10.1001/jama.2010.451) · Evidence B (human observational or uncontrolled)
+
+  Design: Longitudinal cohort of children receiving cochlear implants, followed for 3 years
+
+  Finding: Spoken language improved faster after implantation (10.4 points per year in comprehension, 8.4 in expression) than predicted from pre-implant scores (5.4 and 5.8), though scores did not reach age-appropriate levels after 3 years. Younger age at implantation was associated with steeper gains.
+
+  Why it matters: Quantifies the language benefit and the value of early implantation.
+
+- **Humayun MS et al. (2012).** Interim results from the international trial of Second Sight's visual prosthesis. *Ophthalmology* 119:779–88.  
+  [PMID 22244176](https://pubmed.ncbi.nlm.nih.gov/22244176/) · [DOI](https://doi.org/10.1016/j.ophtha.2011.09.028) · Evidence B (human observational or uncontrolled)
+
+  Design: Interim results of the international Argus II trial, subjects own control (system on versus off)
+
+  Finding: Subjects performed better with the system on in object localisation (96%), motion discrimination (57%) and grating discrimination (23%). Best recorded acuity was 20/1260. 70% had no serious adverse events; the most common was conjunctival erosion or dehiscence.
+
+  Why it matters: Shows what epiretinal prosthesis users can and cannot do.
+
+- **Ho AC et al. (2015).** Long-Term Results from an Epiretinal Prosthesis to Restore Sight to the Blind. *Ophthalmology* 122:1547–54.  
+  [PMID 26162233](https://pubmed.ncbi.nlm.nih.gov/26162233/) · [DOI](https://doi.org/10.1016/j.ophtha.2015.04.032) · Evidence B (human observational or uncontrolled)
+
+  Design: Three-year follow-up of the Argus II clinical trial, 30 subjects
+
+  Finding: 29 of 30 subjects still had functioning implants at 3 years. Eleven had 23 serious device- or surgery-related adverse events, all treated with standard ophthalmic care. Performance was better with the system on than off on all visual function tests.
+
+  Why it matters: Long-term safety record behind the first approved retinal implant.
 
 ## Genetic engineering and gene therapy
 
@@ -732,7 +940,7 @@ Deep dives: [Jinek 2012 and the start of CRISPR editing](/studies/jinek-2012-cri
 
 Section page: [Cellular and regenerative medicine](/cellular/).
 
-Deep dives: [Takahashi and Yamanaka 2006: induced pluripotency](/studies/yamanaka-2006/)
+Deep dives: [Takahashi and Yamanaka 2006: induced pluripotency](/studies/yamanaka-2006/); [Partial reprogramming: OSK/OSKM in aged mice and the first human trial](/studies/partial-reprogramming/); [CAR-T cell therapy: pivotal trials and early autoimmune data](/trials/car-t-pivotal-trials/)
 
 - **Thomson JA et al. (1998).** Embryonic stem cell lines derived from human blastocysts. *Science* 282:1145–7.  
   [PMID 9804556](https://pubmed.ncbi.nlm.nih.gov/9804556/) · [DOI](https://doi.org/10.1126/science.282.5391.1145) · Evidence D (in vitro)
@@ -824,11 +1032,56 @@ Deep dives: [Takahashi and Yamanaka 2006: induced pluripotency](/studies/yamanak
 
   Why it matters: First clinical report for allogeneic iPS-derived neurons in Parkinson's disease. Tiny, uncontrolled.
 
+- **Abad M et al. (2013).** Reprogramming in vivo produces teratomas and iPS cells with totipotency features. *Nature* 502:340–5.  
+  [PMID 24025773](https://pubmed.ncbi.nlm.nih.gov/24025773/) · [DOI](https://doi.org/10.1038/nature12586) · Evidence C (animal)
+
+  Design: Transitory induction of Oct4, Sox2, Klf4 and c-Myc in reprogrammable mice
+
+  Finding: Teratomas emerged from multiple organs, circulating iPS cells appeared in blood, and in vivo iPS cells were closer to embryonic stem cells than standard iPS cells.
+
+  Why it matters: Shows the tumour risk that partial reprogramming must avoid.
+
+- **Browder KC et al. (2022).** In vivo partial reprogramming alters age-associated molecular changes during physiological aging in mice. *Nat Aging* 2:243–253.  
+  [PMID 37118377](https://pubmed.ncbi.nlm.nih.gov/37118377/) · [DOI](https://doi.org/10.1038/s43587-022-00183-2) · Evidence C (animal)
+
+  Design: Long-term partial reprogramming regimens in physiologically ageing wild-type mice
+
+  Finding: Rejuvenating effects were seen in tissues such as kidney and skin, with reversion of the epigenetic clock and reduced inflammation, senescence and stress-response gene expression; longer regimens were more effective than short ones.
+
+  Why it matters: Tests partial reprogramming in normal ageing, not only progeria.
+
+- **Chondronasiou D et al. (2022).** Multi-omic rejuvenation of naturally aged tissues by a single cycle of transient reprogramming. *Aging Cell* 21:e13578.  
+  [PMID 35235716](https://pubmed.ncbi.nlm.nih.gov/35235716/) · [DOI](https://doi.org/10.1111/acel.13578) · Evidence C (animal)
+
+  Design: Single period of transient OSKM expression in naturally aged mice, multi-omic analysis
+
+  Finding: DNA-methylation changes with ageing were reversed in pancreas, liver, spleen and blood, with transcriptional and some serum-metabolite changes moving toward a young state.
+
+  Why it matters: Shows a broad molecular effect from one cycle, but only molecular markers.
+
+- **Gill D et al. (2022).** Multi-omic rejuvenation of human cells by maturation phase transient reprogramming. *Elife* 11.  
+  [PMID 35390271](https://pubmed.ncbi.nlm.nih.gov/35390271/) · [DOI](https://doi.org/10.7554/eLife.71624) · Evidence D (in vitro)
+
+  Design: Maturation-phase transient reprogramming of fibroblasts from middle-aged human donors
+
+  Finding: Transcriptome was rejuvenated by around 30 years on a transcriptome clock, with a similar epigenome shift, youthful collagen production and partial rejuvenation of migration speed.
+
+  Why it matters: In vitro human data; the size of effect depends on the clock used.
+
+- **Yang JH et al. (2023).** Loss of epigenetic information as a cause of mammalian aging. *Cell* 186:305–326.e27.  
+  [PMID 36638792](https://pubmed.ncbi.nlm.nih.gov/36638792/) · [DOI](https://doi.org/10.1016/j.cell.2022.12.027) · Evidence C (animal)
+
+  Design: ICE mouse system with inducible epigenome changes, and OSK rejuvenation
+
+  Finding: Faithful DNA repair advanced ageing at physiological, cognitive and molecular levels, including the DNA methylation clock, and OSK rejuvenation reversed it, consistent with the information theory of ageing.
+
+  Why it matters: A theory-driven mouse study; the theory is still debated.
+
 ## Microbiome
 
 Section page: [Microbiome](/microbiome/).
 
-Deep dives: [Human Microbiome Project 2012](/studies/human-microbiome-project-2012/); [van Nood 2013: fecal microbiota transplantation trial](/studies/van-nood-2013-fmt/)
+Deep dives: [Human Microbiome Project 2012](/studies/human-microbiome-project-2012/); [van Nood 2013: fecal microbiota transplantation trial](/studies/van-nood-2013-fmt/); [Does the gut microbiome cause obesity? Mouse transfer to human FMT trials](/studies/gut-microbiome-and-obesity/); [Diet, fermented foods and probiotics](/studies/diet-fermented-foods-probiotics/)
 
 - **Human Microbiome Project Consortium (2012).** Structure, function and diversity of the healthy human microbiome. *Nature* 486:207–14.  
   [PMID 22699609](https://pubmed.ncbi.nlm.nih.gov/22699609/) · [DOI](https://doi.org/10.1038/nature11234) · Evidence B (human observational or uncontrolled)
@@ -920,11 +1173,74 @@ Deep dives: [Human Microbiome Project 2012](/studies/human-microbiome-project-20
 
   Why it matters: The definition to use when judging a product claim: live, adequate amount, a demonstrated benefit.
 
+- **Ley RE et al. (2006).** Microbial ecology: human gut microbes associated with obesity. *Nature* 444:1022–3.  
+  [PMID 17183309](https://pubmed.ncbi.nlm.nih.gov/17183309/) · [DOI](https://doi.org/10.1038/4441022a) · Evidence B (human observational or uncontrolled)
+
+  Design: Comparison of lean and obese people and weight-loss diets
+
+  Finding: The proportion of Bacteroidetes was lower in obese than lean people and rose with weight loss on two types of low-calorie diet.
+
+  Why it matters: Original human observation behind the obesity-microbiome idea.
+
+- **Ridaura VK et al. (2013).** Gut microbiota from twins discordant for obesity modulate metabolism in mice. *Science* 341:1241214.  
+  [PMID 24009397](https://pubmed.ncbi.nlm.nih.gov/24009397/) · [DOI](https://doi.org/10.1126/science.1241214) · Evidence C (animal)
+
+  Design: Microbiota from adult female twin pairs discordant for obesity transplanted into germ-free mice
+
+  Finding: Increased total body and fat mass and obesity-associated metabolic phenotypes were transmissible; cohousing with mice carrying the lean co-twin's microbiota prevented them, in a diet-dependent way.
+
+  Why it matters: Mouse evidence that adiposity can be transmitted by microbiota.
+
+- **David LA et al. (2014).** Diet rapidly and reproducibly alters the human gut microbiome. *Nature* 505:559–63.  
+  [PMID 24336217](https://pubmed.ncbi.nlm.nih.gov/24336217/) · [DOI](https://doi.org/10.1038/nature12820) · Evidence B (human observational or uncontrolled)
+
+  Design: Controlled feeding of animal-based or plant-based diets in volunteers
+
+  Finding: Short-term diets of only animal or only plant products altered community structure and overwhelmed inter-individual differences in microbial gene expression. The animal diet increased Alistipes, Bilophila and Bacteroides.
+
+  Why it matters: Shows how quickly diet changes the gut microbiome.
+
+- **Walker AW et al. (2011).** Dominant and diet-responsive groups of bacteria within the human colonic microbiota. *ISME J* 5:220–30.  
+  [PMID 20686513](https://pubmed.ncbi.nlm.nih.gov/20686513/) · [DOI](https://doi.org/10.1038/ismej.2010.118) · Evidence B (human observational or uncontrolled)
+
+  Design: Controlled-diet study of 14 overweight men over 10 weeks
+
+  Finding: Blooms in specific bacterial groups occurred rapidly after dietary change and reversed with the next diet. Responses varied: more than 60% of resistant starch stayed unfermented in two volunteers versus under 4% in the other 12.
+
+  Why it matters: Shows diet effects depend on the starting microbiome.
+
+- **Wastyk HC et al. (2021).** Gut-microbiota-targeted diets modulate human immune status. *Cell* 184:4137–4153.e14.  
+  [PMID 34256014](https://pubmed.ncbi.nlm.nih.gov/34256014/) · [DOI](https://doi.org/10.1016/j.cell.2021.06.019) · Evidence A (human randomised trial)
+
+  Design: 17-week randomised study, 18 healthy adults per arm: high-fibre versus high-fermented-food diet
+
+  Finding: The fermented-food arm steadily increased microbiota diversity and decreased inflammatory markers. The high-fibre arm increased glycan-degrading enzymes but the primary outcome, cytokine response score, was unchanged.
+
+  Why it matters: A rare randomised diet trial with immune profiling; small sample.
+
+- **Zmora N et al. (2018).** Personalized Gut Mucosal Colonization Resistance to Empiric Probiotics Is Associated with Unique Host and Microbiome Features. *Cell* 174:1388–1405.e21.  
+  [PMID 30193112](https://pubmed.ncbi.nlm.nih.gov/30193112/) · [DOI](https://doi.org/10.1016/j.cell.2018.08.041) · Evidence B (human observational or uncontrolled)
+
+  Design: Invasive multi-omic study of an 11-strain probiotic versus placebo in humans, plus mouse work
+
+  Finding: Humans showed person-, region- and strain-specific mucosal colonisation, predicted by baseline features and not visible from stool; probiotics had a transient, individualised impact.
+
+  Why it matters: Challenges the assumption that probiotics reliably colonise.
+
+- **Suez J et al. (2018).** Post-Antibiotic Gut Mucosal Microbiome Reconstitution Is Impaired by Probiotics and Improved by Autologous FMT. *Cell* 174:1406–1423.e16.  
+  [PMID 30193113](https://pubmed.ncbi.nlm.nih.gov/30193113/) · [DOI](https://doi.org/10.1016/j.cell.2018.08.047) · Evidence B (human observational or uncontrolled)
+
+  Design: Mucosal sampling study after antibiotics: probiotics versus autologous FMT versus spontaneous recovery
+
+  Finding: Probiotics delayed and left incomplete the microbiome and host transcriptome recovery compared with spontaneous recovery, whereas autologous FMT induced rapid, near-complete recovery within days.
+
+  Why it matters: Suggests probiotics after antibiotics may not help recovery.
+
 ## Biochemical: hormones, nootropics and metabolic
 
 Section page: [Biochemical: hormones, nootropics and metabolic](/biochemical/).
 
-Deep dives: [TRAVERSE: testosterone therapy and cardiovascular safety](/trials/traverse/)
+Deep dives: [TRAVERSE: testosterone therapy and cardiovascular safety](/trials/traverse/); [Women's Health Initiative hormone therapy trials and ELITE](/trials/whi-hormone-therapy/); [Diabetes Prevention Program: lifestyle versus metformin](/trials/diabetes-prevention-program/)
 
 - **Rossouw JE et al. (2002).** Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results From the Women's Health Initiative randomized controlled trial. *JAMA* 288:321–33.  
   [PMID 12117397](https://pubmed.ncbi.nlm.nih.gov/12117397/) · [DOI](https://doi.org/10.1001/jama.288.3.321) · Evidence A (human randomised trial)
@@ -980,11 +1296,47 @@ Deep dives: [TRAVERSE: testosterone therapy and cardiovascular safety](/trials/t
 
   Why it matters: A large trial of a food-derived supplement with a neutral primary result and secondary signals that need confirming.
 
+- **Basaria S et al. (2010).** Adverse events associated with testosterone administration. *N Engl J Med* 363:109–22.  
+  [PMID 20592293](https://pubmed.ncbi.nlm.nih.gov/20592293/) · [DOI](https://doi.org/10.1056/NEJMoa1000485) · Evidence A (human randomised trial)
+
+  Design: Randomised placebo-controlled trial of testosterone gel in 209 older men with mobility limitation (TOM trial), stopped early
+
+  Finding: Cardiovascular-related adverse events occurred in 23 testosterone and 5 placebo participants. Strength and stair climbing with a load improved more with testosterone. The authors note the small size and unique population prevent broader inferences.
+
+  Why it matters: An early safety signal in a small trial; the larger TRAVERSE trial later tested cardiovascular safety.
+
+- **Finkle WD et al. (2014).** Increased risk of non-fatal myocardial infarction following testosterone therapy prescription in men. *PLoS One* 9:e85805.  
+  [PMID 24489673](https://pubmed.ncbi.nlm.nih.gov/24489673/) · [DOI](https://doi.org/10.1371/journal.pone.0085805) · Evidence B (human observational or uncontrolled)
+
+  Design: Cohort study of men with testosterone prescriptions, compared with PDE5 inhibitor prescriptions
+
+  Finding: Post- versus pre-prescription rate ratio of non-fatal myocardial infarction after testosterone prescription was 1.36 (1.03 to 1.81) overall and 2.19 (1.27 to 3.77) in men 65 and older; in men under 65, excess risk was confined to those with prior heart disease.
+
+  Why it matters: Observational and prone to confounding; it reports an association, not proof of harm.
+
+- **Tuomilehto J et al. (2001).** Prevention of type 2 diabetes mellitus by changes in lifestyle among subjects with impaired glucose tolerance. *N Engl J Med* 344:1343–50.  
+  [PMID 11333990](https://pubmed.ncbi.nlm.nih.gov/11333990/) · [DOI](https://doi.org/10.1056/NEJM200105033441801) · Evidence A (human randomised trial)
+
+  Design: Finnish Diabetes Prevention Study: randomised lifestyle intervention in adults with impaired glucose tolerance
+
+  Finding: Mean weight loss at year 1 was 4.2 kg versus 0.8 kg and at year 2 was 3.5 kg versus 0.8 kg. Four-year cumulative diabetes incidence was 11% in the intervention group and 23% in controls, a 58% risk reduction.
+
+  Why it matters: A randomised trial showing lifestyle change lowered diabetes incidence; compare with the US Diabetes Prevention Program.
+
+- **Pan XR et al. (1997).** Effects of diet and exercise in preventing NIDDM in people with impaired glucose tolerance. The Da Qing IGT and Diabetes Study. *Diabetes Care* 20:537–44.  
+  [PMID 9096977](https://pubmed.ncbi.nlm.nih.gov/9096977/) · [DOI](https://doi.org/10.2337/diacare.20.4.537) · Evidence A (human randomised trial)
+
+  Design: Da Qing IGT and Diabetes Study: diet, exercise or both versus control clinics, 6-year follow-up
+
+  Finding: Cumulative diabetes incidence at 6 years was 67.7% in controls versus 43.8% (diet), 41.1% (exercise) and 46.0% (diet plus exercise). Adjusted risk reductions were 31%, 46% and 42%, respectively.
+
+  Why it matters: An early lifestyle prevention trial; the relative benefit was similar in lean and overweight participants.
+
 ## Peptides and incretin drugs
 
 Section page: [Peptides and incretin drugs](/peptides/).
 
-Deep dives: [STEP, SURMOUNT and SELECT: incretin obesity trials](/trials/step-surmount/)
+Deep dives: [STEP, SURMOUNT and SELECT: incretin obesity trials](/trials/step-surmount/); [SURPASS-2 and weight maintenance after tirzepatide](/trials/surpass-2-and-weight-maintenance/); [Retatrutide: phase 2 and phase 3 programme](/trials/retatrutide-phase-2-3/)
 
 - **Wilding JPH et al. (2021).** Once-Weekly Semaglutide in Adults with Overweight or Obesity. *N Engl J Med* 384:989–1002.  
   [PMID 33567185](https://pubmed.ncbi.nlm.nih.gov/33567185/) · [DOI](https://doi.org/10.1056/NEJMoa2032183) · Evidence A (human randomised trial)
@@ -1021,6 +1373,15 @@ Deep dives: [STEP, SURMOUNT and SELECT: incretin obesity trials](/trials/step-su
   Finding: At 48 weeks the least-squares mean weight change was −8.7%, −17.1%, −22.8% and −24.2% across the retatrutide dose groups versus −2.1% with placebo. In the highest dose group 100% lost at least 5%, 93% at least 10% and 83% at least 15%. Gastrointestinal events were dose-related; dose-dependent heart-rate increases peaked at 24 weeks and declined.
 
   Why it matters: Phase 2 only. Retatrutide is investigational, and its phase 3 programme is the place to look for definitive data.
+
+- **Coskun T et al. (2022).** LY3437943, a novel triple glucagon, GIP, and GLP-1 receptor agonist for glycemic control and weight loss: From discovery to clinical proof of concept. *Cell Metab* 34:1234–1247.e9.  
+  [PMID 35985340](https://pubmed.ncbi.nlm.nih.gov/35985340/) · [DOI](https://doi.org/10.1016/j.cmet.2022.07.013) · Evidence C (animal)
+
+  Design: Preclinical characterisation of LY3437943 (retatrutide) plus phase 1 single ascending dose study
+
+  Finding: In obese mice the triple agonist decreased body weight and improved glycaemic control. In the phase 1 study, safety and tolerability resembled other incretins, pharmacokinetics supported once-weekly dosing, and a body-weight reduction persisted to day 43 after a single dose.
+
+  Why it matters: The discovery paper for retatrutide; later phase 2 and 3 results are on the retatrutide deep dive.
 
 ## Longevity science
 
@@ -1176,7 +1537,7 @@ Deep dives: [Harrison 2009: rapamycin and the Interventions Testing Program](/st
 
 Section page: [Quantified self and wearables](/quantified-self/).
 
-Deep dives: [Apple Heart Study and wearable atrial fibrillation screening](/trials/apple-heart-study/)
+Deep dives: [Apple Heart Study and wearable atrial fibrillation screening](/trials/apple-heart-study/); [Daily steps and mortality](/studies/daily-steps-and-mortality/); [Personalised glucose responses and CGM in people without diabetes](/studies/personalized-glycemic-responses/)
 
 - **Perez MV et al. (2019).** Large-Scale Assessment of a Smartwatch to Identify Atrial Fibrillation. *N Engl J Med* 381:1909–1917.  
   [PMID 31722151](https://pubmed.ncbi.nlm.nih.gov/31722151/) · [DOI](https://doi.org/10.1056/NEJMoa1901183) · Evidence B (human observational or uncontrolled)
@@ -1241,11 +1602,38 @@ Deep dives: [Apple Heart Study and wearable atrial fibrillation screening](/tria
 
   Why it matters: Shows why a sleep tracker's 'sleep score' should be treated as an estimate.
 
+- **Banach M et al. (2023).** The association between daily step count and all-cause and cardiovascular mortality: a meta-analysis. *Eur J Prev Cardiol* 30:1975–1985.  
+  [PMID 37555441](https://pubmed.ncbi.nlm.nih.gov/37555441/) · [DOI](https://doi.org/10.1093/eurjpc/zwad229) · Evidence B (human observational or uncontrolled)
+
+  Design: Meta-analysis of 17 cohort studies, 226,889 participants, median follow-up 7.1 years
+
+  Finding: Each 1000 additional steps per day was associated with a 15% lower risk of all-cause mortality (HR 0.85; 95% CI 0.81 to 0.91), and each 500 steps with a 7% lower risk of cardiovascular mortality (HR 0.93; 95% CI 0.91 to 0.95). The dose-response was nonlinear.
+
+  Why it matters: Pooled evidence behind step targets; associations only.
+
+- **Master H et al. (2022).** Association of step counts over time with the risk of chronic disease in the All of Us Research Program. *Nat Med* 28:2301–2308.  
+  [PMID 36216933](https://pubmed.ncbi.nlm.nih.gov/36216933/) · [DOI](https://doi.org/10.1038/s41591-022-02012-w) · Evidence B (human observational or uncontrolled)
+
+  Design: All of Us Research Program: 6,042 participants with Fitbit step counts linked to health records
+
+  Finding: Median 7,731 steps per day over a median 4.0 years. Above about 8,200 steps per day was associated with protection from incident obesity, sleep apnoea, reflux and depression; for diabetes and hypertension there was no further reduction above 8,000 to 9,000 steps. The sample was 84% white.
+
+  Why it matters: Uses consumer wearable data linked to medical records; the authors call for validation in a more diverse sample.
+
+- **Ding D et al. (2025).** Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis. *Lancet Public Health* 10:e668–e681.  
+  [PMID 40713949](https://pubmed.ncbi.nlm.nih.gov/40713949/) · [DOI](https://doi.org/10.1016/S2468-2667(25)00164-1) · Evidence B (human observational or uncontrolled)
+
+  Design: Systematic review of 57 studies from 35 cohorts and dose-response meta-analysis
+
+  Finding: Compared with 2000 steps per day, 7000 steps per day was associated with 47% lower all-cause mortality (HR 0.53; 0.46 to 0.60), 25% lower cardiovascular incidence, 38% lower dementia and 14% lower type 2 diabetes risk. Inflection points were around 5000 to 7000 steps.
+
+  Why it matters: Supports a modest, reachable step target; it is observational.
+
 ## Lifestyle: exercise, sleep, heat, fasting and diet
 
 Section page: [Lifestyle: exercise, sleep, heat, fasting and diet](/lifestyle/).
 
-Deep dives: [Laukkanen 2015: sauna bathing and mortality](/studies/laukkanen-2015-sauna/); [FINGER and U.S. POINTER: multidomain lifestyle trials](/trials/finger-us-pointer/)
+Deep dives: [Laukkanen 2015: sauna bathing and mortality](/studies/laukkanen-2015-sauna/); [FINGER and U.S. POINTER: multidomain lifestyle trials](/trials/finger-us-pointer/); [Sleep duration, mortality and metabolism](/studies/sleep-duration-and-health/); [Cold exposure trials](/studies/cold-exposure-trials/)
 
 - **Laukkanen T et al. (2015).** Association between sauna bathing and fatal cardiovascular and all-cause mortality events. *JAMA Intern Med* 175:542–8.  
   [PMID 25705824](https://pubmed.ncbi.nlm.nih.gov/25705824/) · [DOI](https://doi.org/10.1001/jamainternmed.2014.8187) · Evidence B (human observational or uncontrolled)
@@ -1354,6 +1742,51 @@ Deep dives: [Laukkanen 2015: sauna bathing and mortality](/studies/laukkanen-201
   Finding: Mean change in the neuropsychological test battery total z score at 2 years was 0.20 (SE 0.02) in the multidomain intervention group and 0.16 (SE 0.01) in controls; the between-group difference in annual change was 0.022 (95% CI 0.002–0.042; p=0.030). Adverse events occurred in 7% of the intervention group versus 1% of controls, mostly musculoskeletal pain.
 
   Why it matters: First large randomised evidence that a combined lifestyle package can slow cognitive decline. The effect is small.
+
+- **Spiegel K et al. (1999).** Impact of sleep debt on metabolic and endocrine function. *Lancet* 354:1435–9.  
+  [PMID 10543671](https://pubmed.ncbi.nlm.nih.gov/10543671/) · [DOI](https://doi.org/10.1016/S0140-6736(99)01376-8) · Evidence B (human observational or uncontrolled)
+
+  Design: Laboratory study of healthy volunteers after sleep restriction versus full rest
+
+  Finding: Glucose tolerance was lower in the sleep-debt condition (p<0.02), as were thyrotropin levels (p<0.01). Evening cortisol was raised (p=0.0001) and sympathetic nervous activity increased (p<0.02).
+
+  Why it matters: The classic experiment linking short sleep to metabolic and endocrine change.
+
+- **Buxton OM et al. (2010).** Sleep restriction for 1 week reduces insulin sensitivity in healthy men. *Diabetes* 59:2126–33.  
+  [PMID 20585000](https://pubmed.ncbi.nlm.nih.gov/20585000/) · [DOI](https://doi.org/10.2337/db09-0699) · Evidence B (human observational or uncontrolled)
+
+  Design: Controlled laboratory study of 1 week of sleep restriction (5 h per night) in healthy men
+
+  Finding: Insulin sensitivity by IVGTT fell by 20% ± 24% (P=0.001) and by clamp by 11% ± 5.5% (P<0.04). Modafinil did not alter these outcomes. Changes did not correlate with cortisol changes.
+
+  Why it matters: Direct evidence that a week of short sleep reduces insulin sensitivity.
+
+- **Nedeltcheva AV et al. (2010).** Insufficient sleep undermines dietary efforts to reduce adiposity. *Ann Intern Med* 153:435–41.  
+  [PMID 20921542](https://pubmed.ncbi.nlm.nih.gov/20921542/) · [DOI](https://doi.org/10.7326/0003-4819-153-7-201010050-00006) · Evidence B (human observational or uncontrolled)
+
+  Design: Controlled study of dieting with 8.5 versus 5.5 hours sleep opportunity
+
+  Finding: With 5.5 hours of sleep the proportion of weight lost as fat fell by 55% (1.4 vs 0.6 kg; P=0.043) and loss of fat-free mass rose by 60% (1.5 vs 2.4 kg; P=0.002), with increased hunger.
+
+  Why it matters: Suggests sleep affects what you lose during a diet, not only how much.
+
+- **van Marken Lichtenbelt WD et al. (2009).** Cold-activated brown adipose tissue in healthy men. *N Engl J Med* 360:1500–8.  
+  [PMID 19357405](https://pubmed.ncbi.nlm.nih.gov/19357405/) · [DOI](https://doi.org/10.1056/NEJMoa0808718) · Evidence B (human observational or uncontrolled)
+
+  Design: Cold exposure study of brown adipose tissue in 24 healthy men
+
+  Finding: Brown adipose tissue activity was seen in 23 of 24 subjects (96%) in the cold but not in thermoneutral conditions. Activity was lower in overweight or obese men (P=0.007) and correlated negatively with BMI and body fat.
+
+  Why it matters: Established that adult men have cold-active brown fat; it does not show weight benefit from cold exposure.
+
+- **Kox M et al. (2014).** Voluntary activation of the sympathetic nervous system and attenuation of the innate immune response in humans. *Proc Natl Acad Sci U S A* 111:7379–84.  
+  [PMID 24799686](https://pubmed.ncbi.nlm.nih.gov/24799686/) · [DOI](https://doi.org/10.1073/pnas.1322174111) · Evidence A (human randomised trial)
+
+  Design: Randomised study, 24 healthy volunteers (12 per arm), 10-day training in meditation, breathing and cold exposure, then endotoxin challenge
+
+  Finding: The trained group had higher epinephrine, faster and higher IL-10, and lower TNF-α, IL-6 and IL-8 after endotoxin.
+
+  Why it matters: A small mechanistic experiment on the combined method; it cannot separate cold from breathing and meditation.
 
 ## Limits
 
