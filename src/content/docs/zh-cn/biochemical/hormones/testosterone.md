@@ -66,6 +66,14 @@ sources:
     title: "Pencina KM et al. (2024). TRT on sexual function and hypogonadal symptoms (TRAVERSE Sexual Function Study). J Clin Endocrinol Metab 109(2):569-580"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    title: "Bhasin S et al. (2018). Testosterone therapy in men with hypogonadism: Endocrine Society CPG. J Clin Endocrinol Metab 103(5):1715-1744"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27355400/"
+    title: "Cunningham GR et al. (2016). Testosterone treatment and sexual function in older men with low testosterone (TTrials). J Clin Endocrinol Metab 101(8):3096-104"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -107,6 +115,10 @@ sidebar:
 
 远程医疗男性健康公司与“低 T”诊所直接向消费者销售诊断与处方。本页未打开独立市场规模估计，也不点名或排名任何公司。
 
+- **Bhasin 等（2018；内分泌学会）。** 临床实践指南：仅在症状/体征一致且空腹晨间总睾酮明确偏低（复查确认）时诊断性腺功能减退；总睾酮接近下限或 SHBG 改变时用游离 T；确诊后查明病因；对有症状的缺乏者经共享决策后可予 T 治疗；计划近期生育时**不建议**起始 T（及其他禁忌见全文）。为本页 TRAVERSE/TTrials 提供获批治疗框架——非养生“优化”方案（PMID: 29562364）。
+
+- **Cunningham 等（2016）。** TTrials 性功能试验分析：低睾酮老年男性中，睾酮治疗相对安慰剂改善性活动、性欲与勃起功能（如发表）——补充 Snyder 2016 多试验概述，并与不同（心血管风险）人群中的 TRAVERSE Pencina 性功能发现对照（PMID: 27355400）。**无方案用量。**
+
 ## 争议与风险
 
 - **谁算“低”。** FDA 批准要求相关医学状况；营销常瞄准年龄相关下降与模糊症状。2026 年 6 月的要求改变了美国这一表述，专业界反应本页未审阅。
@@ -119,6 +131,8 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| T 改善老年低 T 男性性活动/性欲/EF（TTrials） | A | Cunningham 2016 |
+| 仅对确诊有症状性腺减退诊断/治疗（ES 指南） | A（指南） | Bhasin 2018 |
 | 心血管风险男性中相对安慰剂不增加主要不良心脏事件 | A | TRAVERSE 2023 |
 | TRT 改善低性欲性腺功能减退男性的性活动/性欲（非 EF） | A | Pencina 2024 |
 | 改善老年性腺功能减退男性的性功能 | A，中度效应 | T Trials 2016 |

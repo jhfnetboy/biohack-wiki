@@ -66,6 +66,14 @@ sources:
     title: "Pencina KM et al. (2024). TRT on sexual function and hypogonadal symptoms (TRAVERSE Sexual Function Study). J Clin Endocrinol Metab 109(2):569-580"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29562364/"
+    title: "Bhasin S et al. (2018). Testosterone therapy in men with hypogonadism: Endocrine Society CPG. J Clin Endocrinol Metab 103(5):1715-1744"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27355400/"
+    title: "Cunningham GR et al. (2016). Testosterone treatment and sexual function in older men with low testosterone (TTrials). J Clin Endocrinol Metab 101(8):3096-104"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 10
 ---
@@ -107,6 +115,10 @@ On 10 December 2026, ClinicalTrials.gov returned 395 records for "testosterone h
 
 Telehealth men's-health companies and "low T" clinics sell diagnosis and prescriptions directly to consumers. No independent market-size estimate was opened for this page, and no company is named or ranked here.
 
+- **Bhasin et al. (2018; Endocrine Society).** Clinical practice guideline: diagnose hypogonadism only with consistent symptoms/signs **and** unequivocally low fasting morning total testosterone (confirm with repeat); use free T when total is near the lower limit or SHBG is altered; evaluate cause once deficiency is established; offer T therapy to symptomatic deficient men after shared decision-making; recommend **against** starting T when near-term fertility is planned (among other contraindications summarised in the full guideline). Labelled hypogonadism care frame for TRAVERSE/TTrials on this page — not a wellness “optimisation” protocol (PMID: 29562364).
+
+- **Cunningham et al. (2016).** TTrials Sexual Function Trial analysis in older men with low testosterone: testosterone treatment improved sexual activity, desire and erectile function vs placebo as published — companion detail to Snyder 2016’s multi-trial overview and to TRAVERSE Pencina sexual-function findings in a different (CVD-risk) population (PMID: 27355400). **No regimen amounts.**
+
 ## Controversies and risks
 
 - **Who is "low".** FDA approval requires an associated medical condition; marketing often targets age-related decline and vague symptoms. The June 2026 request changes this line in the US, and professional reaction was not reviewed for this page.
@@ -119,6 +131,8 @@ Telehealth men's-health companies and "low T" clinics sell diagnosis and prescri
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| T improves sexual activity/desire/EF in older low-T men (TTrials) | A | Cunningham 2016 |
+| Diagnose/treat only confirmed symptomatic hypogonadism (ES CPG) | A (guideline) | Bhasin 2018 |
 | No increase in major adverse cardiac events vs placebo in hypogonadal men at CV risk | A | TRAVERSE 2023 |
 | TRT improves sexual activity/desire (not EF) in hypogonadal low-libido men | A | Pencina 2024 |
 | Improves sexual function in older hypogonadal men | A, moderate effect | T Trials 2016 |
