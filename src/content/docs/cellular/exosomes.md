@@ -52,6 +52,14 @@ sources:
     title: "ClinicalTrials.gov search: exosome therapy"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39330928"
+    title: "Mizenko RR et al. (2024). A critical systematic review of extracellular vesicle clinical trials. J Extracell Vesicles 13:e12510"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38958077"
+    title: "Van Delen M et al. (2024). A systematic review and meta-analysis of clinical trials assessing safety and efficacy of human extracellular vesicle-based therapy. J Extracell Vesicles 13:e12458"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -83,6 +91,12 @@ The therapeutic interest is that much of what transplanted stem cells do may be 
 
 On 6 December 2019 the FDA issued a Public Safety Notification on Exosome Products after multiple reports of serious adverse events in patients in Nebraska treated with unapproved products marketed as containing exosomes. The adverse events, flagged with the CDC and Nebraska health authorities, included bacterial infections such as sepsis (Science-Based Medicine; CDC). The FDA said clinics, including some marketing unapproved "stem cell" products, were "deceiving patients with unsubstantiated claims" and that offering the products outside FDA review "puts at risk the very patients that these clinics claim to want to help".
 
+## Clinical trial evidence
+
+- **Landscape.** Mizenko et al. (2024) catalogued 471 EV-related clinical trials covering more than 200 diseases. Diagnostics were the bulk; therapeutic trials mainly used mesenchymal stromal cell EVs, most often for respiratory illnesses. Methods for isolation and characterisation were not frequently reported, and only 11% used EV subpopulations.
+- **Safety and efficacy.** Van Delen et al. (2024) included 21 reports for meta-analysis: serious adverse events 0.7% (95% CI 0.1 to 5.2%) and adverse events 4.4% (0.7 to 22.2%). Improvement was reported in the majority of treated patients, but the authors urge caution because of high heterogeneity in manufacturing, study design and adverse-event reporting.
+
+
 ## Controversies and risks
 
 - **Marketing far ahead of evidence.** Clinics sell exosomes for aging, hair loss, joints and more, with no approved product behind the claims.
@@ -90,6 +104,17 @@ On 6 December 2019 the FDA issued a Public Safety Notification on Exosome Produc
 - **Standardisation.** Even in legitimate research, isolating and characterising EVs is difficult, so products vary widely.
 - **Overlap with stem cell clinics.** Many exosome sellers are the same operators selling unproven cell therapies (see [Stem cell clinics](/cellular/stem-cell-clinics/)).
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Valadi 2007 | Laboratory | Exosomes transfer mRNA and microRNA between cells | In vitro |
+| Lener 2015 | ISEV position paper | How extracellular-vesicle therapeutics should be developed and tested in trials | Expert opinion |
+| Théry 2018 (MISEV2018) | ISEV position statement | Minimum information for studies of extracellular vesicles | Guideline |
+| Kalluri 2020 | Review | Biology, function and biomedical applications of exosomes | Review |
+| Mizenko 2024 | Systematic review, 471 EV-related trials | Mostly diagnostics; therapeutic trials mainly MSC EVs | Heterogeneous methods |
+| Van Delen 2024 | Systematic review and meta-analysis, 21 reports | Serious adverse events 0.7%; improvement in majority of patients | High heterogeneity |
+| FDA 2019 | Public safety notification | Serious adverse events, including bacterial infections, in patients treated with unapproved exosome products | Regulatory notice |
 ## Evidence summary
 
 | Claim | Grade | Basis |

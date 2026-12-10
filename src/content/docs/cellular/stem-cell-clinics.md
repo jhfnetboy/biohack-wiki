@@ -99,6 +99,14 @@ Outside the US, "stem cell tourism" continues in jurisdictions with weaker overs
 - **Serious harm.** Blindness, tumours, infections and deaths are documented.
 - **Confusion with approved products.** Approved cell therapies (for example Ryoncil for pediatric graft-versus-host disease, or iPSC products in Japan) are specific, regulated biologics, not what these clinics sell.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Turner 2016 | Internet marketing audit | Widespread US promotion of unapproved stem cell interventions | Marketing, not outcomes |
+| Kuriyan 2017 | Case series, 3 patients | Severe bilateral vision loss after intravitreal autologous adipose-derived "stem cells" | Case series |
+| Bauer 2018 | Review of published adverse events | Infections, tumours, blindness and deaths with unproven stem cell interventions | Relies on reported cases |
+| Turner 2021 | Repeated audit, March 2021 | 1,480 US businesses running 2,754 clinics selling purported stem cell treatments | Marketing audit |
 ## Evidence summary
 
 | Claim | Grade | Basis |

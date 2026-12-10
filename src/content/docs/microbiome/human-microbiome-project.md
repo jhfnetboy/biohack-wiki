@@ -100,6 +100,16 @@ Gacesa et al. (2022) analysed 8,208 people in a Dutch population cohort and foun
 - **Method sensitivity.** Different pipelines can give different answers from the same sample.
 - **Hype.** The microbiome has been linked to almost every condition in observational data; strong causal, interventional evidence is far narrower.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Turnbaugh 2007 | Project strategy paper (NIH HMP) | Sets out how to study the microbial components of human biology and disease | Planning document |
+| Qin 2010 | Metagenomic gene catalogue (MetaHIT), 124 European individuals | 3.3 million non-redundant microbial genes; 1,000 to 1,150 prevalent bacterial species in the cohort, at least 160 per person | European adults; fecal samples |
+| HMP Consortium 2012 | Survey of healthy US adults, several body sites | Diversity of signature microbes varies widely even among healthy people; metabolic pathways stable despite variation in community structure | Healthy Western adults |
+| Lloyd-Price 2019 | HMP2 longitudinal study, 132 subjects, one year each, IBD | Rise in facultative anaerobes at the expense of obligate anaerobes; periods of disease activity marked by greater temporal variability | IBD focus |
+| Gacesa 2022 | Cohort, 8,208 Dutch individuals | Microbiome shaped mainly by environment and cohabitation; about 6.6% of taxa heritable | One population |
+| Allaband 2019 | Clinician-oriented review | Pitfalls in interpreting microbiome data | Review |
 ## Evidence summary
 
 | Claim | Grade | Basis |

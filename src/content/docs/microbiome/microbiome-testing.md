@@ -52,6 +52,22 @@ sources:
     title: "ClinicalTrials.gov search: microbiome test"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25387460"
+    title: "Salter SJ et al. (2014). Reagent and laboratory contamination can critically impact sequence-based microbiome analyses. BMC Biol 12:87"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30497919"
+    title: "Eisenhofer R et al. (2019). Contamination in low microbial biomass microbiome studies: issues and recommendations. Trends Microbiol 27:105-117"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41748906"
+    title: "Servetas SL et al. (2026). Evaluating the analytical performance of direct-to-consumer gut microbiome testing services. Commun Biol 9"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39695869"
+    title: "Rodriguez J et al. (2024). Microbiome testing in Europe: navigating analytical, ethical and regulatory challenges. Microbiome 12:258"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 7
 ---
@@ -83,6 +99,13 @@ The research counterpart, American Gut (McDonald et al., 2018), is a large citiz
 
 The honest summary (Suez et al., 2019, review) is that the science is promising but early, and most consumer-test health claims run ahead of it.
 
+## How reliable are the results?
+
+- **Laboratory contamination.** Salter et al. (2014) showed that contaminating DNA is ubiquitous in commonly used DNA extraction kits and other reagents, varies between kits and batches, and critically affects results from low-microbial-biomass samples. Eisenhofer et al. (2019) review how contaminant DNA and cross-contamination arise and propose a minimal checklist ("RIDE") for low-biomass studies.
+- **Comparing providers.** Servetas et al. (2026) sent a standardized NIST-developed human fecal material to seven direct-to-consumer gut microbiome testing services and found major discrepancies within and across providers; variability between providers was on the same scale as biological variability between different donors.
+- **Expert review of reports.** Rodriguez et al. (2024) sent one fecal sample to six companies (five in Europe, one in the USA); a panel of 21 experts identified over-promising messages, lack of transparency in methods and lack of reliability, and considered the interpretations and recommendations premature.
+
+
 ## Regulation
 
 - **United States.** Direct-to-consumer microbiome tests are generally marketed as wellness or research products, not FDA-cleared diagnostics. A test claiming to diagnose or treat disease would need regulatory review.
@@ -96,6 +119,20 @@ The honest summary (Suez et al., 2019, review) is that the science is promising 
 - **Missed or false alarms.** Wellness tests are not designed to diagnose disease; abnormal gut symptoms need medical evaluation, not a mail-in kit.
 - **Privacy.** Genetic/microbiome data is sensitive; see this wiki's [privacy page](/policies/privacy/) for this site only.
 
+## Key studies
+| Salter 2014 | Laboratory contamination study | Contaminating DNA in kits and reagents affects low-biomass samples | Laboratory |
+| Eisenhofer 2019 | Review | Contaminant DNA and cross-contamination; RIDE checklist | Review |
+| Servetas 2026 | Standardized fecal material sent to 7 DTC services | Major discrepancies; between-provider variability similar to between-donor variability | Seven services |
+| Rodriguez 2024 | One fecal sample sent to 6 companies; expert panel | Over-promising, limited transparency and reliability | Six companies |
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Allaband 2019 | Clinician-oriented review | Lists pitfalls: assuming the microbiome is stable, that diet causes rapid large changes, that everyone shares a core microbiome, and that different lab methods give the same result | Review |
+| Tang 2020 | Review of sampling methods | Fecal samples are only a proxy for intestinal microbiota; biopsies are invasive | Review |
+| McDonald 2018 | American Gut citizen-science project, over 10,000 participants | Unexpected range of beta-diversity in human stool; shipping overgrowth can bias results | Self-selected participants; mainly US, UK, Australia |
+| Gacesa 2022 | Cohort, 8,208 Dutch individuals | Microbiome shaped mainly by environment and cohabitation; about 6.6% of taxa heritable; no universal healthy-microbiome signature | One population |
+| Zmora 2018 | Human (plus mice), endoscopy | Mucosal microbiome only partially correlates with stool | Small |
+| Suez 2019 | Perspective review | Conflicting results across probiotic strains and formulations | Review |
 ## Evidence summary
 
 | Claim | Grade | Basis |

@@ -115,6 +115,18 @@ The disease link is clearest at the extremes: inherited telomere biology disorde
 - **Cancer trade-off.** The MR data show that pushing telomeres longer is not a free good.
 - **Over-interpretation.** A "telomere age" number is not a validated clinical measure of how long someone will live.
 
+## Key studies
+
+| Study | Design | Finding | Limits |
+| --- | --- | --- | --- |
+| Harley 1990 | Cultured human fibroblasts | Telomeres shorten as fibroblasts age in culture | In vitro |
+| Bodnar 1998 | Normal human cells, laboratory | Telomerase catalytic subunit extended telomeres and lifespan of the cells in culture | In vitro |
+| Cawthon 2003 | Cohort, 143 people over 60 | Shorter blood telomeres: poorer survival; 3.18-fold higher heart-disease mortality, 8.54-fold higher infectious-disease mortality | Small |
+| Codd 2013 | GWAS meta-analysis, 37,684 plus 10,739 replication | Seven loci affecting mean telomere length | Association |
+| Bernardes de Jesus 2012 | Adult and old mice, AAV TERT | Delayed aging and increased longevity without more cancer | Animal |
+| Haycock 2014 | Meta-analysis, leucocyte telomere length and CVD | Pooled relative risk 1.54 for coronary heart disease, shortest vs longest third | Observational |
+| Telomeres MR Collaboration 2017 | Mendelian randomization | Genetically longer telomeres raise risk of several cancers | Genetic instrument assumptions |
+| Gutierrez-Rodrigues 2024 | Cohort, 207 patients with telomere biology disorders | Clonal hematopoiesis and cancer-associated mutations characterized | Rare disorders |
 ## Evidence summary
 
 | Claim | Grade | Basis |
