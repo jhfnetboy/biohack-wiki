@@ -25,6 +25,26 @@ sources:
     title: "Asadi Shahmirzadi A et al. (2020). Alpha-ketoglutarate extends lifespan and compresses morbidity in aging mice. Cell Metab 32(3):447-456.e6"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40959937/"
+    title: "Navakkode S et al. (2025). Alpha-ketoglutarate ameliorates synaptic plasticity deficits in APP/PS1 mice. Aging Cell 24(11):e70235"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38753230/"
+    title: "Miller RA et al. (2024). ITP cohort including AKG (null lifespan) and late-start canagliflozin. Geroscience 46(5):4657-4670"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34952764/"
+    title: "Gyanwali B et al. (2022). Alpha-ketoglutarate dietary supplementation to improve health in humans. Trends Endocrinol Metab 33(2):136-146"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40570373/"
+    title: "Cui Z et al. (2025). Target/mechanism of α-ketoglutaric acid delaying MSC senescence (OGFOD1–RPS23). Cell Rep 44(7):115917"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42166733/"
+    title: "Pabis K et al. (2026). Supplements and drugs associated with biological age in exceptionally healthy cohort. Aging Cell 25(6):e70517"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32877686/"
     title: "Rhoads TW, Anderson RM (2020). Alpha-ketoglutarate, the metabolite that regulates aging in mice (preview). Cell Metab 32(3):323-325"
     accessed: "2026-12-10"
@@ -51,6 +71,14 @@ sources:
     type: "secondary"
   - url: "https://www.nia.nih.gov/research/dab/interventions-testing-program-itp"
     title: "NIA ITP landing page (context for rigorous mouse lifespan testing)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37217632/"
+    title: "Sandalova E et al. (2023). ABLE trial protocol: Ca-AKG and biological age in middle-aged adults. Geroscience 45(5):2897-2907"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34847066/"
+    title: "Demidenko O et al. (2021). Rejuvant AKG formulation and TruAge DNAm age (retrospective n=42). Aging (Albany NY) 13(22):24485-24499"
     accessed: "2026-12-10"
     type: "secondary"
 sidebar:
@@ -81,6 +109,8 @@ AKG อยู่ที่จุดตัดของวัฏจักร TCA �
 
 ## รายละเอียดการศึกษาสำคัญ — Asadi Shahmirzadi 2020
 
+- **Navakkode et al. (2025).** หนูแบบจำลองอัลไซเมอร์ APP/PS1: มีรายงานว่า α-คีโตกลูตาเรตบรรเทาความบกพร่องของความยืดหยุ่นของไซแนปส์ เป็นสัญญาณ**ในสัตว์**เพิ่มเติมด้านกลไก/แบบจำลองโรคในแนวเวชศาสตร์ผู้สูงอายุของ AKG **ไม่ได้**ยืนยันประโยชน์ด้านการรู้คิดหรืออายุยืนในมนุษย์; ABLE ยังคงเป็นโปรโตคอลที่ไม่มีผลลัพธ์ที่ตีพิมพ์ในแหล่งข้อมูลของหน้านี้
+
 | รายการ | รายละเอียด |
 | --- | --- |
 | แบบจำลอง | หนู C57BL/6; การให้ CaAKG ทางอาหาร |
@@ -89,6 +119,14 @@ AKG อยู่ที่จุดตัดของวัฏจักร TCA �
 | ตัวกลางที่เสนอ | การเหนี่ยวนำ IL-10 ที่ลดการอักเสบเรื้อรัง |
 
 นี่เป็นการศึกษาในหนูของห้องปฏิบัติการเดียว ไม่ใช่การทำซ้ำสามศูนย์ของ NIA ITP
+
+## หลักฐานในมนุษย์ (จำกัด)
+
+- **Miller et al. (2024) ITP.** กลุ่มประชากร UM-HET3: AKG **ไม่ได้**ยืดอายุขัยในเพศผู้หรือเพศเมีย เป็นผลว่างเปล่าที่สำคัญเมื่อเทียบกับรายงานในหนู CaAKG ที่ไม่ใช่ ITP
+- **โปรโตคอล ABLE (Sandalova et al. 2023).** การออกแบบ RCT แบบปกปิดสองทางที่ขึ้นทะเบียนของ Ca-AKG เทียบกับยาหลอกในผู้ใหญ่วัยกลางคนที่มีอายุจากเมทิลเลชันของ DNA สูงขึ้น เป็นบทความโปรโตคอล ไม่ใช่ผลลัพธ์
+- **Gyanwali et al. (2022).** การทบทวนเชิงบรรยายเรื่องการเสริม AKG ในอาหารที่มุ่งปรับปรุงสุขภาพมนุษย์ สรุปเหตุผลเชิงกลไกและฐานหลักฐานทางคลินิกที่ยังบาง เป็นสะพานที่มีประโยชน์จากความกระตือรือร้นเรื่อง CaAKG ในหนูไปสู่ความไม่แน่นอนในมนุษย์ ไม่ได้รายงาน RCT ด้านอายุยืนที่สรุปผลได้ด้วยตัวเอง
+- **Cui et al. (2025).** งานระดับเซลล์ที่ระบุเป้าหมาย/กลไกของกรด α-คีโตกลูตาริกในการชะลอความชราของเซลล์ต้นกำเนิดมีเซนไคมอล (มีรายงานแกน OGFOD1–RPS23) เพิ่มรายละเอียดระดับโมเลกุลให้เรื่องราวเวชศาสตร์ผู้สูงอายุของ AKG — **ไม่ใช่**การทดลองด้านอายุยืนหรือการรู้คิดในมนุษย์; ไม่เปลี่ยนผลว่างเปล่าด้านอายุขัยของ ITP UM-HET3 (Miller 2024) หรือผลลัพธ์ ABLE ที่ยังไม่ตีพิมพ์
+- **Demidenko et al. (2021).** การศึกษาย้อนหลัง n=42 เกี่ยวกับสูตร AKG-วิตามินเชิงพาณิชย์ รายงานการลดอายุ DNAm ตาม TruAge อย่างมาก ให้ถือเป็นหลักฐาน**ระดับต่ำ / เชิงพาณิชย์**: ไม่มีกลุ่มควบคุมแบบสุ่ม และมีข้อควรระวังเรื่องสัญญาณรบกวนของนาฬิกา ([Higgins-Chen 2022](/th/goals/longevity/blueprint-bryan-johnson/); Moqri 2023) ไม่สามารถแทนที่ RCT แบบ ITP หรือ RCT ด้านผลลัพธ์ได้
 
 ## คำถามที่ยังเปิดอยู่
 
@@ -106,6 +144,7 @@ AKG อยู่ที่จุดตัดของวัฏจักร TCA �
 | ข้อกล่าวอ้าง | ระดับ | พื้นฐาน |
 | --- | --- | --- |
 | CaAKG ยืดอายุขัยในหนู / บีบอัดการเจ็บป่วย | C | Asadi Shahmirzadi 2020 |
+| AKG ยืดอายุขัยใน ITP UM-HET3 (Miller 2024) | D ไม่ได้รับการสนับสนุน | Miller 2024 |
 | อาหารเสริม AKG พิสูจน์แล้วในมนุษย์สำหรับอายุยืน | ไม่มีหลักฐานสนับสนุน | — |
 
 ## ข้อจำกัด
