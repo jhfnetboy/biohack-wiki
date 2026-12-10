@@ -73,6 +73,10 @@ sources:
     title: "Liang Y et al. (2019). Berberine glucose meta-analysis (related metabolic adjunct evidence). Endocr J 66(1):51-63"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38205823/"
+    title: "Baicus C et al. (2024). Alpha-lipoic acid for diabetic peripheral neuropathy. Cochrane Database Syst Rev 1(1):CD012967"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 17
 ---
@@ -83,7 +87,8 @@ Alpha-lipoic acid (ALA, thioctic acid) is an antioxidant sold for nerve symptoms
 
 | Question | Short answer | Evidence |
 | --- | --- | --- |
-| Improve neuropathy symptom scores? | Favourable for total symptoms score and global satisfaction in a 2023 meta-analysis. | Meta-analysis of RCTs |
+| Improve neuropathy symptom scores (short oral metas)? | Favourable TSS/global satisfaction in Hsieh 2023 meta. | Meta-analysis of RCTs |
+| ≥6-month disease-modification (Cochrane)? | Probably little or no effect on TSS at 6 months (Baicus 2024). | Cochrane SR |
 | Improve nerve conduction / vibration thresholds? | Often not favourable in that analysis. | Meta-analysis |
 | Hard outcomes (ulcers, amputations)? | Not established by these symptom metas. | — |
 
@@ -93,6 +98,7 @@ ALA entered neuropathy care as an antioxidant/microcirculation story; oral meta-
 
 ## Human evidence
 
+- **Baicus et al. (2024).** Cochrane review of ALA vs placebo in adults with diabetic peripheral neuropathy, requiring ≥6 months intervention (3 trials, 816 participants; all judged high overall attrition bias risk). ALA **probably has little or no effect** on neuropathy symptoms measured by Total Symptom Score at six months (moderate-certainty evidence from the review’s primary analysis). Longer-course disease-modification claims remain uncertain under Cochrane methods — temper optimistic short-trial symptom metas (Hsieh 2023) that often used shorter regimens and mixed endpoints.
 - **Hsieh et al. (2023).** 10 RCTs (1,242 patients) of oral ALA vs placebo in diabetic polyneuropathy. Favourable results for total symptoms score (with a dose-related trend reported by the authors), neurological disability score and global satisfaction. Results for visual analogue scale, vibration perception threshold, NIS-LL and nerve conduction studies were not favourable. The authors call for more research on preventing neurological symptoms.
 - **Han et al. (2012).** Older systematic review/meta focused on **intravenous** ALA programmes for diabetic peripheral neuropathy, reporting nerve-conduction velocity improvements vs control. That IV hospital literature should not be conflated with oral DSPN symptom metas (Hsieh 2023), where conduction endpoints were often unfavourable — **route matters**; no IV protocols here.
 - **Shen et al. (2026).** Bayesian network meta-analysis of oral vs intravenous vs sequential ALA routes for diabetic peripheral neuropathy (9 RCTs). After bias/sensitivity work, authors emphasise **route- and stage-dependent** signals (IV for acute symptom/impairment scores; oral for some distal impairment endpoints) and note that sequential-regimen superiority claims weakened under bias scrutiny. This wiki records the comparative-evidence debate — **not** a route or regimen prescription.
@@ -110,6 +116,7 @@ ALA is framed as an antioxidant / redox cofactor affecting microcirculation and 
 
 ## Controversies
 
+- **Short metas vs Cochrane duration filter.** Hsieh-style oral metas often include shorter trials; Baicus 2024’s ≥6-month filter finds little/no TSS effect at six months — duration and attrition bias change the story.
 - **Symptom relief ≠ disease modification.** Improved scores do not automatically mean fewer ulcers or amputations.
 - **IV vs oral.** Some older literature used intravenous ALA; Shen 2026 NMA revisits route ranking under bias sensitivity — still not a consumer protocol.
 - **Supplement quality** varies and was not assayed here.
@@ -120,6 +127,7 @@ ALA is framed as an antioxidant / redox cofactor affecting microcirculation and 
 | --- | --- | --- |
 | Oral ALA reduces sensory symptom scores in DSPN | A | Hsieh 2023 |
 | Oral ALA improves nerve conduction consistently | A, not supported in that meta | Hsieh 2023 |
+| ≥6-month ALA course: little/no TSS effect | A (moderate certainty per Cochrane) | Baicus 2024 |
 | Route ranking (oral vs IV vs sequential) settled | A, unsettled — bias-sensitive NMA | Shen 2026 |
 
 ## Limits
