@@ -24,6 +24,10 @@ sources:
     title: "Sniderman AD et al. (2019). Apolipoprotein B particles and cardiovascular disease: a narrative review. JAMA Cardiol 4(12):1287-1295"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36216435/"
+    title: "Glavinovic T et al. (2022). Physiological bases for apoB superiority over LDL-C and non-HDL-C. J Am Heart Assoc 11(20):e025858"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38700053/"
     title: "Sniderman AD et al. (2024). Discordance among apoB, non-HDL-C and triglycerides. Eur Heart J 45(27):2410-2418"
     accessed: "2026-12-10"
@@ -69,9 +73,14 @@ sidebar:
 | 与非 HDL-C / TG 不一致？ | 2024 年分析讨论其临床意义。 | 综述/分析 |
 | 降 TG 总是减少事件吗？ | 取决于药物（REDUCE-IT vs STRENGTH）。 | 大型 RCT |
 
+## 机制笔记
+
+每个致动脉粥样硬化 apoB 颗粒（乳糜微粒残粒、VLDL、LDL）携带一个 apoB 分子，故血浆 apoB 近似颗粒数。颗粒内胆固醇质量（LDL-C / non-HDL-C）可与颗粒数独立变动——因此出现不一致分析（Sniderman 2024；Glavinovic 2022）。
+
 ## 证据
 
 - **Sniderman 等（2019）。** 叙事综述结论：apoB“统一、放大并简化”传统血脂标志关于 apoB 脂蛋白致动脉粥样硬化风险的信息。
+- **Glavinovic 等（2022）。** 生理学综述解释 apoB 为何可优于 LDL-C 与 non-HDL-C：LDL 颗粒通常主导致动脉粥样硬化颗粒数；甘油三酯与 LDL-C 浓度可能掩盖该关系；决定 VLDL/LDL 颗粒数 vs 每粒胆固醇质量的机制造成不一致——这是 apoB 预测优势的基础（异常 β 脂蛋白血症等特例除外）。
 - **Sniderman 等（2024）。** 讨论 apoB、非 HDL-C 与甘油三酯不一致及预防含义。
 - **Sehayek 等（2025）。** apoB、LDL-C 与非 HDL-C 作为 CV 风险标志的系统综述。
 - 结局背景：[icosapent ethyl](/zh-cn/biochemical/metabolic/omega-3/) 在 REDUCE-IT 降低事件；混合高剂量 omega-3 CA 在 STRENGTH 未降低——甘油三酯相关策略具有制剂特异性。

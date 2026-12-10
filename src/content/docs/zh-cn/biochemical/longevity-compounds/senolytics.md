@@ -24,6 +24,10 @@ sources:
     title: "Justice JN et al. (2019). Senolytics in idiopathic pulmonary fibrosis: first-in-human open-label pilot. EBioMedicine 40:554-563"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31542391/"
+    title: "Hickson LJ et al. (2019). Senolytics decrease senescent cells in humans: D+Q in diabetic kidney disease pilot. EBioMedicine 47:446-456"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/36857968/"
     title: "Nambiar A et al. (2023). Dasatinib and quercetin in IPF: phase I randomised placebo-controlled pilot on feasibility and tolerability. EBioMedicine 90:104481"
     accessed: "2026-12-10"
@@ -59,50 +63,62 @@ sources:
 sidebar:
   order: 13
 ---
-
-> 本页为英文条目的中文镜像，核心数据与来源与英文版一致。拟清除衰老细胞的药物与黄酮：D+Q 的 IPF 人体试点、后续安慰剂对照试点，以及小鼠老年科学与已证实人体衰老获益之间的差距。
-
-
-Senolytics are agents proposed to selectively clear senescent cells — a hallmark of aging. The best-known experimental combination is dasatinib (a kinase inhibitor) plus quercetin (a flavonoid), often abbreviated D+Q. Human data so far are small pilots, mostly in idiopathic pulmonary fibrosis (IPF), not healthy longevity seekers. This page covers those pilots. It gives no regimens.
+衰老细胞清除剂是主张选择性清除衰老细胞的药物/黄酮——衰老标志之一。最知名的实验组合是达沙替尼（激酶抑制剂）加槲皮素（黄酮），常简称 D+Q。迄今人体数据多为小样本预试验，主要在特发性肺纤维化（IPF），而非健康长寿寻求者。本页介绍这些预试验。不提供方案。
 
 ## 一览
 
 | 问题 | 简短答案 | 证据 |
 | --- | --- | --- |
-| First-in-human D+Q (IPF)? | Open-label pilot: feasible; physical function improved; pulmonary function unchanged. | Pilot |
-| Placebo-controlled IPF pilot? | Phase I feasibility/tolerability trial published 2023. | Phase I RCT |
-| Proven to extend human lifespan? | No. | — |
+| 首个人体 D+Q（IPF）？ | 开放标签预试验：可行；体能改善；肺功能未变。 | 预试验 |
+| 安慰剂对照 IPF 预试验？ | 2023 年发表 I 期可行性/耐受性试验。 | I 期 RCT |
+| 糖尿病肾病衰老细胞清除信号？ | Hickson 2019 开放标签：短程 D+Q 后组织/SASP 标记下降。 | 预试验 |
+| 已证明延长人类寿命？ | 否。 | — |
 
 ## 人体证据
 
-- **Justice et al. (2019).** Open-label pilot in 14 patients with stable IPF. Retention 100%; one serious adverse event. Non-serious events were mostly mild–moderate (respiratory, skin, GI). 6-minute walk, gait speed and chair-stands improved; pulmonary function and frailty index were unchanged. Circulating SASP changes were inconclusive.
-- **Nambiar et al. (2023).** Phase I single-blind, randomised, placebo-controlled pilot of D+Q in IPF focused on feasibility and tolerability.
+- **Justice 等（2019）。** 14 例稳定 IPF 开放标签预试验。保留率 100%；1 例严重不良事件。非严重事件多为轻–中度（呼吸、皮肤、胃肠）。6 分钟步行、步速与起坐改善；肺功能与衰弱指数未变。循环 SASP 变化不确定。
+- **Hickson 等（2019）。** 糖尿病肾病开放标签 I 期预试验（N=9）。短程口服 D+Q 后 11 天内脂肪组织衰老细胞负荷下降（p16INK4A+ 与 p21CIP1+ 细胞减少；衰老相关 β-半乳糖苷酶活性降低；有限复制潜能的脂肪前体减少）。脂肪巨噬细胞与皇冠样结构减少；表皮 p16/p21 标记与循环 SASP（含 IL-1α、IL-6、MMP-9/12）亦下降。**本站不复述方案用量。** 作者从概念上讨论间歇给药——不是消费建议。2020 年有更正（PMID 31982828）。
+- **Nambiar 等（2023）。** IPF 中 D+Q 的单盲随机安慰剂对照 I 期预试验，聚焦可行性与耐受性——在 Justice 开放标签之后增加对照设计。
 
-On 10 December 2026, ClinicalTrials.gov listed 22 records for "dasatinib quercetin".
+截至 2026-12-10，ClinicalTrials.gov 检索 “dasatinib quercetin” 列出 22 条记录。
 
 ## 简史
 
-选择性清除衰老细胞的设想从小鼠遗传学走到 IPF 中间歇 D+Q 人体预试验：Justice 2019 开放标签；Nambiar 2023 随机安慰剂对照可行性/耐受性预试验。
+衰老细胞清除思路从小鼠遗传学走到人体达沙替尼+槲皮素（D+Q）预试验。Justice 2019（IPF，开放标签）报告体能信号；Hickson 2019（糖尿病肾病）报告组织与循环衰老标记下降；Nambiar 2023 增加随机安慰剂对照 IPF 可行性/耐受性预试验。无一确立健康抗衰获益。
 
-## 争议 and risks
+## 试验速览
 
-- **Oncology drug + supplement stacks** carry drug-specific toxicities; dasatinib is not a wellness product.
-- **Function gains in open-label pilots** need confirmation in larger blinded trials.
-- **Fisetin and other "senolytics"** marketed online lack the same depth of human controlled data reviewed here.
+| 研究 | 设计 | 焦点 |
+| --- | --- | --- |
+| Justice 2019 | 开放标签预试验，IPF | 首个人体 D+Q 功能/可行性信号 |
+| Hickson 2019 | 开放标签 I 期，DKD（N=9） | 组织衰老细胞 / SASP 下降信号 |
+| Nambiar 2023 | I 期 RCT 预试验，IPF | 相对安慰剂的可行性与耐受性 |
+
+## 机制笔记
+
+衰老细胞可分泌促炎与组织功能障碍的衰老相关分泌表型（SASP）。衰老细胞清除剂被表述为短暂关闭衰老细胞抗凋亡网络以促其死亡；生物标志物预试验（Hickson 2019）支持极小样本中的清除**信号**——不是已证明的临床抗衰获益。
+
+## 争议与风险
+
+- **肿瘤药 + 补充剂叠加** 带有药物特异性毒性；达沙替尼不是保健品。
+- **开放标签预试验的功能获益** 需更大型盲法试验确认。
+- **网上营销的漆黄素等“衰老细胞清除剂”** 缺少此处同深度的人体对照数据。
+- **开放标签生物标志物下降**（Hickson）可能反映均值回归、活检变异或短期药理——需盲法重复。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| D+Q is feasible to study in IPF | B/A (pilots) | Justice 2019; Nambiar 2023 |
-| Senolytics proven anti-aging therapy in healthy adults | 不支持 | — |
+| D+Q 在 IPF 中可研究 | B/A（预试验） | Justice 2019；Nambiar 2023 |
+| D+Q 可降低人类部分衰老标记（小样本开放标签） | C | Hickson 2019 |
+| 衰老细胞清除剂是健康成人已证明的抗衰疗法 | 不支持 | — |
 
-## 局限
+## 限度
 
-No intermittent "hit-and-run" schedules, lab panels or product sources.
+不提供间歇“打击–撤离”时间表、化验面板或产品来源。
 
 ## 另见
 
-- [Hallmarks of aging](/zh-cn/goals/longevity/hallmarks-of-aging/)
-- [Rapamycin](/zh-cn/biochemical/longevity-compounds/rapamycin/)
-- [Longevity compounds index](/zh-cn/biochemical/longevity-compounds/)
+- [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
+- [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/)
+- [长寿化合物索引](/zh-cn/biochemical/longevity-compounds/)

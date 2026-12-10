@@ -75,6 +75,10 @@ GlyNAC combines glycine and N-acetylcysteine to support glutathione synthesis. T
 
 甘氨酸与半胱氨酸供应可限制谷胱甘肽（GSH）合成。NAC 提供半胱氨酸；该组合被研究用于纠正年龄相关 GSH 缺乏及其下游氧化应激表型（Kumar 2021、2023）。
 
+## 简史
+
+用甘氨酸加 NAC（“GlyNAC”）纠正年龄相关谷胱甘肽缺乏的兴趣，由 Kumar 等的预试验与随后随机工作推进。该项目处于老年科学“衰老标志/氧化应激”车道，而非硬结局心脏代谢 CVOT。
+
 ## 人体证据
 
 - **Kumar et al. (2021).** Pilot clinical trial: GlyNAC in older adults improved glutathione deficiency, oxidative stress, mitochondrial dysfunction, inflammation, insulin resistance, endothelial dysfunction, genotoxicity, muscle strength and cognition measures as reported by the authors.
@@ -97,6 +101,8 @@ GlyNAC combines glycine and N-acetylcysteine to support glutathione synthesis. T
 No doses, NAC nebuliser advice or stacking protocols.
 
 ## 另见
+
+- [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
 
 - [NAD+ precursors](/zh-cn/biochemical/longevity-compounds/nad-precursors/)
 - [Alpha-ketoglutarate](/zh-cn/biochemical/longevity-compounds/alpha-ketoglutarate/)

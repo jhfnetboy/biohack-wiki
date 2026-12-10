@@ -153,3 +153,11 @@ Added/expanded citations (EN+ZH mirrors):
 - hallmarks: framework-reading + hallmark-to-pill limits
 
 No dosing amounts added from SYDNEY 2 / GuidAge abstracts. `npm run check` passed before push.
+
+## Deepen batch ~19:24 +07
+
+- senolytics: Hickson 2019 DKD pilot (PMID 31542391) — tissue/SASP signals; no regimen mg
+- apoB: Glavinovic 2022 physiology (36216435)
+- glp1 bridge: Sattar 2022 tirzepatide CV meta (35210595); Kosiborod 2024 HFpEF pool (39222642) — no weekly mg amounts
+- magnesium / GlyNAC: mechanism/history notes
+EN+ZH; npm check OK.

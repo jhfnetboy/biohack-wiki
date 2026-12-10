@@ -24,6 +24,10 @@ sources:
     title: "Sniderman AD et al. (2019). Apolipoprotein B particles and cardiovascular disease: a narrative review. JAMA Cardiol 4(12):1287-1295"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36216435/"
+    title: "Glavinovic T et al. (2022). Physiological bases for apoB superiority over LDL-C and non-HDL-C. J Am Heart Assoc 11(20):e025858"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/38700053/"
     title: "Sniderman AD et al. (2024). Discordance among apoB, non-HDL-C and triglycerides. Eur Heart J 45(27):2410-2418"
     accessed: "2026-12-10"
@@ -78,6 +82,10 @@ Apolipoprotein B (apoB) sits on atherogenic lipoprotein particles (LDL, VLDL, re
 - **Sehayek et al. (2025).** Systematic review of apoB, LDL-C and non-HDL-C as CV risk markers — cited for contemporary synthesis.
 - Outcome context: [icosapent ethyl](/biochemical/metabolic/omega-3/) reduced events in REDUCE-IT; mixed high-dose omega-3 CA did not in STRENGTH — triglyceride-related strategies are agent-specific.
 
+## Mechanism notes
+
+Each atherogenic apoB particle (chylomicron remnants, VLDL, LDL) carries one apoB molecule, so plasma apoB approximates particle number. Cholesterol mass inside those particles (LDL-C / non-HDL-C) can move independently of particle count — hence discordance analyses (Sniderman 2024; Glavinovic 2022).
+
 ## Open questions
 
 - Implementation: ApoB vs LDL-C first-line targets in guidelines adoption
@@ -92,7 +100,7 @@ Apolipoprotein B (apoB) sits on atherogenic lipoprotein particles (LDL, VLDL, re
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
-| ApoB is a coherent marker of atherogenic particle number | B | Sniderman 2019; Sehayek 2025 |
+| ApoB is a coherent marker of atherogenic particle number | B | Sniderman 2019; Sehayek 2025; Glavinovic 2022 |
 | Any TG-lowering supplement matches REDUCE-IT | A, not supported | STRENGTH 2020 vs REDUCE-IT 2019 |
 
 ## Limits

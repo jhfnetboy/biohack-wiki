@@ -57,6 +57,14 @@ sources:
     title: "Lincoff AM et al. (2023). Semaglutide and cardiovascular outcomes in obesity without diabetes (SELECT). N Engl J Med 389(24):2221-2232"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35210595/"
+    title: "Sattar N et al. (2022). Tirzepatide cardiovascular event risk assessment: pre-specified meta-analysis. Nat Med 28(3):591-598"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39222642/"
+    title: "Kosiborod MN et al. (2024). Semaglutide vs placebo in HFpEF: pooled SELECT, FLOW, STEP-HFpEF, STEP-HFpEF DM. Lancet 404(10456):949-961"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/40281304/"
     title: "Drucker DJ (2025). GLP-1-based therapies for diabetes, obesity and beyond. Nat Rev Drug Discov 24(8):631-650"
     accessed: "2026-12-10"
@@ -75,6 +83,8 @@ GLP-1 receptor agonists and related incretin drugs are among the most effective 
 | Semaglutide | Individual agent page | [Semaglutide](/peptides/semaglutide/) |
 | Tirzepatide | Dual GIP/GLP-1 agonist; large obesity RCT | [Tirzepatide](/peptides/tirzepatide/); Jastreboff 2022 |
 | SELECT (semaglutide, obesity without T2D) | Primary CV events ↓ (HR 0.80) | Lincoff 2023; [semaglutide](/peptides/semaglutide/) |
+| Tirzepatide SURPASS CV meta | MACE-4 HR 0.80 (0.57–1.11); no CV risk increase vs controls | Sattar 2022 |
+| Semaglutide HFpEF pooled events | CV death/HF events HR 0.69; HF events HR 0.59 | Kosiborod 2024 |
 | How they compare to SGLT2i | Different mechanisms; both have outcome data in diabetes | [SGLT2 inhibitors](/biochemical/metabolic/sglt2-inhibitors/) |
 
 ## Landmark metabolic evidence (pointer)
@@ -82,7 +92,13 @@ GLP-1 receptor agonists and related incretin drugs are among the most effective 
 - **SURMOUNT-1 (Jastreboff et al. 2022).** Tirzepatide once weekly for obesity — large phase III weight-management RCT (see peptide page for full unpacking). This metabolic page does not re-litigate secondary end points.
 - **Drucker (2025).** Broad review of GLP-1-based therapies spanning diabetes, obesity and expanding indications — context for why this metabolic bridge exists beside peptide monographs.
 - **SELECT (Lincoff et al. 2023).** 17,604 adults with overweight/obesity **without** diabetes: semaglutide vs placebo; primary CV endpoint 6.5% vs 8.0% (HR 0.80, 95% CI 0.72–0.90). Discontinuations for adverse events higher with semaglutide (16.6% vs 8.2%). Outcome evidence beyond glycaemia — details and labelled use on [semaglutide](/peptides/semaglutide/).
+- **Sattar et al. (2022).** Pre-specified CV meta-analysis across seven SURPASS T2D trials (≥26 weeks): 4 887 tirzepatide-treated vs 2 328 controls; MACE-4 HR 0.80 (0.57–1.11) — **no increase** in major CV events vs controls (not a completed CVOT superiority claim).
+- **Kosiborod et al. (2024).** Pooled participant-level analysis of SELECT, FLOW, STEP-HFpEF and STEP-HFpEF DM among those with HFpEF history (3 743 of 22 282): once-weekly subcutaneous semaglutide reduced CV death or worsening HF events (HR 0.69, 0.53–0.89) and worsening HF events alone (HR 0.59, 0.41–0.82); CV death alone was not significant (HR 0.82, 0.57–1.16). **No regimen amounts on this bridge page** — see labelled use on peptide pages.
 - Lifestyle weight loss without drugs remains relevant context ([intermittent fasting](/biochemical/metabolic/intermittent-fasting/); Liu 2022 calorie restriction ± TRE).
+
+## Mechanism notes (bridge-level)
+
+GLP-1 receptor agonists enhance glucose-dependent insulin secretion, slow gastric emptying and reduce appetite; dual GIP/GLP-1 agonism (tirzepatide) adds a second incretin axis. Outcome trials now extend beyond HbA1c to atherosclerotic events (SELECT) and heart-failure event pools (Kosiborod 2024). Drug-level safety tables live on peptide pages.
 
 ## What this page deliberately does not do
 

@@ -249,3 +249,7 @@ SELECT, Newhouse, SmartAge null, Whitfield runners, Martin Cochrane KD, etc. See
 ## Evening note 19:23 +07
 
 Merged `origin/main` (integrator maturity/type/description fixes). Deepened thin pages: HOMA history, GuidAge numbers, SYDNEY 2 ALA (no regimen amounts), nicotine framing, Bacopa Brimson critique, hallmarks reading guide. Gap pages (citicoline, lion’s mane, rhodiola) already on branch. Continue deepen; no `astro.config` / studies / trials / deploy.
+
+## Evening note 19:24 +07
+
+Deepened senolytics (Hickson DKD), apoB physiology (Glavinovic), GLP-1 bridge (Sattar SURPASS CV meta; Kosiborod HFpEF pool). No dosing strings from abstracts.

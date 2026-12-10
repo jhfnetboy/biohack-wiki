@@ -72,6 +72,10 @@ GlyNAC combines glycine and N-acetylcysteine to support glutathione synthesis. T
 
 Glycine and cysteine availability can limit glutathione (GSH) synthesis. NAC donates cysteine; the combination is studied as a way to correct age-associated GSH deficiency and downstream oxidative-stress phenotypes (Kumar 2021, 2023).
 
+## History
+
+Interest in correcting age-associated glutathione deficiency with glycine plus NAC (“GlyNAC”) was advanced by Kumar and colleagues’ pilot then randomised work in older adults. The programme sits in the geroscience “aging hallmarks / oxidative stress” lane rather than hard-outcome cardiometabolic CVOTs.
+
 ## Key trials
 
 | Study | Design | Main reported findings |
@@ -103,6 +107,7 @@ No doses, NAC nebuliser advice or stacking protocols.
 
 ## See also
 
+- [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
 - [NAD+ precursors](/biochemical/longevity-compounds/nad-precursors/)
 - [Alpha-ketoglutarate](/biochemical/longevity-compounds/alpha-ketoglutarate/)
 - [Longevity compounds index](/biochemical/longevity-compounds/)

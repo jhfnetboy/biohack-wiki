@@ -80,6 +80,14 @@ Magnesium is an essential mineral involved in insulin signalling and hundreds of
 - **Askari et al. (2021).** Dose-response meta-analysis on obesity measures — opened for completeness; not a substitute for diabetes outcome trials.
 - **Mah et al. (2021).** Three RCTs (151 older adults) of oral magnesium vs placebo for insomnia. Sleep onset latency −17.36 min vs placebo (95% CI −27.27 to −7.44); total sleep time +16.06 min (not significant). Authors judge evidence low/very-low quality with moderate-to-high bias risk — insufficient for firm clinical recommendations.
 
+## Mechanism notes
+
+Magnesium is a cofactor in ATP-dependent reactions and insulin-receptor signalling cascades. Supplement metas therefore track fasting glucose, OGTT glucose and insulin-sensitivity indices — not hard CV endpoints. Sleep claims (Mah 2021) are a separate, low-certainty evidence lane from glucose metas.
+
+## History
+
+Oral magnesium RCTs for glycaemia have been pooled repeatedly (Simental-Mendía 2016; Veronese 2021). Effect sizes are typically modest biomarker shifts; salt form, baseline deficiency and adherence complicate translation to “longevity mineral” marketing.
+
 ## Open questions
 
 - Which salts and which serum/RBC markers best track repletion for cramp/sleep claims?
