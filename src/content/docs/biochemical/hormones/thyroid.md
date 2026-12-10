@@ -57,11 +57,23 @@ sources:
     title: "ClinicalTrials.gov search: subclinical hypothyroidism (110 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/34491268/"
+    title: "van Vliet NA et al. (2021). Thyroid dysfunction and cognitive function: IPD analysis. JAMA Intern Med 181(11):1440-1450"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25266247/"
+    title: "Jonklaas J et al. (2014). ATA guidelines for the treatment of hypothyroidism. Thyroid 24(12):1670-751"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
 
 Thyroid hormone is essential medicine for overt hypothyroidism. Biohacking content often goes further, promoting "optimal" TSH targets or thyroid hormone for energy and weight. This page focuses on the grey zone, subclinical hypothyroidism (raised TSH with normal free T4), where randomised trials are strong, and on the label warning against weight-loss use. It gives no doses and no TSH targets.
+
+## History
+
+Levothyroxine transformed myxoedema care; "optimise TSH" wellness culture later expanded treatment into mild subclinical ranges where TRUST and related RCTs found little symptom benefit.
 
 ## At a glance
 
@@ -74,9 +86,11 @@ Thyroid hormone is essential medicine for overt hypothyroidism. Biohacking conte
 
 ## Human evidence
 
+- **van Vliet et al. (2021).** Individual-participant data analysis of >74 000 adults: subclinical hypo- and hyperthyroidism were **not** associated with cognitive function, cognitive decline or incident dementia. Authors conclude findings do **not** support screening for subclinical thyroid dysfunction for cognitive decline in older adults — aligns with TRUST’s null symptom treatment results.
 - **TRUST (Stott et al. 2017).** Older adults (mean age 74.4) with subclinical hypothyroidism were randomised to levothyroxine or placebo. TSH fell more with levothyroxine, but at one year there was no difference in Hypothyroid Symptoms score (difference 0.0, 95% CI −2.0 to 2.1) or Tiredness score (0.4, −2.1 to 2.9), and no benefit on secondary outcomes.
 - **Age 80 and older (Mooijaart et al. 2019).** In 251 participants (mean age 85) from two trials, levothyroxine did not change hypothyroid symptoms (difference 1.3, −2.7 to 5.2) or tiredness (−0.1, −4.5 to 4.3).
-- **Ancillary TRUST analyses** looked at depressive symptoms (Wildisen 2021) and fatigability (Stuber 2020); they were opened at title level only.
+- **Stuber et al. (2020; nested TRUST).** Among 230 older adults with mild subclinical hypothyroidism, levothyroxine lowered TSH as expected but produced **no** between-group difference at 1 year in physical or mental fatigability scores (adjusted differences near zero; null also in high-baseline-fatigability subgroups). Complements TRUST’s null Hypothyroid Symptoms/Tiredness results with a more specific fatigability instrument.
+- **Wildisen et al. (2021; TRUST ancillary).** Among 427 older adults with subclinical hypothyroidism, levothyroxine lowered TSH as expected but 12-month Geriatric Depression Scale scores did **not** differ vs placebo (adjusted difference 0.15, 95% CI −0.15 to 0.46); null also in higher-baseline-GDS and demographic subgroups. Completes the TRUST symptom/fatigability/depression null triad for treating mild subclinical hypothyroidism in older adults.
 - **Meta-analysis (Feller et al. 2018).** 21 RCTs, 2,192 adults: thyroid hormone normalised TSH but was not associated with better general quality of life (SMD −0.11, −0.25 to 0.03) or thyroid-related symptoms (SMD 0.01, −0.12 to 0.14), with moderate-to-high GRADE quality.
 - **Guideline (Bekkering et al. 2019, BMJ).** A panel issued a strong recommendation against thyroid hormones in adults with subclinical hypothyroidism. It does not apply to women trying to become pregnant or to TSH above 20 mIU/L, and may not apply to severe symptoms or young adults (30 or younger).
 - **Cohort risk (Rodondi et al. 2010).** In 55,287 adults from pooled cohorts, CHD event risk was not raised at TSH 4.5–6.9 (HR 1.00) but was at 10–19.9 mIU/L (HR 1.89, 1.28–2.80). These are associations and do not show that treatment lowers risk.
@@ -86,6 +100,8 @@ On 10 December 2026, ClinicalTrials.gov returned 110 records for "subclinical hy
 ## Regulation
 
 The US Synthroid label lists indications for hypothyroidism and for TSH suppression with surgery and radioiodine in thyroid cancer. Its boxed warning reads: "NOT FOR TREATMENT OF OBESITY OR FOR WEIGHT LOSS", noting that thyroid hormones "should not be used for the treatment of obesity or for weight loss". Rules for non-prescription thyroid products sold as supplements were not reviewed for this page.
+
+- **Jonklaas et al. (2014; ATA).** American Thyroid Association task-force guideline on hypothyroidism treatment: levothyroxine monotherapy should remain the **standard of care**. No consistently strong evidence that alternatives (LT4+LT3 combination, thyroid extracts, compounded products, etc.) are superior for health outcomes. Calls for better euthyroidism biomarkers beyond TSH, mechanistic T3 work, and long-term trials of combination/extracts. Anchors this page against “adrenal/thyroid optimisation” wellness framing (PMID: 25266247).
 
 ## Controversies and risks
 
@@ -97,6 +113,7 @@ The US Synthroid label lists indications for hypothyroidism and for TSH suppress
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| LT4 monotherapy remains hypothyroidism standard of care | A (guideline) | Jonklaas 2014 ATA |
 | Levothyroxine improves symptoms or quality of life in subclinical hypothyroidism | A, not supported | Feller 2018; TRUST 2017 |
 | Strong recommendation against routine treatment of subclinical hypothyroidism in adults | Guideline (GRADE) | Bekkering 2019 |
 | CHD risk higher at TSH ≥ 10 | B | Rodondi 2010 |

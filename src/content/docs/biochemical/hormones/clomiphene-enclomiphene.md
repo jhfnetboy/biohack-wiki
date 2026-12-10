@@ -61,11 +61,27 @@ sources:
     title: "ClinicalTrials.gov search: enclomiphene (287 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39434750/"
+    title: "Saffati G et al. (2024). Safety and efficacy of enclomiphene and clomiphene for hypogonadal men. Transl Androl Urol 13(9):1984-1990"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29772111/"
+    title: "Habous M et al. (2018). Clomiphene citrate and hCG both restore testosterone in hypogonadism: short-course RCT. BJU Int 122(5):889-897"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30522888/"
+    title: "Wheeler KM et al. (2019). Clomiphene citrate for the treatment of hypogonadism: review. Sex Med Rev 7(2):272-276"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 18
 ---
 
 Clomiphene citrate is a mixture of two geometric isomers (zuclomiphene and enclomiphene). The mixed product is an approved ovulation drug for women. Both the mixed drug and the pure enclomiphene isomer are used in men's clinics to raise testosterone while trying to keep sperm production. This page covers the evidence and the approval status. It gives no doses or fertility protocols.
+
+## History
+
+Clomiphene has decades of labelled use for female ovulation induction. Male hypogonadism/fertility use grew off-label; enclomiphene was developed as a purified isomer but lacks US approval (openFDA empty; EMA EnCyzix refused).
 
 ## At a glance
 
@@ -83,8 +99,13 @@ Clomiphene and enclomiphene are selective estrogen receptor modulators. By reduc
 ## Human evidence
 
 - **Huijben et al. (2022).** 19 studies (4 RCTs, 15 observational; 1,642 men). In the meta-analysis (1,279 men), total testosterone rose by a pooled mean difference of 2.60 (95% CI 1.82–3.38; the PubMed abstract does not restate the unit). Free testosterone, LH, FSH, SHBG and estradiol also rose. Side effects were reported in under 10% of study populations; no serious adverse events were reported in the included studies. Male use remains off-label.
+- **Saffati et al. (2024).** Single-centre retrospective crossover-style comparison in men prescribed clomiphene then enclomiphene for hypogonadism (n=66). Enclomiphene showed a numerically larger median testosterone rise with a significantly smaller estradiol increase vs clomiphene, and fewer reported adverse effects (libido, energy, mood). **Non-randomised, small, sequential design** — hypothesis-generating isomer comparison beside Hohl 2025 RCT meta; **not** a protocol. **No regimen amounts reproduced.**
 - **Hohl et al. (2025).** Meta-analysis of RCTs of clomiphene or enclomiphene vs controls. SERM therapy improved total testosterone vs placebo (MD 273.76 ng/dL, 95% CI 191.87–355.66), and also LH and FSH. No significant TT difference vs testosterone gel; SERMs raised LH/FSH more than gel.
 - **Kim et al. (2016), Wiehle et al. (2014), Kaminetsky et al. (2013).** Randomized comparisons of oral enclomiphene with topical testosterone in secondary/obese hypogonadism. Both raised TT; enclomiphene raised LH/FSH and conserved sperm concentration, while gel reduced spermatogenesis.
+
+- **Wheeler et al. (2019).** Narrative review of clomiphene citrate (CC) for male hypogonadism through Sep 2018. Summarises mixed but often favourable symptom responses; signals for erectile function, BMD, and BMI in the cited literature; limited fertility-rate RCTs with a meta-analysis favouring fertility outcomes and several studies improving semen parameters. Adverse-event reports include headache, dizziness, gynecomastia, and psychiatric exacerbation; authors still frame CC as generally well tolerated and useful when fertility preservation matters vs exogenous T. Complements Habous 2018 RCT colour — **off-label male use context**, not a cycle guide. **No regimen amounts** (PMID: 30522888).
+
+- **Habous et al. (2018).** Short-course RCT in men with hypogonadism wishing to preserve fertility (n=282) comparing clomiphene citrate, hCG, or combination. Mean total testosterone rose similarly across all three arms by 3 months (baseline ~2.3 nmol/L to ~5.2 nmol/L overall); qADAM symptom scores improved in all arms, with the combination arm higher than either monotherapy at 3 months on intergroup analysis. Authors conclude single-agent clomiphene can restore testosterone when fertility maintenance is desired, with efficacy similar to hCG (± combination) for the testosterone endpoint — **off-label male use context**; not a cycle or dosing guide (PMID: 29772111).
 
 ## Regulation
 
@@ -106,6 +127,8 @@ Clomiphene and enclomiphene are selective estrogen receptor modulators. By reduc
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| CC literature review: fertility-preserving option vs TRT | B (narrative) | Wheeler 2019 |
+| CC restores TT similarly to hCG in fertility-preserving hypogonadism | B | Habous 2018 |
 | Clomiphene raises TT in hypogonadal men | A/B | Huijben 2022; Hohl 2025 |
 | Enclomiphene raises TT and preserves sperm vs gel | A | Kim 2016; Wiehle 2014; Kaminetsky 2013 |
 | Enclomiphene is FDA-approved | Not supported | openFDA Drugs@FDA |

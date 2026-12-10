@@ -29,6 +29,14 @@ sources:
     title: "Nair KS et al. (2006). DHEA in elderly women and DHEA or testosterone in elderly men. N Engl J Med 355(16):1647-59"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32675010/"
+    title: "Qin Y et al. (2020). DHEA supplementation and lipid profile: SR and dose-response MA of RCTs. Nutr Metab Cardiovasc Dis 30(9):1465-1475"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24794824/"
+    title: "Maggio M et al. (2015). DHEA and cognitive function in the elderly: review of observational human studies. J Steroid Biochem Mol Biol 145:281-92"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/25879093/"
     title: "Scheffers CS et al. (2015). Dehydroepiandrosterone for women in the peri- or postmenopausal phase. Cochrane Database Syst Rev CD011066"
     accessed: "2026-12-10"
@@ -57,6 +65,14 @@ sources:
     title: "ClinicalTrials.gov search: dehydroepiandrosterone (557 records on 10 Dec 2026)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25279571/"
+    title: "Elraiyah T et al. (2014). Systemic DHEA in postmenopausal women with normal adrenal function: SR/MA. J Clin Endocrinol Metab 99(10):3536-42"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25961114/"
+    title: "Genazzani AR, Pluchino N. (2015). DHEA replacement for postmenopausal women: have we been looking in the right direction? Climacteric 18(5):669-71"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -72,8 +88,12 @@ DHEA (dehydroepiandrosterone) is an adrenal steroid that the body converts into 
 | Is there an approved use? | Yes: intravaginal prasterone for menopausal vulvovaginal atrophy (EU) and dyspareunia (US). | Drug reviews |
 
 ## Human evidence
+- **Qin et al. (2020).** Systematic review/meta of 23 RCTs of DHEA supplementation on lipids: no significant pooled change in total cholesterol, LDL-C or triglycerides vs control; **HDL-C may decrease**. Authors call for longer RCTs with major adverse cardiac events — a cardiometabolic caution against wellness “hormone optimisation” framing. **No regimen amounts reproduced.**
 
+
+- **Elraiyah et al. (2014).** Systematic review/meta of 23 RCTs (1 188 postmenopausal women with normal adrenal function): systemic DHEA was **not** associated with significant improvement in libido/sexual function (SMD 0.35, 95% CI −0.02 to 0.73; p=0.06; I²=62%); no clear effects on lipids, glucose, weight/BMI or BMD; confidence rated low (imprecision, bias, inconsistency). Complements Nair 2006’s null functional findings — low-confidence nulls for wellness DHEA claims.
 - **Nair et al. (2006).** Elderly women took DHEA and elderly men took DHEA, low-dose testosterone or placebo for 2 years. DHEA raised DHEA-S levels but had no significant effect on body composition, peak oxygen uptake, muscle strength or insulin sensitivity, and no quality-of-life gain. Women on DHEA had a small rise in bone density at the ultradistal radius. The authors concluded neither hormone had "physiologically relevant beneficial effects".
+- **Maggio et al. (2015).** Review of observational human studies (1994–2013) on DHEA/S and cognitive domains in older adults: mixed cross-sectional/longitudinal signals; neurosteroid biology is discussed but DHEA is **not** established as a proven cognitive drug. Distinct from the Nair/Cochrane intervention lane.
 - **Cochrane (Scheffers et al. 2015).** 28 trials (1,273 menopausal women). DHEA did not improve quality of life (SMD 0.16, −0.03 to 0.34) and was associated with androgenic side effects, mainly acne (OR 3.77, 1.36 to 10.4). Effects on menopausal symptoms were inconsistent.
 - **Intravaginal use.** Heo (2019) reviews intravaginal prasterone, approved in the EU for moderate-to-severe vulvovaginal atrophy and in the US for dyspareunia due to menopause, based on phase III trials ERC-231 and ERC-238. Portman et al. (2019) and Sauer et al. (2018) also review the intravaginal evidence.
 
@@ -91,6 +111,8 @@ On 10 December 2026, ClinicalTrials.gov returned 557 records for "dehydroepiandr
 - Long-term oncologic surveillance standards for non-labeled use remain unsettled in consumer settings.
 - Sex-specific risk/benefit ratios need clearer modern RCTs.
 
+- **Genazzani & Pluchino (2015).** Commentary: despite cross-sectional links between lower DHEA and cardiovascular/cognitive/sexual impairment in women, **oral DHEA replacement trials have failed to show benefits**; evidence remains too imprecise for definite conclusions. Reinforces Nair/Elraiyah/Cochrane nulls for systemic wellness DHEA (PMID: 25961114).
+
 ## Controversies and risks
 
 - **Low level ≠ deficiency.** Age-related decline in DHEA-S has not been shown to be a treatable deficiency by the trials above.
@@ -102,6 +124,7 @@ On 10 December 2026, ClinicalTrials.gov returned 557 records for "dehydroepiandr
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Oral DHEA replacement benefits proven in postmenopausal women | Not supported (commentary) | Genazzani 2015 |
 | Oral DHEA improves body composition, strength or quality of life in older adults | A, not supported | Nair 2006 |
 | Oral DHEA improves menopausal quality of life | A, not supported | Scheffers 2015 |
 | Intravaginal prasterone improves vulvovaginal atrophy and dyspareunia | A | Phase III trials summarised by Heo 2019 |

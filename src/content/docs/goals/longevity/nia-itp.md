@@ -26,6 +26,22 @@ sources:
     title: "Harrison DE et al. (2009). Rapamycin fed late in life extends lifespan in genetically heterogeneous mice. Nature 460(7253):392-5"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32467649/"
+    title: "Partridge L et al. (2020). The quest to slow ageing through drug discovery. Nat Rev Drug Discov 19(8):513-532"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27923560/"
+    title: "Nadon NL et al. (2017). NIA Interventions Testing Program overview (heterogeneous mouse model). EBioMedicine 21:3-4"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38753230/"
+    title: "Miller RA et al. (2024). Lifespan effects: sodium thiosulfate, 16-hydroxyestriol, late-start canagliflozin (UM-HET3). Geroscience 46(5):4657-4670"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40178707/"
+    title: "Driscoll M et al. (2025). NIA Caenorhabditis Intervention Testing Program (CITP) overview. Geroscience 47(3):2791-2816"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/27312235/"
     title: "Strong R et al. (2016). Longer lifespan in male mice treated with weakly estrogenic agonist, antioxidant, α-glucosidase inhibitor or Nrf2-inducer. Aging Cell 15(5):872-84"
     accessed: "2026-12-10"
@@ -58,6 +74,14 @@ sources:
     title: "Miller RA et al. (2020). Canagliflozin extends life span in genetically heterogeneous male but not female mice. JCI Insight 5(21)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37166526/"
+    title: "Yildirim G et al. (2023). Long-term canagliflozin effects on skeleton of aged UM-HET3 mice. Geroscience 45(3):1933-1951"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/17578509/"
+    title: "Miller RA et al. (2007). An Aging Interventions Testing Program: study design and interim report. Aging Cell 6(4):565-75"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 3
 ---
@@ -71,10 +95,15 @@ The National Institute on Aging Interventions Testing Program (ITP) is a peer-re
 | What does ITP test? | Agents that may delay aging as measured by lifespan and/or late-life pathology. | NIA program description |
 | Flagship positive? | Rapamycin — including late-life start (Harrison 2009). | Multi-site mouse study |
 | Combinations? | Rapamycin + acarbose showed added male lifespan benefit vs prior rapamycin-only cohorts (Strong 2022). | ITP cohort paper |
+| Canagliflozin? | Male median survival +14%; no female lifespan benefit (Miller 2020). | ITP |
 
 ## Program
 
+Nadon et al. (2017) briefly restate the ITP’s multi-site, genetically heterogeneous mouse design for testing putative aging interventions proposed by the research community — the same framework behind the published lifespan positives below.
+
 NIA describes the ITP as designed to identify agents that extend lifespan and healthspan in mice, with investigators invited to propose interventions. Testing uses genetically heterogeneous mice at multiple laboratories to reduce genotype-specific artefacts. (NIA ITP pages returned a human-verification challenge to automated fetch on 10 Dec 2026; program description here follows the NIA "About the ITP" / landing page summaries captured via search plus the published papers below.)
+
+- **CITP companion (Driscoll et al. 2025).** NIA Caenorhabditis Intervention Testing Program overview: short-lived, genetically diverse *C. elegans* populations across three labs for reproducible longevity pharmacology — complementary invertebrate filter beside the mouse ITP, not a human translation shortcut.
 
 ## Published highlights (not a full inventory)
 
@@ -83,9 +112,15 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 - **Acarbose dose follow-up (Harrison 2019).** Three dietary concentrations; larger male than female effects replicated (~16–17% vs ~4–5% median at higher doses).
 - **Acarbose and other agents (Strong 2016).** Higher 17α-estradiol dose robustly extended male median and maximal lifespan; still male-only. Male mice also lived longer with several other agents in that cohort.
 - **Canagliflozin (Miller 2020).** SGLT2 inhibitor extended male median survival by 14% (and 90th-percentile age by 9%) in genetically heterogeneous mice across three sites; no female lifespan benefit — sex dimorphism again.
+- **Yildirim et al. (2023).** Long-term canagliflozin in aged UM-HET3 mice: compromised cortical bone morphology and mineral composition (reduced mineral/matrix, higher carbonate/phosphate and whitlockite fraction in males; trabecular thinning at distal femur in females) — mechanistic companion to ITP lifespan benefits that may help explain clinical fracture-risk concerns with this SGLT2i. **Animal bone trade-off**, not a human longevity protocol.
+- **Late-start canagliflozin and other agents (Miller 2024).** Canagliflozin started at 16 months still increased male median lifespan (~14%); OH-estriol increased male lifespan without female benefit and may harm females late-life; several other agents (including AKG in that cohort’s framing) did not benefit either sex. Extends the SGLT2i sex-dimorphism story and late-life-start theme.
 - **Rapamycin + acarbose; captopril (Strong 2022).** Combination started at 9 months produced longer male lifespan than prior rapamycin-only cohorts; female combination similar to prior rapamycin-only. Captopril gave a small (~4–5%) female lifespan increase.
 
+- **Miller et al. (2007).** Foundational ITP design/interim report: genetically heterogeneous four-way-cross mice, three test sites (Jackson Lab, Michigan, Texas), power to detect ~10% lifespan changes, T-cell subset and activity assays, and an annual collaborator solicitation for candidate agents. First cohort agents (aspirin, NFP, 4-OH-PBN, NDGA) illustrate the multi-site control of site effects already visible at interim analysis — the same architecture behind later rapamycin/acarbose/17α-E2/canagliflozin positives (PMID: 17578509).
+
 ## How to use ITP results on this wiki
+
+- **Partridge et al. (2020).** Nature Reviews Drug Discovery overview of ageing-drug discovery pipelines, including multi-site mouse programmes like the ITP as a key preclinical filter before human translation — reinforces why ITP positives still need dedicated human trials.
 
 - Positive ITP mouse data are **not** human approvals.
 - Compound pages live under [longevity compounds](/biochemical/longevity-compounds/) or other biochemical sections; ITP is the testing framework.
@@ -95,6 +130,7 @@ NIA describes the ITP as designed to identify agents that extend lifespan and he
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| ITP multi-site heterogeneous-mouse design established | A (methods) | Miller 2007 |
 | ITP is a multi-site mouse lifespan testing program | Program documentation | NIA ITP |
 | Rapamycin extends heterogeneous-mouse lifespan | C | Harrison 2009 |
 | Rapamycin+acarbose can outperform prior rapamycin-only male cohorts | C | Strong 2022 |

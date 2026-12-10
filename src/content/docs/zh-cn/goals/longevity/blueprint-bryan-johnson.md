@@ -1,7 +1,7 @@
 ---
 title: "案例：Bryan Johnson 的 Blueprint（含批评）"
 titleZh: "案例：Bryan Johnson 的 Blueprint（含批评）"
-description: "Bryan Johnson 公开的 n-of-1 长寿方案：第一方网站声称什么、衰老时钟如何当记分板，以及表观遗传时钟与生物标志物的独立局限（Moqri 2023；Higgins-Chen 2022）。无价格或方案抄写。"
+description: "Bryan Johnson 公开的 n-of-1 长寿方案：第一方声称、衰老时钟记分板，以及时钟与生物标志物的独立局限。无价格或方案。"
 entityType: "topic"
 domain: "cross-cutting"
 domains:
@@ -31,6 +31,10 @@ sources:
     title: "Moqri M et al. (2023). Biomarkers of aging for identification and evaluation of longevity interventions. Cell 186(18):3758-3775"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42399672/"
+    title: "Cipriano A et al. (2026). Immune aging biomarkers for clinical trials. Nat Med 32(7):2368-2382"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/36277076/"
     title: "Higgins-Chen AT et al. (2022). Computational solution for epigenetic-clock reliability; implications for trials and longitudinal tracking. Nat Aging 2(7):644-661"
     accessed: "2026-12-10"
@@ -83,6 +87,10 @@ Bryan Johnson 的 **Blueprint**（亦围绕 “Don't Die” 品牌）是高调�
 
 ## 独立批评 — 生物标志物与时钟
 
+### Cipriano 等（2026）（Nature Medicine）
+
+Cipriano 等提出临床试验中**免疫衰老生物标志**的转化框架（评价标准；偏好多维免疫功能指标、炎症衰老评分与功能测定，而非单一嘈杂时钟）。部分对照健康寿命竞赛试验设计需求。强化 Moqri 观点：消费者仪表盘并非自动达到试验级终点。
+
 ### Moqri 等 2023（Cell）
 
 Moqri 等认为衰老生物标志物对在现实时间尺度评估长寿干预至关重要，但该领域仍缺乏何为可靠临床生物标志物的标准与共识。他们提出术语、分类与验证步骤。**对 Blueprint 式仪表盘的含义：** 一大堆改善的化验数字并不自动等于已验证的衰老终点。
@@ -119,6 +127,7 @@ DNA 甲基化数据的技术噪声可使六种著名表观遗传时钟在重复�
 | 捆绑方案已证实延长人类寿命 | 不支持 | 无该捆绑的 RCT |
 | 仅靠表观遗传时钟证明个体返老 | 未确立；有噪声警告 | Higgins-Chen 2022；Moqri 2023 |
 | 测量 + 睡眠/运动/营养值得关注 | 部分合理 | Blueprint 外的生活方式证据；热量限制见 CALERIE |
+| 公开 n-of-1 取代结局 RCT（如 SELECT、EMPA-REG） | 不支持 | 上述对照标准 |
 
 ## 界限
 

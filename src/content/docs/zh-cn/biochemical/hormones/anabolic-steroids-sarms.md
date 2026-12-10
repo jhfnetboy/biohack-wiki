@@ -62,6 +62,26 @@ sources:
     title: "US DEA. Drug Scheduling (anabolic steroids listed as Schedule III examples)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35340496/"
+    title: "Khan S et al. (2022). Selective androgen receptor modulator induced hepatotoxicity. Cureus 14(2):e22239"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37688400/"
+    title: "Warrier AA et al. (2024). Performance-enhancing drugs in healthy athletes: umbrella review of SRs/MAs. Sports Health 16(5):695-705"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25598171/"
+    title: "Kanayama G et al. (2015). Prolonged hypogonadism after AAS withdrawal. Addiction 110(5):823-831"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24112239/"
+    title: "Pope HG et al. (2014). Lifetime prevalence of AAS use and dependence in Americans. Am J Addict 23(4):371-377"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39373343/"
+    title: "Kaufman MJ et al. (2024). Long-term AAS use and cognition in middle-aged men. Am J Drug Alcohol Abuse 50(5):630-641"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 16
 ---
@@ -89,8 +109,15 @@ sidebar:
 
 Van Wagoner 等（2017）购买 44 种网上标榜为 SARM 的产品。仅 23 种（52%）含 SARM（ostarine、LGD-4033 或 andarine）。另 17 种（39%）含其他未获批药物，包括 ibutamoren、GW501516 与 SR9009。4 种（9%）未检出活性成分，11 种（25%）含未列成分，仅 18 种（41%）含量与标签相符。
 
+- **Kanayama 等（2015）。** 24 名既往长期 AAS 使用者 vs 36 名非使用举重者的横断面比较。19 名未治疗既往使用者睾丸体积更小、血清睾酮更低；5 人戒断 3–26 个月后睾酮仍 <200 ng/dL。IIEF 性欲分更低；7/24（29%）在 AAS 戒断期有重性抑郁发作（其中 4 人既往无 MDD）。2 人即使充分 TRT 仍未能恢复正常性欲/勃起。作者将 AAS 戒断性腺减退框为常见、常持久且病态——属**危害/恢复证据**，非周期指南。**无方案用量**（PMID: 25598171）。
+- **Pope 等（2014）。** 由青少年调查起病年龄分布建模美国 13–50 岁终身 AAS 使用：约 290–400 万人，其中约 100 万估计经历过 AAS 依赖。以美国依赖规模估计补充 Sagoe 全球患病率（PMID: 24112239）。
+- **Kaufman 等（2024）。** 76 名中年举重者 CANTAB 认知（51 名累计 AAS ≥2 年史 vs 25 名非使用者）：校正后视觉空间、言语记忆、情绪识别或执行任务无显著组间差异。与作者既往较年轻队列视觉空间损害信号对照——年龄/队列修饰重要；仍属观察性。**无方案用量**（PMID: 39373343）。
+
+- **Warrier 等（2024）。** 运动表现增强药物的系统综述/荟萃伞形综述（27 篇，覆盖 AAS、GH、肌酸、rHuEPO、大麻；**无**合格的 SARM 或 ACE 抑制剂 SR/MA）。报告 AAS 力量增益（约 5–52%）与瘦组织增加并伴血脂紊乱；GH 改变身体组成但**无**明确力量/表现获益，并有水肿/疲劳/关节痛/腕管风险；抗阻训练期间肌酸可增加质量/力量/高强度表现且其合成中安全性较好；rHuEPO 提高 VO2max/功率但有严重心血管风险且表现获益证据有限；大麻可能损害而非增强表现。与本页伤害/产品成分焦点互补——**非**周期或剂量指南（PMID: 37688400）。
+
 ## 监管
 
+- **Khan 等（2022）。** SARM 相关肝毒性病例报告——与 Leciejewska/Nash 系列一致的单例信号。强化研究化学“SARM 堆叠”在任何批准适应症之外的已记录肝损伤风险。
 - **美国。** DEA 将合成代谢类固醇与睾酮列为附表 III 示例。FDA 称 SARM“未获 FDA 批准”，“目前不能合法作为膳食补充剂或药物在美国销售”，并常标为补充剂或“仅供研究”。FDA 列出的风险包括心梗或卒中、精神病、肝损伤与急性肝衰竭、不育与睾丸萎缩。2025 年 12 月致一网络卖家的警告信称，标榜为 SARM 的产品（含 LGD-4033、RAD-140、MK-677 与 S-23）虽有“不可供人食用”标签，仍属未批准新药。
 - **体育。** 本页未打开反兴奋剂清单。
 - 其他国家未核查。
@@ -105,6 +132,10 @@ Van Wagoner 等（2017）购买 44 种网上标榜为 SARM 的产品。仅 23 �
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| AAS 戒断后持久性腺减退/抑郁 | B | Kanayama 2015 |
+| 美国终身 AAS 约 290–400 万；依赖约 100 万估计 | B（建模） | Pope 2014 |
+| 中年 CANTAB 相对非使用者无明显缺损（观察性） | B | Kaufman 2024 |
+| AAS 增力量/瘦组织伴血脂伤害；伞形综述无 SARM SR | B | Warrier 2024 |
 | 非医疗 AAS 使用在全球常见 | B | Sagoe 2014 |
 | 长期 AAS 使用与心功能异常及冠脉斑块相关 | B | Baggish 2017 |
 | SARM 导致肝损伤 | E/B（病例报告与系列） | Vignali 2023；Leciejewska 2024；Nash 2024 |

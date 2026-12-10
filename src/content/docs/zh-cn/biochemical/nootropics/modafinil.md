@@ -45,6 +45,14 @@ sources:
     title: "Battleday RM, Brem AK (2015). Modafinil for cognitive neuroenhancement in healthy non-sleep-deprived subjects: a systematic review. Eur Neuropsychopharmacol 25(11):1865-81"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32593791/"
+    title: "Caldwell JL et al. (2020). Differential modafinil effects on low- vs high-performers during total sleep deprivation. Pharmacol Biochem Behav 196:172968"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/20416377/"
+    title: "Repantis D et al. (2010). Modafinil and methylphenidate for neuroenhancement in healthy individuals: systematic review. Pharmacol Res 62(3):187-206"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/32709551/"
     title: "Roberts CA et al. (2020). How effective are pharmaceuticals for cognitive enhancement in healthy adults? Meta-analyses of modafinil, methylphenidate and d-amphetamine. Eur Neuropsychopharmacol 38:40-62"
     accessed: "2026-12-10"
@@ -67,6 +75,14 @@ sources:
     type: "primary"
   - url: "https://clinicaltrials.gov/search?term=modafinil"
     title: "ClinicalTrials.gov search: modafinil (228 records on 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/10923755/"
+    title: "Caldwell JA et al. (2000). Modafinil for sustaining alertness/performance of aviators: helicopter simulator DBPC. Psychopharmacology (Berl) 150(3):272-82"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15460629/"
+    title: "Caldwell JA et al. (2004). Modafinil effects on F-117 simulator performance/mood during 37 h wakefulness. Aviat Space Environ Med 75(9):777-784"
     accessed: "2026-12-10"
     type: "primary"
 sidebar:
@@ -94,6 +110,7 @@ Battleday 和 Brem（2015）描述莫达非尼直接提高皮层儿茶酚胺，�
 
 ## 健康人群中的人体证据
 
+- **Repantis 等（2010）。** 健康人用莫达非尼与哌甲酯做神经增强的系统综述/荟萃。作者结论公众预期超过试验结果：哌甲酯改善记忆但其他增强证据不一致；莫达非尼改善充分休息者的注意，并在睡眠剥夺下相对安慰剂更好维持清醒/记忆/执行功能——但重复给药不能防止更长睡眠剥夺中的认知恶化，并可能促成过度自信。与后来 Caldwell 2020 表现者分层工作并列的经典清醒综合。
 - **Battleday 和 Brem（2015）**综述了 1990–2014 年在睡眠充足的健康人中的原始研究。用基础测试时，多数研究显示执行功能改善，但只有一半显示注意力或学习记忆改善，少数报告发散性创造思维变差。用更复杂的评估时，对注意力、执行功能和学习的作用更一致。
 - **Roberts 等（2020）**对睡眠充足健康成人的急性安慰剂对照研究做了荟萃分析：莫达非尼 14 项研究（64 个效应量），总体效应很小（SMD = 0.12，p = .01），主要来自记忆更新（SMD = 0.28）。作者认为效应小，且来自不反映真实使用情况的实验；用户认为效果显著的看法“目前没有证据支持”。
 - **Marraccini 等（2016）**汇总了包括莫达非尼在内的处方兴奋剂对处理速度、决策、计划和固着的研究。论文标题把问题表述为“增强还是损害”。
@@ -110,6 +127,10 @@ Franke 等（2014）综述了健康人为增强认知用药的调查，患病率
 - **欧盟。** 2010 年 7 月 22 日，EMA 建议含莫达非尼药品只用于发作性睡病相关嗜睡，删除了特发性嗜睡症、OSA 和轮班工作睡眠障碍适应症，理由是精神和皮肤反应、“大量超说明书使用和滥用可能”。当时该药在 21 个欧洲国家获得许可。
 - **其他地区**（英国、澳大利亚、泰国、中国）本页未核查；个人携带进口数量的规定因国而异。
 
+- **Caldwell 等（2004）。** 10 名空军 F-117 飞行员 37 小时持续清醒的准实验单盲交叉平衡研究。莫达非尼减弱 8 项模拟机动中 6 项的表现下降（飞行精度大致维持在基线 15–30% 内，无药时下降可达 60–100%）；改善精力/警觉/信心自评并降低抑郁/愤怒自评，约 24–32 小时清醒后获益最明显。与 2000 年直升机模拟 Caldwell 工作互补——仍属睡眠剥夺表现证据，非休息态促智。**无方案用量**（PMID: 15460629）。
+
+- **Caldwell 等（2000）。** 六名飞行员约 40 小时持续清醒的双盲安慰剂对照直升机模拟器研究：莫达非尼相对安慰剂减弱若干飞行机动上的睡眠剥夺损害、降低慢波 EEG 活动、减轻自评情绪/警觉问题，最明显获益在夜间/清晨昼夜低谷；副作用包括眩晕、恶心与头晕（可能与运动/模拟器相关）。属**睡眠剥夺表现**路径——补充 Repantis/Battleday 健康清醒神经增强综合，非清醒“聪明药”证明（PMID: 10923755）。**无用量。**
+
 ## 争议与风险
 
 - **效应小，名气大。** 睡眠充足人群的最佳汇总估计很小。多数试验是单次给药的实验室研究。
@@ -121,6 +142,8 @@ Franke 等（2014）综述了健康人为增强认知用药的调查，患病率
 
 | 声称 | 等级 | 依据 |
 | --- | --- | --- |
+| 莫达非尼减弱 37 小时清醒 F-117 模拟表现下降 | B/C | Caldwell 2004 |
+| 莫达非尼减弱睡眠剥夺飞行损害（极小 n） | C | Caldwell 2000 |
 | 改善发作性睡病、OSA 和轮班工作障碍的觉醒 | A | 说明书汇总的获批试验 |
 | 改善睡眠充足健康成人的认知 | A，效应小 | Roberts 2020 荟萃分析（SMD 0.12） |
 | 通过阻断 DAT 升高脑内多巴胺 | B（人体 PET，样本小） | Volkow 2009 |

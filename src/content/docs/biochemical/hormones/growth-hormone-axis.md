@@ -27,6 +27,14 @@ sources:
     title: "Rudman D et al. (1990). Effects of human growth hormone in men over 60 years old. N Engl J Med 323(1):1-6"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39371653/"
+    title: "Dutta D et al. (2024). GH therapy in MASLD: systematic review and meta-analysis of RCTs. Indian J Endocrinol Metab 28(4):336-342"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18940879/"
+    title: "Mekala KC, Tritos NA (2009). rhGH therapy in adult obesity: meta-analysis. J Clin Endocrinol Metab 94(1):130-7"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/17227934/"
     title: "Liu H et al. (2007). Systematic review: the safety and efficacy of growth hormone in the healthy elderly. Ann Intern Med 146(2):104-15"
     accessed: "2026-12-10"
@@ -59,6 +67,14 @@ sources:
     title: "Ho KK et al. (2023). Physiology of GH in adults: translational journey to GH replacement. J Endocrinol 257(2)"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35158212/"
+    title: "Dutta D et al. (2022). Long-acting GH in adult GH deficiency: SR/MA of efficacy and safety. Diabetes Metab Syndr 16(2):102421"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/12425705/"
+    title: "Blackman MR et al. (2002). GH and/or sex steroids in healthy aged adults: RCT. JAMA 288(18):2282-2292"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 14
 ---
@@ -77,6 +93,8 @@ Growth hormone (GH) from the pituitary drives production of insulin-like growth 
 ## History
 
 - **Rudman et al. (1990).** In men over 60 with low IGF-1, six months of GH raised IGF-1 to youthful levels and was accompanied by an 8.8% increase in lean body mass, a 14.4% decrease in adipose tissue and a 1.6% increase in lumbar bone density. The authors attributed part of age-related body change to reduced GH.
+- **Dutta et al. (2024).** Systematic review/meta of RCTs of GH therapy in MASLD (3 RCTs, 120 patients). After ~6 months, GH produced greater percent reduction in intrahepatic lipid on MRS and greater VAT-area reduction on DXA vs placebo, with expected IGF-1 rises. Disease-specific metabolic signal in a specialised indication lane — **not** an anti-aging GH endorsement; Liu 2007’s “cannot be recommended as antiaging therapy” still stands for healthy older adults. **No regimen amounts reproduced.**
+- **Mekala and Tritos (2009).** Meta-analysis of rhGH in adult obesity: modest fat-mass and visceral-adipose reductions and lean-mass gains without meaningful weight loss; lipid shifts favourable on average; fasting glucose/insulin rose in shorter studies; arthralgias, edema and paresthesias more common. Body-composition pharmacology — not longevity proof.
 - **Liu et al. (2007)** reviewed RCTs in healthy older people: GH gave small changes in body composition and higher rates of adverse events, and "cannot be recommended as an antiaging therapy".
 - **Liu et al. (2008)** found claims that GH enhances physical performance "are not supported"; it may raise lean mass without improving strength, and may worsen exercise capacity.
 - **Perls, Reisman and Olshansky (2005)** set out the clinical and legal problems of providing GH for "antiaging".
@@ -102,6 +120,8 @@ GH-releasing hormone analogues and secretagogues are filed under peptides: [tesa
 - Long-term malignancy surveillance standards outside labeled deficiency
 - Secretagogue/peptide marketing vs labeled somatropin evidence ([tesamorelin](/peptides/tesamorelin/) is a different indication lane)
 
+- **Dutta et al. (2022).** Meta-analysis of long-acting (weekly) GH vs daily GH/placebo in **adult GH deficiency** (5 studies; n=648; 24–34 weeks). Lean and fat mass changes were comparable vs daily GH; visceral adipose tissue was lower and gynoid fat slightly higher with long-acting GH in their models; adverse-event rates not clearly increased. **Labelled AGHD formulation comparison** — not an anti-aging or wellness GH endorsement (PMID: 35158212).
+
 ## Controversies and risks
 
 - **Anti-aging clinics vs the law.** Selling GH for "low IGF-1" or "age management" without an approved indication falls under 333(e).
@@ -112,6 +132,8 @@ GH-releasing hormone analogues and secretagogues are filed under peptides: [tesa
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Long-acting GH ≈ daily GH on body composition in AGHD | A/B | Dutta 2022 |
+| GH±sex steroids raise LBM/lower fat; AEs frequent (healthy elderly RCT) | A | Blackman 2002 |
 | GH improves body composition modestly in healthy older adults | A, small effect | Liu 2007 |
 | GH is a beneficial anti-aging therapy | A, not supported | Liu 2007 |
 | GH enhances athletic performance | A, not supported | Liu 2008 |

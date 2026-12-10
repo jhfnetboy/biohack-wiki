@@ -28,6 +28,10 @@ sources:
     title: "Writing Group for the WHI Investigators; Rossouw JE et al. (2002). Risks and benefits of estrogen plus progestin in healthy postmenopausal women: principal results from the WHI RCT. JAMA 288(3):321-33"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38691368/"
+    title: "Manson JE et al. (2024). The Women's Health Initiative randomized trials and clinical practice: a review. JAMA 331(20):1748-1760"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/24084921/"
     title: "Manson JE et al. (2013). Menopausal hormone therapy and health outcomes during the intervention and extended poststopping phases of the WHI randomized trials. JAMA 310(13):1353-68"
     accessed: "2026-12-10"
@@ -64,6 +68,18 @@ sources:
     title: "Hodis HN et al. (2016). Vascular effects of early vs late postmenopausal estradiol (ELITE). N Engl J Med 374(13):1221-31"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38653905/"
+    title: "Chlebowski RT et al. (2024). Randomized trials of estrogen-alone and breast cancer incidence: a meta-analysis. Breast Cancer Res Treat 206(1):177-184"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36727752/"
+    title: "Chlebowski RT et al. (2023). WHI randomised trials of menopausal hormone therapy and breast cancer: findings in context. Menopause 30(4):454-461"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32721007/"
+    title: "Chlebowski RT et al. (2020). MHT and breast cancer incidence/mortality: long-term WHI follow-up. JAMA 324(4):369-380"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 11
 ---
@@ -81,6 +97,9 @@ Menopausal hormone therapy (MHT, often called HRT) uses estrogen, with a progest
 | What changed in US labels? | Most boxed-warning risk statements (CVD, breast cancer, dementia) removed from 2025–2026; endometrial cancer warning for estrogen alone kept. | FDA |
 
 ## Human evidence
+- **Chlebowski et al. (2024).** Meta-analysis of 10 randomised trials of estrogen-alone vs placebo (14,282 participants; 591 incident breast cancers). Overall RR 0.77 (95% CI 0.65–0.91; p=0.002) favouring lower breast-cancer incidence with estrogen-alone — aligning with WHI CEE-alone direction and contrasting many observational cohort findings. Supports formulation/regimen-aware reading of WHI (estrogen-alone after hysterectomy ≠ estrogen+progestin). **Not** a longevity or cancer-prevention indication for asymptomatic women.
+- **Manson et al. (2024).** JAMA clinical-practice review of WHI randomised trials: oral CEE+MPA (or CEE alone after hysterectomy) is **not** supported for preventing CVD, dementia or other chronic diseases; hormone therapy **is** effective for moderate-to-severe vasomotor and other menopausal symptoms. Benefits in early menopause plus lower adverse-effect rates vs later start support initiation before age 60 for symptomatic women without contraindications. WHI also does **not** support routinely recommending calcium+vitamin D for fracture prevention in all postmenopausal women. Contemporary practice framing — not a longevity indication.
+
 
 - **ELITE (Hodis et al. 2016).** Early vs late postmenopausal estradiol: CIMT progression slowed vs placebo when started &lt;6 years after menopause (0.0044 vs 0.0078 mm/year, P=0.008); no benefit when started ≥10 years after menopause (interaction P=0.007). Supports the timing hypothesis for a vascular intermediate endpoint — not a WHI-scale clinical-event trial.
 - **WHI estrogen plus progestin (2002).** After a mean 5.2 years, the trial was stopped because invasive breast cancer crossed its stopping boundary and the global index showed risks exceeding benefits. Hazard ratios: CHD 1.29 (1.02–1.63), breast cancer 1.26 (1.00–1.59), stroke 1.41 (1.07–1.85), pulmonary embolism 2.13 (1.39–3.25), colorectal cancer 0.63 (0.43–0.92), hip fracture 0.66 (0.45–0.98), total mortality 0.98 (0.82–1.18).
@@ -89,6 +108,10 @@ Menopausal hormone therapy (MHT, often called HRT) uses estrogen, with a progest
 - **NAMS 2022.** The position statement calls hormone therapy "the most effective treatment" for vasomotor symptoms and the genitourinary syndrome of menopause, says it prevents bone loss and fracture, and that risks differ by type, dose, duration, route, timing and progestogen use. For women under 60 or within 10 years of menopause without contraindications, it considers benefits favourable. Nappi (2022) summarised it as "no news is good news".
 
 On 10 December 2026, ClinicalTrials.gov returned 5,728 records for "menopausal hormone therapy".
+
+- **Chlebowski et al. (2020; WHI long-term BC).** Cumulative >20-year median follow-up of the two WHI MHT trials (27,347 women). Prior randomized CEE alone (hysterectomy) associated with **lower** breast-cancer incidence (HR 0.78, 0.65–0.93) and **lower** breast-cancer mortality (HR 0.60, 0.37–0.97) vs placebo. Prior randomized CEE+MPA (with uterus) associated with **higher** incidence (HR 1.28, 1.13–1.45) and no significant difference in breast-cancer mortality (HR 1.35, 0.94–1.95). Landmark long-horizon RCT confirmation of the estrogen-alone vs estrogen+progestin discordance — **not** a longevity indication. **No regimen amounts** (PMID: 32721007).
+
+- **Chlebowski et al. (2023).** Contextual review of WHI randomised MHT trials vs observational cohorts on breast cancer: notes discordance — cohorts often link both estrogen-alone and estrogen+progestin to higher incidence, while WHI found estrogen+progestin increases incidence (persisting ~two decades in their framing) whereas estrogen-alone after hysterectomy **decreased** breast-cancer incidence and mortality. Authors review ~30 commentaries challenging WHI and respond point-by-point; conclude women considering estrogen+progestin for vasomotor symptoms should understand breast-cancer risk (PMID: 36727752). Complements Chlebowski 2024 estrogen-alone meta and Manson WHI summaries on this page — **not** a longevity indication.
 
 ## Regulation
 
@@ -114,9 +137,12 @@ On 10 December 2026, ClinicalTrials.gov returned 5,728 records for "menopausal h
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| WHI >20y: CEE alone ↓ BC incidence/mortality; CEE+MPA ↑ incidence | A | Chlebowski 2020 |
+| WHI vs cohorts: E-alone ↓ BC; E+P ↑ BC (contextual review) | A/B | Chlebowski 2023 |
 | Most effective treatment for vasomotor symptoms | A | NAMS 2022 (RCT evidence) |
 | Estrogen plus progestin increases breast cancer risk | A | WHI 2002; Manson 2013 |
 | Prevents fractures | A | WHI 2002; NAMS 2022 |
+| Estrogen-alone lowers breast cancer incidence (RCT meta) | A | Chlebowski 2024 |
 | No effect on long-term all-cause mortality overall | A | Manson 2017 |
 | More favourable when started under 60 or within 10 years | A, subgroup analyses | Manson 2013, 2017; NAMS 2022 |
 
