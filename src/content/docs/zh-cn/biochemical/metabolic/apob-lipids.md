@@ -88,7 +88,7 @@ sidebar:
 - **Sniderman 等（2024）。** 无基线 CVD 的英国生物银行成人（n=293,876；中位随访约 11 年；约 2 万新发 ASCVD）。ApoB 与 LDL-C/non-HDL-C 高度相关，但在固定传统脂质分层下仍有**宽范围**；高 vs 低 apoB 分层 10 年 ASCVD 率有意义差异。校正 LDL-C、non-HDL-C 或甘油三酯（及 HDL-C）后残差 apoB 仍预测事件；纳入 apoB 后这些脂质残差**不再**显著。作者结论：LDL-C/non-HDL-C/TG 不是 apoB 的充分临床代理。
 - **Richardson 等（2020）。** 多变量孟德尔随机化（UK Biobank 脂质 GWAS → CARDIoGRAMplusC4D CHD）：单变量见 LDL-C、甘油三酯与 apoB 信号；多变量 MR 中**仅 apoB 保留稳健 CHD 效应**，LDL-C 估计翻转/减弱、甘油三酯变弱。支持该框架下 apoB 颗粒数作为主要因果脂质性状（作者亦指出性状相关限制）。
 - **Glavinovic 等（2022）。** 生理学综述解释 apoB 为何可优于 LDL-C 与 non-HDL-C：LDL 颗粒通常主导致动脉粥样硬化颗粒数；甘油三酯与 LDL-C 浓度可能掩盖该关系；决定 VLDL/LDL 颗粒数 vs 每粒胆固醇质量的机制造成不一致——这是 apoB 预测优势的基础（异常 β 脂蛋白血症等特例除外）。
-- **Sehayek 等（2025）。** apoB、LDL-C 与非 HDL-C 作为 CV 风险标志的系统综述。
+- **Sehayek 等（2025）。** 系统综述 15 项不一致分析（593 354 人），比较 apoB（或 LDL 颗粒数）vs LDL-C/non-HDL-C，含他汀治疗与否人群。apoB 在 9/9 研究优于 LDL-C；LDL-P 在 2/3 优于 LDL-C；总体 apoB 在 7 项中比 non-HDL-C 更准（1 项相当，1 项偏向 non-HDL-C）。作者结论：LDL-C 与 non-HDL-C 均非 apoB 的充分临床替代——支持 apoB 作为颗粒数风险主指标，**不是**消费者“优化方案”。
 - 结局背景：[icosapent ethyl](/zh-cn/biochemical/metabolic/omega-3/) 在 REDUCE-IT 降低事件；混合高剂量 omega-3 CA 在 STRENGTH 未降低——甘油三酯相关策略具有制剂特异性。
 
 ## 未决问题
