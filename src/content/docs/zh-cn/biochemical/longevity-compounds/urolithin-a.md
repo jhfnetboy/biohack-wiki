@@ -72,7 +72,7 @@ sidebar:
 > 本页为英文条目的中文镜像，核心数据与来源与英文版一致。作为线粒体自噬激活剂销售的肠道来源代谢物：中老年肌肉耐力与力量 RCT，以及主要终点显示与未显示之处。
 
 
-Urolithin A is a metabolite produced by some gut microbiomes from ellagitannins (e.g. pomegranate). Commercial products deliver it directly as a "mitophagy activator." Randomised trials report muscle and biomarker effects; lifespan claims are not established. This page covers those trials. 本页不提供剂量.
+尿石素 A 是部分肠道微生物群由鞣花单宁（如石榴）产生的代谢物。商业产品直接递送它作为“线粒体自噬激活剂”。随机试验报告肌肉与生物标志效应；寿命声称尚未确立。本页覆盖这些试验。本页不提供剂量。
 
 ## 一览
 
@@ -106,7 +106,7 @@ On 10 December 2026, ClinicalTrials.gov listed 68 records for "urolithin A".
 
 ## 局限
 
-不提供剂量、品牌 as recommendations, or microbiome "hacks".
+不提供剂量、品牌推荐或微生物组“窍门”。
 
 ## 未决问题
 

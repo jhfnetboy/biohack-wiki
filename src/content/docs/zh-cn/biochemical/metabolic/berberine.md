@@ -25,6 +25,10 @@ sources:
     title: "Liang Y et al. (2019). Effects of berberine on blood glucose in T2DM: systematic review and meta-analysis. Endocr J 66(1):51-63"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37598753/"
+    title: "Zhao JV et al. (2023). Berberine on glycemic and insulin-related traits: SR/MA of RCTs (sex-specific). J Nutr 153(10):2939-2950"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/36467075/"
     title: "Xie W et al. (2022). Glucose-lowering effect of berberine on T2DM: systematic review and meta-analysis. Front Pharmacol 13:1015045"
     accessed: "2026-12-10"
@@ -77,6 +81,7 @@ sidebar:
 - **Xie 等（2022）。** 另一项 T2DM 系统评价按基线 FPG/HbA1c 分层关注降糖；本页未重提全部森林图数值。
 - **Liu 等（2025）。** 安慰剂对照 RCT 的代谢综合征组分：甘油三酯 WMD −0.367 mmol/L，FPG −0.515，腰围 −3.27 cm；HDL-C 与血压无显著效应。亦降低 LDL-C、总胆固醇、BMI 与 2 小时 OGTT。汇总安全性中不良事件相对安慰剂无显著差异。
 - **Nazari 等（2024）。** 伞状荟萃：小檗碱与更低 FBG、HbA1c、HOMA-IR、胰岛素及炎症标记（IL-6、TNF-α、CRP）相关——有用综合，仍受底层试验质量限制。
+- **Zhao 等（2023）。** 20 项 RCT（n=1,761）：相对对照，黄连素降低空腹血糖、HbA1c、空腹胰岛素、HOMA-IR 与餐后 2 小时血糖。探索性性别/糖尿病/族裔亚组提示女性、糖尿病人群与亚洲队列空腹血糖与 HOMA-IR 信号更大——**性别分层试验少**，作者呼吁重复。互补干预框架，非已批准糖尿病药。
 
 截至 2026-12-10，ClinicalTrials.gov 检索 “berberine” 列出 136 条记录。
 

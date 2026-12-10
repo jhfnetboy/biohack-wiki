@@ -110,7 +110,7 @@ Metformin hydrochloride products are indicated as adjuncts to diet and exercise 
 
 ## 局限
 
-不提供剂量, "anti-aging protocols", or advice to take metformin without diabetes care.
+不提供剂量、“抗衰老方案”，或在无糖尿病照护下自行服用二甲双胍的建议。
 
 ## 另见
 

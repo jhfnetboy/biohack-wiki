@@ -282,3 +282,5 @@ Post-merge deepen continuing on `enrich/biochem-longevity`. Gaps (citicoline, li
 - 2026-12-10 19:37 Asia/Bangkok: Ketone esters Bonnechère 2026 cognition meta (PMID 42063954), Graybeal 2025, Stubbs 2025 OA null pilot (no grams); nicotine Heishman 2010; CALERIE Dorling expand EN+ZH.
 
 - 2026-12-10 19:38 Asia/Bangkok: apoB Sniderman 2024 UKB residual detail + Richardson 2020 multivariable MR (PMID 32203549); spermidine/metformin/rapamycin/urolithin ZH English cleanup.
+
+- 2026-12-10 19:39 Asia/Bangkok: Berberine Zhao 2023 sex-specific meta (PMID 37598753); acarbose Strong 2022 rapamycin+acarbose ITP combo (PMID 36179270); ZH metformin/rapamycin/urolithin limits polish.
