@@ -23,6 +23,10 @@ sources:
     title: "Szigeti B et al. (2021). Self-blinding citizen science to explore psychedelic microdosing. eLife 10:e62878"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/38387698/"
+    title: "Szigeti B, Heifets BD (2024). Expectancy effects in psychedelic trials. Biol Psychiatry Cogn Neurosci Neuroimaging 9(5):512-521"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/42593636/"
     title: "Meshkat S et al. (2026). Psychedelic microdosing psychological outcomes in healthy adults: systematic review and meta-analysis. CNS Drugs 40(10):1369-1393"
     accessed: "2026-12-10"
@@ -80,6 +84,8 @@ Microdosing means taking repeated doses of a psychedelic, usually LSD or psilocy
 | Legal? | LSD is Schedule I in the US; Australian access is limited to psychiatrist-prescribed psilocybin for one indication. | DEA, TGA |
 
 ## Human evidence
+- **Szigeti & Heifets (2024).** Narrative review of expectancy effects across micro- and macrodose psychedelic trials: as psychoactive intensity rises, classic double-blinding becomes harder; public enthusiasm may inflate measured benefits via positive expectancy. Frames expectancy as a measurable physiological/psychological process that can interact with drug effects — reinforces why citizen-science microdosing “improvements” that match placebo (Szigeti 2021/2023) are methodologically central, not side notes.
+
 
 - **Meshkat et al. (2026).** Systematic review/meta-analysis of psychedelic microdosing psychological outcomes in healthy/non-clinical adults (24 studies, 3 681 participants; 6 in meta-analyses). RCTs of psilocybin and LSD microdosing showed subjective/neurophysiological effects but **minimal impact on cognition, creativity or sustained mood**. Pooled RCT estimates for depressive symptoms, anxiety and stress did not clearly favour microdosing over control (e.g. depression SMD −0.19, −0.56 to 0.19). Observational studies looked more positive — authors attribute much of that to expectancy/lifestyle. Adverse-event risks similar between arms. Conclusion: no consistent immediate benefit for depression/anxiety/stress in healthy adults; larger RCTs needed.
 - **Szigeti et al. (2021)**, a "self-blinding" citizen-science trial, gave participants online instructions to add placebo control to their own microdosing. Completed by 191 people, it was described as the largest placebo-controlled psychedelic trial to date. All psychological outcomes improved over 4 weeks in the microdose group, but the placebo group improved too, with no significant between-group differences. Small acute differences (mood, energy, creativity) could be explained by participants breaking blind. The authors concluded that anecdotal benefits "can be explained by the placebo effect".
