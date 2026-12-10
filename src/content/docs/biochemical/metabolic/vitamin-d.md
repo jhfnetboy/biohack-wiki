@@ -66,6 +66,10 @@ sources:
     title: "Bolland MJ et al. (2018). Vitamin D supplementation and musculoskeletal health: SR/MA and trial sequential analysis. Lancet Diabetes Endocrinol 6(11):847-858"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25093621/"
+    title: "Bolland MJ et al. (2014). Differences in overlapping meta-analyses of vitamin D and falls. J Clin Endocrinol Metab 99(11):4265-4273"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -105,6 +109,8 @@ Prescription vitamin D analogues and deficiency treatment are separate from the 
 - Cancer-death secondary signals — hypothesis-generating, not primary wins
 - Practical testing intervals vs population supplementation policies
 
+- **Bolland et al. (2014).** Methodological dissection of why an Endocrine Society meta-analysis concluded vitamin D+calcium reduced falls while an overlapping analysis found null effects for vitamin D ± calcium. Of 25 shared trials, 14 (56%) results differed due to subsetting falls/participants, completer-only analyses, imputed fracture-based falls, adjusted vs raw estimates, and multi-arm/factorial handling. Essential caution when citing “vitamin D prevents falls” metas — complements Bolland 2018 musculoskeletal futility. **No IU regimens** (PMID: 25093621).
+
 - **Bolland et al. (2018).** Systematic review/meta and trial-sequential analysis of vitamin D vs control for musculoskeletal outcomes (81 RCTs; n=53,537). Pooled RR ≈1.00 for total fracture, ≈1.11 for hip fracture (not significant), ≈0.97 for falls; BMD differences clinically trivial. High- vs low-dose contrasts and higher-dose subgroups were similarly null; futility boundaries were crossed for total fracture and falls. Authors conclude little justification for vitamin D supplements to maintain/improve musculoskeletal health in this evidence base — complements VITAL/LeBoff fracture nulls (PMID: 30293909). **No IU regimens reproduced.**
 
 ## Controversies
@@ -117,6 +123,7 @@ Prescription vitamin D analogues and deficiency treatment are separate from the 
 
 | Claim | Grade | Basis |
 | --- | --- | --- |
+| Overlapping vit D–falls metas disagree from analytic choices | B (methods) | Bolland 2014 |
 | Vitamin D prevents fractures/falls or meaningfully raises BMD | A, not supported | Bolland 2018 |
 | Supplemental vitamin D prevents cancer in generally healthy adults | A, not supported | VITAL 2019 |
 | D-Health: vitamin D prevents cancer incidence | A, not supported | Neale 2025 |

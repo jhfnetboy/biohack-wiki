@@ -95,6 +95,8 @@ Nicotine stimulates nicotinic acetylcholine receptors and is sometimes discussed
 
 On 10 December 2026, ClinicalTrials.gov listed **254** records for "nicotine cognition" (broad search; most are smoking-cessation or disease-context trials, not consumer nootropic protocols).
 
+- **Gandelman et al. (2018).** Narrative review proposing nAChR agonists (including nicotine) as candidates for late-life depression, where mood and cognition often fail to remit fully on standard antidepressants. Summarises preclinical/early clinical mood signals, older-adult cognition literature, and fMRI effects on default-mode, central-executive and salience networks that may counter depression-related connectivity patterns. Calls for trials on mood, cognition and network dynamics — **hypothesis-generating**, not an endorsement of recreational nicotine or never-smoker “enhancement” (PMID: 28859996).
+
 - **Hartmann-Boyce et al. (2018) — Cochrane NRT.** High-certainty synthesis: licensed nicotine replacement forms (gum, patch, nasal spray, inhalator, oral tablets/lozenges) increase long-term quit success vs control (pooled RR ~1.55; ~50–60% relative increase in quitting). Effect largely independent of behavioural-support intensity; site irritation common, rare non-ischaemic chest pain/palpitations noted. **Labelled smoking-cessation evidence** — orthogonal to never-smoker cognition pilots (Newhouse/Majdi) and not an endorsement of recreational nicotine (PMID: 29852054).
 
 ## Mechanism notes

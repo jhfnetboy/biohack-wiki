@@ -66,6 +66,10 @@ sources:
     title: "Bolland MJ et al. (2018). Vitamin D supplementation and musculoskeletal health: SR/MA and trial sequential analysis. Lancet Diabetes Endocrinol 6(11):847-858"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/25093621/"
+    title: "Bolland MJ et al. (2014). Differences in overlapping meta-analyses of vitamin D and falls. J Clin Endocrinol Metab 99(11):4265-4273"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 10
 ---
@@ -102,6 +106,8 @@ sidebar:
 - 癌症死亡次要信号——假设生成，非主要胜出
 - 实用检测间隔 vs 人群补充政策
 
+- **Bolland 等（2014）。** 方法学剖析：为何内分泌学会荟萃结论维生素 D+钙降低跌倒，而重叠分析对维生素 D±钙呈阴性。25 项共享试验中 14 项（56%）结果因跌倒/受试者子集、仅完成者分析、由骨折数据填补跌倒、校正 vs 原始估计及多臂/析因处理而不同。引用“维生素 D 防跌倒”荟萃时的必要审慎——与 Bolland 2018 骨骼肌肉无效边界互补。**无 IU 方案**（PMID: 25093621）。
+
 - **Bolland 等（2018）。** 维生素 D vs 对照对肌肉骨骼结局的系统综述/荟萃与序贯分析（81 项 RCT；n=53,537）。总骨折汇总 RR ≈1.00，髋部骨折 ≈1.11（不显著），跌倒 ≈0.97；骨密度差异临床可忽略。高剂量 vs 低剂量及较高剂量亚组同样阴性；总骨折与跌倒达到无效边界。作者结论：该证据库几乎不支持用维生素 D 补充维持/改善肌肉骨骼健康——与 VITAL/LeBoff 骨折阴性互补（PMID: 30293909）。**不复述 IU 方案。**
 
 ## 争议
@@ -114,6 +120,7 @@ sidebar:
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
+| 重叠的维生素 D–跌倒荟萃因分析选择不一致 | B（方法学） | Bolland 2014 |
 | 维生素 D 预防骨折/跌倒或有意义提高 BMD | A，不支持 | Bolland 2018 |
 | 补充维生素 D 预防健康成人癌症 | A，不支持 | VITAL 2019 |
 | 补充维生素 D 预防主要 CVD（VITAL 主要） | A，不支持 | VITAL 2019 |
