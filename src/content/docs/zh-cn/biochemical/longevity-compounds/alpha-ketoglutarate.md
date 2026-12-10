@@ -98,6 +98,8 @@ Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with f
 | 人体长寿 RCT 已定论？ | 已打开来源中未确立。 | — |
 
 ## 证据
+- **Navakkode 等（2025）。** APP/PS1 阿尔茨海默模型小鼠：α-酮戊二酸报告改善突触可塑性缺陷——AKG 老年科学车道的额外**动物**机制/疾病模型信号。**不**确立人体认知或长寿获益；本页来源中 ABLE 仍为无已发表结局的方案。
+
 
 - **Asadi Shahmirzadi 等（2020）。** C57BL/6 小鼠中 CaAKG 与更长更健康生命及系统性炎症细胞因子降低相关；作者提出 IL-10 诱导参与获益。
 - **Rhoads 与 Anderson（2020）。** 预览讨论 AKG 作为调节小鼠衰老的代谢物。

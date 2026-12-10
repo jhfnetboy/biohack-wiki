@@ -100,9 +100,9 @@ Polyamine pathways intersect autophagy and translation control. Madeo et al. (20
 
 ## Human evidence detail
 
-Wirth 2018 was a small positive memory signal in at-risk older adults. - **Zou et al. (2025).** Ageing Research Reviews narrative synthesis of spermidine’s proposed memory/cognition-facilitating effects in aging and aging-related disorders. Useful map of mechanisms and preclinical/human signals; does **not** overturn SmartAge’s null primary cognition endpoint (Schwarz 2022) for SCD supplementation claims.
+- **Zou et al. (2025).** Ageing Research Reviews narrative synthesis of spermidine’s proposed memory/cognition-facilitating effects in aging and aging-related disorders. Useful map of mechanisms and preclinical/human signals; does **not** overturn SmartAge’s null primary cognition endpoint (Schwarz 2022) for SCD supplementation claims.
 
-- SmartAge (Schwarz 2022) was larger (n=100, 12 months, SCD) and **null on the primary mnemonic discrimination endpoint**, with balanced adverse events — a useful caution against over-reading early spermidine cognition enthusiasm. Schwarz 2018 primarily addressed safety/tolerability. Mechanistic fasting–autophagy papers (Hofer 2024) do not override these human cognition results.
+Wirth 2018 was a small positive memory signal in at-risk older adults. SmartAge (Schwarz 2022) was larger (n=100, 12 months, SCD) and **null on the primary mnemonic discrimination endpoint**, with balanced adverse events — a useful caution against over-reading early spermidine cognition enthusiasm. Schwarz 2018 primarily addressed safety/tolerability. Mechanistic fasting–autophagy papers (Hofer 2024) do not override these human cognition results.
 
 ## Controversies
 

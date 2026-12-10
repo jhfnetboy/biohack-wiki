@@ -104,6 +104,8 @@ Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with f
 AKG sits at the intersection of the TCA cycle, amino-acid metabolism and epigenetic cofactor chemistry (α-KG–dependent dioxygenases). Levels respond to fasting, exercise and aging (Asadi Shahmirzadi 2020 framing). Commercial interest followed the 2020 *Cell Metabolism* mouse paper and its preview (Rhoads and Anderson 2020).
 
 ## Key study detail — Asadi Shahmirzadi 2020
+- **Navakkode et al. (2025).** APP/PS1 Alzheimer-model mice: α-ketoglutarate reported to ameliorate synaptic-plasticity deficits — additional **animal** mechanism/disease-model signal in the AKG geroscience lane. Does **not** establish human cognitive or longevity benefit; ABLE remains a protocol without published outcomes on this page’s sources.
+
 
 | Item | Detail |
 | --- | --- |
