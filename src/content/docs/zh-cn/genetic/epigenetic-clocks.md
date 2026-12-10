@@ -1,0 +1,95 @@
+---
+title: "表观遗传时钟"
+titleZh: "表观遗传时钟"
+description: "估计生物学年龄的 DNA 甲基化时钟：Horvath 2013 渊源、关联证据、重编程实验，以及对消费级抗衰宣称的边界。"
+entityType: "topic"
+domain: "genetic"
+domains:
+  - "genetic"
+aliases:
+  - "DNA methylation age"
+  - "Horvath clock"
+  - "biological age"
+evidenceLevel: "B"
+layer: "observe"
+goals:
+  - extend
+maturity: "research"
+regulatoryStatus: "Research and laboratory tools. No FDA-approved epigenetic-clock diagnostic for guiding anti-aging treatment was found for this page as of 10 Dec 2026."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24138928/"
+    title: "Horvath S (2013). DNA methylation age of human tissues and cell types. Genome Biol 14(10):R115"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33268865/"
+    title: "Lu Y et al. (2020). Reprogramming to recover youthful epigenetic information and restore vision. Nature 588(7836):124-129"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42362890/"
+    title: "Jacques M et al. (2026). Meta-analysis of DNA methylation aging signatures in 17 human tissues. Nat Aging 6(7):1501-1515"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.who.int/publications/i/item/9789240030060"
+    title: "WHO (2021). Human genome editing: a framework for governance (context: editing ≠ clocks)"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://clinicaltrials.gov/api/v2/studies?query.term=epigenetic%20clock&countTotal=true&pageSize=1"
+    title: "ClinicalTrials.gov API v2 totalCount epigenetic clock (accessed 10 Dec 2026)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/23177740/"
+    title: "Hannum G et al. (2013). Genome-wide methylation profiles reveal quantitative views of human aging rates. Mol Cell 49(2):359-367"
+    accessed: "2026-12-10"
+    type: "primary"
+sidebar:
+  order: 18
+---
+
+表观遗传时钟用 CpG 位点估计“DNA 甲基化年龄”。它们是有力的研究生物标志物，也容易被包装成个人抗衰仪表盘。本页覆盖奠基工作与边界。
+
+## 一览
+
+| 问题 | 简答 | 证据 |
+| --- | --- | --- |
+| Founding multi-tissue clock | Horvath (2013) trained a pan-tissue methylation age predictor. | *Genome Biol* |
+| Animal reprogramming signal | Lu et al. (2020) reported OSK-driven recovery of youthful epigenetic information and vision in mice. | *Nature* |
+| ClinicalTrials.gov “epigenetic clock” | 57 studies listed on 10 Dec 2026. | API |
+| Clinical approved use to guide longevity drugs | None found for this page. | — |
+
+## 它们是什么
+
+Horvath (2013) showed that DNA methylation patterns track chronological age across many human tissues and cell types, enabling a multi-tissue “epigenetic clock.” Hannum et al. (2013) published a parallel blood-based methylation aging rate model. Later clocks emphasise morbidity, mortality, or pace of aging. Jacques et al. (2026) meta-analysed methylation aging signatures across 17 tissues—illustrating an active methods literature.
+
+## 关联证据支持什么
+
+Methylation age acceleration associates with some disease and mortality endpoints in observational studies (details vary by clock). That is **not** the same as proving that lowering a clock number extends human healthspan.
+
+## 重编程实验
+
+Lu et al. (2020) used partial reprogramming factors in mice to recover youthful epigenetic information and restore vision after injury—important mechanistic biology, not a consumer protocol.
+
+## 争议
+
+- Consumer “biological age” kits without validated clinical utility.
+- Confounding by cell-type composition.
+- Editing or drug claims that cite clocks without outcome trials.
+
+## 证据摘要
+
+| 主张 | 等级 | 依据 |
+| --- | --- | --- |
+| Methylation patterns track chronological age across tissues | B | Horvath 2013 |
+| Partial reprogramming can reverse some epigenetic age marks in mice | C | Lu 2020 |
+| Lowering a consumer clock score improves human lifespan | No evidence found | — |
+
+## 边界
+
+本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。
+
+## 另见
+
+- [Genetic overview](/zh-cn/genetic/)
+- [Hallmarks of aging](/zh-cn/goals/longevity/hallmarks-of-aging/)
+- [医疗免责声明](/zh-cn/disclaimer/)

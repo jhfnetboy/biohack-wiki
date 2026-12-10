@@ -1,0 +1,103 @@
+---
+title: "VeriChip and medical ID implants"
+titleZh: "VeriChip 与医用身份植入"
+description: "The first commercial implantable human RFID medical ID product: FDA Class II pathway, cloning research, ethics debates, and why it mattered for later grinders."
+entityType: "topic"
+domain: "cyborg"
+domains:
+  - "cyborg"
+aliases:
+  - "VeriChip"
+  - "VeriMed"
+  - "implantable medical ID"
+evidenceLevel: "B"
+layer: "augment"
+goals:
+  - restore
+maturity: "commercial"
+regulatoryStatus: "Implantable RF transponder systems for patient identification are Class II devices with special controls (21 CFR 880.6300; FDA guidance 10 Dec 2004). VeriChip-era products illustrated benefits and security limits."
+lastReviewed: "2026-12-10"
+status: "reviewed"
+sources:
+  - url: "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-880/subpart-G/section-880.6300"
+    title: "21 CFR 880.6300"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fda.gov/medical-devices/guidance-documents-medical-devices-and-radiation-emitting-products/implantable-radiofrequency-transponder-system-patient-identification-and-health-information-class-ii"
+    title: "FDA Class II Special Controls Guidance (10 Dec 2004)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/16929037/"
+    title: "Halamka J et al. (2006). Security implications of VeriChip cloning. JAMIA 13(6):601-7"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18802863/"
+    title: "Foster KR, Jaeger J (2008). Ethical implications of implantable RFID tags"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19042524/"
+    title: "Smith AD (2007). Evolution and acceptability of medical RFID implants among early users"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32164995/"
+    title: "Fram BR et al. (2020). Clinical primer when a patient has a hand microchip"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.networkworld.com/article/839113/network-security-wisconsin-law-bars-forced-rfid-implants.html"
+    title: "Network World (2006). Applied Digital / VeriChip chair comments on WI ban"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32426543/"
+    title: "Gangadharbatla H (2020). Broader embedded-tech acceptance"
+    accessed: "2026-12-10"
+    type: "secondary"
+sidebar:
+  order: 11
+---
+
+VeriChip was the emblematic early-2000s implantable RFID for patient identification—linking a unique code to a medical database. It normalised the idea of chips in people and simultaneously exposed security and ethics faults that still apply to lifestyle NFC implants.
+
+## At a glance
+
+| Topic | Point | Source |
+| --- | --- | --- |
+| Regulation | Class II implantable RF transponder systems; special controls guidance 10 Dec 2004 | eCFR; FDA |
+| Function | Passive implant stores ID code read by scanner to fetch records | 21 CFR 880.6300 |
+| Security | Easily spoofed; authors argue ID ≠ authentication; easy spoofing may reduce violent extraction incentives | Halamka 2006 |
+| Ethics | Privacy and coercive implantation concerns | Foster 2008 |
+| Early users | Survey work on acceptability among technology early adopters | Smith 2007 |
+
+## What the regulation covers
+
+§880.6300 describes a system with passive implanted transponder, inserter, and scanner. The implant holds a unique electronic identification code used to access patient identity and health information in a database—not a full EHR inside the glass capsule.
+
+## Security findings
+
+Halamka et al. (2006) showed VeriChip signals could be cloned: an attacker who scans or learns the serial can emulate the radio appearance. They recommended identification-only use, not access control, and noted a paradox that easy spoofing might reduce incentives for coercive removal.
+
+## Ethics and labour spillover
+
+Foster & Jaeger (2008) reviewed medical and proposed nonmedical uses, urging a national conversation before misuse. Network World (2006) recorded VeriChip leadership agreeing in principle with Wisconsin’s forced-implant ban while promoting voluntary medical uses—foreshadowing later [workplace microchipping](/cyborg/workplace-microchipping/) fights.
+
+## Continuity with grinders
+
+Hand surgeons still meet patients with web-space chips (Fram 2020). Lifestyle NFC products inherit the same physics and many of the same privacy questions without VeriMed’s clinical framing.
+
+## Evidence summary
+
+| Claim | Grade | Basis |
+| --- | --- | --- |
+| Implantable RF medical ID is a defined US device type | Regulatory | 21 CFR 880.6300 |
+| VeriChip-class tags are clonable over the air | B | Halamka 2006 |
+| Ethical risks include privacy and coercion | Documented | Foster 2008 |
+
+## Limits
+
+This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
+
+## See also
+
+- [RFID and NFC implants](/cyborg/rfid-nfc-implants/)
+- [Cyborg ethics and consent](/cyborg/cyborg-ethics/)
+- [Workplace microchipping](/cyborg/workplace-microchipping/)
+- [Medical disclaimer](/disclaimer/)
