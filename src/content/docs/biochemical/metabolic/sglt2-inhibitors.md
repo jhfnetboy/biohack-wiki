@@ -97,6 +97,22 @@ sources:
     title: "McMurray JJV et al. (2019). Dapagliflozin in HFrEF (DAPA-HF). N Engl J Med 381(21):1995-2008"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32970396/"
+    title: "Heerspink HJL et al. (2020). Dapagliflozin in CKD (DAPA-CKD). N Engl J Med 383(15):1436-1446"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36027570/"
+    title: "Solomon SD et al. (2022). Dapagliflozin in HFmrEF/HFpEF (DELIVER). N Engl J Med 387(13):1172-1174"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415602/"
+    title: "Wiviott SD et al. (2019). Dapagliflozin and CV outcomes in T2DM (DECLARE-TIMI 58). N Engl J Med 380(4):347-357"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28605608/"
+    title: "Neal B et al. (2017). Canagliflozin CV and renal events in T2DM (CANVAS Program). N Engl J Med 377(7):644-657"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -124,6 +140,11 @@ SGLT2 inhibitors ("flozins") make the kidney excrete more glucose in urine. Outc
 - **CREDENCE (Perkovic et al. 2019).** Canagliflozin vs placebo in type 2 diabetes with albuminuric chronic kidney disease: reduced the primary kidney composite (end-stage kidney disease, doubling of serum creatinine, or renal/CV death). Landmark labelled kidney-outcome trial for the class — details sit on the DailyMed/label pathway rather than a longevity claim.
 - **Neuen et al. (2019).** Systematic review and meta-analysis of SGLT2 inhibitors for preventing kidney failure in T2DM — class synthesis around CREDENCE-era evidence.
 - Class reviews spanning CANVAS, DECLARE-TIMI 58, CREDENCE and EMPA-REG discuss cardiorenal consistency and heterogeneity (Kluger 2018; Yu 2021).
+
+- **DAPA-CKD (Heerspink et al. 2020).** RCT of dapagliflozin vs placebo in 4,304 participants with CKD (eGFR 25–75; UACR 200–5000), with or without T2DM; stopped early for efficacy (median 2.4 years). Primary composite (≥50% sustained eGFR decline, ESKD, or renal/CV death): 9.2% vs 14.5% (HR 0.61, 0.51–0.72); kidney-specific composite HR 0.56; CV death or HF hospitalisation HR 0.71; all-cause death HR 0.69. Effects similar with/without diabetes. Landmark labelled CKD outcome trial beside CREDENCE/EMPA-KIDNEY — **not** longevity evidence. **No regimen amounts** (PMID: 32970396).
+- **DELIVER (Solomon et al. 2022).** RCT of dapagliflozin vs placebo in 6,263 patients with HF and LVEF >40% (median 2.3 years). Primary worsening HF or CV death: 16.4% vs 19.5% (HR 0.82, 0.73–0.92); worsening HF HR 0.79; CV death alone HR 0.88 (NS). Similar across LVEF ≥60% vs <60% and with/without diabetes; AE incidence similar. Complements EMPEROR-Preserved for HFmrEF/HFpEF labelled use. **No regimen amounts** (PMID: 36027570).
+- **DECLARE-TIMI 58 (Wiviott et al. 2019).** 17,160 T2DM patients with or at risk for ASCVD; median 4.2 years. Dapagliflozin met MACE noninferiority but did not significantly lower MACE (8.8% vs 9.4%; HR 0.93, 0.84–1.03); CV death or HF hospitalisation lower (4.9% vs 5.8%; HR 0.83), driven by HF hospitalisation (HR 0.73); renal composite HR 0.76. DKA and serious/discontinuation genital infections more common with dapagliflozin. Large CVOT shaping class HF-hospitalisation narrative. **No regimen amounts** (PMID: 30415602).
+- **CANVAS Program (Neal et al. 2017).** Integrated CANVAS + CANVAS-R (10,142 T2DM at high CV risk; mean ~188 weeks). Primary MACE lower with canagliflozin (26.9 vs 31.5 per 1000 patient-years; HR 0.86, 0.75–0.97). Albuminuria progression and a renal composite showed possible benefit but were not declared statistically significant under the prespecified testing sequence. Amputation risk higher (6.3 vs 3.4 per 1000 patient-years; HR 1.97), mostly toe/metatarsal — a class safety signal that shaped labelling. **No regimen amounts** (PMID: 28605608).
 
 - **EMPEROR-Preserved (Anker et al. 2021).** Double-blind RCT of empagliflozin vs placebo in 5,988 patients with class II–IV heart failure and ejection fraction >40% (median 26.2 months). Primary composite of CV death or HF hospitalisation: 13.8% vs 17.1% (HR 0.79, 0.69–0.90); effect driven mainly by fewer HF hospitalisations; total HF hospitalisations also lower (HR 0.73). Benefit appeared consistent with or without diabetes. Uncomplicated genital/UTI and hypotension more frequent with empagliflozin. Landmark labelled HFpEF outcome trial — **not** a longevity claim. **No regimen amounts** (PMID: 34449189).
 - **EMPEROR-Reduced (Packer et al. 2020).** Double-blind RCT of empagliflozin vs placebo in 3,730 patients with class II–IV HF and EF ≤40% (median 16 months). Primary CV death or worsening-HF hospitalisation: 19.4% vs 24.7% (HR 0.75, 0.65–0.86), consistent with/without diabetes; total HF hospitalisations lower (HR 0.70); slower eGFR decline and fewer serious renal outcomes reported. Genital infection more frequent with empagliflozin. Foundational HFrEF class evidence beside DAPA-HF — labelled cardiorenal use only. **No regimen amounts** (PMID: 32865377).
@@ -160,6 +181,10 @@ Miller et al. (2020) reported that canagliflozin extended lifespan in geneticall
 | --- | --- | --- |
 | Empagliflozin lowers UACR across albuminuria strata (EMPA-REG) | A/B (exploratory) | Cherney 2017 |
 | Empagliflozin reduces major CV events / CV death in high-risk T2DM | A | EMPA-REG 2015 |
+| Dapagliflozin reduces CKD primary composite ± diabetes (DAPA-CKD) | A | Heerspink 2020 |
+| Dapagliflozin reduces worsening HF/CV death in EF>40% (DELIVER) | A | Solomon 2022 |
+| Dapagliflozin lowers HF hospitalisation (not MACE) in T2DM CVOT (DECLARE) | A | Wiviott 2019 |
+| Canagliflozin lowers MACE; amputation signal (CANVAS) | A | Neal 2017 |
 | Empagliflozin reduces CV death/HF hospitalisation in HFpEF (EMPEROR-Preserved) | A | Anker 2021 |
 | Empagliflozin reduces CV death/worsening HF in HFrEF (EMPEROR-Reduced) | A | Packer 2020 |
 | Dapagliflozin reduces worsening HF/CV death in HFrEF (DAPA-HF) | A | McMurray 2019 |

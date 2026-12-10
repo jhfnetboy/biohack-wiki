@@ -97,6 +97,22 @@ sources:
     title: "McMurray JJV et al. (2019). Dapagliflozin in HFrEF (DAPA-HF). N Engl J Med 381(21):1995-2008"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32970396/"
+    title: "Heerspink HJL et al. (2020). Dapagliflozin in CKD (DAPA-CKD). N Engl J Med 383(15):1436-1446"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36027570/"
+    title: "Solomon SD et al. (2022). Dapagliflozin in HFmrEF/HFpEF (DELIVER). N Engl J Med 387(13):1172-1174"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30415602/"
+    title: "Wiviott SD et al. (2019). Dapagliflozin and CV outcomes in T2DM (DECLARE-TIMI 58). N Engl J Med 380(4):347-357"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28605608/"
+    title: "Neal B et al. (2017). Canagliflozin CV and renal events in T2DM (CANVAS Program). N Engl J Med 377(7):644-657"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 13
 ---
@@ -123,6 +139,11 @@ SGLT2 抑制剂（“flozin”类）使肾脏经尿排出更多葡萄糖。结�
 - **CREDENCE（Perkovic 等 2019）。** 伴白蛋白尿慢性肾病的 2 型糖尿病中卡格列净 vs 安慰剂：降低主要肾脏复合终点（终末期肾病、血肌酐翻倍或肾/CV 死亡）。类别里程碑标签肾脏结局试验——细节在 DailyMed/标签路径，而非长寿声称。
 - **Neuen 等（2019）。** SGLT2 抑制剂预防 T2DM 肾衰竭的系统评价与荟萃——围绕 CREDENCE 时代证据的类别综合。
 - 覆盖 CANVAS、DECLARE-TIMI 58、CREDENCE 与 EMPA-REG 的类别综述讨论心肾一致性与异质性（Kluger 2018；Yu 2021）。
+
+- **DAPA-CKD（Heerspink 等 2020）。** 达格列净 vs 安慰剂 RCT，4,304 名 CKD（eGFR 25–75；UACR 200–5000），含或不含 T2DM；因疗效提前终止（中位 2.4 年）。主要复合（持续 eGFR 下降≥50%、ESKD 或肾/CV 死亡）：9.2% vs 14.5%（HR 0.61，0.51–0.72）；肾脏特异复合 HR 0.56；CV 死亡或心衰住院 HR 0.71；全因死亡 HR 0.69。有无糖尿病效应相似。与 CREDENCE/EMPA-KIDNEY 并列的里程碑标签 CKD 结局试验——**非**长寿证据。**无方案用量**（PMID: 32970396）。
+- **DELIVER（Solomon 等 2022）。** 达格列净 vs 安慰剂 RCT，6,263 名 HF 且 LVEF >40%（中位 2.3 年）。主要心衰恶化或 CV 死亡：16.4% vs 19.5%（HR 0.82，0.73–0.92）；心衰恶化 HR 0.79；单独 CV 死亡 HR 0.88（不显著）。LVEF ≥60% vs <60% 及有无糖尿病结果相似；AE 发生率相似。与 EMPEROR-Preserved 互补的 HFmrEF/HFpEF 标签证据。**无方案用量**（PMID: 36027570）。
+- **DECLARE-TIMI 58（Wiviott 等 2019）。** 17,160 名有或有 ASCVD 风险的 T2DM；中位 4.2 年。达格列净达到 MACE 非劣但未显著降低 MACE（8.8% vs 9.4%；HR 0.93，0.84–1.03）；CV 死亡或心衰住院更低（4.9% vs 5.8%；HR 0.83），由心衰住院驱动（HR 0.73）；肾脏复合 HR 0.76。DKA 与导致停药/严重的生殖器感染更常见。塑造类别心衰住院叙事的大型 CVOT。**无方案用量**（PMID: 30415602）。
+- **CANVAS Program（Neal 等 2017）。** 整合 CANVAS + CANVAS-R（10,142 名高 CV 风险 T2DM；平均约 188 周）。卡格列净主要 MACE 更低（26.9 vs 31.5 /1000 人年；HR 0.86，0.75–0.97）。白蛋白尿进展与肾脏复合显示可能获益，但按预设检验序列未宣布统计学显著。截肢风险更高（6.3 vs 3.4 /1000 人年；HR 1.97），多为趾/跖骨——塑造标签的类别安全信号。**无方案用量**（PMID: 28605608）。
 
 - **EMPEROR-Preserved（Anker 等 2021）。** 恩格列净 vs 安慰剂双盲 RCT，5,988 名 NYHA II–IV 心衰且射血分数 >40%（中位 26.2 个月）。主要复合终点 CV 死亡或心衰住院：13.8% vs 17.1%（HR 0.79，0.69–0.90）；效应主要由心衰住院减少驱动；总心衰住院亦更低（HR 0.73）。有无糖尿病者效应似一致。无并发症生殖器/尿路感染与低血压在恩格列净组更常见。里程碑标签 HFpEF 结局试验——**非**长寿主张。**无方案用量**（PMID: 34449189）。
 - **EMPEROR-Reduced（Packer 等 2020）。** 恩格列净 vs 安慰剂双盲 RCT，3,730 名 NYHA II–IV 且 EF ≤40% 心衰（中位 16 个月）。主要 CV 死亡或心衰恶化住院：19.4% vs 24.7%（HR 0.75，0.65–0.86），有无糖尿病一致；总心衰住院更低（HR 0.70）；eGFR 下降更慢、严重肾脏结局更少（作者报告）。生殖器感染更常见。与 DAPA-HF 并列的基础 HFrEF 类别证据——仅标签心肾用途。**无方案用量**（PMID: 32865377）。
@@ -156,6 +177,10 @@ Miller 等（2020）报告卡格列净延长遗传异质**雄性**而非雌性�
 | --- | --- | --- |
 | 恩格列净跨白蛋白尿分层降低 UACR（EMPA-REG） | A/B（探索性） | Cherney 2017 |
 | 恩格列净降低高危 T2DM 主要 CV 事件 / CV 死亡 | A | EMPA-REG 2015 |
+| 达格列净降低 CKD 主要复合结局（±糖尿病，DAPA-CKD） | A | Heerspink 2020 |
+| 达格列净降低 EF>40% 心衰恶化/CV 死亡（DELIVER） | A | Solomon 2022 |
+| 达格列净降低 T2DM CVOT 心衰住院（非 MACE，DECLARE） | A | Wiviott 2019 |
+| 卡格列净降低 MACE；截肢信号（CANVAS） | A | Neal 2017 |
 | 恩格列净降低 HFpEF 的 CV 死亡/心衰住院（EMPEROR-Preserved） | A | Anker 2021 |
 | 恩格列净降低 HFrEF 的 CV 死亡/心衰恶化（EMPEROR-Reduced） | A | Packer 2020 |
 | 达格列净降低 HFrEF 的心衰恶化/CV 死亡（DAPA-HF） | A | McMurray 2019 |
