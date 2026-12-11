@@ -65,7 +65,7 @@ sidebar:
   order: 15
 ---
 
-雅培糖尿病护理（Abbott Diabetes Care）生产面向糖尿病患者的 FreeStyle Libre 系列连续血糖仪（CGM），自 2024 年起还推出非处方系统 Lingo，供没有糖尿病诊断但想了解血糖数据的人使用。2026 年它又获得了本页所见的首个血糖加酮体联合传感器授权。主题本身见 [CGM](/zh-cn/quantified-self/cgm/)（目前是存根页）；本页只讲公司记录。
+雅培糖尿病护理（Abbott Diabetes Care）生产面向糖尿病患者的 FreeStyle Libre 系列连续血糖仪（CGM），自 2024 年起还推出非处方系统 Lingo，供没有糖尿病诊断但想了解血糖数据的人使用。2026 年它又获得了本页所见的首个血糖加酮体联合传感器授权。主题本身见 [CGM](/zh-cn/quantified-self/cgm/)；本页只讲公司记录。
 
 ## FDA 记录
 

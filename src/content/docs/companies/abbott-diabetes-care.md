@@ -65,7 +65,7 @@ sidebar:
   order: 15
 ---
 
-Abbott Diabetes Care makes the FreeStyle Libre family of continuous glucose monitors (CGMs) for people with diabetes, and since 2024 an over-the-counter system, Lingo, for people who want glucose data without a diabetes diagnosis. In 2026 it also received the first authorization found here for a combined glucose and ketone sensor. For the topic itself see [CGM](/quantified-self/cgm/), currently a stub; this page covers the company's record.
+Abbott Diabetes Care makes the FreeStyle Libre family of continuous glucose monitors (CGMs) for people with diabetes, and since 2024 an over-the-counter system, Lingo, for people who want glucose data without a diabetes diagnosis. In 2026 it also received the first authorization found here for a combined glucose and ketone sensor. For the topic itself see [CGM](/quantified-self/cgm/); this page covers the company's record.
 
 ## FDA record
 

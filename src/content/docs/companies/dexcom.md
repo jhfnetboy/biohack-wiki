@@ -68,7 +68,7 @@ sidebar:
   order: 14
 ---
 
-Dexcom makes continuous glucose monitors (CGMs): a small sensor worn on the body that reads glucose in the fluid under the skin and sends it to a phone or receiver. Its devices are built for people with diabetes who dose insulin, and since 2024 it also sells a non-prescription biosensor to a wider public. For how a CGM is used by people without diabetes, see the [CGM topic page](/quantified-self/cgm/), currently a stub; this page covers the company's record only.
+Dexcom makes continuous glucose monitors (CGMs): a small sensor worn on the body that reads glucose in the fluid under the skin and sends it to a phone or receiver. Its devices are built for people with diabetes who dose insulin, and since 2024 it also sells a non-prescription biosensor to a wider public. For how a CGM is used by people without diabetes, see the [CGM topic page](/quantified-self/cgm/); this page covers the company's record only.
 
 ## FDA record
 
