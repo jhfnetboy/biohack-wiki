@@ -53,6 +53,34 @@ sources:
     title: "Mukkamala R et al. (2021). Evaluation of the accuracy of cuffless blood pressure measurement devices: challenges and proposals. Hypertension 78:1161-7"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/35100193/"
+    title: "Henry NR et al. (2022). Disparities in Hypoxemia Detection by Pulse Oximetry Across Self-Identified Racial Groups and Associations With Clinical Outcomes. Crit Care Med 50:204-211"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39020232/"
+    title: "Parr NJ et al. (2024). Racial and Ethnic Disparities in Occult Hypoxemia Prevalence and Clinical Outcomes Among Hospitalized Patients: A Systematic Review and Meta-analysis. J Gen Intern Med 39:2543-2553"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41534914/"
+    title: "Martin DS et al. (2026). The impact of skin tone on performance of pulse oximeters used by NHS England COVID Oximetry @home scheme: measurement and diagnostic accuracy study. BMJ 392:e085535"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40096012/"
+    title: "Browne SH et al. (2025). Evaluation of Pulse Oximetry Accuracy in a Commercial Smartphone and Smartwatch Device During Human Hypoxia Laboratory Testing. Sensors (Basel) 25:"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.cnn.com/2025/01/06/health/fda-pulse-oximeters-draft-guidance"
+    title: "Howard J. FDA issues draft guidance to improve accuracy of pulse oximeters for people with darker skin tones. CNN 6 Jan 2025"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://arstechnica.com/gadgets/2025/08/redesigned-blood-oxygen-monitoring-returns-to-apple-watch-following-patent-dispute/"
+    title: "Cunningham A. Redesigned blood oxygen monitoring returns to Apple Watch following patent dispute. Ars Technica 14 Aug 2025"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.theverge.com/news/759158/apple-watch-blood-oxygen-redesign-import-ban-wearables-smartwatch"
+    title: "The Verge (14 Aug 2025). Apple returns blood oxygen monitoring to the latest Apple Watches"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 9
 ---
@@ -95,6 +123,23 @@ sidebar:
 - **คุณสมบัติเพื่อความเป็นอยู่ที่ดี** คุณสมบัติ SpO2 บนสมาร์ทวอทช์จำนวนมากทำการตลาดเป็นเพื่อความเป็นอยู่ที่ดีทั่วไป และไม่ใช่อุปกรณ์วินิจฉัยที่ได้รับการรับรอง
 - **การดำเนินการเรื่องสีผิว** หลังการประชุมคณะกรรมการที่ปรึกษาในปี 2022 และ 2024 FDA เผยแพร่ร่างแนวปฏิบัติเมื่อ 6 มกราคม 2025 แนะนำกลุ่มทดสอบทางคลินิกที่ใหญ่และหลากหลายขึ้น (ผู้เข้าร่วม 150 คนขึ้นไป จัดระดับด้วยมาตราส่วนสีผิว Monk) และการติดฉลากที่ชัดเจนขึ้นเกี่ยวกับผลของเม็ดสี แนวปฏิบัตินี้เป็นร่าง ยังไม่ใช่ฉบับสุดท้าย
 
+## การศึกษาสำคัญ
+
+| การศึกษา | การออกแบบ | ผลตามที่รายงาน | ข้อจำกัดหลัก |
+| --- | --- | --- | --- |
+| Sjoding 2020 (NEJM) | ค่าที่อ่านแบบจับคู่ย้อนหลังจากเครื่องวัดออกซิเจนปลายนิ้วและการวิเคราะห์ก๊าซในเลือดแดง | ภาวะออกซิเจนต่ำที่ซ่อนอยู่พบในผู้ป่วยผิวดำ 11.7% เทียบกับผู้ป่วยผิวขาว 3.6%; ดูด้านบน | ผู้ป่วยในโรงพยาบาล; เชื้อชาติระบุด้วยตนเอง ไม่ได้วัดเม็ดสี |
+| Henry 2022 (Crit Care Med) | ค่าที่อ่านแบบจับคู่ 128,285 ค่าจากผู้ใหญ่ 26,603 รายในสามศูนย์ในสหรัฐฯ | ภาวะพร่องออกซิเจนที่ซ่อนอยู่ (ความอิ่มตัวของออกซิเจนในเลือดแดง <88% ขณะที่เครื่องวัด ≥92%) พบได้บ่อยกว่าในผู้ป่วยผิวดำ (6.2%) เอเชีย (6.6%) และอเมริกันอินเดียน (6.6%) มากกว่าผู้ป่วยผิวขาว (3.6%); อัตราส่วนออดส์ที่ปรับแล้วสำหรับผู้ป่วยผิวดำ 1.65; ภาวะพร่องออกซิเจนที่ซ่อนอยู่สัมพันธ์กับการเสียชีวิตที่สูงขึ้นในผู้ป่วยศัลยกรรม (อัตราส่วนออดส์ 2.96) และผู้ป่วย ICU (1.36)[^hen] | เชิงสังเกต; ความแตกต่างของกลุ่มเอเชียและอเมริกันอินเดียนไม่มีนัยสำคัญหลังปรับ |
+| Valbuena 2022 (BMJ) | ค่าที่อ่านแบบจับคู่ของ Veterans Health Administration | ภาวะพร่องออกซิเจนที่ซ่อนอยู่ 19.6% เทียบกับ 15.6%; ดูด้านบน | ระบบสุขภาพเดียว |
+| Fawzy 2022 (JAMA Intern Med) | กลุ่มผู้ป่วย COVID-19 ในโรงพยาบาล | ประเมินสูงเกินไป 1.1–1.7 จุดตามกลุ่ม และการรับรู้สิทธิ์การรักษาที่ล่าช้า; ดูด้านบน | ย้อนหลัง |
+| Parr 2024 (J Gen Intern Med) | การทบทวนอย่างเป็นระบบและการวิเคราะห์อภิมาน การศึกษา 15 ฉบับ การวัดแบบจับคู่ 732,505 ครั้งจากผู้ป่วยใน 207,464 ราย | อัตราส่วนความชุกรวมของภาวะพร่องออกซิเจนที่ซ่อนอยู่ 1.67 (95% CI 1.47–1.90) ในผู้ป่วยผิวดำเทียบกับผิวขาว และ 1.39 (1.19–1.64) ในผู้ป่วยที่ระบุตนว่าเป็นชาวเอเชีย ลาตินซ์ ชนพื้นเมือง หลายเชื้อชาติ หรืออื่น ๆ; ไม่พบหลักฐานในผู้ป่วยนอก[^parr] | เชื้อชาติรายงานด้วยตนเอง ซึ่งอาจซ่อนความแปรปรวน; ความแม่นยำอาจแตกต่างกันภายในบุคคล |
+| Martin 2026 (BMJ, EXAKT) | ผู้ใหญ่ที่ป่วยวิกฤต 903 รายใน ICU 24 แห่งในอังกฤษ; ค่าที่อ่านแบบจับคู่ 11,018 ค่าจากเครื่องวัดออกซิเจนปลายนิ้วห้าเครื่องประเภทที่ใช้ในโครงการ NHS COVID Oximetry @home โดยวัดโทนผิวด้วยเครื่องวัดสเปกตรัม | ค่าที่อ่านสูงกว่า 0.6–1.5 จุดร้อยละในผิวคล้ำกว่าเมื่อเทียบกับผิวอ่อน; สัดส่วนค่าที่อ่านสูงกว่า 94% ทั้งที่ความอิ่มตัวในเลือดแดง 92% หรือต่ำกว่า คือ 7.6–62.2% ในผิวคล้ำเทียบกับ 1.2–26.9% ในผิวอ่อน (อัตราส่วนอัตรา 2.3–7.1) ขณะที่ผลบวกลวงลดลงเมื่อผิวคล้ำขึ้น[^mar] | ผู้ป่วยวิกฤต ไม่ใช่ผู้ใช้ที่บ้าน; ขึ้นทะเบียนเป็น NCT05481515 |
+| Browne 2025 (Sensors) | อาสาสมัครสุขภาพดี 24 ราย ลดความอิ่มตัวแบบควบคุมโดยเก็บตัวอย่างเลือดแดง บนสมาร์ทโฟนและสมาร์ตวอตช์ Samsung | ค่าคลาดเคลื่อนรากที่สองของค่าเฉลี่ยกำลังสอง 2.6% (สมาร์ทโฟน) และ 1.8% (สมาร์ตวอตช์) ต่ำกว่าเกณฑ์ 3.0% ที่ใช้อยู่ในขณะนั้น; ผู้เขียนระบุว่ายังต้องทดสอบในโทนผิวคล้ำ ผู้เข้าร่วมเป็นชาวแอฟริกันอเมริกัน 16.7%[^bro] | อาสาสมัครสุขภาพดี; อุปกรณ์ไม่ได้รับการรับรองเป็นเครื่องวัดออกซิเจนทางการแพทย์ในการศึกษานี้ |
+
+## การอัปเดตด้านกฎระเบียบและกฎหมาย
+
+- **แนวทางฉบับร่างของ FDA (6 มกราคม 2025)** หน่วยงานเสนอให้ทดสอบเครื่องวัดออกซิเจนที่ใช้เพื่อการแพทย์กับกลุ่มผู้เข้าร่วมสุขภาพดีที่มีเม็ดสีผิวหลากหลายจำนวน 150 รายขึ้นไป โดยใช้ทั้งสเกล Monk Skin Tone และมุมจำแนกประเภทบุคคล (individual typology angle) และให้ฉลากระบุว่าเมื่อใดสมรรถนะเทียบเคียงกันได้ข้ามเม็ดสีผิว ใช้กับอุปกรณ์ที่ใช้เพื่อการแพทย์ ไม่ใช่ผลิตภัณฑ์เพื่อสุขภาพทั่วไป ระยะเวลารับความเห็น 60 วัน; ยังไม่พบฉบับสุดท้าย ณ วันที่ 10 ธันวาคม 2026[^fda][^cnn]
+- **ออกซิเจนในเลือดบน Apple Watch** หลังคณะกรรมการการค้าระหว่างประเทศของสหรัฐฯ สั่งห้ามนำเข้าอันเกิดจากคดีสิทธิบัตรของ Masimo บริษัท Apple นำคุณสมบัตินี้ออกจากนาฬิกาที่ขายในสหรัฐฯ ตั้งแต่เดือนมกราคม 2024; เมื่อวันที่ 14 สิงหาคม 2025 บริษัทนำรุ่นที่ออกแบบใหม่กลับมาใน Series 9, Series 10 และ Ultra 2 โดยค่าออกซิเจนคำนวณบน iPhone ที่จับคู่และแสดงในแอป Health มีรายงานว่าการอุทธรณ์สิทธิบัตรยังดำเนินอยู่[^ars][^verge]
+
 ## ข้อถกเถียงและคำถามที่ยังเปิดอยู่
 
 - **ตัวแก้** การลบค่าคงที่สำหรับผิวเข้มอาจไม่แก้ความปลอดภัย เพราะออกซิมิเตอร์ทุกตัวไม่แสดงอคติเหมือนกัน
@@ -128,3 +173,12 @@ sidebar:
 - [อุปกรณ์สวมใส่สำหรับผู้บริโภค](/th/quantified-self/consumer-wearables/)
 - [การวัดความดันโลหิตแบบไม่มีผ้าพันแขน](/th/quantified-self/cuffless-blood-pressure/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
+
+[^hen]: Henry NR et al., Crit Care Med 2022;50:204–211.
+[^parr]: Parr NJ et al., J Gen Intern Med 2024;39:2543–2553.
+[^mar]: Martin DS et al., BMJ 2026;392:e085535.
+[^bro]: Browne SH et al., Sensors (Basel) 2025;25:1286.
+[^fda]: FDA press announcement, 6 January 2025, on the draft guidance "Pulse Oximeters for Medical Purposes".
+[^cnn]: Howard J, CNN, 6 January 2025, on the 150-participant and Monk Skin Tone recommendations.
+[^ars]: Cunningham A, Ars Technica, 14 August 2025.
+[^verge]: The Verge, 14 August 2025, on the redesigned Apple Watch blood-oxygen feature and the ITC ban.

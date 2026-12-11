@@ -41,6 +41,34 @@ sources:
     title: "FTC (22 Jun 2021). FTC finalizes order with Flo Health, a fertility-tracking app that shared sensitive health data with Facebook, Google, and others"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33370220/"
+    title: "Pearson JT et al. (2021). Contraceptive Effectiveness of an FDA-Cleared Birth Control App: Results from the Natural Cycles U.S. Cohort. J Womens Health (Larchmt) 30:782-788"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30904873/"
+    title: "Bull J et al. (2019). Typical use effectiveness of Natural Cycles: postmarket surveillance study investigating the impact of previous contraceptive choice on the risk of unintended pregnancy. BMJ Open 9:e026474"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/41849976/"
+    title: "Silva MR et al. (2026). Effectiveness of tracking cycle mobile applications as a contraceptive Method: A systematic review. Eur J Obstet Gynecol Reprod Biol 321:115070"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30998226/"
+    title: "Goodale BM et al. (2019). Wearable Sensors Reveal Menses-Driven Changes in Physiology and Enable Prediction of the Fertile Window: Observational Study. J Med Internet Res 21:e13404"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37248288/"
+    title: "Li H et al. (2023). Menstrual cycle length variation by demographic characteristics from the Apple Women's Health Study. NPJ Digit Med 6:100"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.mynewsdesk.com/se/lakemedelsverket/pressreleases/the-assessment-of-natural-cycles-is-completed-2692491"
+    title: "Swedish Medical Products Agency (13 Sep 2018). The assessment of Natural Cycles is completed"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.di.se/digital/utredning-mot-natural-cycles-laggs-ned/"
+    title: "Di Digital (30 Jan 2018). Läkemedelsverkets utredning av Natural Cycles oönskade graviditeter"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 12
 ---
@@ -81,12 +109,27 @@ sidebar:
 
 ข้อมูลการเจริญพันธุ์ (ประจำเดือน ความตั้งใจตั้งครรภ์ การตั้งครรภ์) อ่อนไหวสูง ในปี 2021 คณะกรรมการการค้าแห่งสหพันธรัฐสหรัฐฯ ตกลงยุติคดีกับ Flo Health เกี่ยวกับแอป Flo Period & Ovulation Tracker ซึ่งมีผู้ใช้มากกว่า 100 ล้านคน FTC กล่าวหาว่า Flo สัญญาว่าจะเก็บข้อมูลสุขภาพเป็นส่วนตัว แต่แบ่งปัน "เหตุการณ์ในแอป" — รวมถึงว่าผู้ใช้ตั้งครรภ์ — กับบริษัทวิเคราะห์ข้อมูลและการตลาดรวมถึง Facebook และ Google และไม่หยุดจนกว่าจะมีรายงานข่าวในปี 2019 การตกลงยุติคดีกำหนดให้ต้องได้รับความยินยอมเชิงยืนยันของผู้ใช้ก่อนแบ่งปันข้อมูลสุขภาพและการตรวจสอบความเป็นส่วนตัวโดยอิสระ ดู[ความเป็นส่วนตัวของข้อมูลสุขภาพจากอุปกรณ์สวมใส่](/th/quantified-self/wearable-health-data-privacy/)
 
+## การศึกษาสำคัญ
+
+| การศึกษา | การออกแบบ | ผลตามที่รายงาน | ข้อจำกัดหลัก |
+| --- | --- | --- | --- |
+| Berglund Scherwitzl 2017 | ผู้ใช้ Natural Cycles 22,785 ราย, 18,548 ปีหญิง | ดัชนีเพิร์ลเมื่อใช้ตามปกติ 6.9; เมื่อใช้อย่างสมบูรณ์ประมาณ 1.0; ดูหัวข้อประสิทธิผล | กลุ่มศึกษาที่บริษัทดำเนินการ; ไม่มีกลุ่มเปรียบเทียบแบบสุ่ม; หลายคนเลิกใช้ภายในหนึ่งปี |
+| Bull 2019 (BMJ Open) | ผู้ใช้ Natural Cycles ชาวสวีเดน 16,331 ราย แบ่งตามวิธีก่อนหน้า | ดัชนีเพิร์ลเมื่อใช้ตามปกติอยู่ระหว่าง 3.5 (ผู้ที่ใช้ถุงยางอนามัยมาก่อน) ถึง 8.1 (ผู้ที่ใช้ยาเม็ดคุมกำเนิดมาก่อน); การมีเพศสัมพันธ์โดยไม่ป้องกันในวันที่มีภาวะเจริญพันธุ์อธิบายความแตกต่างได้บางส่วน[^bull] | ผู้เขียนรวมผู้ก่อตั้งและพนักงานของบริษัท; วิธีที่ใช้ก่อนหน้ารายงานด้วยตนเอง |
+| Pearson 2021 (J Womens Health) | ผู้ใช้ในสหรัฐฯ 5,879 ราย, 5,125 ปีหญิง | ความน่าจะเป็นสะสมของการตั้งครรภ์เมื่อใช้ตามปกติใน 13 รอบ 7.2%; ดัชนีเพิร์ลเมื่อใช้ตามปกติ 6.2; เมื่อใช้อย่างสมบูรณ์ 2.0[^pear] | เป็นแบบไปข้างหน้าแต่เกี่ยวข้องกับบริษัท; เฉพาะสมาชิกที่จ่ายเงิน |
+| การทบทวนของสำนักงานผลิตภัณฑ์ทางการแพทย์สวีเดน (2018) | รายงานแนวโน้มรายเดือนหกเดือนหลังโรงพยาบาลในสตอกโฮล์มรายงานการตั้งครรภ์ 37 รายในผู้ที่มาขอทำแท้ง 668 รายที่เคยใช้แอป | สำนักงานพบว่าตัวเลขสอดคล้องกับการประเมินทางคลินิก (อัตราความล้มเหลวเมื่อใช้ตามปกติ 6.9%) และขอให้บริษัทชี้แจงความเสี่ยงในคำแนะนำและในแอป[^mpa][^di] | การทบทวนทางกฎระเบียบของข้อมูลแนวโน้มที่บริษัทจัดให้ ไม่ใช่การทดลองอิสระ |
+| Goodale 2019 (JMIR) | หญิงชาวสวิสที่ต้องการตั้งครรภ์ 237 รายสวมสายรัดข้อมือ Ava ทุกคืน; ใช้การทดสอบ LH ในปัสสาวะเป็นค่าอ้างอิง | อุณหภูมิผิวหนังที่ข้อมือ อัตราการเต้นหัวใจ และอัตราการหายใจเปลี่ยนไปตามระยะของรอบเดือน (ทั้งหมด P<.001); แบบจำลองการเรียนรู้ของเครื่องตรวจจับช่วงที่มีภาวะเจริญพันธุ์ได้แม่นยำ 90% (95% CI 0.89–0.92)[^good] | หญิงที่พยายามตั้งครรภ์ ไม่ใช่ผู้คุมกำเนิด; แบบจำลองสร้างสำหรับอุปกรณ์เดียว |
+| Li 2023 (npj Digit Med) | รอบเดือน 165,668 รอบจากผู้เข้าร่วม Apple Women's Health Study 12,608 ราย | ความยาวรอบเฉลี่ยสั้นลงตามอายุจนถึง 50 ปี และความแปรปรวนสูงขึ้นในกลุ่มที่อายุน้อยที่สุดและมากที่สุด; รอบยาวกว่าในผู้เข้าร่วมชาวเอเชียและฮิสแปนิก และในผู้ที่มี BMI ≥ 40[^li] | ผู้ใช้แอปที่เลือกเข้าร่วมเอง; ผู้เขียนสองคนเป็นพนักงานของ Apple |
+| Silva 2026 (การทบทวนอย่างเป็นระบบ) | การศึกษาแอปคุมกำเนิดหกฉบับ ค้นหาถึงธันวาคม 2024 | วิเคราะห์แอปสองตัว (Natural Cycles และ Dot); ดัชนีเพิร์ลเมื่อใช้ตามปกติ 5.8–6.8 และเมื่อใช้อย่างสมบูรณ์ 0.5–2; การศึกษาทั้งหกฉบับได้รับการประเมินว่าคุณภาพต่ำเนื่องจากอคติและการสูญเสียการติดตามสูง[^silva] | ผู้เขียนสรุปว่ายังขาดการศึกษาที่ออกแบบดี รวมถึงการทดลองแบบสุ่ม |
+
 ## ข้อถกเถียงและคำถามที่ยังเปิดอยู่
 
 - **อุณหภูมิจากอุปกรณ์สวมใส่เทียบกับเทอร์โมมิเตอร์ตอนเช้า** อุณหภูมิผิวต่อเนื่องสะดวก แต่ข้อมูลประสิทธิภาพแข็งแกร่งที่สุดสำหรับการใช้อุณหภูมิร่างกายพื้นฐานอย่างระมัดระวัง
 - **การใช้ตามปกติเทียบกับการใช้สมบูรณ์แบบ** ช่องว่างใหญ่; ตัวเลข "การใช้สมบูรณ์แบบ" ที่พาดหัวขายความน่าเชื่อถือในชีวิตประจำวันเกินจริง
 - **ความเป็นส่วนตัวหลัง *Dobbs*** หลังการเปลี่ยนแปลงกฎหมายการทำแท้งในสหรัฐฯ ปี 2022 ความเสี่ยงทางกฎหมายของข้อมูลรอบเดือนที่เก็บไว้ได้รับความสนใจใหม่
 - **การเลิกใช้** อัตราการเลิกใช้สูงหมายความว่าประสิทธิผลในโลกจริงต่างจากสภาวะในการศึกษา
+- **ใครเป็นผู้ให้ทุนหลักฐาน** กลุ่มศึกษาประสิทธิผลหลักดำเนินการหรือร่วมเขียนโดยนักวิทยาศาสตร์ของบริษัทเอง และการทบทวนอย่างเป็นระบบปี 2026 ประเมินการศึกษาทั้งหกฉบับที่รวมอยู่ว่าคุณภาพต่ำ; ยังขาดการเปรียบเทียบแบบสุ่มที่เป็นอิสระกับวิธีอื่น[^silva]
+- **หน่วยงานกำกับดูแลและสัญญาณเตือนระยะแรก** ในปี 2018 รายงานของคลินิกในสตอกโฮล์มเรื่องการตั้งครรภ์ 37 รายในผู้ใช้กระตุ้นให้มีการทบทวนทางกฎระเบียบของสวีเดน; สำนักงานสรุปว่าตัวเลขตรงกับอัตราความล้มเหลวที่ระบุไว้ ซึ่งแสดงให้เห็นว่าที่ดัชนีเพิร์ลเมื่อใช้ตามปกติใกล้ 7 คาดว่าจะมีการตั้งครรภ์จำนวนมากในฐานผู้ใช้ขนาดใหญ่[^mpa]
+- **แบบจำลองช่วงเจริญพันธุ์จากอุปกรณ์สวมใส่** การทำนายด้วยเซนเซอร์ได้รับการแสดงในหญิงที่พยายามตั้งครรภ์ แต่ความแม่นยำในหญิงที่พยายามหลีกเลี่ยงการตั้งครรภ์เป็นคำถามที่ต่างออกไปและมีเดิมพันสูงกว่า[^good]
 
 ## สรุปหลักฐาน
 
@@ -115,3 +158,11 @@ sidebar:
 - [ความเป็นส่วนตัวของข้อมูลสุขภาพจากอุปกรณ์สวมใส่](/th/quantified-self/wearable-health-data-privacy/)
 - [อุปกรณ์สวมใส่สำหรับผู้บริโภค](/th/quantified-self/consumer-wearables/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
+
+[^bull]: Bull J et al., BMJ Open 2019;9:e026474.
+[^pear]: Pearson JT et al., J Womens Health 2021;30:782–788.
+[^mpa]: Läkemedelsverket (Swedish Medical Products Agency), "The assessment of Natural Cycles is completed", 13 September 2018.
+[^di]: Di Digital, 30 January 2018, reporting 37 of 668 abortion-seeking women at Södersjukhuset.
+[^good]: Goodale BM et al., J Med Internet Res 2019;21:e13404.
+[^li]: Li H et al., npj Digit Med 2023;6:100.
+[^silva]: Silva MR et al., Eur J Obstet Gynecol Reprod Biol 2026;321:115070.

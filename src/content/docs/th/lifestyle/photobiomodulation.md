@@ -46,6 +46,34 @@ sources:
     title: "Spera V et al. (2021). Pilot study on dose-dependent effects of transcranial photobiomodulation on brain electrical oscillations in Alzheimer's disease. J Alzheimers Dis 83:1481-98"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/24474647/"
+    title: "Jimenez JJ et al. (2014). Efficacy and safety of a low-level laser device in the treatment of male and female pattern hair loss: a multicenter, randomized, sham device-controlled, double-blind study. Am J Clin Dermatol 15:115-27"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/19913903/"
+    title: "Chow RT et al. (2009). Efficacy of low-level laser therapy in the management of neck pain: a systematic review and meta-analysis of randomised placebo or active-treatment controlled trials. Lancet 374:1897-908"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/36171024/"
+    title: "Naterstad IF et al. (2022). Efficacy of low-level laser therapy in patients with lower extremity tendinopathy or plantar fasciitis: systematic review and meta-analysis of randomised controlled trials. BMJ Open 12:e059479"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31286228/"
+    title: "Zadik Y et al. (2019). Systematic review of photobiomodulation for the management of oral mucositis in cancer patients and clinical practice guidelines. Support Care Cancer 27:3969-3983"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32596723/"
+    title: "Shinhmar H et al. (2020). Optically Improved Mitochondrial Function Redeems Aged Human Visual Decline. J Gerontol A Biol Sci Med Sci 75:e49-e52"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/28001756/"
+    title: "Naeser MA et al. (2016). Transcranial, Red/Near-Infrared Light-Emitting Diode Therapy to Improve Cognition in Chronic Traumatic Brain Injury. Photomed Laser Surg 34:610-626"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/39423445/"
+    title: "de Oliveira BH et al. (2024). Transcranial photobiomodulation increases cognition and serum BDNF levels in adults over 50 years: A randomized, double-blind, placebo-controlled trial. J Photochem Photobiol B 260:113041"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 9
 ---
@@ -77,6 +105,19 @@ sidebar:
 - **สมอง (Spera 2021)** PBM ผ่านกะโหลกสำหรับโรคอัลไซเมอร์อยู่ในขั้นนำร่องขนาดเล็ก โดยวัดกิจกรรมไฟฟ้าของสมองแทนผลลัพธ์ทางคลินิก นี่เป็นงานสำรวจระยะต้น
 - **ความเจ็บปวดและการฟื้นตัว** PBM ใช้สำหรับความเจ็บปวดของกล้ามเนื้อและกระดูกและการฟื้นตัว โดยมีหลักฐานคุณภาพผสมซึ่งไม่ได้ลงรายละเอียดที่นี่
 
+## การศึกษาสำคัญ
+
+| การศึกษา | การออกแบบ | ผลตามที่รายงาน | ข้อจำกัดหลัก |
+| --- | --- | --- | --- |
+| Wunsch and Matuschka 2014 (*Photomed Laser Surg*) | การทดลองควบคุมของแสงสีแดงและอินฟราเรดใกล้บนผิวหน้า | ความพึงพอใจของผู้ป่วยดีขึ้น ริ้วรอยเล็กและรอยย่นน้อยลง ความหยาบน้อยลง และความหนาแน่นของคอลลาเจนในผิวหนังสูงขึ้นเมื่อเทียบกับกลุ่มควบคุม[^wun] | ผลลัพธ์ด้านความงาม; ติดตามระยะสั้น |
+| Jimenez 2014 (*Am J Clin Dermatol*) | การทดลองแบบหลายศูนย์ สุ่ม ควบคุมด้วยอุปกรณ์หลอก ปกปิดสองทาง สี่ฉบับของหวีเลเซอร์ที่ได้รับการรับรองจาก FDA หนึ่งรุ่น; สุ่มชาย 128 รายและหญิง 141 ราย | ที่ 26 สัปดาห์ ความหนาแน่นของเส้นผมระยะสุดท้ายเพิ่มขึ้นประมาณ 18–26 เส้นต่อ ตร.ซม. ในกลุ่มที่ได้รับการรักษา เทียบกับประมาณ 1.6–9.4 ในกลุ่มหลอก; ไม่มีเหตุการณ์ไม่พึงประสงค์ร้ายแรง[^jim] | อุปกรณ์เชิงพาณิชย์เดียว; ผู้เข้าร่วม 44 รายสูญเสียการติดตาม; ไม่ทราบผลระยะยาว |
+| Chow 2009 (*Lancet*) | การทบทวนอย่างเป็นระบบและการวิเคราะห์อภิมานของการทดลองแบบสุ่ม 16 ฉบับ (ผู้ป่วย 820 ราย) ของการบำบัดด้วยเลเซอร์เทียบกับยาหลอกหรือกลุ่มควบคุมที่ออกฤทธิ์ในอาการปวดคอ | ในการทดลอง 11 ฉบับที่รายงานมาตรวัดแบบภาพเปรียบเทียบ อาการปวดลดลงประมาณ 20 มม. บนมาตรวัด 100 มม.; ประโยชน์ในอาการปวดคอเรื้อรังคงอยู่ถึง 22 สัปดาห์หลังการรักษา; ผลข้างเคียงเล็กน้อยและคล้ายยาหลอก[^cho] | การทดลองและพารามิเตอร์เลเซอร์หลากหลาย |
+| Naterstad 2022 (*BMJ Open*) | การวิเคราะห์อภิมานของการทดลองแบบสุ่มในเอ็นอักเสบของขาส่วนล่างและพังผืดฝ่าเท้าอักเสบ | อาการปวดลดลงประมาณ 13 มม. บนมาตรวัด 100 มม. เมื่อสิ้นสุดการบำบัด และประมาณ 12.6 มม. ใน 4–12 สัปดาห์ต่อมา; ผู้ทบทวนระบุช่วงความเชื่อมั่นที่กว้างและไม่มีข้อมูลระยะยาว[^nat] | ผู้เขียนรวมอดีตเจ้าหน้าที่ของ World Association for Laser Therapy (เปิดเผย); ขนาดผลไม่แน่นอน |
+| Zadik 2019 (*Support Care Cancer*) | การทบทวนอย่างเป็นระบบและแนวทางของ MASCC/ISOO | แนะนำโฟโตไบโอมอดูเลชันเพื่อป้องกันเยื่อบุช่องปากอักเสบในบริบทการปลูกถ่ายสเต็มเซลล์และการฉายรังสีศีรษะและคอ; ไม่สามารถจัดทำแนวทางสำหรับการรักษาเยื่อบุช่องปากอักเสบที่เกิดขึ้นแล้วหรือเยื่อบุช่องปากอักเสบจากเคมีบำบัด[^zad] | โปรโตคอลแตกต่างกันมากและแนวทางใช้ได้เฉพาะบริบทที่กำหนด |
+| Shinhmar 2020 (*J Gerontol A*) | อาสาสมัครสุขภาพดีอายุ 28–72 ปีที่ได้รับแสง 670 นาโนเมตร | ไม่มีผลในคนอายุน้อยกว่า; ในผู้ที่มีอายุประมาณ 40 ปีขึ้นไป ความไวต่อความต่างของสีในแกนสีน้ำเงินและเกณฑ์ของเซลล์รูปแท่งดีขึ้น[^shi] | การวัดการมองเห็นแบบตัวแทน; ผู้เขียนรวมพนักงานของอุตสาหกรรม (เปิดเผยในสังกัด) |
+| Naeser 2016 (*Photomed Laser Surg*) | ผู้ป่วย 11 รายที่มีการบาดเจ็บสมองจากอุบัติเหตุเรื้อรังที่ได้รับการบำบัดด้วย LED ผ่านกะโหลก | การทำงานบริหารของสมองและความจำด้านภาษาดีขึ้น และอาการ PTSD น้อยลงหลังการรักษา[^nae] | การศึกษานำร่องขนาดเล็ก; บทคัดย่อไม่ได้อธิบายแขนหลอกและระบุว่าการศึกษาควบคุมแบบหลอกกำลังดำเนินอยู่ |
+| de Oliveira 2024 (*J Photochem Photobiol B*) | การทดลองแบบสุ่ม ปกปิดสองทาง ควบคุมด้วยยาหลอกของ PBM ผ่านกะโหลกในผู้ใหญ่อายุเกิน 50 ปีที่มีความบกพร่องทางปัญญาเล็กน้อย; 76 รายทำครบ | การประเมินการรู้คิด Montreal Cognitive Assessment ดีขึ้นมากกว่ายาหลอก (p = 0.03) พร้อม BDNF ในซีรัมที่สูงขึ้น; ไม่มีการเปลี่ยนแปลงของภาวะซึมเศร้า ความวิตกกังวล หรือตัวบ่งชี้การเสื่อมของระบบประสาท[^oli] | ขนาดเล็ก; ผู้เขียนอาวุโสเปิดเผยทุนจากอุตสาหกรรมและสิทธิบัตรด้านการใช้แสงอินฟราเรดใกล้ทางจิตเวช |
+
 ## กฎระเบียบ
 
 อุปกรณ์แสงระดับต่ำบางชนิดได้รับการรับรองจาก FDA สำหรับข้อบ่งใช้เฉพาะ เช่น การงอกของเส้นผมหรือการบรรเทาความเจ็บปวด แผงและหน้ากากแสงสีแดงสำหรับผู้บริโภคจำนวนมากขายเป็นผลิตภัณฑ์เพื่อความเป็นอยู่ที่ดีทั่วไปและไม่อ้างผลทางการแพทย์ การรับรองอุปกรณ์สำหรับการใช้หนึ่งอย่างไม่ได้ยืนยันข้ออ้างที่ไม่เกี่ยวข้อง
@@ -91,6 +132,8 @@ sidebar:
 - **ผิวหนังและเส้นผมเทียบกับทุกอย่างอื่น** หลักฐานแข็งแกร่งที่สุดสำหรับผิวหนังและเส้นผม; ข้ออ้างด้านสมอง การลดไขมัน และอายุยืนทั่วร่างกายอ่อนหรือเป็นขั้นต้น
 - **ความปลอดภัยของดวงตา** แหล่งใกล้อินฟราเรดที่สว่างอาจเป็นอันตรายต่อดวงตา
 - **การปกปิด** การทดลอง PBM จำนวนมากปกปิดได้ยาก ซึ่งอาจทำให้ผลลัพธ์เชิงอัตวิสัยสูงเกินจริง
+- **ใครดำเนินการทดลอง** การศึกษาที่ให้ผลบวกด้านเส้นผม สมอง และการมองเห็นหลายฉบับทดสอบอุปกรณ์เชิงพาณิชย์เฉพาะรุ่น หรือมีผู้เขียนที่เปิดเผยความเชื่อมโยงกับอุตสาหกรรม; หลักฐานอิสระมีน้อยกว่าที่จำนวนบทความบ่งชี้
+- **การใช้ทางคลินิกเทียบกับการใช้ของผู้บริโภค** การใช้ที่มีหลักฐานสนับสนุนดีที่สุด (เช่น การป้องกันเยื่อบุช่องปากอักเสบในการดูแลผู้ป่วยมะเร็ง) อาศัยโปรโตคอลทางคลินิกเฉพาะ และไม่สามารถถ่ายโอนไปยังแผงไฟที่ใช้ที่บ้านได้
 
 ## สรุปหลักฐาน
 
@@ -120,3 +163,12 @@ sidebar:
 - [แสงและจังหวะชีวภาพ](/th/lifestyle/light-circadian/)
 - [ออกซิเจนแรงดันสูง](/th/lifestyle/hyperbaric-oxygen/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
+
+[^wun]: Wunsch A, Matuschka K, Photomed Laser Surg 2014;32:93–100.
+[^jim]: Jimenez JJ et al., Am J Clin Dermatol 2014;15:115–127.
+[^cho]: Chow RT et al., Lancet 2009;374:1897–1908.
+[^nat]: Naterstad IF et al., BMJ Open 2022;12:e059479.
+[^zad]: Zadik Y et al., Support Care Cancer 2019;27:3969–3983.
+[^shi]: Shinhmar H et al., J Gerontol A Biol Sci Med Sci 2020;75:e49–e52.
+[^nae]: Naeser MA et al., Photomed Laser Surg 2016;34:610–626.
+[^oli]: de Oliveira BH et al., J Photochem Photobiol B 2024;260:113041.

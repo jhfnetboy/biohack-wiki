@@ -164,3 +164,4 @@ Generation 100 (Stensvold et al. 2020, *BMJ*) สุ่มผู้ใหญ่�
 - [การฝึกแรงต้าน](/th/lifestyle/resistance-training/)
 - [ความแปรปรวนของอัตราการเต้นหัวใจ](/th/quantified-self/hrv/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
+- [พฤติกรรมนั่งนิ่งและการพักจากการนั่ง](/th/lifestyle/sedentary-behaviour/)

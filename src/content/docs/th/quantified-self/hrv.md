@@ -247,3 +247,6 @@ HRV biofeedback ฝึกการหายใจช้าตามจังห�
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
 - [นโยบายบรรณาธิการ](/th/policies/editorial/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)
+- [การติดตามความเครียดและคอร์ติซอล](/th/quantified-self/stress-cortisol-tracking/)
+- [แหวนอัจฉริยะเทียบกับสมาร์ตวอตช์](/th/quantified-self/smart-rings-vs-smartwatches/)
+- [การตรวจจับความเจ็บป่วยด้วยอุปกรณ์สวมใส่](/th/quantified-self/wearable-illness-detection/)

@@ -143,3 +143,6 @@ sidebar:
 - [การฝึกโซน 2 และ VO2max](/th/lifestyle/zone-2-training/)
 - [องค์ประกอบร่างกาย: DEXA เทียบกับ BIA](/th/quantified-self/body-composition/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
+- [พื้นฐานโภชนาการ](/th/lifestyle/nutrition-basics/)
+- [พฤติกรรมนั่งนิ่งและการพักจากการนั่ง](/th/lifestyle/sedentary-behaviour/)
+- [ไทชิ](/th/lifestyle/tai-chi/)

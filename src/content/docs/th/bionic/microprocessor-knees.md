@@ -58,6 +58,14 @@ sources:
     title: "openFDA classification: external limb prosthetic components under 21 CFR 890.3420 (Class 1, 510(k)-exempt)"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/40686456/"
+    title: "Wurdeman SR et al. (2026). ASsessing Clinical outcomes with microprocEssor kNee uTilization in a K2 population (ASCENT K2): randomized controlled trial results for above-knee prosthesis users over age 65. Disabil Rehabil 48(5):1476-1493 doi:10.1080/09638288.2025.2530172"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31469023/"
+    title: "Mileusnic MP et al. (2021). Benefits of the Genium microprocessor controlled prosthetic knee on ambulation, mobility, activities of daily living and quality of life: a systematic review. Disabil Rehabil Assist Technol 16(5):453-464 doi:10.1080/17483107.2019.1648570"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 12
 ---
@@ -88,6 +96,8 @@ sidebar:
 | Highsmith 2010, *Prosthet Orthot Int* | การทบทวนการศึกษา C-Leg 18 ฉบับ | คุณภาพเชิงวิธีการต่ำสำหรับผลลัพธ์ด้านความปลอดภัยและพลังงาน แต่มีหลักฐานเพียงพอที่จะบ่งชี้ผลได้ด้านความปลอดภัย ประสิทธิภาพพลังงาน และต้นทุน |
 | Sawers 2013, *J Rehabil Res Dev* | การทบทวนอย่างเป็นระบบ 27 การศึกษา | หลักฐานระดับปานกลางของความแตกต่างระหว่าง MPK และอุปกรณ์ที่ไม่ใช่ MPK ในหมวดหมู่ผลลัพธ์ห้าจากเก้าหมวด |
 | Kannenberg 2014, *J Rehabil Res Dev* | การทบทวนอย่างเป็นระบบ 6 การศึกษา ผู้ใช้ที่มีการเคลื่อนไหวต่ำ 57 ราย | MPK อาจลดการหกล้มที่ควบคุมไม่ได้ถึง 80%; การเดินบนพื้นราบเร็วขึ้น 14% ถึง 25% |
+| Mileusnic 2021, *Disabil Rehabil Assist Technol* | การทบทวนอย่างเป็นระบบ บทความ 12 ฉบับ ส่วนใหญ่เป็นผู้ใช้ที่กระฉับกระเฉงที่เปลี่ยนจาก C-Leg เป็น Genium | การเดินที่เป็นธรรมชาติและสมมาตรมากขึ้นบนพื้นราบ บันได และทางลาด; การเคลื่อนไหวและกิจกรรมประจำวันดีขึ้น; หลักฐานด้านคุณภาพชีวิตต้องการการศึกษาเพิ่มเติม |
+| Wurdeman 2026, *Disabil Rehabil* (ASCENT K2) | RCT 12 เดือน ผู้ใช้อวัยวะเทียมเหนือเข่าอายุเกิน 65 ปี 107 รายที่จัดเป็น Medicare K2 (MPK 54, ไม่ใช่ MPK 53) | กลุ่ม MPK หกล้มน้อยกว่าอย่างมีนัยสำคัญ (p = 0.015) และเกือบล้มน้อยกว่า (p = 0.001) หลีกเลี่ยงกิจกรรมเพราะกลัวล้มน้อยลง และมีการเคลื่อนไหวและคุณภาพชีวิตดีขึ้น |
 
 ## กฎระเบียบ
 
@@ -114,6 +124,12 @@ sidebar:
 | MPK ปรับปรุงการลงบันไดและทางลาด | B | การศึกษาภายในบุคคล |
 
 ระดับหลักฐานเป็นไปตาม[มาตราหลักฐาน](/th/overview/evidence-and-safety/)ของวิกินี้
+
+## คำถามที่ยังเปิดอยู่
+
+- การลดลงของการหกล้มที่พบในผู้ใช้อายุมากที่มีการเคลื่อนไหวน้อยกว่า (Wurdeman 2026) ขยายไปถึงผู้ใช้ที่อายุน้อยกว่าหรือไม่?
+- ประโยชน์ส่วนใดมาจากตัวเข่าเอง เทียบกับการฝึกและการปรับให้เข้ากับผู้ใช้?
+- เข่ารุ่นก้าวหน้าคุ้มกับค่าใช้จ่ายที่เพิ่มขึ้นเมื่อเทียบกับ MPK มาตรฐานหรือไม่?
 
 ## ข้อจำกัด
 
