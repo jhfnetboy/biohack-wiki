@@ -30,6 +30,14 @@ sources:
     title: "Ferracioli-Oda E, Qawasmi A, Bloch MH (2013). Meta-analysis: melatonin for the treatment of primary sleep disorders. PLoS One 8(5):e63773"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/37434463/"
+    title: "Maruani J et al. (2023). Melatonin and ramelteon for insomnia disorder: SR/MA. J Sleep Res 32(6):e13939"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33417003/"
+    title: "Fatemeh G et al. (2022). Melatonin supplementation and sleep quality (PSQI): SR/MA of RCTs. J Neurol 269(1):205-216"
+    accessed: "2026-12-10"
+    type: "secondary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/27998379/"
     title: "Sateia MJ et al. (2017). Clinical practice guideline for the pharmacologic treatment of chronic insomnia in adults: an AASM guideline. J Clin Sleep Med 13(2):307-349"
     accessed: "2026-12-10"
@@ -62,6 +70,18 @@ sources:
     title: "Herxheimer A, Petrie KJ (2002). Melatonin for preventing and treating jet lag. Cochrane Database Syst Rev (1):CD001520"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29939763/"
+    title: "Maruani J et al. (2018). Neurobiology of adaptation to seasons: relevance in bipolar disorders. Chronobiol Int 35(10):1335-1353"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/15649737/"
+    title: "Brzezinski A et al. (2005). Effects of exogenous melatonin on sleep: a meta-analysis. Sleep Med Rev 9(1):41-50"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/29397794/"
+    title: "Posadzki PP et al. (2018). Melatonin and health: umbrella review of outcomes and mechanisms. BMC Med 16(1):18"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 15
 ---
@@ -84,7 +104,10 @@ sidebar:
 
 ## หลักฐานในมนุษย์
 
+- **Maruani et al. (2018).** การทบทวนเชิงบรรยายที่เชื่อมโยงชีววิทยาการปรับตัวตามฤดูกาล/จังหวะชีวภาพกับแนวทางการดำเนินของโรคไบโพลาร์ (รูปแบบตามฤดูกาลในสัดส่วนที่มีนัยสำคัญของช่วงอารมณ์) วางกรอบระบบเมลาโทนิน/จังหวะชีวภาพเป็นสรีรวิทยาที่เกี่ยวข้องกับโรค — **ไม่ใช่**หลักฐานว่าเมลาโทนินที่ซื้อได้เองรักษาโรคไบโพลาร์; จับคู่กับ SR/MA เรื่องนอนไม่หลับปี 2023 จากผู้เขียนคนแรกคนเดียวกัน
+- **Maruani et al. (2023).** การทบทวนอย่างเป็นระบบ/การวิเคราะห์อภิมานของเมลาโทนินและราเมลทีออนเทียบกับยาหลอกสำหรับโรคนอนไม่หลับ (22 การศึกษา ผู้เข้าร่วม 4 875 ราย) เมลาโทนินชนิดออกฤทธิ์นานแสดงผลขนาดเล็กถึงปานกลางต่อระยะเวลาเริ่มหลับทั้งแบบอัตนัยและปรนัย และประสิทธิภาพการนอนหลับแบบปรนัยเพิ่มขึ้นเล็กน้อยเทียบกับยาหลอก; ในกลุ่มย่อยที่อายุเฉลี่ย ≥55 ปี ผลต่อประสิทธิภาพการนอนหลับแบบปรนัยใหญ่กว่า ราเมลทีออนแสดงสัญญาณด้านเวลานอนรวมและ SOL ระยะสั้นที่ใหญ่กว่าในการวิเคราะห์ที่รวมผล เสริมการวิเคราะห์อภิมาน PSQI ของ Fatemeh ยังคงเป็นการเปลี่ยนแปลงระยะเวลาเริ่มหลับสัมบูรณ์ที่เล็กน้อย; **ไม่ได้นำปริมาณการใช้ตามสูตรมาแสดงซ้ำ**
 - **Ferracioli-Oda, Qawasmi และ Bloch (2013)** RCT 19 ฉบับ ผู้ที่มีความผิดปกติของการนอนปฐมภูมิ 1,683 คน: เมลาโทนินลดระยะเวลาเริ่มหลับ 7.06 นาที (95% CI 4.37 ถึง 9.75) เพิ่มเวลานอนรวม 8.25 นาที (1.74 ถึง 14.75) และปรับปรุงคุณภาพการนอน (SMD 0.22) ผู้เขียนเรียกผลว่า "เล็กน้อย" แต่ระบุว่าไม่จางลงเมื่อใช้ต่อเนื่อง และประโยชน์สัมบูรณ์น้อยกว่ายานอนไม่หลับอื่น โดยมีโปรไฟล์ผลข้างเคียงที่ค่อนข้างไม่รุนแรง
+- **Fatemeh et al. (2022).** การวิเคราะห์อภิมานของ RCT 23 ฉบับเรื่องเมลาโทนินต่อคุณภาพการนอนหลับตามดัชนีคุณภาพการนอนหลับพิตต์สเบิร์ก (PSQI) ในผู้ใหญ่ที่มีโรคต่าง ๆ: การปรับปรุงที่รวมผล WMD −1.24 คะแนน PSQI (95% CI −1.77 to −0.71) โดยมีความแตกต่างระหว่างการศึกษาอย่างมาก (I² ~81%) เสริมการวิเคราะห์อภิมานด้านระยะเวลาเริ่มหลับในภาวะนอนไม่หลับปฐมภูมิของ Ferracioli-Oda ยังคงเป็นผลสัมบูรณ์ที่เล็กน้อย; ไม่ใช่คู่มือขนาดยา
 - **แนวปฏิบัติ AASM (Sateia et al. 2017)** คำแนะนำที่ 12: "เราแนะนำว่าแพทย์ไม่ควรใช้เมลาโทนินเป็นการรักษาสำหรับนอนไม่หลับแบบเริ่มหลับยากหรือนอนไม่ต่อเนื่อง (เทียบกับการไม่รักษา) ในผู้ใหญ่" (อ่อน) หมายเหตุระบุว่าอิงการทดลองของขนาดต่ำขนาดเดียว
 
 เมื่อ 10 ธันวาคม 2026 ClinicalTrials.gov ให้ 437 รายการสำหรับ "melatonin insomnia"
@@ -120,7 +143,10 @@ Lelak et al. (2022, CDC MMWR) รายงานการกินเมลา�
 
 | ข้อกล่าวอ้าง | ระดับ | พื้นฐาน |
 | --- | --- | --- |
+| เมลาโทนิน: ระยะเวลาเริ่มหลับ/ประสิทธิภาพ/ระยะเวลานอนดีขึ้นเล็กน้อย (การวิเคราะห์อภิมานก่อนหน้า) | A | Brzezinski 2005 |
+| ข้อกล่าวอ้างด้านสุขภาพของเมลาโทนิน: การทบทวนแบบร่มของการทบทวนที่ส่วนใหญ่คุณภาพต่ำ | B | Posadzki 2018 |
 | ทำให้เริ่มหลับเร็วขึ้นและนอนนานขึ้นเล็กน้อยในความผิดปกติของการนอนปฐมภูมิ | A เล็กน้อย | Ferracioli-Oda 2013 |
+| ปรับปรุงคุณภาพการนอนหลับตาม PSQI (ประชากรผู้ใหญ่แบบผสม) | A เล็กน้อย; ต่างกัน | Fatemeh 2022 |
 | ลดเจ็ตแล็กหลังเดินทางไกลตะวันออก/ตะวันตก (5 เขตขึ้นไป) | A | Herxheimer Cochrane 2002 |
 | แนะนำสำหรับนอนไม่หลับเรื้อรังในผู้ใหญ่ | แนวปฏิบัติแนะนำไม่ใช้ (อ่อน) | AASM 2017 |
 | ฉลากอาหารเสริมตรงกับปริมาณ | ไม่มีหลักฐานสนับสนุน | Erland 2017; Cohen 2023 |
