@@ -59,12 +59,6 @@ sources:
     title: "Uchitel J et al. (2021). Wearable, Integrated EEG-fNIRS Technologies: A Review. Sensors 21(18):6106 doi:10.3390/s21186106"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 4
 regulatoryStatus: "หน้าข้อมูลจำเพาะของ Kernel Flow 2 ระบุว่า 'For research use only'; ไม่ได้ตรวจสอบหรือพบการรับรองของ FDA สำหรับอุปกรณ์ Kernel ในแหล่งข้อมูลที่ใช้"

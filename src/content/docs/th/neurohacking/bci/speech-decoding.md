@@ -54,12 +54,6 @@ sources:
     title: "Neuralink company update (1 May 2025): FDA Breakthrough Device Designation for speech restoration"
     accessed: "2026-12-10"
     type: "secondary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 4
 regulatoryStatus: "อยู่ระหว่างการวิจัย ไม่พบการอนุมัติให้วางตลาดอุปกรณ์ประสาทเทียมด้านการพูดในสหรัฐฯ ในแหล่งข้อมูลที่ตรวจสอบ; Neuralink รายงานการกำหนดให้เป็นอุปกรณ์นวัตกรรม (Breakthrough Device Designation) ของ FDA สำหรับการพูด (พฤษภาคม 2025)"

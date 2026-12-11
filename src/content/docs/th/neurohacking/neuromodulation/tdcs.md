@@ -55,12 +55,6 @@ sources:
     title: "Bikson M et al. (2016). Safety of Transcranial Direct Current Stimulation: Evidence Based Update 2016. Brain Stimul 9(5):641-661 doi:10.1016/j.brs.2016.06.004"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 2
 regulatoryStatus: "ไม่พบการรับรองให้วางตลาดในสหรัฐฯ สำหรับ tDCS เพื่อการรักษาในบันทึก openFDA ที่ตรวจสอบ; อุปกรณ์สำหรับผู้บริโภคที่วางตลาดเพื่อสุขภาพทั่วไปอยู่นอกข้ออ้างของอุปกรณ์การแพทย์ ไม่ได้ตรวจสอบสำหรับสหภาพยุโรปหรือภูมิภาคอื่น"

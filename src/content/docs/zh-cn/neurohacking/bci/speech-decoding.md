@@ -54,12 +54,6 @@ sources:
     title: "Neuralink company update (1 May 2025): FDA Breakthrough Device Designation for speech restoration"
     accessed: "2026-12-10"
     type: "secondary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 4
 regulatoryStatus: "研究性质。在已查阅的来源中未发现美国对语音神经假体的上市批准；Neuralink 称其语音方向于 2025 年 5 月获得 FDA 突破性器械认定。"

@@ -65,12 +65,6 @@ sources:
     title: "Chang WH et al. (2026). Efficacy of Wearable Exoskeleton for Gait Recovery in Patients With Stroke: A Multicenter Randomized Controlled Trial. Stroke 57(3):577-586 doi:10.1161/STROKEAHA.125.052763"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 5
 ---

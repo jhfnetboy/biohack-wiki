@@ -59,12 +59,6 @@ sources:
     title: "Ananda R et al. (2023). Efficacy and Safety of Vagus Nerve Stimulation in Stroke Rehabilitation: A Systematic Review and Meta-Analysis. Cerebrovasc Dis 52(3):239-250 doi:10.1159/000526470"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 4
 regulatoryStatus: "US: implanted VNS approved for epilepsy (PMA P970003, 16 Jul 1997) and depression (supplement S050, 15 Jul 2005); SetPoint System for rheumatoid arthritis (PMA P240039, 30 Jul 2025)."

@@ -55,12 +55,6 @@ sources:
     title: "openFDA 510(k) K260402: Wave Neuroscience MeRT System (PTSD), decision 3 Jun 2026, product code SIG"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 3
 regulatoryStatus: "US: TMS for major depressive disorder is Class II (21 CFR 882.5805, product code OBP); the first De Novo, DEN070003 (NeuroStar), was decided 7 Oct 2008. Separate clearances exist for migraine, OCD, smoking cessation and PTSD."

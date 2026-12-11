@@ -59,12 +59,6 @@ sources:
     title: "Ananda R et al. (2023). Efficacy and Safety of Vagus Nerve Stimulation in Stroke Rehabilitation: A Systematic Review and Meta-Analysis. Cerebrovasc Dis 52(3):239-250 doi:10.1159/000526470"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 4
 regulatoryStatus: "美国：植入式迷走神经刺激获批用于癫痫（PMA P970003，1997 年 7 月 16 日）和抑郁症（补充申请 S050，2005 年 7 月 15 日）；SetPoint 系统用于类风湿关节炎（PMA P240039，2025 年 7 月 30 日）。"

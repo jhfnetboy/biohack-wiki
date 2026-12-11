@@ -71,12 +71,6 @@ sources:
     title: "FDA PMA P190009: OPRA Implant System, approved 18 Dec 2020"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 3
 ---

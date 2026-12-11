@@ -54,12 +54,6 @@ sources:
     title: "BioWorld (2 Dec 2026). BCIs advance, stop, crawl toward commercialization"
     accessed: "2026-12-10"
     type: "secondary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 3
 invasiveness: "minimally"

@@ -59,12 +59,6 @@ sources:
     title: "Paek AY et al. (2021). Concerns in the Blurred Divisions between Medical and Consumer Neurotechnology. IEEE Syst J 15(2):3069-3080 doi:10.1109/jsyst.2020.3032609"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 3
 regulatoryStatus: "Depends on claims: FDA's general-wellness guidance (January 2026) covers low-risk products that promote a healthy lifestyle; a device making diagnostic or treatment claims is regulated as a medical device."

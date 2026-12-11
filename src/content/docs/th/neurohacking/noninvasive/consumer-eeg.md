@@ -59,12 +59,6 @@ sources:
     title: "Paek AY et al. (2021). Concerns in the Blurred Divisions between Medical and Consumer Neurotechnology. IEEE Syst J 15(2):3069-3080 doi:10.1109/jsyst.2020.3032609"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 3
 regulatoryStatus: "ขึ้นกับข้ออ้าง: แนวทางสุขภาพทั่วไปของ FDA (มกราคม 2026) ครอบคลุมผลิตภัณฑ์ความเสี่ยงต่ำที่ส่งเสริมวิถีชีวิตที่มีสุขภาพดี; อุปกรณ์ที่อ้างด้านการวินิจฉัยหรือการรักษาถูกกำกับดูแลเป็นอุปกรณ์การแพทย์"

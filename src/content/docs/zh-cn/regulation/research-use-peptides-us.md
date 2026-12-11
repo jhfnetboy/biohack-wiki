@@ -14,7 +14,7 @@ sources:
     title: "FDA’s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss"
     accessed: "2026-11-20"
     type: "primary"
-regulatoryStatus: "Partial note only. FDA research-use-only guidance was not opened for this draft."
+regulatoryStatus: "仅为部分笔记。本页未打开 FDA 关于“仅供研究使用”标识的指南。"
 sidebar:
   order: 1
 jurisdiction: "United States"

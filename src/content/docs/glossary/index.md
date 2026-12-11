@@ -27,7 +27,7 @@ term: "glossary"
 Stub, needs sourcing. The glosses below are plain-language navigation aids. They are not quotations, and they are not reviewed definitions. Do not cite them as evidence.
 :::
 
-250 terms used in the twelve domains. The first hundred are provisional glosses; the 150 terms added in December 2026 each carry a source line. Where a gloss points at another page, that page holds the sourced sentence.
+250 terms used across the ten method domains. The first hundred are provisional glosses; the 150 terms added in December 2026 each carry a source line. Where a gloss points at another page, that page holds the sourced sentence.
 
 ## Active pharmaceutical ingredient
 

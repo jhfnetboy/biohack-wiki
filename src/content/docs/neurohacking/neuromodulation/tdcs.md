@@ -55,12 +55,6 @@ sources:
     title: "Bikson M et al. (2016). Safety of Transcranial Direct Current Stimulation: Evidence Based Update 2016. Brain Stimul 9(5):641-661 doi:10.1016/j.brs.2016.06.004"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 2
 regulatoryStatus: "No US marketing clearance for tDCS as a treatment was found in the openFDA records checked; consumer devices marketed for wellness are outside medical-device claims. Not verified for the EU or other regions."

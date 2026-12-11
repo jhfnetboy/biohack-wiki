@@ -55,12 +55,6 @@ sources:
     title: "openFDA 510(k) K260402: Wave Neuroscience MeRT System (PTSD), decision 3 Jun 2026, product code SIG"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 3
 regulatoryStatus: "美国：用于重性抑郁障碍的 TMS 为 II 类（21 CFR 882.5805，产品代码 OBP）；首个 De Novo DEN070003（NeuroStar）于 2008 年 10 月 7 日决定。偏头痛、强迫症、戒烟和 PTSD 另有许可。"

@@ -54,12 +54,6 @@ sources:
     title: "Neuralink company update (1 May 2025): FDA Breakthrough Device Designation for speech restoration"
     accessed: "2026-12-10"
     type: "secondary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 4
 regulatoryStatus: "Investigational. No speech neuroprosthesis marketing approval found in the US in the sources checked; Neuralink reports an FDA Breakthrough Device Designation for speech (May 2025)."

@@ -70,12 +70,6 @@ sources:
     type: "primary"
 sidebar:
   order: 28
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 ---
 
 :::note[แปลจากภาษาอังกฤษ]

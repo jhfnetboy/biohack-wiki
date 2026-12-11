@@ -55,12 +55,6 @@ sources:
     title: "openFDA 510(k) K260402: Wave Neuroscience MeRT System (PTSD), decision 3 Jun 2026, product code SIG"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 3
 regulatoryStatus: "สหรัฐฯ: TMS สำหรับโรคซึมเศร้ารุนแรงเป็น Class II (21 CFR 882.5805, รหัสผลิตภัณฑ์ OBP); De Novo ครั้งแรก DEN070003 (NeuroStar) ตัดสินเมื่อ 7 ต.ค. 2008 มีการรับรองแยกสำหรับไมเกรน โรคย้ำคิดย้ำทำ การเลิกบุหรี่ และ PTSD"

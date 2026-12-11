@@ -54,12 +54,6 @@ sources:
     title: "Hochberg LR et al. (2006). Neuronal ensemble control of prosthetic devices by a human with tetraplegia. Nature 442(7099):164-71 doi:10.1038/nature04970"
     accessed: "2026-12-10"
     type: "primary"
-noindex: true
-head:
-  - tag: "meta"
-    attrs:
-      name: "robots"
-      content: "noindex, follow"
 sidebar:
   order: 2
 invasiveness: "invasive"
