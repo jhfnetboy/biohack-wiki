@@ -1,7 +1,7 @@
 ---
 import { evidenceBadge, scenariosFor, type EvidenceBadge, type Scenario } from '../../data/scenarios';
 import { goalLabel, type GoalId } from '../../data/domain-keywords';
-import { localeId, localePrefix, pick } from '../../lib/locale';
+import { localeId, localizeHref, localePrefix, pick } from '../../lib/locale';
 
 interface Props {
 	slug: string;
@@ -13,7 +13,7 @@ const id = localeId(Astro.locals.starlightRoute?.lang);
 const prefix = localePrefix(id);
 const t = (en: string, zh: string) => pick(id, en, zh);
 const text = (row: Scenario['name']) => row[id];
-const href = (path: string) => `${prefix}${path}`;
+const href = (path: string) => localizeHref(prefix, path);
 ---
 
 {

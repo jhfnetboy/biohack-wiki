@@ -6,7 +6,7 @@ import ScenarioCards from './ScenarioCards.astro';
 import { domainBySlug, type Card } from '../../data/domains';
 import { goalLabel } from '../../data/domain-keywords';
 import { domainScenes } from '../../data/illustrations';
-import { localeId, localePrefix, pick } from '../../lib/locale';
+import { localeId, localizeHref, localePrefix, pick } from '../../lib/locale';
 import { toneLabel } from '../../lib/tone-label';
 
 interface Props {
@@ -18,7 +18,7 @@ const domain = domainBySlug(slug);
 const id = localeId(Astro.locals.starlightRoute?.lang);
 const prefix = localePrefix(id);
 const t = (en: string, zh: string) => pick(id, en, zh);
-const href = (path: string) => `${prefix}${path}`;
+const href = (path: string) => localizeHref(prefix, path);
 const filing: Record<string, { zh: string }> = {
 	commercial: { zh: '已商用' },
 	'clinical-partial': { zh: '部分临床' },

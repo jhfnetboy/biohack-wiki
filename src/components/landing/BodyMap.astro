@@ -5,7 +5,7 @@ import { methodDomainBySlug } from '../../data/method-domains';
 import { domainGoals, goalLabel, keywordsFor, type GoalId } from '../../data/domain-keywords';
 import { methodBySlug } from '../../data/method-goals';
 import { illustrations } from '../../data/illustrations';
-import { localeId, localePrefix, pick } from '../../lib/locale';
+import { localeId, localizeHref, localePrefix, pick } from '../../lib/locale';
 
 type Side = 'left' | 'right';
 
@@ -102,7 +102,7 @@ const left = tiles.filter((tile) => tile.side === 'left');
 const right = tiles.filter((tile) => tile.side === 'right');
 const id = localeId(Astro.locals.starlightRoute?.lang);
 const prefix = localePrefix(id);
-const href = (path: string) => `${prefix}${path}`;
+const href = (path: string) => localizeHref(prefix, path);
 const t = (en: string, zh: string) => pick(id, en, zh);
 const body = illustrations['body-center-cutout'];
 const bodyAlt = pick(id, body.alt, body.altZh);

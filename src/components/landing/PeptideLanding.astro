@@ -4,12 +4,12 @@ import KeywordBanner from './KeywordBanner.astro';
 import MoleculeCompare from './MoleculeCompare.astro';
 import ScenarioCards from './ScenarioCards.astro';
 import { domainGoals, goalLabel } from '../../data/domain-keywords';
-import { localeId, localePrefix, pick } from '../../lib/locale';
+import { localeId, localizeHref, localePrefix, pick } from '../../lib/locale';
 
 const id = localeId(Astro.locals.starlightRoute?.lang);
 const prefix = localePrefix(id);
 const t = (en: string, zh: string) => pick(id, en, zh);
-const href = (path: string) => `${prefix}${path}`;
+const href = (path: string) => localizeHref(prefix, path);
 
 const categories = [
 	{

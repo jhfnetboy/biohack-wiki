@@ -1,11 +1,11 @@
 ---
 import BodyMap from './BodyMap.astro';
 import GoalBoard from './GoalBoard.astro';
-import { localeId, localePrefix, pick } from '../../lib/locale';
+import { localeId, localizeHref, localePrefix, pick } from '../../lib/locale';
 
 const id = localeId(Astro.locals.starlightRoute?.lang);
 const prefix = localePrefix(id);
-const href = (path: string) => `${prefix}${path}`;
+const href = (path: string) => localizeHref(prefix, path);
 const t = (en: string, zh: string) => pick(id, en, zh);
 ---
 

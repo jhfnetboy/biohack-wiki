@@ -22,3 +22,14 @@ export function pick(id: LocaleId, en: string, zh: string): string {
 	if (id === 'th') return thUi[en] ?? en;
 	return en;
 }
+
+/** True for static files (diagrams, images, build assets, anything with a file extension). These are never localized. */
+export function isAssetPath(path: string): boolean {
+	return /^\/(diagrams|images|_astro)\//.test(path) || /\.[a-z0-9]{2,5}$/i.test(path);
+}
+
+/** Prefix a site path with the locale, but leave static asset paths and absolute URLs untouched. */
+export function localizeHref(prefix: string, path: string): string {
+	if (/^[a-z]+:/i.test(path) || isAssetPath(path)) return path;
+	return `${prefix}${path}`;
+}
