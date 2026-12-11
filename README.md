@@ -6,7 +6,7 @@ Content is CC BY-SA 4.0 (`LICENSE-CONTENT`). Code is MIT (`LICENSE`). The public
 
 It is not medical advice, and it does not publish doses, injection or implantation technique, preparation steps, or shopping guidance.
 
-English is the default locale at `/`. Simplified Chinese is at `/zh-cn/`. Thai is at `/th/`. The language picker lists English, 简体中文, and ไทย. Starlight emits `hreflang` alternates. Thai translates the homepage, About, principles, the ten domain landings, and the disclaimer, attribution, and license pages. Other Thai URLs fall back to English and show Starlight’s untranslated-content notice.
+English is the default locale at `/`. Simplified Chinese is at `/zh-cn/`. Thai is at `/th/`. The language picker lists English, 简体中文, and ไทย. Starlight emits `hreflang` alternates. As of December 2026, Thai has 301 of the 414 pages: the homepage, About, principles, the ten domain landings, the policy pages and most topic pages. The remaining Thai URLs, mostly company profiles, fall back to English and show Starlight’s untranslated-content notice. When an English page with a Thai twin changes, the Thai twin is updated in the same change.
 
 ## Run locally
 
@@ -95,7 +95,7 @@ The site is static. No adapter is required.
 | Node.js | `22` (`NODE_VERSION=22`) |
 | Environment variable | `SITE_URL` = the production origin, for example `https://biohack-wiki.pages.dev` |
 
-Production deploys should come from `main` after review. Do not push the site straight to `main` from a working branch.
+Production deploys should come from `main` after review. Do not push the site straight to `main` from a working branch. The maintainers' deploy script runs a pre-deploy gate (check, build with link validation, a built-HTML scan for noindex and broken links, and a search smoke test) and refuses a dirty tree or any commit that is not `origin/main`; see `MAINTENANCE.md`.
 
 `robots.txt` and `llms.txt` are generated at build time from `SITE_URL`. `llms.txt` lists the English pages and repeats the medical and sourcing limits. The sitemap is `@astrojs/sitemap` (`sitemap-index.xml`), with `hreflang` alternates for `en` and `zh-CN`. Stub pages are omitted from the sitemap and carry `noindex`.
 
