@@ -32,6 +32,34 @@ sources:
     title: "FTC. In the Matter of Flo Health, Inc. (matter 192 3133), case closed 22 Jun 2021"
     accessed: "2026-12-10"
     type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31002321/"
+    title: "Huckvale K et al. (2019). Assessment of the Data Sharing and Privacy Practices of Smartphone Apps for Depression and Smoking Cessation. JAMA Netw Open 2:e192542"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/30894349/"
+    title: "Grundy Q et al. (2019). Data sharing practices of medicines related apps and the mobile ecosystem: traffic, content, and network analysis. BMJ 364:l920"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/31337762/"
+    title: "Rocher L et al. (2019). Estimating the success of re-identifications in incomplete datasets using generative models. Nat Commun 10:3069"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.fiercehealthcare.com/health-tech/ftc-finalizes-changes-data-privacy-rule-step-scrutiny-digital-health-apps"
+    title: "Landi H. FTC finalizes changes to data privacy rule to step up scrutiny of digital health apps. Fierce Healthcare 26 Apr 2024"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://www.atg.wa.gov/protecting-washingtonians-personal-health-data-and-privacy"
+    title: "Washington State Attorney General: Protecting Washingtonians' Personal Health Data and Privacy (My Health My Data Act)"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://arstechnica.com/tech-policy/2025/08/jury-finds-meta-broke-wiretap-law-by-collecting-data-from-period-tracker-app/"
+    title: "Brodkin J. Meta illegally collected data from Flo period and pregnancy app, jury finds. Ars Technica 5 Aug 2025"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://therecord.media/judge-rejects-meta-attempt-overturn-flo-privacy-lawsuit"
+    title: "Smalley S. Judge rejects Meta attempt to overturn Flo privacy verdict. The Record 17 Sep 2025"
+    accessed: "2026-12-10"
+    type: "secondary"
 sidebar:
   order: 13
 ---
@@ -68,6 +96,27 @@ HIPAA กฎหมายความเป็นส่วนตัวด้า�
 ## Health Breach Notification Rule
 
 Health Breach Notification Rule กำหนดให้ผู้ให้บริการบันทึกสุขภาพส่วนบุคคลและหน่วยงานที่เกี่ยวข้องซึ่งไม่อยู่ภายใต้ HIPAA ต้องแจ้งผู้ใช้ (และ FTC) เมื่อมีการเปิดเผยข้อมูลสุขภาพที่ไม่ได้รับการรักษาความปลอดภัยโดยไม่ได้รับอนุญาต ในการตอบความเห็นเกี่ยวกับคดี Flo FTC ระบุว่ากำลังทบทวนว่ากฎนี้ใช้กับแอปอย่างไร; ต่อมาได้อัปเดตกฎ (สรุปเป็นที่สิ้นสุดในปี 2024) เพื่อให้ชัดเจนว่าครอบคลุมแอปสุขภาพและความเป็นอยู่ที่ดี และให้ถือการแบ่งปันข้อมูลโดยไม่ได้รับอนุญาตเป็น "การละเมิด" ที่ต้องรายงาน
+
+## การศึกษาสำคัญและการบังคับใช้กฎหมาย
+
+| รายการ | การออกแบบหรือการดำเนินการ | ผลตามที่รายงาน | ข้อจำกัดหลัก |
+| --- | --- | --- | --- |
+| Huckvale 2019 | การวิเคราะห์ทราฟฟิกของแอปอันดับต้นสำหรับภาวะซึมเศร้าและการเลิกบุหรี่ 36 แอป | แอป 25 จาก 36 แอปมีนโยบายความเป็นส่วนตัว; ตรวจพบการส่งข้อมูลไปยังบุคคลที่สามใน 33 จาก 36 แอป; การส่งส่วนใหญ่ไปที่ Google และ Facebook และมีเพียง 12 จาก 28 แอปที่ส่งข้อมูลไปยัง Google และ 6 จาก 12 แอปที่ส่งไปยัง Facebook ที่เปิดเผยเรื่องนี้[^huc] | แอปสุขภาพจิตและการเลิกบุหรี่ ไม่ใช่อุปกรณ์สวมใส่; ภาพ ณ ปี 2018 |
+| Grundy 2019 | การวิเคราะห์เครือข่ายของแอปที่เกี่ยวข้องกับยา 24 แอป | แอป 19 จาก 24 (79%) แบ่งปันข้อมูลผู้ใช้; มี 55 หน่วยงานได้รับข้อมูล; บุคคลที่สามโฆษณาความสามารถในการแบ่งปันข้อมูลกับ "บุคคลที่สี่" 216 ราย; บางบริษัทสามารถรวมข้อมูลและระบุตัวตนใหม่ได้[^gru] | แอปเกี่ยวกับยา; ตัวอย่างขนาดเล็ก |
+| Rocher 2019 | การสร้างแบบจำลองทางสถิติของการระบุตัวตนใหม่ | ประมาณว่าชาวอเมริกัน 99.98% อาจถูกระบุตัวตนใหม่ได้อย่างถูกต้องในชุดข้อมูลใด ๆ โดยใช้คุณลักษณะด้านประชากร 15 รายการ[^roc] | แบบจำลองบนข้อมูลประชากร ไม่ใช่แอปสุขภาพ; แสดงว่า "ไม่ระบุชื่อ" ไม่ใช่การรับประกัน |
+| FTC v. Flo Health (2021) | การประนีประนอมระดับสหพันธรัฐ | ดูด้านบน: การแบ่งปันเหตุการณ์ในแอปที่เกี่ยวกับการตั้งครรภ์กับบริษัทวิเคราะห์และโฆษณา ซึ่งขัดกับคำสัญญาด้านความเป็นส่วนตัว[^ftc] | การประนีประนอมโดยไม่ยอมรับผิด |
+| FTC v. GoodRx (2023) | การบังคับใช้กฎการแจ้งเตือนการละเมิดข้อมูลสุขภาพเป็นครั้งแรก | GoodRx ตกลงจ่ายค่าปรับทางแพ่ง 1.5 ล้านดอลลาร์สหรัฐ เนื่องจากไม่รายงานการเปิดเผยข้อมูลสุขภาพโดยไม่ได้รับอนุญาตแก่ Facebook, Google และอื่น ๆ[^fh] | ไม่ใช่บริษัทอุปกรณ์สวมใส่; แสดงขอบเขตของกฎ |
+| FTC v. Premom (2023) | การประนีประนอมเกี่ยวกับแอปภาวะเจริญพันธุ์ | เจ้าของ Premom ตกลงหยุดแบ่งปันข้อมูลและจ่าย 200,000 ดอลลาร์สหรัฐ จากการแบ่งปันข้อมูลอ่อนไหวกับบุคคลที่สามและไม่แจ้งผู้บริโภค[^fh] | ค่าปรับจำนวนน้อย |
+| กฎการแจ้งเตือนการละเมิดข้อมูลสุขภาพฉบับปรับปรุง (26 เมษายน 2024) | กฎฉบับสุดท้าย | ชี้แจงว่ากฎครอบคลุมแอปสุขภาพและอุปกรณ์เชื่อมต่อที่ไม่อยู่ภายใต้ HIPAA รวมถึงเครื่องติดตามการออกกำลังกายและข้อมูลการนอน ภาวะเจริญพันธุ์ และการออกกำลังกาย; คณะกรรมาธิการลงมติ 3–2 โดยกรรมาธิการสองคนไม่เห็นด้วยว่าเกินอำนาจตามกฎหมาย[^fh] | ไม่ได้ตรวจสอบสถานะหลังการเปลี่ยนรัฐบาลปี 2025 ที่นี่ |
+| กฎหมาย Washington My Health My Data Act (2023) | กฎหมายระดับรัฐ | กฎหมายความเป็นส่วนตัวฉบับแรกของสหรัฐฯ ที่เน้นข้อมูลสุขภาพนอก HIPAA; ต้องได้รับความยินยอมในการเก็บรวบรวมและแบ่งปัน โดยมีสิทธิฟ้องคดีส่วนบุคคลผ่านกฎหมายคุ้มครองผู้บริโภคของรัฐ; หน่วยงานที่อยู่ภายใต้กฎหมายต้องปฏิบัติตามตั้งแต่ 31 มีนาคม 2024[^wa] | รัฐเดียว; รัฐอื่นแตกต่างกัน |
+| Frasco v. Flo Health (2025) | คดีกลุ่มส่วนบุคคล; Meta เป็นจำเลยที่เหลืออยู่ | คณะลูกขุนศาลสหพันธรัฐพบในเดือนสิงหาคม 2025 ว่า Meta ละเมิดกฎหมาย California Invasion of Privacy Act โดยเก็บข้อมูลจากแอป Flo โดยไม่ได้รับความยินยอม; Flo, Google และ Flurry ได้ประนีประนอมแล้ว; Meta กล่าวว่าไม่เห็นด้วยและจะพิจารณาทางเลือกทางกฎหมาย; ผู้พิพากษาปฏิเสธคำขอของ Meta ให้ยกเลิกคำตัดสินในเดือนกันยายน 2025[^ars][^rec] | คำตัดสินตามกฎหมายของรัฐเดียว; ไม่ได้ตรวจสอบสถานะการอุทธรณ์ |
+
+## ข้อถกเถียงและคำถามที่ยังเปิดอยู่ (ขยายความ)
+
+- **นโยบายเทียบกับการปฏิบัติ** ในการศึกษาข้างต้น แอปส่งข้อมูลไปยังบุคคลที่สามซึ่งนโยบายไม่ได้กล่าวถึง ดังนั้นการอ่านนโยบายความเป็นส่วนตัวจึงไม่ใช่แนวทางที่เชื่อถือได้[^huc][^gru]
+- **การทำให้ไม่ระบุชื่อ** แบบจำลองการระบุตัวตนใหม่ชี้ว่าการลบชื่อไม่เพียงพอเมื่อคุณลักษณะอื่นยังคงอยู่[^roc]
+- **ใครบังคับใช้?** การบังคับใช้ระดับสหพันธรัฐอาศัยอำนาจด้านการหลอกลวงและการแจ้งเตือนการละเมิดของ FTC กฎหมายระดับรัฐเช่นของวอชิงตันเพิ่มการฟ้องคดีส่วนบุคคล และกรรมาธิการ FTC สองคนแย้งว่ากฎปี 2024 เกินขอบเขต[^fh][^wa]
+- **หลักฐานเฉพาะอุปกรณ์สวมใส่ยังมีน้อย** การศึกษาเชิงประจักษ์ส่วนใหญ่ที่อ้างถึงที่นี่ตรวจสอบแอปสุขภาพและสุขภาพจิต แทนที่จะเป็นอุปกรณ์สวมใส่ที่ข้อมือหรือแหวนอัจฉริยะ
 
 ## ขั้นตอนความเป็นส่วนตัวที่ปฏิบัติได้
 
@@ -111,3 +160,12 @@ Health Breach Notification Rule กำหนดให้ผู้ให้บร
 - [อุปกรณ์สวมใส่สำหรับผู้บริโภค](/th/quantified-self/consumer-wearables/)
 - [ชุดตรวจเลือดที่บ้าน](/th/quantified-self/home-blood-tests/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
+
+[^huc]: Huckvale K et al., JAMA Netw Open 2019;2:e192542.
+[^gru]: Grundy Q et al., BMJ 2019;364:l920.
+[^roc]: Rocher L et al., Nat Commun 2019;10:3069.
+[^ftc]: FTC, Flo Health case materials (see sources above).
+[^fh]: Landi H, Fierce Healthcare, 26 April 2024, "FTC finalizes changes to data privacy rule to step up scrutiny of digital health apps".
+[^wa]: Washington State Attorney General, "Protecting Washingtonians' Personal Health Data and Privacy" (My Health My Data Act FAQ).
+[^ars]: Brodkin J, Ars Technica, 5 August 2025, "Meta illegally collected data from Flo period and pregnancy app, jury finds".
+[^rec]: The Record from Recorded Future News, 17 September 2025, "Judge rejects Meta attempt to overturn Flo privacy verdict".

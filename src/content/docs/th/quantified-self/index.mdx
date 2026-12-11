@@ -9,6 +9,35 @@ domains:
 evidenceLevel: "unrated"
 lastReviewed: "2026-11-20"
 status: "reviewed"
+sources:
+  - url: "https://pubmed.ncbi.nlm.nih.gov/27442063/"
+    title: "Swan M (2013). The Quantified Self: fundamental disruption in big data science and biological discovery. Big Data 1:85-99"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13089671/"
+    title: "Aserinsky E, Kleitman N (1953). Regularly occurring periods of eye motility, and concomitant phenomena, during sleep. Science 118:273-4"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/13908591/"
+    title: "Holter NJ (1961). New method for heart studies. Science 134:1214-20"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/18048890/"
+    title: "Severinghaus JW (2007). Takuo Aoyagi: discovery of pulse oximetry. Anesth Analg 105:S1-S4"
+    accessed: "2026-12-10"
+    type: "secondary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/32897239/"
+    title: "Fuller D et al. (2020). Reliability and validity of commercially available wearable devices for measuring steps, energy expenditure, and heart rate: systematic review. JMIR Mhealth Uhealth 8:e18694"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/33326721/"
+    title: "Sjoding MW et al. (2020). Racial bias in pulse oximetry measurement. N Engl J Med 383:2477-8"
+    accessed: "2026-12-10"
+    type: "primary"
+  - url: "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMN/denovo.cfm?ID=DEN180044"
+    title: "FDA De Novo DEN180044: Apple ECG app, granted 11 Sep 2018"
+    accessed: "2026-12-10"
+    type: "primary"
 sidebar:
   order: 0
 ---
@@ -16,3 +45,39 @@ sidebar:
 import DomainLanding from '../../../../components/landing/DomainLanding.astro';
 
 <DomainLanding slug="quantified-self" />
+
+## จากการเคลื่อนไหวติดตามตนเองสู่เซนเซอร์ระดับคลินิก
+
+บรรณาธิการ *Wired* Gary Wolf และ Kevin Kelly บัญญัติคำว่า "quantified self" ในปี 2007 สำหรับผู้ที่ใช้อุปกรณ์และข้อมูลเพื่อเรียนรู้เกี่ยวกับตนเอง Swan (2013) อธิบายว่าเซนเซอร์ราคาถูกทำให้สิ่งนี้กลายเป็นปรากฏการณ์ด้านวิทยาการข้อมูลที่กว้างขึ้น แต่การวัดมีมาก่อนชื่อนี้เป็นเวลานาน และสาขานี้ปัจจุบันครอบคลุมทั้งเครื่องติดตามสำหรับงานอดิเรกและการวินิจฉัยที่ได้รับการรับรองจาก FDA
+
+### ลำดับเวลาโดยย่อ
+
+| ปี | เหตุการณ์สำคัญ | แหล่งที่มา |
+| --- | --- | --- |
+| 1953 | Aserinsky และ Kleitman อธิบายการนอน REM ซึ่งเป็นพื้นฐานของการแบ่งระยะการนอนทั้งหมด | Aserinsky 1953 |
+| 1961 | Holter ตีพิมพ์ ECG แบบต่อเนื่องขณะเคลื่อนไหว ซึ่งเป็นต้นแบบของ ECG แบบสวมใส่ | Holter 1961 |
+| 1972 | Takuo Aoyagi ประดิษฐ์พัลส์ออกซิมิเตอร์; เครื่องมือเริ่มวางตลาดตั้งแต่ประมาณปี 1978 | Severinghaus 2007 |
+| 2007 | Wolf และ Kelly บัญญัติคำว่า "the Quantified Self" | Swan 2013 |
+| 2018 | FDA รับรองแอป ECG บนสมาร์ตวอตช์สำหรับผู้บริโภคตัวแรก (Apple, De Novo DEN180044) และแอปคุมกำเนิดตัวแรก (Natural Cycles) | FDA DEN180044 |
+| 2020 | Sjoding และคณะบันทึกอคติด้านเชื้อชาติในพัลส์ออกซิมิเตอร์ ซึ่งเปลี่ยนวิธีประเมินความแม่นยำของเซนเซอร์ | Sjoding 2020 |
+
+### สิ่งที่หลักฐานแสดงซ้ำ ๆ
+
+- **อัตราการเต้นหัวใจแม่นยำ แต่แคลอรีไม่แม่นยำ** ข้ามอุปกรณ์ อัตราการเต้นหัวใจขณะพักและขณะคงที่ติดตามได้ดี แต่ค่าประมาณการใช้พลังงานไม่น่าเชื่อถือ (Fuller 2020)
+- **ค่าที่เซนเซอร์อ่านได้ไม่ใช่การวินิจฉัย** คุณสมบัติ ECG, SpO2 และความดันโลหิตบนนาฬิกามีตั้งแต่ได้รับการรับรองจาก FDA ไปจนถึงสุขภาพทั่วไป และความแม่นยำแตกต่างตามบริบทและโทนผิว
+- **บริบทกำหนดคุณค่า** ตัวเลขเดียวกันอาจช่วยชี้นำการดูแลในคลินิกและทำให้เข้าใจผิดที่บ้าน
+
+### แนวคิดในโดเมนนี้
+
+- [การติดตามการนอน](/th/quantified-self/sleep-tracking/)
+- [อุปกรณ์สวมใส่สำหรับผู้บริโภค: Oura, WHOOP, Apple Watch](/th/quantified-self/consumer-wearables/)
+- [ECG และหัวใจห้องบนสั่นพริ้วจากอุปกรณ์สวมใส่](/th/quantified-self/wearable-ecg-afib/)
+- [การประมาณ VO2max ด้วยอุปกรณ์สวมใส่](/th/quantified-self/vo2max-estimation/)
+- [ชุดตรวจเลือดที่บ้านและแผงตัวบ่งชี้ทางชีวภาพ](/th/quantified-self/home-blood-tests/)
+- [องค์ประกอบร่างกาย: DEXA เทียบกับ BIA](/th/quantified-self/body-composition/)
+- [การวัดความอิ่มตัวออกซิเจนด้วยพัลส์ออกซิมิเตอร์](/th/quantified-self/pulse-oximetry/)
+- [การวัดความดันโลหิตแบบไม่มีผ้าพันแขน](/th/quantified-self/cuffless-blood-pressure/)
+- [การนับก้าว](/th/quantified-self/step-counting/)
+- [การติดตามรอบเดือนและภาวะเจริญพันธุ์](/th/quantified-self/cycle-tracking/)
+- [ความเป็นส่วนตัวของข้อมูลสุขภาพจากอุปกรณ์สวมใส่](/th/quantified-self/wearable-health-data-privacy/)
+- [ความแปรปรวนของอัตราการเต้นของหัวใจ (HRV)](/th/quantified-self/hrv/)

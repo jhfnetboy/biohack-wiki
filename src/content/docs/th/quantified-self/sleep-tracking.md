@@ -172,3 +172,7 @@ sidebar:
 - [แสงและจังหวะชีวภาพ](/th/lifestyle/light-circadian/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)
+- [ภาวะหยุดหายใจขณะหลับและการตรวจการนอนที่บ้าน](/th/quantified-self/sleep-apnea-home-testing/)
+- [แหวนอัจฉริยะเทียบกับสมาร์ตวอตช์](/th/quantified-self/smart-rings-vs-smartwatches/)
+- [แอลกอฮอล์](/th/lifestyle/alcohol/)
+- [การงีบหลับกลางวัน](/th/lifestyle/napping/)
