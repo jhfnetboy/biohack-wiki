@@ -55,26 +55,70 @@ function countOf(hay, needle, cap) {
 	return n;
 }
 
+const LATIN = /^[a-z0-9][a-z0-9.+\-]*$/;
+const escapeRe = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/**
+ * Build a matcher for one term. Latin terms match at a word start (so "chi" does not match "microchipping");
+ * terms of 3 characters or fewer must be the whole word (an optional plural "s" is allowed), so "cgm" matches
+ * "CGM" and "CGMs" but not "cgmp". Chinese and Thai have no spaces, so they use substring matching.
+ */
+function matcher(term) {
+	if (!LATIN.test(term)) {
+		return { test: (hay) => hay.includes(term), count: (hay, cap) => countOf(hay, term, cap) };
+	}
+	const tail = term.length <= 3 ? '(?:s)?(?![a-z0-9])' : '';
+	const re = new RegExp(`(?<![a-z0-9])${escapeRe(term)}${tail}`, 'g');
+	return {
+		test: (hay) => {
+			re.lastIndex = 0;
+			return re.test(hay);
+		},
+		count: (hay, cap) => {
+			re.lastIndex = 0;
+			let n = 0;
+			while (n < cap && re.exec(hay)) n++;
+			return n;
+		},
+	};
+}
+
+const slugOf = (u) => u.replace(/\/+$/, '').split('/').pop() ?? '';
+const slugify = (q) => q.replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+
 /** Score one doc against terms. Returns { score, matched } where matched = number of terms found. */
-function scoreDoc(doc, terms) {
+function scoreDoc(doc, terms, matchers, phrase) {
 	let score = 0;
 	let matched = 0;
-	for (const term of terms) {
+	for (let i = 0; i < terms.length; i++) {
+		const term = terms[i];
+		const m = matchers[i];
 		let s = 0;
-		if (doc.tl.includes(term)) s += doc.tl === term ? 30 : doc.tl.startsWith(term) ? 18 : 12;
-		if (doc.hl.some((h) => h.includes(term))) s += 5;
-		if (doc.dl.includes(term)) s += 4;
-		s += Math.min(countOf(doc.bl, term, 6), 6);
+		if (m.test(doc.tl)) s += doc.tl === term ? 30 : doc.tl.startsWith(term) ? 18 : 12;
+		if (doc.hl.some((h) => m.test(h))) s += 5;
+		if (m.test(doc.dl)) s += 4;
+		s += Math.min(m.count(doc.bl, 6), 6);
 		if (s > 0) matched++;
 		score += s;
+	}
+	if (matched === 0) return { score, matched };
+	// Exact page slug (e.g. "cgm" -> /quantified-self/cgm/, "tai chi" -> /lifestyle/tai-chi/).
+	const qs = slugify(phrase);
+	if (qs && slugOf(doc.u) === qs) score += 60;
+	// Whole query as a phrase.
+	if (terms.length > 1) {
+		if (doc.tl.includes(phrase)) score += 40;
+		else if (doc.dl.includes(phrase)) score += 15;
+		else if (doc.bl.includes(phrase)) score += 8;
 	}
 	return { score, matched };
 }
 
-function search(docs, terms, requireAll) {
+function search(docs, terms, requireAll, phrase = terms.join(' ')) {
+	const matchers = terms.map(matcher);
 	const hits = [];
 	for (const doc of docs) {
-		const { score, matched } = scoreDoc(doc, terms);
+		const { score, matched } = scoreDoc(doc, terms, matchers, phrase);
 		if (matched === 0) continue;
 		if (requireAll && matched < terms.length) continue;
 		hits.push({ doc, score: score + matched * 3 });
@@ -105,6 +149,7 @@ function fuzzy(docs, query, locale) {
 	const grams = new Set();
 	for (let i = 0; i + n <= chars.length; i++) grams.add(chars.slice(i, i + n).join(''));
 	const terms = [...grams];
+	const latin = /^[a-z0-9\s.+\-]+$/.test(query);
 	const hits = [];
 	for (const doc of docs) {
 		let found = 0;
@@ -114,7 +159,10 @@ function fuzzy(docs, query, locale) {
 			if (doc.tl.includes(g) || doc.bl.includes(g)) found++;
 		}
 		const ratio = found / terms.length;
-		if (found >= 2 && ratio >= 0.5) hits.push({ doc, score: Math.round(ratio * 100) + inTitle * 5 });
+		// Latin queries use a tight threshold so random strings return nothing while typos still match.
+		// Thai and Chinese are typed without spaces and rely on n-grams, so they keep the looser threshold.
+		const ok = latin ? found >= 3 && ratio >= 0.75 : found >= 2 && ratio >= 0.5;
+		if (ok) hits.push({ doc, score: Math.round(ratio * 100) + inTitle * 5 });
 	}
 	hits.sort((a, b) => b.score - a.score || a.doc.u.localeCompare(b.doc.u));
 	return { hits, terms };
@@ -170,7 +218,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
 	const q = normalize(raw);
 	let terms = q.split(/\s+/).filter(Boolean).slice(0, MAX_TERMS);
 	let mode = 'all-terms';
-	let hits = search(docs, terms, true);
+	let hits = search(docs, terms, true, q);
 	if (hits.length === 0) {
 		const words = segment(q, locale).slice(0, MAX_TERMS);
 		if (words.length > 1) {
