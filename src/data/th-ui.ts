@@ -82,6 +82,8 @@ export const thUi: Record<string, string> = {
   "Debates and risks": "ประเด็นถกเถียงและความเสี่ยง",
   "Definition only. Device validation is not summarized.": "มีเพียงคำนิยาม ไม่ได้สรุปการตรวจสอบอุปกรณ์",
   "Metrics, wearable accuracy against ECG, outcome evidence, and the US wellness line.": "ตัวชี้วัด ความแม่นยำของอุปกรณ์สวมใส่เทียบกับ ECG หลักฐานด้านผลลัพธ์ และเส้นแบ่งผลิตภัณฑ์สุขภาพทั่วไปของสหรัฐฯ",
+  "Over-the-counter sensors for adults without diabetes: reference ranges, accuracy, outcome trials, and FDA and Thai regulation.": "เซนเซอร์แบบไม่ต้องมีใบสั่งแพทย์สำหรับผู้ใหญ่ที่ไม่เป็นเบาหวาน: ค่าอ้างอิง ความแม่นยำ การทดลองด้านผลลัพธ์ และการกำกับดูแลของ FDA และ อย.",
+  "Cleared over-the-counter in the US for adults not on insulin. Accuracy is about 9 to 14% error, and benefit in people without diabetes is unproven.": "ในสหรัฐฯ ได้รับอนุญาตแบบ OTC สำหรับผู้ใหญ่ที่ไม่ใช้อินซูลิน ความคลาดเคลื่อนประมาณ 9 ถึง 14% และประโยชน์ในคนที่ไม่เป็นเบาหวานยังไม่ได้รับการพิสูจน์",
   "Sold as a wellness metric. Overnight RMSSD from leading wearables tracked ECG closely in small studies.": "จำหน่ายในฐานะตัวชี้วัดสุขภาพทั่วไป ค่า RMSSD ช่วงกลางคืนจากอุปกรณ์สวมใส่ชั้นนำใกล้เคียงกับ ECG ในการศึกษาขนาดเล็ก",
   "Devices used for these practices": "อุปกรณ์ที่ใช้กับการปฏิบัตินี้",
   "Diagnosis from a sensor": "การวินิจฉัยจากเซนเซอร์",

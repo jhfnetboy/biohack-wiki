@@ -1074,10 +1074,9 @@ export const domains: DomainDef[] = [
 			{
 				title: 'Continuous glucose monitors',
 				titleZh: '连续血糖监测',
-				text: 'Stub for use outside diabetes care. No accuracy number.',
-				textZh: '糖尿病照护之外的使用是存根。没有准确率。',
+				text: 'Over-the-counter sensors for adults without diabetes: reference ranges, accuracy, outcome trials, and FDA and Thai regulation.',
+				textZh: '面向无糖尿病成年人的非处方传感器：参考范围、准确性、结局试验，以及 FDA 和泰国监管。',
 				href: '/quantified-self/cgm/',
-				stub,
 			},
 			{
 				title: 'Heart-rate variability',
@@ -1119,12 +1118,11 @@ export const domains: DomainDef[] = [
 			{
 				title: 'CGM',
 				titleZh: '连续血糖监测',
-				text: 'Stub.',
-				textZh: '存根。',
+				text: 'Cleared over-the-counter in the US for adults not on insulin. Accuracy is about 9 to 14% error, and benefit in people without diabetes is unproven.',
+				textZh: '在美国作为非处方器械获许可，面向不使用胰岛素的成年人。误差约 9% 到 14%，对无糖尿病者的益处尚未证实。',
 				href: '/quantified-self/cgm/',
-				maturity: 'unknown',
-				evidence: 'unrated',
-				stub,
+				maturity: 'commercial',
+				evidence: 'B',
 			},
 			{
 				title: 'HRV',
