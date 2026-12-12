@@ -14,9 +14,17 @@ goals:
   - restore
   - enhance
 maturity: "early-clinical"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sources:
+  - url: "https://www.tga.gov.au/resources/publication/scheduling-decisions-final/notice-final-decisions-amend-current-poisons-standard-relation-retatrutide-and-new-chemical-entities-december-2026"
+    title: "Notice of final decisions to amend the current Poisons Standard in relation to retatrutide and new chemical entities, December 2026 (TGA, published 10 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://www.tga.gov.au/sites/default/files/2026-12/notice-of-final-decisions-to-amend-the-current-poisons-standard-in-relation-to-retatrutide-and-new-chemical-entities-december-2026.pdf"
+    title: "Notice of final decisions to amend the current Poisons Standard in relation to retatrutide and new chemical entities, December 2026 (TGA PDF; implementation date 11 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
   - url: "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
     title: "FDA’s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss"
     accessed: "2026-11-20"
@@ -107,6 +115,12 @@ Retatrutide เป็นเปปไทด์สัปดาห์ละคร�
 
 การทดลองข้างต้นใช้ผลิตภัณฑ์ระดับเภสัชกรรมภายใต้โปรโตคอล ไม่ใช่หลักฐานเกี่ยวกับขวดในตลาดเทา หน้านี้ไม่ให้ขนาดยา ตารางการปรับขนาดยา เทคนิคการฉีด ขั้นตอนการเตรียม หรือแหล่งซื้อผลิตภัณฑ์
 
+## ออสเตรเลีย: อยู่ในบัญชี Schedule 4 ตั้งแต่ 11 ธันวาคม 2026
+
+- TGA ของออสเตรเลียเผยแพร่คำตัดสินจัดตารางขั้นสุดท้ายเมื่อ 10 ธันวาคม 2026 โดยสร้างรายการใหม่สำหรับ retatrutide ในหมวดยาที่ต้องสั่งโดยแพทย์ (Schedule 4) มีผลตั้งแต่ 11 ธันวาคม 2026[^tga]
+- คำตัดสินระบุว่า retatrutide ไม่ได้รับอนุมัติให้ใช้ทางการแพทย์หรือเชิงพาณิชย์ในออสเตรเลีย และไม่มีผลิตภัณฑ์ที่มี retatrutide อยู่ในทะเบียนผลิตภัณฑ์เพื่อการรักษาของออสเตรเลีย (ARTG) การจัดตารางไม่ใช่การอนุมัติ[^tga]
+- เหตุผลของผู้ได้รับมอบอำนาจ: ให้การตัดสินใจด้านชายแดน การกำกับ และการบังคับใช้กฎหมายของหน่วยงานต่าง ๆ สอดคล้องกัน ให้สอดคล้องกับการจัด semaglutide และ tirzepatide ไว้ใน Schedule 4 และระบุว่าฉลาก "สำหรับการวิจัยเท่านั้น" หรือ "ไม่ใช่เพื่อการบริโภคของมนุษย์" ไม่เปลี่ยนสถานะทางกฎหมายของผลิตภัณฑ์[^tga]
+
 ## ดูเพิ่มเติม
 
 - [ภาพรวมตัวกระตุ้น GLP-1](/th/peptides/glp-1-agonists/)
@@ -129,3 +143,4 @@ Retatrutide เป็นเปปไทด์สัปดาห์ละคร�
 [^cosk]: Coskun T et al. Cell Metab 2022;34:1234–1247. PMID 35985340.
 [^rev]: Drucker DJ, Diabetes Care 2024 (PMID 38843460); Nauck MA et al., Lancet 2026 (PMID 41547366).
 [^fda]: FDA, "FDA's Concerns with Unapproved GLP-1 Drugs Used for Weight Loss".
+[^tga]: TGA, "Notice of final decisions to amend the current Poisons Standard in relation to retatrutide and new chemical entities, December 2026" (เผยแพร่ 10 ธันวาคม 2026)

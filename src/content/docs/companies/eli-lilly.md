@@ -8,7 +8,7 @@ domains:
   - "peptides"
 evidenceLevel: "A"
 maturity: "commercial"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 products:
   - "Mounjaro (tirzepatide)"
@@ -16,6 +16,14 @@ products:
   - "Trulicity (dulaglutide)"
   - "Retatrutide (investigational)"
 sources:
+  - url: "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:orforglipron"
+    title: "openFDA Drugs@FDA record NDA 220934: FOUNDAYO (orforglipron) tablets, Eli Lilly and Co; original approval 1 Apr 2026 (data last updated 11 Dec 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+    title: "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for adults with type 2 diabetes (Eli Lilly press release, PR Newswire, 11 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
   - url: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215866"
     title: "Drugs@FDA: Mounjaro NDA 215866 (original approval 13 May 2022)"
     accessed: "2026-12-10"
@@ -70,6 +78,9 @@ Eli Lilly makes tirzepatide, a dual GIP and GLP-1 receptor agonist. Compound pag
 | Trulicity (dulaglutide) | BLA 125469 | 18 Sep 2014 |
 | Mounjaro (tirzepatide, type 2 diabetes) | NDA 215866 | 13 May 2022 |
 | Zepbound (tirzepatide, weight management) | NDA 217806 | 8 Nov 2023 |
+| Foundayo (orforglipron, weight management) | NDA 220934 | 1 Apr 2026 |
+
+On 11 December 2026 Lilly announced FDA approval of Foundayo, a small-molecule oral GLP-1 receptor agonist, for blood-sugar control in adults with type 2 diabetes; the openFDA record (last updated 11 December 2026) did not yet list that supplement when checked on 12 December 2026.
 
 Dates are the original-submission action dates returned by openFDA's Drugs@FDA data on 10 Dec 2026; later label changes are not listed.
 

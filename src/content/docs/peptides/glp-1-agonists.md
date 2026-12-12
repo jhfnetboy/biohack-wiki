@@ -12,9 +12,25 @@ goals:
   - restore
   - enhance
 maturity: "commercial"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sources:
+  - url: "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+    title: "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for adults with type 2 diabetes (Eli Lilly press release, PR Newswire, 11 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT07986888"
+    title: "ClinicalTrials.gov NCT07986888: Placebo-Controlled Trial Comparing the Efficacy and Safety of Three Doses of Maridebart Cafraglutide in Participants With Type 2 Diabetes, Inadequately Controlled With Diet and Exercise Alone (phase 3; first posted 10 Dec 2026; estimated 400)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT07986901"
+    title: "ClinicalTrials.gov NCT07986901: Maridebart Cafraglutide Versus Placebo in Participants With Type 2 Diabetes, Inadequately Controlled With Basal Insulin (phase 3; first posted 10 Dec 2026; estimated 480)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42592044/"
+    title: "Yie J et al. (2026). Design and therapeutic rationale of antibody-peptide conjugates: insights from maridebart cafraglutide (AMG133) and emerging applications. Antib Ther 9(3):367-380 doi:10.1093/abt/tbag029"
+    accessed: "2026-12-12"
+    type: "primary"
   - url: "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
     title: "FDA’s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss"
     accessed: "2026-11-20"
@@ -82,6 +98,8 @@ GLP-1 receptor agonists are injectable (and some oral) peptide drugs that copy t
 | Retatrutide | GIP + GLP-1 + glucagon | Investigational | [Retatrutide](/peptides/retatrutide/) |
 | Mazdutide | GLP-1 + glucagon | Approved in China (June 2025); not FDA-approved | [Mazdutide](/peptides/mazdutide/) |
 | Survodutide | GLP-1 + glucagon | Investigational | [Survodutide](/peptides/survodutide/) |
+| Orforglipron (Foundayo) | GLP-1 (small-molecule, non-peptide pill) | FDA-approved for weight management (April 2026) and for type 2 diabetes (11 December 2026)[^orfo] | Not profiled on this wiki |
+| Maridebart cafraglutide (MariTide) | GLP-1 agonist peptide conjugated to a GIPR-antagonist antibody[^apc] | Investigational; two phase 3 type 2 diabetes trials registered 10 December 2026[^mt] | Not profiled on this wiki |
 
 ## What the evidence supports
 
@@ -99,6 +117,7 @@ GLP-1 receptor agonists are injectable (and some oral) peptide drugs that copy t
 - **Real-world adherence.** Trial adherence is not the same as everyday use; observational data show weight loss in practice is smaller than in trials and depends on staying on treatment.[^gas2]
 - **Next-generation drugs.** Glucagon-active and amylin-based drugs raise new questions on heart rate, tolerability and durability that outcome trials have not fully answered.
 - **Compounding.** FDA's statements below document counterfeit and unapproved products and adverse-event reports.
+- **Oral and antibody-conjugate agents.** Orforglipron is a small molecule rather than a peptide. In ACHIEVE-3, the 9 mg and 17.2 mg doses lowered HbA1c more than oral semaglutide 7 mg and 14 mg, with greater weight loss, according to Lilly; the press release did not give effect sizes.[^orfo] Amgen's MariTide phase 3 diabetes trials (NCT07986888: diet and exercise, three dose groups vs placebo, estimated 400; NCT07986901: on basal insulin, vs placebo, estimated 480) had not started recruiting when checked; both list 18 January 2027 as the start date.[^mt]
 
 ## What FDA says about unapproved and compounded GLP-1 drugs
 
@@ -141,3 +160,6 @@ This page does not give doses, titration schedules, injection technique, prepara
 [^gas2]: Gasoyan H et al. JAMA Netw Open 2024;7:e2433326. PMID 39269703.
 [^lean]: Eisa N et al. Diabetes Obes Metab 2026;28:4818–4827. PMID 41877354.
 [^fda]: FDA, "FDA's Concerns with Unapproved GLP-1 Drugs Used for Weight Loss".
+[^orfo]: Eli Lilly press release, "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for adults with type 2 diabetes", 11 December 2026.
+[^mt]: ClinicalTrials.gov NCT07986888 and NCT07986901 (Amgen; first posted 10 December 2026).
+[^apc]: Yie J et al. Antib Ther 2026;9:367–380. PMID 42592044.

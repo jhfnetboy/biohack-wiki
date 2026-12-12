@@ -8,7 +8,7 @@ domains:
   - "peptides"
 evidenceLevel: "A"
 maturity: "commercial"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 products:
   - "Mounjaro (tirzepatide)"
@@ -16,6 +16,14 @@ products:
   - "Trulicity (dulaglutide)"
   - "Retatrutide (investigational)"
 sources:
+  - url: "https://api.fda.gov/drug/drugsfda.json?search=openfda.generic_name:orforglipron"
+    title: "openFDA Drugs@FDA record NDA 220934: FOUNDAYO (orforglipron) tablets, Eli Lilly and Co; original approval 1 Apr 2026 (data last updated 11 Dec 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+    title: "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for adults with type 2 diabetes (Eli Lilly press release, PR Newswire, 11 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
   - url: "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215866"
     title: "Drugs@FDA: Mounjaro NDA 215866 (original approval 13 May 2022)"
     accessed: "2026-12-10"
@@ -70,6 +78,9 @@ sidebar:
 | Trulicity（度拉糖肽） | BLA 125469 | 2014-09-18 |
 | Mounjaro（替尔泊肽，2 型糖尿病） | NDA 215866 | 2022-05-13 |
 | Zepbound（替尔泊肽，体重管理） | NDA 217806 | 2023-11-08 |
+| Foundayo（orforglipron，体重管理） | NDA 220934 | 2026-04-01 |
+
+Lilly 于 2026 年 12 月 11 日宣布 FDA 批准小分子口服 GLP-1 受体激动剂 Foundayo 用于成人 2 型糖尿病的血糖控制；2026 年 12 月 12 日核查时，openFDA 记录（最后更新于 2026 年 12 月 11 日）尚未列出这项补充申请。
 
 日期是 2026 年 12 月 10 日 openFDA 的 Drugs@FDA 数据返回的首次申请批准日；后续标签变更未列出。
 

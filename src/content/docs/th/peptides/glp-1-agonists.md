@@ -12,9 +12,25 @@ goals:
   - restore
   - enhance
 maturity: "commercial"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sources:
+  - url: "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+    title: "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for adults with type 2 diabetes (Eli Lilly press release, PR Newswire, 11 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT07986888"
+    title: "ClinicalTrials.gov NCT07986888: Placebo-Controlled Trial Comparing the Efficacy and Safety of Three Doses of Maridebart Cafraglutide in Participants With Type 2 Diabetes, Inadequately Controlled With Diet and Exercise Alone (phase 3; first posted 10 Dec 2026; estimated 400)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT07986901"
+    title: "ClinicalTrials.gov NCT07986901: Maridebart Cafraglutide Versus Placebo in Participants With Type 2 Diabetes, Inadequately Controlled With Basal Insulin (phase 3; first posted 10 Dec 2026; estimated 480)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42592044/"
+    title: "Yie J et al. (2026). Design and therapeutic rationale of antibody-peptide conjugates: insights from maridebart cafraglutide (AMG133) and emerging applications. Antib Ther 9(3):367-380 doi:10.1093/abt/tbag029"
+    accessed: "2026-12-12"
+    type: "primary"
   - url: "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
     title: "FDA’s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss"
     accessed: "2026-11-20"
@@ -86,6 +102,8 @@ compoundClass:
 | เรทาทรูไทด์ (Retatrutide) | GIP + GLP-1 + กลูคากอน | อยู่ระหว่างการวิจัย | [เรทาทรูไทด์](/th/peptides/retatrutide/) |
 | มาซดูไทด์ (Mazdutide) | GLP-1 + กลูคากอน | ได้รับอนุมัติในจีน (มิ.ย. 2025); ไม่ได้รับอนุมัติจาก FDA | [มาซดูไทด์](/th/peptides/mazdutide/) |
 | เซอร์โวดูไทด์ (Survodutide) | GLP-1 + กลูคากอน | อยู่ระหว่างการวิจัย | [เซอร์โวดูไทด์](/th/peptides/survodutide/) |
+| ออร์ฟอร์กลิพรอน (Orforglipron, Foundayo) | GLP-1 (ยาเม็ดโมเลกุลเล็ก ไม่ใช่เปปไทด์) | FDA อนุมัติสำหรับการจัดการน้ำหนัก (เมษายน 2026) และเบาหวานชนิดที่ 2 (11 ธันวาคม 2026)[^orfo] | ยังไม่มีหน้าในวิกินี้ |
+| มาริเดบาร์ต คาฟรากลูไทด์ (Maridebart cafraglutide, MariTide) | เปปไทด์กระตุ้น GLP-1 ที่เชื่อมกับแอนติบอดีต้าน GIPR[^apc] | อยู่ระหว่างการวิจัย ลงทะเบียนการทดลองระยะที่ 3 ในเบาหวานชนิดที่ 2 สองรายการเมื่อ 10 ธันวาคม 2026[^mt] | ยังไม่มีหน้าในวิกินี้ |
 
 ## สิ่งที่หลักฐานสนับสนุน
 
@@ -103,6 +121,7 @@ compoundClass:
 - **การปฏิบัติตามการรักษาในโลกจริง** การปฏิบัติตามการรักษาในการทดลองไม่เหมือนกับการใช้ในชีวิตประจำวัน; ข้อมูลเชิงสังเกตแสดงว่าการลดน้ำหนักในทางปฏิบัติเล็กกว่าในการทดลองและขึ้นอยู่กับการรักษาต่อเนื่อง[^gas2]
 - **ยารุ่นถัดไป** ยาที่ออกฤทธิ์ต่อกลูคากอนและยาที่มีพื้นฐานจากอะไมลินตั้งคำถามใหม่เรื่องอัตราการเต้นของหัวใจ ความทนต่อยา และความคงอยู่ของผล ซึ่งการทดลองผลลัพธ์ยังไม่ได้ตอบอย่างครบถ้วน
 - **การปรุงยาเฉพาะราย** ข้อความของ FDA ด้านล่างบันทึกผลิตภัณฑ์ปลอมและผลิตภัณฑ์ที่ไม่ได้รับอนุมัติ รวมถึงรายงานเหตุการณ์ไม่พึงประสงค์
+- **ยารับประทานและยาคอนจูเกตกับแอนติบอดี** Orforglipron เป็นโมเลกุลเล็ก ไม่ใช่เปปไทด์ ตามข้อมูลของ Lilly ใน ACHIEVE-3 ขนาด 9 มก. และ 17.2 มก. ลด HbA1c ได้มากกว่า semaglutide ชนิดรับประทาน 7 มก. และ 14 มก. และลดน้ำหนักได้มากกว่า โดยข่าวประชาสัมพันธ์ไม่ได้ให้ขนาดผล[^orfo] การทดลองระยะที่ 3 ในเบาหวานของ MariTide จาก Amgen (NCT07986888: ควบคุมด้วยอาหารและการออกกำลังกาย สามกลุ่มขนาดเทียบยาหลอก คาดว่า 400 คน; NCT07986901: ใช้อินซูลินพื้นฐาน เทียบยาหลอก คาดว่า 480 คน) ยังไม่เริ่มรับสมัครเมื่อตรวจสอบ ทั้งสองระบุวันเริ่ม 18 มกราคม 2027[^mt]
 
 ## FDA กล่าวอย่างไรเกี่ยวกับยา GLP-1 ที่ไม่ได้รับอนุมัติและที่ปรุงเฉพาะราย
 
@@ -145,3 +164,6 @@ compoundClass:
 [^gas2]: Gasoyan H et al. JAMA Netw Open 2024;7:e2433326. PMID 39269703.
 [^lean]: Eisa N et al. Diabetes Obes Metab 2026;28:4818–4827. PMID 41877354.
 [^fda]: FDA, "FDA's Concerns with Unapproved GLP-1 Drugs Used for Weight Loss".
+[^orfo]: ข่าวประชาสัมพันธ์ Eli Lilly, "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for adults with type 2 diabetes", 11 ธันวาคม 2026
+[^mt]: ClinicalTrials.gov NCT07986888 และ NCT07986901 (Amgen เผยแพร่ครั้งแรก 10 ธันวาคม 2026)
+[^apc]: Yie J et al. Antib Ther 2026;9:367–380. PMID 42592044

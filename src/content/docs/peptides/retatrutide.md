@@ -14,9 +14,17 @@ goals:
   - restore
   - enhance
 maturity: "early-clinical"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sources:
+  - url: "https://www.tga.gov.au/resources/publication/scheduling-decisions-final/notice-final-decisions-amend-current-poisons-standard-relation-retatrutide-and-new-chemical-entities-december-2026"
+    title: "Notice of final decisions to amend the current Poisons Standard in relation to retatrutide and new chemical entities, December 2026 (TGA, published 10 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://www.tga.gov.au/sites/default/files/2026-12/notice-of-final-decisions-to-amend-the-current-poisons-standard-in-relation-to-retatrutide-and-new-chemical-entities-december-2026.pdf"
+    title: "Notice of final decisions to amend the current Poisons Standard in relation to retatrutide and new chemical entities, December 2026 (TGA PDF; implementation date 11 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
   - url: "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
     title: "FDA’s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss"
     accessed: "2026-11-20"
@@ -103,6 +111,12 @@ The statements below come from one FDA page.
 
 The trials above used a pharmaceutical-grade product under protocol. They are not evidence about gray-market vials. This page does not give doses, titration schedules, injection technique, preparation steps, or places to purchase a product.
 
+## Australia: Schedule 4 since 11 December 2026
+
+- Australia's TGA published a final scheduling decision on 10 December 2026 creating a new Prescription Only Medicine (Schedule 4) entry for retatrutide, with an implementation date of 11 December 2026.[^tga]
+- The decision states that retatrutide is not approved for medical or commercial use in Australia and that no goods containing it are on the Australian Register of Therapeutic Goods (ARTG). Scheduling is not an approval.[^tga]
+- The delegate's reasons: consistent border, compliance and enforcement decisions across regulators; consistency with the Schedule 4 listing of semaglutide and tirzepatide; and the note that research-use or not-for-human-consumption labels do not change a product's regulatory status.[^tga]
+
 ## See also
 
 - [GLP-1 agonist overview](/peptides/glp-1-agonists/)
@@ -125,3 +139,4 @@ The trials above used a pharmaceutical-grade product under protocol. They are no
 [^cosk]: Coskun T et al. Cell Metab 2022;34:1234–1247. PMID 35985340.
 [^rev]: Drucker DJ, Diabetes Care 2024 (PMID 38843460); Nauck MA et al., Lancet 2026 (PMID 41547366).
 [^fda]: FDA, "FDA's Concerns with Unapproved GLP-1 Drugs Used for Weight Loss".
+[^tga]: TGA, "Notice of final decisions to amend the current Poisons Standard in relation to retatrutide and new chemical entities, December 2026" (published 10 December 2026).

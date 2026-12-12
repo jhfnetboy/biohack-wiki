@@ -14,9 +14,17 @@ goals:
   - restore
   - enhance
 maturity: "early-clinical"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sources:
+  - url: "https://www.tga.gov.au/resources/publication/scheduling-decisions-final/notice-final-decisions-amend-current-poisons-standard-relation-retatrutide-and-new-chemical-entities-december-2026"
+    title: "Notice of final decisions to amend the current Poisons Standard in relation to retatrutide and new chemical entities, December 2026 (TGA, published 10 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://www.tga.gov.au/sites/default/files/2026-12/notice-of-final-decisions-to-amend-the-current-poisons-standard-in-relation-to-retatrutide-and-new-chemical-entities-december-2026.pdf"
+    title: "Notice of final decisions to amend the current Poisons Standard in relation to retatrutide and new chemical entities, December 2026 (TGA PDF; implementation date 11 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
   - url: "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
     title: "FDA’s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss"
     accessed: "2026-11-20"
@@ -103,6 +111,12 @@ Retatrutide 是礼来研发的处于研究阶段的每周一次肽类药物，�
 
 上述试验使用的是按方案提供的药品级产品，不能说明灰色市场小瓶产品的情况。本页不提供剂量、滴定方案、注射操作、配制步骤，也不提供购买渠道。
 
+## 澳大利亚：2026 年 12 月 11 日起列入附表 4
+
+- 澳大利亚 TGA 于 2026 年 12 月 10 日公布最终排期决定，为 retatrutide 新设处方药（附表 4）条目，实施日期为 2026 年 12 月 11 日。[^tga]
+- 决定写明 retatrutide 在澳大利亚未获批准用于医疗或商业用途，澳大利亚治疗用品登记册（ARTG）中没有含 retatrutide 的产品。列入附表并不等于批准。[^tga]
+- 授权人给出的理由：让各监管机构在边境、合规和执法上的决定保持一致；与 semaglutide 和 tirzepatide 的附表 4 分类保持一致；并指出"仅供研究"或"非供人用"标签不会改变产品的监管地位。[^tga]
+
 ## 相关页面
 
 - [GLP-1 激动剂概览](/zh-cn/peptides/glp-1-agonists/)
@@ -125,3 +139,4 @@ Retatrutide 是礼来研发的处于研究阶段的每周一次肽类药物，�
 [^cosk]: Coskun T et al. Cell Metab 2022;34:1234–1247. PMID 35985340.
 [^rev]: Drucker DJ，Diabetes Care 2024（PMID 38843460）；Nauck MA et al.，Lancet 2026（PMID 41547366）。
 [^fda]: FDA，“FDA's Concerns with Unapproved GLP-1 Drugs Used for Weight Loss”。
+[^tga]: TGA，"Notice of final decisions to amend the current Poisons Standard in relation to retatrutide and new chemical entities, December 2026"（2026 年 12 月 10 日发布）。

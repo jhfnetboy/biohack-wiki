@@ -12,9 +12,25 @@ goals:
   - restore
   - enhance
 maturity: "commercial"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sources:
+  - url: "https://www.prnewswire.com/news-releases/fda-approves-lillys-foundayo-orforglipron-a-once-daily-glp-1-pill-for-adults-with-type-2-diabetes-302964861.html"
+    title: "FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for adults with type 2 diabetes (Eli Lilly press release, PR Newswire, 11 December 2026)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT07986888"
+    title: "ClinicalTrials.gov NCT07986888: Placebo-Controlled Trial Comparing the Efficacy and Safety of Three Doses of Maridebart Cafraglutide in Participants With Type 2 Diabetes, Inadequately Controlled With Diet and Exercise Alone (phase 3; first posted 10 Dec 2026; estimated 400)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://clinicaltrials.gov/study/NCT07986901"
+    title: "ClinicalTrials.gov NCT07986901: Maridebart Cafraglutide Versus Placebo in Participants With Type 2 Diabetes, Inadequately Controlled With Basal Insulin (phase 3; first posted 10 Dec 2026; estimated 480)"
+    accessed: "2026-12-12"
+    type: "primary"
+  - url: "https://pubmed.ncbi.nlm.nih.gov/42592044/"
+    title: "Yie J et al. (2026). Design and therapeutic rationale of antibody-peptide conjugates: insights from maridebart cafraglutide (AMG133) and emerging applications. Antib Ther 9(3):367-380 doi:10.1093/abt/tbag029"
+    accessed: "2026-12-12"
+    type: "primary"
   - url: "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss"
     title: "FDA’s Concerns with Unapproved GLP-1 Drugs Used for Weight Loss"
     accessed: "2026-11-20"
@@ -82,6 +98,8 @@ GLP-1 受体激动剂是模拟肠道激素 GLP-1 的注射（部分为口服）�
 | Retatrutide | GIP + GLP-1 + 胰高血糖素 | 研究阶段 | [Retatrutide](/zh-cn/peptides/retatrutide/) |
 | Mazdutide | GLP-1 + 胰高血糖素 | 2025 年 6 月在中国获批；未获 FDA 批准 | [Mazdutide](/zh-cn/peptides/mazdutide/) |
 | Survodutide | GLP-1 + 胰高血糖素 | 研究阶段 | [Survodutide](/zh-cn/peptides/survodutide/) |
+| Orforglipron（Foundayo） | GLP-1（小分子、非肽类口服药） | FDA 已批准用于体重管理（2026 年 4 月）和 2 型糖尿病（2026 年 12 月 11 日）[^orfo] | 本站暂无条目 |
+| Maridebart cafraglutide（MariTide） | GLP-1 激动肽与 GIPR 拮抗抗体的偶联物[^apc] | 研究阶段；2026 年 12 月 10 日登记两项 2 型糖尿病三期试验[^mt] | 本站暂无条目 |
 
 ## 证据支持什么
 
@@ -99,6 +117,7 @@ GLP-1 受体激动剂是模拟肠道激素 GLP-1 的注射（部分为口服）�
 - **真实世界的依从性。** 试验中的依从性不等于日常使用；观察性数据显示，实际中的减重幅度小于试验，并取决于能否持续用药。[^gas2]
 - **新一代药物。** 含胰高血糖素活性和基于胰淀素的药物，在心率、耐受性和持久性方面提出了结局试验尚未完全回答的新问题。
 - **复方配制。** 下面 FDA 的说法记录了假冒和未获批产品以及不良事件报告。
+- **口服与抗体偶联药物。** Orforglipron 是小分子而不是肽。据 Lilly，ACHIEVE-3 中 9 mg 和 17.2 mg 剂量组降低 HbA1c 的幅度大于口服 semaglutide 7 mg 和 14 mg，减重也更多；新闻稿未给出具体效应值。[^orfo] Amgen 的 MariTide 糖尿病三期试验（NCT07986888：饮食运动控制，三个剂量组对安慰剂，预计 400 人；NCT07986901：使用基础胰岛素，对安慰剂，预计 480 人）在核查时尚未开始招募，两项均把 2027 年 1 月 18 日列为开始日期。[^mt]
 
 ## FDA 对未获批和复方配制 GLP-1 药物的说法
 
@@ -141,3 +160,6 @@ GLP-1 受体激动剂是模拟肠道激素 GLP-1 的注射（部分为口服）�
 [^gas2]: Gasoyan H et al. JAMA Netw Open 2024;7:e2433326. PMID 39269703.
 [^lean]: Eisa N et al. Diabetes Obes Metab 2026;28:4818–4827. PMID 41877354.
 [^fda]: FDA，“FDA's Concerns with Unapproved GLP-1 Drugs Used for Weight Loss”。
+[^orfo]: Eli Lilly 新闻稿，"FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for adults with type 2 diabetes"，2026 年 12 月 11 日。
+[^mt]: ClinicalTrials.gov NCT07986888 和 NCT07986901（Amgen；2026 年 12 月 10 日首次发布）。
+[^apc]: Yie J et al. Antib Ther 2026;9:367–380. PMID 42592044.
