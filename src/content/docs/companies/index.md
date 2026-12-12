@@ -7,13 +7,13 @@ domain: "cross-cutting"
 domains:
 - cross-cutting
 evidenceLevel: "unrated"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sidebar:
   order: 0
 ---
 
-This page lists all **78 company profiles**, grouped by domain. Each profile separates what a company says about itself from independent regulatory and peer-reviewed records. Entries marked 'draft' are not yet fully reviewed.
+This page lists all **78 company profiles**, grouped by domain. Each profile separates what a company says about itself from independent regulatory and peer-reviewed records.
 
 ## Quantified self and wearables
 
@@ -26,12 +26,12 @@ This page lists all **78 company profiles**, grouped by domain. Each profile sep
 
 ## Neurotechnology and brain-computer interfaces
 
-- [Blackrock Neurotech](/companies/blackrock-neurotech/) (draft)
+- [Blackrock Neurotech](/companies/blackrock-neurotech/)
 - [Medtronic neuromodulation (DBS)](/companies/medtronic-neuromodulation/)
-- [Neuralink](/companies/neuralink/) (draft)
+- [Neuralink](/companies/neuralink/)
 - [NeuroPace](/companies/neuropace/)
 - [Paradromics](/companies/paradromics/)
-- [Precision Neuroscience](/companies/precision-neuroscience/) (draft)
+- [Precision Neuroscience](/companies/precision-neuroscience/)
 - [Synchron](/companies/synchron/)
 
 ## Bionics and prosthetics

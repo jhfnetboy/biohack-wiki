@@ -7,7 +7,7 @@ domain: "cross-cutting"
 domains:
 - cross-cutting
 evidenceLevel: "unrated"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sidebar:
   order: 0
@@ -17,7 +17,7 @@ sidebar:
 หน้านี้แปลจากฉบับภาษาอังกฤษ หากมีข้อความที่ต่างกัน ให้ถือฉบับภาษาอังกฤษเป็นหลัก
 :::
 
-หน้านี้แสดง **โปรไฟล์บริษัททั้งหมด 78 รายการ** จัดกลุ่มตามโดเมน แต่ละโปรไฟล์แยกสิ่งที่บริษัทกล่าวถึงตนเองออกจากบันทึกด้านกฎระเบียบและงานตีพิมพ์ที่ผ่านการทบทวนโดยผู้ทรงคุณวุฒิอย่างเป็นอิสระ รายการที่ระบุว่า 'draft' ยังไม่ผ่านการทบทวนอย่างสมบูรณ์
+หน้านี้แสดง **โปรไฟล์บริษัททั้งหมด 78 รายการ** จัดกลุ่มตามโดเมน แต่ละโปรไฟล์แยกสิ่งที่บริษัทกล่าวถึงตนเองออกจากบันทึกด้านกฎระเบียบและงานตีพิมพ์ที่ผ่านการทบทวนโดยผู้ทรงคุณวุฒิอย่างเป็นอิสระ
 
 ## การวัดตนเองและอุปกรณ์สวมใส่
 
@@ -30,12 +30,12 @@ sidebar:
 
 ## เทคโนโลยีประสาทและส่วนต่อประสานสมองกับคอมพิวเตอร์
 
-- [Blackrock Neurotech](/th/companies/blackrock-neurotech/) (draft)
+- [Blackrock Neurotech](/th/companies/blackrock-neurotech/)
 - [Medtronic neuromodulation (DBS)](/th/companies/medtronic-neuromodulation/)
-- [Neuralink](/th/companies/neuralink/) (draft)
+- [Neuralink](/th/companies/neuralink/)
 - [NeuroPace](/th/companies/neuropace/)
 - [Paradromics](/th/companies/paradromics/)
-- [Precision Neuroscience](/th/companies/precision-neuroscience/) (draft)
+- [Precision Neuroscience](/th/companies/precision-neuroscience/)
 - [Synchron](/th/companies/synchron/)
 
 ## ไบโอนิกและอวัยวะเทียม

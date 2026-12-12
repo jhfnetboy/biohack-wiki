@@ -7,13 +7,13 @@ domain: "cross-cutting"
 domains:
 - cross-cutting
 evidenceLevel: "unrated"
-lastReviewed: "2026-12-10"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sidebar:
   order: 0
 ---
 
-本页列出全部 **78 个**公司档案，按领域分组。每份档案把企业自述与独立的监管和同行评审记录分开。标为“草稿”的条目尚未完成审校。
+本页列出全部 **78 个**公司档案，按领域分组。每份档案把企业自述与独立的监管和同行评审记录分开。
 
 ## 量化自我与可穿戴设备
 
@@ -26,12 +26,12 @@ sidebar:
 
 ## 神经技术与脑机接口
 
-- [Blackrock Neurotech](/zh-cn/companies/blackrock-neurotech/) （草稿）
+- [Blackrock Neurotech](/zh-cn/companies/blackrock-neurotech/)
 - [Medtronic neuromodulation (DBS)](/zh-cn/companies/medtronic-neuromodulation/)
-- [Neuralink](/zh-cn/companies/neuralink/) （草稿）
+- [Neuralink](/zh-cn/companies/neuralink/)
 - [NeuroPace](/zh-cn/companies/neuropace/)
 - [Paradromics](/zh-cn/companies/paradromics/)
-- [Precision Neuroscience](/zh-cn/companies/precision-neuroscience/) （草稿）
+- [Precision Neuroscience](/zh-cn/companies/precision-neuroscience/)
 - [Synchron](/zh-cn/companies/synchron/)
 
 ## 仿生与假肢
