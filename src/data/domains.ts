@@ -1084,9 +1084,9 @@ export const domains: DomainDef[] = [
 			{
 				title: 'Wellness product versus medical device',
 				titleZh: '健康产品与医疗器械',
-				text: 'Which wearable features are FDA-authorized and which are wellness only. A dedicated general-wellness guidance page is queued.',
-				textZh: '哪些可穿戴功能获 FDA 授权、哪些仅属健康用途。专门的通用健康（general wellness）指南页已列入队列。',
-				href: '/quantified-self/consumer-wearables/',
+				text: 'Which wearable features are FDA-authorized and which are wellness only. FDA’s January 2026 guidance lets validated, non-invasive estimates count as wellness if they make no clinical claims.',
+				textZh: '哪些可穿戴功能获 FDA 授权、哪些仅属健康用途。FDA 2026 年 1 月的指南允许经过验证、没有临床声称的无创估算值作为健康功能。',
+				href: '/regulation/fda-general-wellness/',
 			},
 		],
 		examples: [
@@ -1146,8 +1146,9 @@ export const domains: DomainDef[] = [
 			{
 				title: 'FDA digital health',
 				titleZh: 'FDA 数字健康',
-				text: 'Device pages cite FDA clearances one by one; a general-wellness guidance page is queued.',
-				textZh: '各器械页逐一引用 FDA 许可；通用健康（general wellness）指南页已列入队列。',
+				text: 'Device pages cite FDA clearances one by one. The January 2026 general wellness guidance sets the line for non-device wellness features.',
+				textZh: '各器械页逐一引用 FDA 许可。2026 年 1 月的一般健康产品指南划定了非器械健康功能的界线。',
+				href: '/regulation/fda-general-wellness/',
 			},
 		],
 		related: [

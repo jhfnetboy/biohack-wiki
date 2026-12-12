@@ -7,7 +7,7 @@ domain: "cross-cutting"
 domains:
   - "cross-cutting"
 evidenceLevel: "unrated"
-lastReviewed: "2026-11-20"
+lastReviewed: "2026-12-12"
 status: "reviewed"
 sidebar:
   order: 0
@@ -26,5 +26,6 @@ sidebar:
 - [Import Alert 66-80](/th/regulation/import-alert-66-80/)
 - [การประชุม PCAC 23–24 กรกฎาคม 2026](/th/regulation/pcac-2026-07-23/)
 - [เทคโนโลยีช่วยเหลือของ WHO](/th/regulation/who-assistive-technology/)
+- [นโยบายผลิตภัณฑ์สุขภาพทั่วไปของ FDA (2026)](/th/regulation/fda-general-wellness/)
 
 หน้านี้ไม่ให้ขนาดยา ตารางการปรับขนาดยา เทคนิคการฉีดหรือการฝัง ขั้นตอนการเตรียม หรือแหล่งซื้อผลิตภัณฑ์
