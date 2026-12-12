@@ -327,7 +327,7 @@ export const thUi: Record<string, string> = {
   "Stub. No indications list.": "ฉบับร่าง ไม่มีรายการข้อบ่งใช้",
   "Stub. No lab setup.": "ฉบับร่าง ไม่มีการจัดห้องแล็บ",
   "Stub. No protocol.": "ฉบับร่าง ไม่มีโปรโตคอล",
-  "Stub. No purity cutoffs.": "ฉบับร่าง ไม่มีเกณฑ์ความบริสุทธิ์",
+  "How US rules treat a supplier report, and what each CoA section can and cannot show.": "กฎของสหรัฐฯ ปฏิบัติต่อรายงานของผู้จำหน่ายอย่างไร และแต่ละส่วนของ CoA แสดงอะไรได้หรือไม่ได้",
   "Stub. No surgical technique.": "ฉบับร่าง ไม่มีเทคนิคการผ่าตัด",
   "Stub. Regulatory status is not stated.": "ฉบับร่าง ไม่ได้ระบุสถานะกำกับดูแล",
   "Stub. Sections were not summarized.": "ฉบับร่าง ยังไม่ได้สรุปแต่ละส่วน",

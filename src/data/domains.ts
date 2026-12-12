@@ -95,10 +95,9 @@ export const domains: DomainDef[] = [
 			{
 				title: 'Reading a certificate of analysis',
 				titleZh: '阅读检验报告',
-				text: 'Stub. No purity cutoffs.',
-				textZh: '存根。没有纯度切点。',
+				text: 'How US rules treat a supplier report, and what each CoA section can and cannot show.',
+				textZh: '美国规则如何对待供应商报告，以及 CoA 各栏目能说明与不能说明的内容。',
 				href: '/peptides/reading-a-coa/',
-				stub,
 			},
 		],
 		examples: [
@@ -266,10 +265,9 @@ export const domains: DomainDef[] = [
 			{
 				title: 'Reading a certificate of analysis',
 				titleZh: '阅读检验报告',
-				text: 'Stub. No purity cutoffs.',
-				textZh: '存根。没有纯度切点。',
+				text: 'How US rules treat a supplier report, and what each CoA section can and cannot show.',
+				textZh: '美国规则如何对待供应商报告，以及 CoA 各栏目能说明与不能说明的内容。',
 				href: '/peptides/reading-a-coa/',
-				stub,
 			},
 		],
 		maturityRows: [
