@@ -58,12 +58,13 @@ sidebar:
 
 ## 一览
 
-| 问题 | 简答 | 证据 |
+| 问题 | 简短答案 | 证据 |
 | --- | --- | --- |
-| 早期病例笔记 | Wishnitzer 等（1981）描述指尖磁体。 | 病例文献 |
-| HCI 研究 | Hameed 2010；Harrison、Warwick、Ruiz 2018 等研究感觉/接口角度。 | 工程论文 |
-| 健康获益 RCT | 本页未找到。 | — |
-| 风险主题 | 感染、游走、涂层失效、MRI 不相容。 | 临床评论 |
+| 早期临床记录 | Wishnitzer 1981 描述了赌徒的指尖磁体。 | *J Hand Surg* |
+| 工程 HCI | Hameed 等（2010）与 Harrison/Warwick/Ruiz（2018）把皮下磁体作为接口研究。 | IEEE；*Cybernetics and Systems* |
+| 文化 | WIRED UK（2012）记录了 Lepht Anonym 与 Grindhouse Wetware 的磁体采用。 | WIRED |
+| 医学影像冲突 | Grindfest 报道指出，植入物很多的人无法做 MRI。 | ABC 2025 |
+| “新感官”获益的结局 RCT | 未找到此类试验。 | — |
 
 ## 宣称功能
 
@@ -122,13 +123,15 @@ Wishnitzer（1981）是关于赌徒指尖磁体的手外科病例笔记——不
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| 指尖磁体可产生新感觉质性 | E/B | 逸事；小样本 HCI |
-| 磁体植入改善医学结局 | 无证据 | — |
+| 皮下磁体可介导一种触觉电磁感官 | C/E | 工程研究；逸事 |
+| 磁体改善健康结局 | 未找到证据 | — |
+| DIY 植入带来感染/影像风险 | 专家警示 / 病例逻辑 | ABC 临床医生评论；一般植入物的手外科文献 |
 
 ## 未决问题
 
 - 能否在受控人体 MRI 研究中按场强安全地为玻璃涂层磁体设计分类？
 - 专业身体改造师与医疗机构之间的感染率是否有意义差别？
+- 能否借用医疗植入物的涂层标准，而不造成“已获批器械”的错误印象？
 
 ## 边界
 
@@ -137,5 +140,6 @@ Wishnitzer（1981）是关于赌徒指尖磁体的手外科病例笔记——不
 ## 另见
 
 - [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)
-- [MRI 与植入物](/zh-cn/cyborg/mri-and-implants/)
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
+- [赛博格历史](/zh-cn/cyborg/cyborg-history/)
 - [医疗免责声明](/zh-cn/disclaimer/)

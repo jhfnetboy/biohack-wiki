@@ -61,27 +61,25 @@ sources:
 sidebar:
   order: 9
 ---
-MRI 与皮下植入物相互作用可通过磁矩、感应产热与伪影造成风险。兽医 RFID 数据存在；爱好者芯片的人体试验稀疏。医疗植入（如人工耳蜗）有专用标签——不要混用。
+MRI 扫描仪中的强磁场与射频能量，会与许多铁磁性或导电植入物产生不良相互作用。植有磁体或成分不明合金的改造者可能无法再做 MRI。本页总结证据——不提供扫描方案。
 
 ## 一览
 
-| 问题 | 简答 | 证据 |
+| 要点 | 详情 | 来源 |
 | --- | --- | --- |
-| 兽医 RFID @ 1 T | Baker 等（2011）评估兽医 RFID 装置 MRI 安全性。 | 兽医研究 |
-| 人体 DIY 外推 | 不合理——场强、壳体与定位不同。 | 方法学限度 |
-| 人工耳蜗 | FDA 有专用 CI MRI 安全页。 | FDA |
-| 临床建议主题 | 扫描前告知影像团队一切植入。 | 安全文化 |
+| 兽医 RFID @ 1 T | Baker 2011：平移/扭矩大于重力；加热不显著；功能正常；包囊形成很重要；针对该 1 T 系统，建议植入后等待约 3 个月 | *Vet Radiol Ultrasound* |
+| 人体微芯片综述 | Fram 2020 将 MRI 不相容列入 FDA 指出的风险 | *J Hand Surg* |
+| 亲身经历 | ABC 对 Grindfest 的报道：一名植入物很多的人称已无法再做 MRI | ABC 2025 |
+| 磁体 | 铁磁性指尖磁体直觉上属于 MR Unsafe；通常没有正式标注 | WIRED；工程论文 |
 
 ## 兽医研究测了什么
 
-Baker 等在 1 T 评估兽医 RFID 装置的偏移/产热相关终点。这是动物器械证据，不是人体 grinder 芯片许可。
+Baker 等（2011）在 **1 T** 下测试三种商用兽用微芯片：平移力、扭矩、加热、伪影与功能。力/扭矩超过正常重力预期；加热不显著；信号空洞可能掩盖病变；器件仍能工作。作者强调包囊形成，并警告结果未必可迁移到其他场强。
 
 
 ## 标签用语（医疗器械）
 
-Shellock、Woods 与 Crues（《Radiology》2009；PMID 19789253）解释 ASTM **F2503** 为何用 **MR Safe**、**MR Conditional**、**MR Unsafe** 三词（及图标）取代含糊的 “MRI compatible”。FDA 2023 指南《Testing and Labeling Medical Devices for Safety in the MR Environment》（media/74201）同样建议提交材料使用这些 ASTM F2503 用语，并澄清 **MR Conditional** 仅表示在**限定**静磁场、梯度与 RF/SAR 条件下已证明安全。
-
-受监管植入物常按该框架标注。**MR Conditional** 不是对所有扫描仪的空白许可。爱好者 NFC/RFID 玻璃标签与钕磁体几乎从不附带此类报告。Fram 等（2020）指出常见背侧第一虎口区放置，并列 FDA 时代风险含 **MRI 不相容**。FDA 人工耳蜗 MRI 安全页是有用的**受监管对照**：即便获批神经假体也需要特定磁体/扫描方案。
+受监管植入物常按 ASTM 式测试框架（器械标签实践）标注 **MR Safe**、**MR Conditional** 或 **MR Unsafe**。**MR Conditional** 始终意味着“仅在规定的场强、线圈与 SAR 条件下安全”——不是对所有扫描仪的空白许可。爱好者 NFC/RFID 玻璃标签与钕磁体几乎从不附带此类报告。FDA 人工耳蜗 MRI 安全页是有用的**受监管对照**：即便获批神经假体也需要特定磁体/扫描方案。
 
 ## Baker 2011 数字（1 T 兽用芯片）
 
@@ -89,22 +87,39 @@ Baker 与 MacDonald 在 **1 T** 测试三种商用兽用 RFID：平移力、扭�
 
 ## 人体 DIY 缺口
 
-Fram 等（2020）列出微芯片患者的 MRI 不相容为临床关切。受控人体系列按壳体、场强与序列分类爱好者植入的公开数据仍然很少。
+消费级 NFC/RFID 与钕磁体植入很少带有 ASTM/ISO MR Conditional 标签。含电池的实验（Circadia）还会增加加热与受力风险。ABC 2025 报道中的临床医生强调长期相互作用未知，以及无法成像时的诊断盲区。
 
 ## 实用主题（非操作说明）
 
-- 披露一切植入物。
-- 不要假设“玻璃胶囊 = MRI 安全”。
-- 对 CI 与心脏装置，遵循标注条件——见[人工耳蜗](/zh-cn/cyborg/cochlear-implants/)。
+- 做 MRI 筛查前披露所有植入物。
+- 磁体与成分不明的合金风险较高。
+- 带“MR Conditional”标签的医疗器械会规定场强与条件——爱好者部件通常没有。
 
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| 某些 RFID 装置在特定 MRI 条件下显示可测效应 | C/B | Baker 2011 |
-| ASTM F2503 / FDA 指南定义 MR Safe / Conditional / Unsafe | 监管 | Shellock 2009; FDA 74201 |
-| 所有爱好者芯片 MRI 安全 | 无证据 | — |
+| 被动 RFID 芯片在 1 T MRI 中受到力/扭矩 | C（动物器械） | Baker 2011 |
+| 包囊形成可能在约 3 个月后减轻力/扭矩（1 T 兽用芯片） | C | Baker 2011 |
+| DIY 磁体/芯片可能使人无法接受 MRI | E + 临床谨慎 | ABC；Fram |
+| ASTM F2503 / FDA 指南定义 MR Safe / Conditional / Unsafe 标注 | 监管 | Shellock 2009；FDA 74201 |
+| 所有 NFC 植入物在 3 T 下均正式属于 MR Conditional | 未找到证据 | — |
 
+
+
+## 标签用语（ASTM / 器械实践）
+
+Shellock、Woods 与 Crues（《Radiology》2009；PMID 19789253）解释 ASTM **F2503** 为何用 **MR Safe**、**MR Conditional**、**MR Unsafe** 三词（及图标）取代含糊的 “MRI compatible”。FDA 2023 指南《Testing and Labeling Medical Devices for Safety in the MR Environment》（media/74201）同样建议提交材料使用这些 ASTM F2503 用语，并澄清 **MR Conditional** 仅表示在**限定**静磁场、梯度与 RF/SAR 条件下已证明安全。
+
+| 标签 | 含义（通俗） |
+| --- | --- |
+| **MR Safe** | 在所有 MR 环境中无已知危害（典型为不导电、非金属、非磁性物品） |
+| **MR Conditional** | 仅在指定条件（场强、梯度、RF/SAR、构型）下安全 |
+| **MR Unsafe** | 在 MR 环境中构成不可接受的危害 |
+
+生活方式 NFC 芯片与指尖磁体通常**缺少**这些有标签的途径。Baker（2011）约 1 T 的兽医 RFID 数据**不是**人体 3 T 的放行依据。Fram 等（2020）指出常见背侧第一虎口区放置，并列 FDA 时代风险含 **MRI 不相容**。可参考 FDA 人工耳蜗 MRI 材料了解有标注的医疗途径——但不要把这些假设照搬到改造者硬件上。
+
+North Sense 类**钛制穿刺锚**即使罗盘模块可拆，也可能与 MRI 冲突。见[感官增强](/zh-cn/cyborg/sensory-augmentation/)。
 
 ## 筛查主题（非操作规程）
 
@@ -127,5 +142,5 @@ Fram 等（2020）列出微芯片患者的 MRI 不相容为临床关切。受控
 - [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
 - [磁体植入](/zh-cn/cyborg/magnet-implants/)
 - [感官增强](/zh-cn/cyborg/sensory-augmentation/)
-- [人工耳蜗](/zh-cn/cyborg/cochlear-implants/)
+- [植入物生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)
 - [医疗免责声明](/zh-cn/disclaimer/)

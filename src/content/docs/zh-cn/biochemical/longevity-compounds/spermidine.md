@@ -81,45 +81,49 @@ sources:
 sidebar:
   order: 15
 ---
-
-> 本页为英文条目的中文镜像，核心数据与来源与英文版一致。与自噬和禁食生物学相关的多胺：机制综述、Madeo 的“抗衰老维生素”表述，以及仍有限的人体临床结局证据。
-
-
-Spermidine is a polyamine that declines with age in some tissues and is studied as an autophagy inducer. Mechanistic and model-organism work is strong relative to definitive human outcome trials. This page summarises the scientific framing. 本页不提供剂量 or food protocols.
+亚精胺是一种多胺，在某些组织中随年龄下降，被作为自噬诱导剂研究。相对于决定性的人体结局试验，机制与模式生物研究较为有力。本页概括科学框架。不提供剂量或饮食方案。
 
 ## 一览
 
 | 问题 | 简短答案 | 证据 |
 | --- | --- | --- |
-| Mechanistic role? | Autophagy induction; linked to geroprotection reviews. | Reviews |
-| Fasting biology? | 2024 work argues spermidine is essential for fasting-mediated autophagy/longevity in models. | Experimental |
-| Proven human lifespan benefit? | Not established. | — |
+| 机制作用？ | 诱导自噬；与老年保护综述相关。 | 综述 |
+| 禁食生物学？ | 2024 年研究认为，在模型中亚精胺是禁食介导的自噬/长寿所必需。 | 实验 |
+| 已证实的人类寿命获益？ | 未确立。 | — |
+| 主观认知下降（SCD）/高危老年人的记忆？ | Wirth 2018 小样本阳性；Schwarz 2022 为期 12 个月的 SCD RCT 主要终点阴性。 | 结果不一的 RCT |
 
-## 证据
-- **Alsaleh 等（2026）。** 双盲安慰剂对照试点（n=40，>65 岁）在第三剂 SARS-CoV-2 疫苗后：口服亚精胺约 13 周耐受良好。疫苗无应答者显示淋巴细胞衰老签名；亚精胺与**无应答者**中刺突特异性 IgG、记忆 B 召回与中和活性改善相关，并有 B 细胞自噬对齐的 scRNA-seq 信号。免疫学试点——**不是**认知或寿命声称；不覆盖 SmartAge 记忆主终点阴性。
+## 机制与历史
+
+多胺通路与自噬及翻译控制交汇。Madeo 等（2019）推广了人类“生理性自噬诱导剂”的框架。Hofer 等（2022、2024）扩展了机制性老年保护，并认为在实验系统中亚精胺是禁食介导的自噬/长寿所必需——这与[间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)生物学相关，而不是叠加产品的许可。
 
 - **Madeo 等（2018）。** *Science* 综述将亚精胺框为热量限制模拟物：啮齿模型中依赖自噬的心脏与神经保护；人类流行病学中膳食多胺摄入与较低心血管及肿瘤相关死亡相关。因日常饮食已含亚精胺，作者认为提高摄入的临床试验可行——**本身并不**证明补充剂寿命结局（见 SmartAge 主要终点阴性）。
-- **Madeo 等（2019）。** 观点文章将亚精胺框为生理自噬诱导剂及人类可能的“抗衰老维生素”——假说生成，非试验结果。
-- **Hofer 等（2022）。** 亚精胺诱导自噬与老年保护机制综述。
-- **Hofer 等（2024）。** 报告亚精胺对实验系统中禁食介导自噬与寿命必需。
 
 ### 奠基性小鼠心脏保护 / 寿命（Eisenberg 2016）
 
 Eisenberg 等（2016）显示口服亚精胺延长小鼠寿命，并在老龄小鼠中减轻心脏肥厚、保存舒张功能，增强心脏自噬/线粒体自噬与线粒体呼吸；心脏保护依赖心肌细胞 Atg5。在高盐 Dahl 盐敏感大鼠中，亚精胺降低血压并延缓高血压相关心衰进展。人类食物问卷分析将较高膳食亚精胺与较低血压及 CVD 发病率关联——属**观察性膳食**，非补充剂 RCT（PMID: 27841876）。锚定 Madeo/Hofer 自噬叙事；SmartAge（Schwarz 2022）仍是认知补充主张的关键警示。
 
-## 人体认知试验（摘要）
+## 人体试验（认知）
 
-Wirth 等（2018）在有痴呆风险的老年人中报告记忆中等效应信号（Cohen's d 约 0.77）；需更大重复。Schwarz 等（2018）侧重安全性/耐受性。
+| 研究 | 人群 | 结果（据报告） |
+| --- | --- | --- |
+| Wirth 等 2018 | 有痴呆风险的老年人 | 记忆对比均值 0.17（95% CI −0.01 至 0.35），Cohen's d 0.77；亚精胺组记忆辨别改善（d 0.79），安慰剂组无 |
+| Schwarz 等 2022（SmartAge） | SCD，n=100，12 个月 | 记忆辨别**无**显著变化（组间 −0.03，95% CI −0.11 至 0.05）；次要结局阴性；探索性炎症/言语记忆信号；不良事件平衡 |
+| Schwarz 等 2018 | 安全性/耐受性；主观认知下降老年人 | 侧重小鼠与人类的安全性/耐受性 |
+| SmartAge 方案（Wirth 2019） | SCD RCT 方案论文 | 规模更大的后续设计；结局请查试验注册库 |
 
 
 ## 人体证据细节
+
+- **Zou 等（2025）。** *Ageing Research Reviews* 叙述性综合，讨论亚精胺在衰老及相关疾病中被提出的促进记忆/认知作用。是机制与临床前/人体信号的有用地图；**并不**推翻 SmartAge 对 SCD 补充主张的主要认知终点阴性（Schwarz 2022）。
 
 Wirth 2018 是高危老年人中的小样本阳性记忆信号。SmartAge（Schwarz 2022）更大（n=100，12 个月，主观认知下降）且**主要记忆辨别终点阴性**，不良事件平衡——对过度解读早期亚精胺认知热情是有用提醒。Schwarz 2018 主要谈安全/耐受。机制性禁食–自噬论文（Hofer 2024）不能覆盖这些人体认知结果。
 
 ## 争议
 
-- **补充剂麦芽提取物** 含量差异大；本页未检测含量。
-- **硬终点人体 RCT** 仍薄于机制文献。
+- **补充剂麦芽提取物**含量差异大；本页未检测含量。
+- **小型认知 RCT 的效应量**在提出临床主张前需要重复验证。
+- **硬终点人体 RCT**（失能、痴呆发病、死亡率）仍薄于机制文献。
+- **未决：** 剂量盲法多中心认知试验；与禁食的相互作用；某些情境下多胺通路的肿瘤生物学警示（本页未深入综述）。
 
 ## 证据摘要
 
@@ -127,8 +131,7 @@ Wirth 2018 是高危老年人中的小样本阳性记忆信号。SmartAge（Schw
 | --- | --- | --- |
 | 亚精胺延长小鼠寿命；Atg5 依赖心脏保护 | D（动物） | Eisenberg 2016 |
 | 亚精胺诱导自噬/老年保护通路 | C/D（机制+模型） | Hofer 2022, 2024 |
-| 亚精胺改善疫苗体液应答（试点，无应答者） | A（试点） | Alsaleh 2026 |
-| Spermidine supplements extend human lifespan | 不支持 | — |
+| 亚精胺补充剂延长人类寿命 | 不支持 | — |
 
 ## 局限
 
@@ -138,4 +141,4 @@ Wirth 2018 是高危老年人中的小样本阳性记忆信号。SmartAge（Schw
 
 - [间歇性禁食](/zh-cn/biochemical/metabolic/intermittent-fasting/)
 - [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
-- [Longevity compounds index](/zh-cn/biochemical/longevity-compounds/)
+- [长寿化合物索引](/zh-cn/biochemical/longevity-compounds/)
