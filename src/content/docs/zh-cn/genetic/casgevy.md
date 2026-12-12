@@ -103,26 +103,11 @@ FDA 2023 年 12 月摘要引用 31 例可评估中 **29 例（93.5%）** 在用�
 
 MHRA 2023 年 11 月中期数字为 28/29（97%）SCD 患者严重疼痛危象消失 ≥12 个月，以及 39/42（93%）TDT 患者 ≥12 个月无需红细胞输注——均为 2024 年 *NEJM* 论文之前的中期截点。
 
-## 关键试验表
-
-| 试验 | 人群 | 关键结果 | 来源 |
-| --- | --- | --- | --- |
-| CLIMB SCD-121（NCT03745287） | 伴 VOC 的重度 SCD | 29/30（97%）≥12 个月无 VOC | Frangoul *NEJM* 2024 |
-| CLIMB THAL-111（NCT03655678） | TDT | 32/35（91%）输血独立 | Locatelli *NEJM* 2024 |
-| CLIMB-131 长期 + THAL-111 探索 | TDT 铁代谢 / 无效造血 | 2025-04 截止：55/56（98%）TI ≥12 月；38/56（68%）停用除铁 | Sheth *Am J Hematol* 2026 |
-
-2026-12-10 ClinicalTrials.gov 检索 “exa-cel OR Casgevy OR CTX001” 共 **13** 项。
-
-## 机制（非操作说明）
-
-*BCL11A* 在成人红系细胞中抑制 γ 珠蛋白。用 CRISPR/Cas9 破坏其红系增强子可重新激活胎儿血红蛋白（HbF）。升高的 HbF 干扰 HbS 聚合（SCD），并补偿缺失的 β 珠蛋白（TDT）。编辑在体外对自体 CD34+ HSPC 完成；患者随后接受清髓预处理并回输编辑移植物——这与[体内编辑](/zh-cn/genetic/in-vivo-editing/)不同。
-
 ## 各司法辖区监管
 
 - **英国。** MHRA 授权于 2023-11-16 公告（适应证授予日 2023-11-15，Vertex/CRISPR Therapeutics）。
 - **美国。** SCD 2023-12-08；TDT 2024-01-16。同日 SCD 批准还包括 Lyfgenia（lovo-cel），一种带血液恶性肿瘤黑框警告的慢病毒基因治疗——与 Casgevy 不同。
 - **欧盟。** EMA EPAR：已授权；委员会决定 / MA 签发于 **2024-02-09**；CHMP 意见 2023-12-14。
-
 
 ## 清髓与残留风险
 
@@ -147,6 +132,20 @@ Frangoul 等（《NEJM》2026；PMID 42274009）报告 5–11 岁儿童接受 PK
 | Exa-cel 可使多数可评估 TDT 患者输血独立 | A | Locatelli 2024 |
 | Casgevy 是首个获批的 CRISPR/Cas9 疗法 | 监管事实 | FDA/MHRA |
 
+## 关键试验表
+
+| 试验 | 人群 | 关键结果 | 来源 |
+| --- | --- | --- | --- |
+| CLIMB SCD-121（NCT03745287） | 伴 VOC 的重度 SCD | 29/30（97%）≥12 个月无 VOC | Frangoul *NEJM* 2024 |
+| CLIMB THAL-111（NCT03655678） | TDT | 32/35（91%）输血独立 | Locatelli *NEJM* 2024 |
+| CLIMB-131 长期 + THAL-111 探索 | TDT 铁代谢 / 无效造血 | 2025-04 截止：55/56（98%）TI ≥12 月；38/56（68%）停用除铁 | Sheth *Am J Hematol* 2026 |
+
+2026-12-10 ClinicalTrials.gov 检索 “exa-cel OR Casgevy OR CTX001” 共 **13** 项。
+
+## 机制（非操作说明）
+
+*BCL11A* 在成人红系细胞中抑制 γ 珠蛋白。用 CRISPR/Cas9 破坏其红系增强子可重新激活胎儿血红蛋白（HbF）。升高的 HbF 干扰 HbS 聚合（SCD），并补偿缺失的 β 珠蛋白（TDT）。编辑在体外对自体 CD34+ HSPC 完成；患者随后接受清髓预处理并回输编辑移植物——这与[体内编辑](/zh-cn/genetic/in-vivo-editing/)不同。
+
 ## 未决问题
 
 - 在已发表中位随访（2024 年 *NEJM* 截点约 19–20 个月）之后，无 VOC / 输血独立还能维持多久？
@@ -158,8 +157,13 @@ Frangoul 等（《NEJM》2026；PMID 42274009）报告 5–11 岁儿童接受 PK
 
 本页不提供剂量、滴定方案、注射或植入操作、配制步骤、作为操作说明的预处理方案，也不提供购买渠道。
 
+## 同类疗法说明
+
+**2023 年 12 月 8 日**，FDA 还在与 Casgevy 同一次公告中批准了 bluebird 的 **Lyfgenia**（lovotibeglogene）用于 SCD——一种慢病毒同类疗法。见 [bluebird bio](/zh-cn/companies/bluebird-bio/)。
+
 ## 另见
 
+- [bluebird bio](/zh-cn/companies/bluebird-bio/)
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
 - [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)
 - [基因概览](/zh-cn/genetic/)
