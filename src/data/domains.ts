@@ -355,8 +355,8 @@ export const domains: DomainDef[] = [
 			{
 				title: 'Invasive BCI',
 				titleZh: '侵入式脑机接口',
-				text: 'Utah array, ECoG, Neuralink N1, Synchron Stentrode and speech decoding have sourced pages. Three BCI company profiles are still stubs.',
-				textZh: 'Utah 阵列、ECoG、Neuralink N1、Synchron Stentrode 和语音解码均有附来源页面。三家脑机接口公司简介仍是存根。',
+				text: 'Utah array, ECoG, Neuralink N1, Synchron Stentrode and speech decoding have sourced pages, as do the Neuralink, Blackrock Neurotech and Precision Neuroscience company profiles.',
+				textZh: 'Utah 阵列、ECoG、Neuralink N1、Synchron Stentrode 和语音解码均有附来源页面，Neuralink、Blackrock Neurotech 和 Precision Neuroscience 三家公司简介也有。',
 				href: '/neurohacking/bci/',
 			},
 			{
