@@ -55,7 +55,7 @@ sidebar:
   order: 0
 ---
 
-The definition below is quoted in substance from the International Neuromodulation Society page opened for this draft. Market-size figures on that page are left out.
+The definition below is quoted in substance from the International Neuromodulation Society page opened for this page. Market-size figures on that page are left out.
 
 ## What the opened sources say
 

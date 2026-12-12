@@ -56,20 +56,43 @@ sidebar:
 | [17α-雌二醇（ITP）](/zh-cn/biochemical/longevity-compounds/17a-estradiol/) | 雄性偏倚小鼠寿命 | D ITP |
 | [锂（痴呆 / 衰老假说）](/zh-cn/biochemical/longevity-compounds/lithium/) | 痕量水流行病学 + 微剂量预试验 | C 流行病学；非长寿处方 |
 
-## 时间线补充
+## 起源：简要时间线
 
 | 年份 | 事件 | 来源 |
 | --- | --- | --- |
-| 2014 | ITP：阿卡波糖与 17α-雌二醇优先延长雄鼠寿命 | Harrison 2014 |
+| 2009 | ITP：雷帕霉素在生命后期开始给药也能延长寿命 | Harrison 2009 |
+| 2014 | ITP：阿卡波糖与 17α-雌二醇延长雄鼠寿命 | Harrison 2014 |
 | 2017 | 饮用水锂与痴呆发病率（丹麦） | Kessing 2017 |
-| 2020 | 卡格列净延长雄性异质小鼠寿命（+14% 中位） | Miller 2020 |
-| 2021 | Mannick 老年 mTOR 免疫衰老 2b/3 期试验 | Mannick 2021 |
-| 2023 | Singh：牛磺酸缺乏作为衰老驱动因素 | Singh 2023 |
+| 2020 | 卡格列净延长雄性（非雌性）异质小鼠寿命（中位 +14%） | Miller 2020 |
+| 2021 | Mannick 老年人 mTOR 免疫衰老 2b/3 期试验 | Mannick 2021 |
+| 2014–2018 | Mannick 试验：mTOR/TORC1 抑制与老年免疫功能 | Mannick 2014, 2018 |
+| 2016 | Barzilai 等提出二甲双胍 / TAME 框架 | Barzilai 2016 |
+| 2018 | Martens：NR 提高老年人 NAD+ | Martens 2018 |
+| 2019 | 首个人体 D+Q 衰老细胞清除试点（IPF） | Justice 2019 |
+| 2020 | CaAKG 小鼠寿命 / 发病率论文 | Asadi Shahmirzadi 2020 |
+| 2021–2023 | NMN 钳夹研究；GlyNAC RCT；Freeberg NAD 综述 | Yoshino 2021；Kumar 2023；Freeberg 2023 |
+| 2022 | 尿石素 A 肌肉 RCT | Singh 2022；Liu 2022 |
+
+## 里程碑论文
+
+1. Harrison DE 等（2009）。雷帕霉素与寿命。[PMID 19587680](https://pubmed.ncbi.nlm.nih.gov/19587680/)
+2. Mannick JB 等（2014）。mTOR 与疫苗应答。[PMID 25540326](https://pubmed.ncbi.nlm.nih.gov/25540326/)
+3. Barzilai N 等（2016）。以二甲双胍靶向衰老。[PMID 27304507](https://pubmed.ncbi.nlm.nih.gov/27304507/)
+4. Martens CR 等（2018）。NR 提高 NAD+。[PMID 29599478](https://pubmed.ncbi.nlm.nih.gov/29599478/)
+5. Justice JN 等（2019）。D+Q 治疗 IPF 的试点。[PMID 30616998](https://pubmed.ncbi.nlm.nih.gov/30616998/)
+6. Asadi Shahmirzadi A 等（2020）。CaAKG 小鼠。[PMID 32877690](https://pubmed.ncbi.nlm.nih.gov/32877690/)
+7. Yoshino M 等（2021）。NMN 与胰岛素敏感性。[PMID 33888596](https://pubmed.ncbi.nlm.nih.gov/33888596/)
+8. Strong R 等（2022）。雷帕霉素 + 阿卡波糖 ITP。[PMID 36179270](https://pubmed.ncbi.nlm.nih.gov/36179270/)
+9. Singh A 等（2022）。尿石素 A RCT。[PMID 35584623](https://pubmed.ncbi.nlm.nih.gov/35584623/)
+10. Freeberg KA 等（2023）。NAD+ 增强剂综述。[PMID 37068054](https://pubmed.ncbi.nlm.nih.gov/37068054/)
+11. Kumar P 等（2023）。GlyNAC RCT。[PMID 35975308](https://pubmed.ncbi.nlm.nih.gov/35975308/)
+12. López-Otín C 等（2023）。衰老标志。[PMID 36599349](https://pubmed.ncbi.nlm.nih.gov/36599349/)
 
 ## 其他链接
 
 - [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
 - [NIA ITP](/zh-cn/goals/longevity/nia-itp/)
 - [热量限制](/zh-cn/goals/longevity/calorie-restriction/)
+- [肽](/zh-cn/peptides/)
 
 本页不提供剂量、滴定方案、注射或植入技术、配制步骤，也不提供购买渠道。

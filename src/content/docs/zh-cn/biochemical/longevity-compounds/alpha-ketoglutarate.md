@@ -84,11 +84,7 @@ sources:
 sidebar:
   order: 17
 ---
-
-> 本页为英文条目的中文镜像，核心数据与来源与英文版一致。TCA 循环代谢物以 CaAKG 在小鼠中研究寿命与发病压缩：Asadi Shahmirzadi 2020 发现，以及缺乏决定性人体长寿结局试验。
-
-
-Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with fasting, exercise and aging. A calcium salt (CaAKG) extended lifespan and compressed morbidity in a mouse study that drew commercial interest. Human longevity outcomes are not established. This page covers the key mouse paper. 本页不提供剂量.
+α-酮戊二酸（AKG）是三羧酸循环中间体，其水平随禁食、运动与衰老而变化。其钙盐（CaAKG）在一项小鼠研究中延长了寿命并压缩了发病期，引发了商业兴趣。人类长寿结局尚未确立。本页涵盖这篇关键小鼠论文。不提供剂量。
 
 ## 一览
 
@@ -98,22 +94,27 @@ Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with f
 | 人体长寿 RCT 已定论？ | 已打开来源中未确立。 | — |
 
 ## 证据
-- **Navakkode 等（2025）。** APP/PS1 阿尔茨海默模型小鼠：α-酮戊二酸报告改善突触可塑性缺陷——AKG 老年科学车道的额外**动物**机制/疾病模型信号。**不**确立人体认知或长寿获益；本页来源中 ABLE 仍为无已发表结局的方案。
-
 
 - **Asadi Shahmirzadi 等（2020）。** C57BL/6 小鼠中 CaAKG 与更长更健康生命及系统性炎症细胞因子降低相关；作者提出 IL-10 诱导参与获益。
 - **Rhoads 与 Anderson（2020）。** 预览讨论 AKG 作为调节小鼠衰老的代谢物。
 
+## 历史与机制
+
+AKG 处于 TCA 循环、氨基酸代谢与表观遗传辅因子化学（α-KG 依赖的双加氧酶）的交汇处。其水平随禁食、运动与衰老而变化（Asadi Shahmirzadi 2020 的框架）。商业兴趣紧随 2020 年 *Cell Metabolism* 小鼠论文及其预览（Rhoads 与 Anderson 2020）而来。
+
 ## 关键研究细节 — Asadi Shahmirzadi 2020
 
-| 项目 | 细节 |
+- **Navakkode 等（2025）。** APP/PS1 阿尔茨海默模型小鼠：α-酮戊二酸报告改善突触可塑性缺陷——AKG 老年科学方向上额外的**动物**机制/疾病模型信号。**不**确立人体认知或长寿获益；本页来源中 ABLE 仍是尚无已发表结局的方案。
+
+
+| 项目 | 详情 |
 | --- | --- |
 | 模型 | C57BL/6 小鼠；CaAKG 膳食给予 |
-| 设计意图 | 纵向、临床风格健康测量 + 寿命 |
+| 设计意图 | 纵向、临床风格的健康测量，并同时观察寿命 |
 | 要点 | 更长更健康的生命；系统性炎症细胞因子降低 |
 | 拟议中介 | IL-10 诱导抑制慢性炎症 |
 
-这是单实验室小鼠研究，而非 NIA ITP 三站点重复。
+这是单一实验室的小鼠研究，不是 NIA ITP 的三中心重复验证。
 
 ## 人体证据（有限）
 
@@ -125,8 +126,9 @@ Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with f
 
 ## 未决问题
 
-- ITP 式多中心测试会否确认延寿？
-- 转化前应锁定哪些人体生物标志物（炎症面板、带[噪声警告](/zh-cn/goals/longevity/blueprint-bryan-johnson/)的表观遗传时钟）？
+- ITP 式多中心测试能否证实寿命延长？
+- 在宣称转化之前，应先锁定哪些人体生物标志物（炎症指标、表观遗传时钟——附[噪声警示](/zh-cn/goals/longevity/blueprint-bryan-johnson/)）？
+- 性别、起始年龄与饮食的相互作用仍未被公开完整描绘。
 
 ## 争议
 
@@ -137,8 +139,9 @@ Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with f
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| CaAKG 延长小鼠寿命/压缩发病 | C | Asadi Shahmirzadi 2020 |
-| AKG 补充剂已证明用于人类长寿 | 不支持 | Gyanwali 2022 综合 |
+| CaAKG 延长小鼠寿命 / 压缩发病期 | C | Asadi Shahmirzadi 2020 |
+| AKG 在 ITP UM-HET3 中延长寿命（Miller 2024） | D，不被支持 | Miller 2024 |
+| AKG 补充剂已被证明可用于人类长寿 | 不支持 | — |
 
 ## 局限
 
@@ -149,5 +152,3 @@ Alpha-ketoglutarate (AKG) is a TCA-cycle intermediate whose levels change with f
 - [NIA ITP](/zh-cn/goals/longevity/nia-itp/)
 - [GlyNAC](/zh-cn/biochemical/longevity-compounds/glynac/)
 - [长寿化合物索引](/zh-cn/biochemical/longevity-compounds/)
-
-- **Pabis 等（2026）。** 4 260 名“健康爱好者”横断面队列，专有 9-CpG 唾液时钟（平均绝对误差约 5.4 年）。84 种补充剂中，一种商业缓释钙-AKG+维生素产品（“Rejuvant”）在协变量调整后与约 1.8 年更低 Age Residual 相关；自报“常规 AKG”关联小得多且不显著。**观察性、购买者队列、专有时钟**——假设生成、营销相邻证据，不是长寿结局 RCT。

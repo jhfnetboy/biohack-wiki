@@ -130,7 +130,7 @@ sidebar:
 
 | โครงการ | รูปแบบการรักษา | ภาพรวม | แหล่งที่มา |
 | --- | --- | --- | --- |
-| BEAM-101 / BEACON | แก้ไขเบส HSPC (SCD) | ทะเบียน ACTIVE_NOT_RECRUITING (NCT05456880); ประสิทธิภาพที่ผ่านการประเมินโดยผู้เชี่ยวชาญยังไม่มีที่นี่ | CT.gov; [Beam](/th/companies/beam-therapeutics/) |
+| BEAM-101 / BEACON | แก้ไขเบส HSPC (SCD) | ระเบียนทะเบียนระยะ 1/2 สถานะ ACTIVE_NOT_RECRUITING คาดว่ารับอาสาสมัคร 15 คน (NCT05456880 ตรวจสอบเมื่อ 12 ธ.ค. 2026); หน้านี้ไม่ได้อ้างอิงรายงานประสิทธิภาพที่ผ่านการทบทวนโดยผู้ทรงคุณวุฒิ | CT.gov; [Beam](/th/companies/beam-therapeutics/) |
 | EDIT-101 / BRILLIANCE | CRISPR ในร่างกาย (CEP290) | ให้ยา 14 ราย; 9/14 (64%) การมองเห็นดีขึ้นอย่างมีความหมาย; ไม่มี DLT | Pierce 2024; [Editas](/th/companies/editas-medicine/) |
 | PM359 | แก้ไขแบบพรายม์ HSPC (p47-CGD) | n=2; NADPH ออกซิเดสภายใน 1 เดือน; NCT06559176 | Gori 2026; [Prime](/th/companies/prime-medicine/) |
 

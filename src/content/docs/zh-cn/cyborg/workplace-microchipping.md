@@ -27,6 +27,10 @@ sources:
     title: "Network World (12 Jun 2006). Wisconsin forced RFID implant ban"
     accessed: "2026-12-10"
     type: "secondary"
+  - url: "https://docs.legis.wisconsin.gov/2005/related/acts/482.pdf"
+    title: "2005 Wisconsin Act 482 (enacted 30 May 2006; pub. 13 Jun 2006) — creates Wis. Stat. §146.25; forfeit ≤$10,000/day"
+    accessed: "2026-12-10"
+    type: "primary"
   - url: "https://pubmed.ncbi.nlm.nih.gov/18802863/"
     title: "Foster KR, Jaeger J (2008). Ethical implications of implantable RFID tags in humans"
     accessed: "2026-12-10"
@@ -58,15 +62,17 @@ sidebar:
 
 ## 一览
 
-| 问题 | 简答 | 证据 |
+| 事实 | 详情 | 来源 |
 | --- | --- | --- |
-| 2017 事件 | 威斯康星 Three Square Market：约 **85** 名员工中逾 **50** 人自愿植入；BioHax 合作。 | AP |
-| 强制植入法 | **2005 威斯康星州 Act 482** 创设 §**146.25**：不得要求植入；罚款**不超过 10,000 美元**/日 | Act 482 PDF; Network World |
-| 伦理主题 | 同意质量、功能蔓延、监控。 | Foster 2008；新闻评论 |
+| Three Square Market | 威斯康星州 River Falls；2017 年 8 月 1 日“芯片派对”；约 **85** 名员工中 **>50** 人自愿；合作方 BioHax | AP |
+| 合作方 / 费用 | BioHax；公司付费的芯片（AP） | AP |
+| 声称用途 | 开门、电脑、休息室购物；公司称无 GPS | AP |
+| 强制植入 | **2005 Wis. Act 482** 设立 §**146.25**：任何人不得要求植入微芯片；罚没**不超过 1 万美元**；每日为单独违法 | Act 482 PDF；Network World |
+| 安全 | 静态 RFID ID 可被仿冒 | Halamka 2006 |
 
 ## 2017 年发生了什么
 
-AP 报道公司“芯片派对”，与 BioHax 合作，芯片用于开门、电脑与零食购买。报道强调自愿，但批评者质疑职场权力下的同意。
+AP 报道（Press Herald 存档）称 32M 约有 **85** 名员工，其中超过 **50** 人自愿植入；公司与瑞典的 BioHax 合作，举办了一场自愿植入活动，高管把芯片描述为一种便利。隐私学者 Michael Zimmer 警告**功能蔓延**——今天的零食工牌可能变成明天的监控通道——即使没有 GPS。
 
 ## 关键数字（AP 存档）
 
@@ -101,10 +107,10 @@ AP 报道公司“芯片派对”，与 BioHax 合作，芯片用于开门、电
 
 ## 争议
 
-- “自愿”在职业压力下是否有效。
-- 任务蔓延：门禁 → 工时追踪 → 健康数据。
-- 退出与取出成本。
-
+- 软性强制（“自愿加入”的文化）。
+- 雇主付费时的数据所有权。
+- 缺少职业健康框架的医疗并发症。
+- 把生活方式 NFC 与 II 类医用 ID 应答器（21 CFR 880.6300）混为一谈。
 
 ## 软胁迫核对清单（伦理框架）
 
@@ -138,7 +144,8 @@ AP 报道公司“芯片派对”，与 BioHax 合作，芯片用于开门、电
 
 ## 另见
 
-- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
 - [支付植入](/zh-cn/cyborg/payment-implants/)
-- [赛博格伦理](/zh-cn/cyborg/cyborg-ethics/)
+- [RFID 与 NFC 植入](/zh-cn/cyborg/rfid-nfc-implants/)
+- [植入物生物相容性与监管](/zh-cn/cyborg/implant-biocompatibility-regulation/)
+- [赛博格伦理与同意](/zh-cn/cyborg/cyborg-ethics/)
 - [医疗免责声明](/zh-cn/disclaimer/)

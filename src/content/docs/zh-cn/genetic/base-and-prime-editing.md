@@ -78,7 +78,11 @@ sidebar:
 
 ## 它们是什么
 
-**CBE（Komor 2016）** 将胞苷脱氨酶与不产生双链断裂的 Cas9 变体融合，在约五个核苷酸窗口内实现 C•G→T•A。**ABE（Gaudelli 2017）** 将 tRNA 腺苷脱氨酶进化到 DNA 上工作。**先导编辑（Anzalone 2019）** 完成 175 次以上人类细胞编辑（插入、缺失、全部 12 类点突变），并写到原则上可纠正最多约 **89%** 已知致病变异。
+**胞嘧啶碱基编辑器（CBE）。** Komor 等（2016）把胞苷脱氨酶融合到不造成双链 DNA 断裂的 CRISPR/Cas9 变体上，把胞苷转化为尿苷，从而在约五个核苷酸的窗口内把 C•G 变为 T•A。
+
+**腺嘌呤碱基编辑器（ABE）。** Gaudelli 等（2017）改造 tRNA 腺苷脱氨酶使其在与受损 Cas9 融合时可作用于 DNA，把 A•T 转化为 G•C（人类细胞中效率约 50%；该报告中产物纯度通常 ≥99.9%，插入缺失通常 ≤0.1%）。
+
+**先导编辑器。** Anzalone 等（2019）把类切口酶 Cas9 与工程化逆转录酶和先导编辑向导 RNA（pegRNA）结合。他们在人类细胞中完成了 175 种以上的编辑（插入、缺失、全部 12 种点突变类型），无需双链 DNA 断裂或供体 DNA，并写道先导编辑原则上可校正多达 **89%** 的已知人类致病变异。效率因细胞类型而异；原代神经元是被测试的系统之一。
 
 ## 人体证据（节选）
 
@@ -97,20 +101,30 @@ sidebar:
 | VERVE-102 PCSK9 | 体内碱基编辑 | Ib 期；Lilly 收购新闻稿 2025-06-17 | 公司稿 |
 | 登记体量 | — | “base editing” 195；“prime editing” 6（2026-12-10） | CT.gov API |
 
+## 监管
+
+人体编辑仍属 FDA CBER 管辖的基因治疗。截至 2026 年 12 月 10 日，在为本页查阅的 FDA 基因治疗批准公告中，未发现已上市的碱基编辑或先导编辑产品。自我给药试剂盒的销售仍属违法。
+
+## 争议与风险
+
+- 碱基编辑窗口内的**旁观者编辑**与**pegRNA 依赖的低效率**限制了临床设计。
+- **递送**（LNP、AAV、体外 HSC）与编辑器化学本身同样主导风险——见[体内编辑](/zh-cn/genetic/in-vivo-editing/)与 [AAV 基因治疗](/zh-cn/genetic/aav-gene-therapy/)。
+- 早期临床数据集极小；持久性与脱靶特征需要更长随访。
+
 ## 证据摘要
 
 | 主张 | 等级 | 依据 |
 | --- | --- | --- |
-| CBE/ABE 可在人类细胞中安装转换突变且无需 dsDNA 断裂 | A（细胞） | Komor；Gaudelli |
-| 先导编辑可在人类细胞中安装多样编辑 | A（细胞） | Anzalone 2019 |
-| 先导编辑自体造血干细胞可恢复 p47-CGD 氧化酶活性 | A（n=2，早期） | Gori 2026 |
-
+| CBE 与 ABE 可在人类细胞中安装转换突变而无需双链 DNA 断裂 | A（细胞） | Komor 2016；Gaudelli 2017 |
+| 先导编辑可在人类细胞中无需供体 DNA 安装多样的编辑 | A（细胞） | Anzalone 2019 |
+| 先导编辑的自体造血干细胞可恢复 p47-CGD 的氧化酶活性 | A（n=2，早期） | Gori 2026 |
+| 体内碱基编辑可针对新生儿代谢急症定制 | E→早期 A | Musunuru 2025 病例 |
 
 ## 早期临床锚点（人体）
 
 | 项目 | 模态 | 快照 | 来源 |
 | --- | --- | --- | --- |
-| BEAM-101 / BEACON | 碱基编辑 HSPC（SCD） | 登记 ACTIVE_NOT_RECRUITING（NCT05456880）；本站待同行评审疗效 | CT.gov；[Beam](/zh-cn/companies/beam-therapeutics/) |
+| BEAM-101 / BEACON | 碱基编辑 HSPC（SCD） | 1/2 期登记记录，ACTIVE_NOT_RECRUITING，预计入组 15 人（NCT05456880，2026 年 12 月 12 日核对）；本页未引用同行评审的疗效报告 | CT.gov；[Beam](/zh-cn/companies/beam-therapeutics/) |
 | EDIT-101 / BRILLIANCE | 体内 CRISPR（CEP290） | 14 例给药；9/14（64%）有意义视力相关改善；无 DLT | Pierce 2024；[Editas](/zh-cn/companies/editas-medicine/) |
 | PM359 | 先导编辑 HSPC（p47-CGD） | n=2；1 个月内 NADPH 氧化酶；NCT06559176 | Gori 2026；[Prime](/zh-cn/companies/prime-medicine/) |
 
@@ -135,4 +149,5 @@ sidebar:
 - [CRISPR-Cas9](/zh-cn/genetic/crispr-cas9/)
 - [体内基因编辑](/zh-cn/genetic/in-vivo-editing/)
 - [Casgevy](/zh-cn/genetic/casgevy/)
+- [基因概览](/zh-cn/genetic/)
 - [医疗免责声明](/zh-cn/disclaimer/)

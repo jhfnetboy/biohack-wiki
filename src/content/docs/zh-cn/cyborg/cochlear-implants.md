@@ -68,7 +68,6 @@ sidebar:
 | 成人 vs 儿童 | 成人常较快改善后变慢；儿童需大量术后训练 | FDA |
 | 登记研究体量 | 2026-12-10 ClinicalTrials.gov 匹配 “cochlear implant” **637** 项 | CT.gov API |
 | 是否生活方式芯片？ | 否——受监管听觉假体，不是 NFC 门禁标签 | 领域说明 |
-| CI MRI 路径含 Conditional 标签、可能取磁/转向或包扎套件 | 监管 | FDA CI MRI 安全 |
 
 ## 它是什么（机制，非操作说明）
 
@@ -143,6 +142,7 @@ NIDCD 列出典型部件：麦克风、言语处理器、发射与接收/刺激�
 - [赛博格史](/zh-cn/cyborg/cyborg-history/)
 - [MRI 与植入物](/zh-cn/cyborg/mri-and-implants/)
 - [植入式传感器](/zh-cn/cyborg/implantable-sensors/)
+- [感官增强](/zh-cn/cyborg/sensory-augmentation/)
 - [仿生概览](/zh-cn/bionic/)
 - [赛博格概览](/zh-cn/cyborg/)
 - [医疗免责声明](/zh-cn/disclaimer/)

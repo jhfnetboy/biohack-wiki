@@ -126,7 +126,7 @@ Human editing remains gene therapy under FDA CBER. No marketed base- or prime-ed
 
 | Programme | Modality | Snapshot | Source |
 | --- | --- | --- | --- |
-| BEAM-101 / BEACON | Base edit HSPCs (SCD) | Registry ACTIVE_NOT_RECRUITING (NCT05456880); peer-reviewed efficacy TBD here | CT.gov; [Beam](/companies/beam-therapeutics/) |
+| BEAM-101 / BEACON | Base edit HSPCs (SCD) | Phase 1/2 registry record, ACTIVE_NOT_RECRUITING, estimated enrollment 15 (NCT05456880, checked 12 Dec 2026); no peer-reviewed efficacy report is cited on this page | CT.gov; [Beam](/companies/beam-therapeutics/) |
 | EDIT-101 / BRILLIANCE | In-vivo CRISPR (CEP290) | 14 dosed; 9/14 (64%) meaningful vision-related improvement; no DLT | Pierce 2024; [Editas](/companies/editas-medicine/) |
 | PM359 | Prime edit HSPCs (p47-CGD) | n=2; NADPH oxidase by 1 month; NCT06559176 | Gori 2026; [Prime](/companies/prime-medicine/) |
 
