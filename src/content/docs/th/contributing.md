@@ -29,7 +29,7 @@ sidebar:
 
 ## 3. กรอก frontmatter
 
-ฟิลด์ที่จำเป็น ได้แก่ `title`, `description` (40–200 ตัวอักษร), `entityType`, `lastReviewed` และ `status` (`draft`, `reviewed` หรือ `stub`) หน้าฉบับร่างตั้ง `noindex: true` หน้าที่ตรวจแล้วซึ่งไม่ใช่ `navigation` หรือ `policy` ต้องมีอย่างน้อยหนึ่งรายการใน `sources` โดยแต่ละรายการมี `url`, `title` และ `accessed`
+ฟิลด์ที่จำเป็น ได้แก่ `title`, `description` (40–200 ตัวอักษร), `entityType`, `lastReviewed` และ `status` (`draft`, `reviewed` หรือ `stub`) หน้า stub ตั้ง `noindex: true` หน้าที่ตรวจแล้วซึ่งไม่ใช่ `navigation` หรือ `policy` ต้องมีอย่างน้อยหนึ่งรายการใน `sources` โดยแต่ละรายการมี `url`, `title` และ `accessed`
 
 `evidenceLevel` คงเป็น `unrated` จนกว่าหน้าจะอ้างแบบการศึกษาที่เจาะจง อย่าให้ระดับแก่ข้อกล่าวอ้างจากหน้าวิกิอื่น
 
