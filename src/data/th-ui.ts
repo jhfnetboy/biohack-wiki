@@ -621,6 +621,7 @@ export const thUi: Record<string, string> = {
   "Covered through gene doping and germline-editing ethics. No method.": "ครอบคลุมผ่านหน้าการโด๊ปยีนและจริยธรรมการตัดต่อเซลล์สืบพันธุ์ ไม่มีวิธีการ",
   "Approved gene therapies such as Zolgensma, Luxturna, Elevidys and Casgevy are cited product by product.": "ยีนบำบัดที่ได้รับอนุมัติ เช่น Zolgensma, Luxturna, Elevidys และ Casgevy ถูกอ้างอิงทีละผลิตภัณฑ์",
   "No page yet; queued in the deep-dive plan.": "ยังไม่มีหน้า อยู่ในคิวการค้นคว้าเชิงลึก",
+  "Gene circuits, synthetic genomes, metabolic engineering and engineered-bacteria therapeutics. No lab methods.": "วงจรพันธุกรรม จีโนมสังเคราะห์ วิศวกรรมเมแทบอลิซึม และการบำบัดด้วยแบคทีเรียดัดแปลง ไม่มีวิธีการในห้องปฏิบัติการ",
   "Implant biocompatibility (ISO 10993-1), FDA device rules and state laws on forced microchipping.": "ความเข้ากันได้ทางชีวภาพของสิ่งฝัง (ISO 10993-1) กฎอุปกรณ์ของ FDA และกฎหมายรัฐเรื่องการบังคับฝังไมโครชิป",
   "An identification implant can be misused. Workplace chipping and the state laws that ban forced implants are covered.": "สิ่งฝังเพื่อระบุตัวตนอาจถูกนำไปใช้ในทางที่ผิด ครอบคลุมการฝังชิปในที่ทำงานและกฎหมายรัฐที่ห้ามบังคับฝัง",
   "AI-generated illustration of an NFC tag chip, not a photo of a real implant. See the RFID and NFC page.": "ภาพประกอบชิปแท็ก NFC ที่สร้างด้วย AI ไม่ใช่ภาพถ่ายสิ่งฝังจริง ดูหน้า RFID และ NFC",

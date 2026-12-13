@@ -838,9 +838,9 @@ export const domains: DomainDef[] = [
 			{
 				title: 'Synthetic biology',
 				titleZh: '合成生物学',
-				text: 'No page yet; queued in the deep-dive plan.',
-				textZh: '暂无页面，已列入深度调研队列。',
-				stub,
+				text: 'Gene circuits, synthetic genomes, metabolic engineering and engineered-bacteria therapeutics. No lab methods.',
+				textZh: '基因线路、合成基因组、代谢工程与工程菌疗法。不写实验方法。',
+				href: '/genetic/synthetic-biology/',
 			},
 			{
 				title: 'DIY biology community',
