@@ -99,7 +99,7 @@ GLP-1 受体激动剂是模拟肠道激素 GLP-1 的注射（部分为口服）�
 | Mazdutide | GLP-1 + 胰高血糖素 | 2025 年 6 月在中国获批；未获 FDA 批准 | [Mazdutide](/zh-cn/peptides/mazdutide/) |
 | Survodutide | GLP-1 + 胰高血糖素 | 研究阶段 | [Survodutide](/zh-cn/peptides/survodutide/) |
 | Orforglipron（Foundayo） | GLP-1（小分子、非肽类口服药） | FDA 已批准用于体重管理（2026 年 4 月）和 2 型糖尿病（2026 年 12 月 11 日）[^orfo] | 本站暂无条目 |
-| Maridebart cafraglutide（MariTide） | GLP-1 激动肽与 GIPR 拮抗抗体的偶联物[^apc] | 研究阶段；2026 年 12 月 10 日登记两项 2 型糖尿病三期试验[^mt] | 本站暂无条目 |
+| Maridebart cafraglutide（MariTide） | GLP-1 激动肽与 GIPR 拮抗抗体的偶联物[^apc] | 研究阶段；2026 年 12 月 10 日登记两项 2 型糖尿病三期试验[^mt] | [MariTide](/zh-cn/peptides/maritide/) |
 
 ## 证据支持什么
 
@@ -144,6 +144,7 @@ GLP-1 受体激动剂是模拟肠道激素 GLP-1 的注射（部分为口服）�
 - [Mazdutide](/zh-cn/peptides/mazdutide/)
 - [Survodutide](/zh-cn/peptides/survodutide/)
 - [诺和诺德](/zh-cn/companies/novo-nordisk/)
+- [MariTide（maridebart cafraglutide）](/zh-cn/peptides/maritide/)
 - [礼来](/zh-cn/companies/eli-lilly/)
 - [进口警示 66-80](/zh-cn/regulation/import-alert-66-80/)
 - [研究用途标签说明](/zh-cn/regulation/research-use-peptides-us/)
