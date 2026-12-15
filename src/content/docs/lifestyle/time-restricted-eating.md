@@ -139,3 +139,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Time-restricted eating: randomised trials of eating windows](/studies/time-restricted-eating/)
 - [Intermittent fasting and time-restricted eating](/biochemical/metabolic/intermittent-fasting/)
 - [Nutrition basics](/lifestyle/nutrition-basics/)
+- [Fasting-mimicking diet](/lifestyle/fasting-mimicking-diet/)

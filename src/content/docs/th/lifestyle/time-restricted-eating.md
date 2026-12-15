@@ -143,3 +143,4 @@ TRE ถูกโปรโมตผ่านแอปติดตามการ�
 - [การกินแบบจำกัดเวลา: การทดลองแบบสุ่มของช่วงเวลาการกิน](/th/studies/time-restricted-eating/)
 - [การอดอาหารเป็นช่วงและการกินแบบจำกัดเวลา](/th/biochemical/metabolic/intermittent-fasting/)
 - [พื้นฐานโภชนาการ](/th/lifestyle/nutrition-basics/)
+- [อาหารเลียนแบบการอดอาหาร (Fasting-mimicking diet)](/th/lifestyle/fasting-mimicking-diet/)
