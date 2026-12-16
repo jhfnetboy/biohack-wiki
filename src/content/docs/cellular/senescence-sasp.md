@@ -169,4 +169,5 @@ This page gives no dosing, product or protocol advice for senolytics.
 - [Epigenetic clocks](/cellular/epigenetic-clocks/)
 - [Telomeres](/cellular/telomeres/)
 - [Partial reprogramming](/cellular/partial-reprogramming/)
+- [Autophagy](/cellular/autophagy/)
 - [Evidence and safety](/overview/evidence-and-safety/)

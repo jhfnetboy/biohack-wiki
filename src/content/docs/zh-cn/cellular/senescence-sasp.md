@@ -167,4 +167,5 @@ Coppé 等（2008）界定了衰老相关分泌表型（SASP）：被 DNA 损伤
 - [表观遗传时钟](/zh-cn/cellular/epigenetic-clocks/)
 - [端粒](/zh-cn/cellular/telomeres/)
 - [部分重编程](/zh-cn/cellular/partial-reprogramming/)
+- [自噬](/zh-cn/cellular/autophagy/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)

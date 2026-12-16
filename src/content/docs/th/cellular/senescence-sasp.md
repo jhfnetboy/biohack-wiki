@@ -173,4 +173,5 @@ Coppé et al. (2008) นิยามฟีโนไทป์การหลั�
 - [นาฬิกาเอพิเจเนติก](/th/cellular/epigenetic-clocks/)
 - [เทโลเมียร์](/th/cellular/telomeres/)
 - [การรีโปรแกรมบางส่วน](/th/cellular/partial-reprogramming/)
+- [ออโตฟาจี (Autophagy)](/th/cellular/autophagy/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
