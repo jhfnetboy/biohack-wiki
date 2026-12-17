@@ -158,4 +158,5 @@ sidebar:
 - [ไมโครไบโอมมนุษย์และ HMP](/th/microbiome/human-microbiome-project/)
 - [โพรไบโอติก: หลักฐาน](/th/microbiome/probiotics/)
 - [โภชนาการเฉพาะบุคคลและการตอบสนองของน้ำตาลในเลือด](/th/microbiome/personalized-nutrition/)
+- [การซึมผ่านของลำไส้ ("ลำไส้รั่ว") และการตรวจโซนูลิน](/th/microbiome/intestinal-permeability/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)

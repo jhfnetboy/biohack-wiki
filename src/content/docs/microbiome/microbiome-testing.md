@@ -154,4 +154,5 @@ This page interprets no personal result, names no provider, and recommends no di
 - [The human microbiome and HMP](/microbiome/human-microbiome-project/)
 - [Probiotics: the evidence](/microbiome/probiotics/)
 - [Personalized nutrition and glycemic response](/microbiome/personalized-nutrition/)
+- [Intestinal permeability ("leaky gut") and zonulin tests](/microbiome/intestinal-permeability/)
 - [Evidence and safety](/overview/evidence-and-safety/)
