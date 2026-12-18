@@ -55,6 +55,7 @@ sidebar:
 | [阿卡波糖（ITP）](/zh-cn/biochemical/longevity-compounds/acarbose/) | α-葡萄糖苷酶抑制剂；小鼠寿命 | D→C ITP；A 作为 T2D 药 |
 | [17α-雌二醇（ITP）](/zh-cn/biochemical/longevity-compounds/17a-estradiol/) | 雄性偏倚小鼠寿命 | D ITP |
 | [锂（痴呆 / 衰老假说）](/zh-cn/biochemical/longevity-compounds/lithium/) | 痕量水流行病学 + 微剂量预试验 | C 流行病学；非长寿处方 |
+| [白藜芦醇](/zh-cn/biochemical/longevity-compounds/resveratrol/) | 二苯乙烯多酚；ITP 阴性、InCHIANTI 与人体 RCT | B：ITP 小鼠阴性；人体标志物结果分化 |
 
 ## 起源：简要时间线
 

@@ -144,3 +144,4 @@ No doses, brands or IV NAD protocols.
 - [Metformin](/biochemical/longevity-compounds/metformin/)
 - [Rapamycin](/biochemical/longevity-compounds/rapamycin/)
 - [Longevity compounds index](/biochemical/longevity-compounds/)
+- [Resveratrol](/biochemical/longevity-compounds/resveratrol/)

@@ -143,3 +143,4 @@ Mills 等（2016）与 Yoshino 等（2011）报告 NMN 对小鼠年龄与饮食�
 - [二甲双胍](/zh-cn/biochemical/longevity-compounds/metformin/)
 - [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/)
 - [长寿化合物索引](/zh-cn/biochemical/longevity-compounds/)
+- [白藜芦醇](/zh-cn/biochemical/longevity-compounds/resveratrol/)

@@ -56,6 +56,7 @@ Small molecules studied for slowing aging — that are not peptides — are file
 | [Acarbose (ITP)](/biochemical/longevity-compounds/acarbose/) | α-glucosidase inhibitor; mouse lifespan | D→C ITP; A as T2D drug |
 | [17α-Estradiol (ITP)](/biochemical/longevity-compounds/17a-estradiol/) | Male-biased mouse lifespan | D ITP |
 | [Lithium (dementia / aging hypotheses)](/biochemical/longevity-compounds/lithium/) | Trace water epi + microdose pilots | C epi; not a longevity Rx |
+| [Resveratrol](/biochemical/longevity-compounds/resveratrol/) | Stilbene polyphenol; ITP nulls, InCHIANTI, RCTs | B: ITP mouse null; mixed human markers |
 
 ## Origins: a short timeline
 

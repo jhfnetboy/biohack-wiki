@@ -148,3 +148,4 @@ Mills et al. (2016) และ Yoshino et al. (2011) รายงานผลข�
 - [เมตฟอร์มิน](/th/biochemical/longevity-compounds/metformin/)
 - [ราพามัยซิน](/th/biochemical/longevity-compounds/rapamycin/)
 - [ดัชนีสารยืดอายุ](/th/biochemical/longevity-compounds/)
+- [เรสเวอราทรอล (Resveratrol)](/th/biochemical/longevity-compounds/resveratrol/)
