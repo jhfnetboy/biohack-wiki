@@ -81,6 +81,7 @@ sidebar:
 | [睡眠闭环刺激](/zh-cn/neurohacking/neuromodulation/sleep-closed-loop-stimulation/) | 睡眠中与慢波同步的声音 | 研究用途 |
 | [聚焦超声](/zh-cn/neurohacking/neuromodulation/focused-ultrasound/) | 用于调控或损毁脑组织的超声 | PMA P150038 于 2016 年 7 月 11 日获批（openFDA） |
 | [tACS、tRNS 与 TI](/zh-cn/neurohacking/neuromodulation/tacs-trns/) | 交流、随机噪声和时间干涉电流 | 未发现用于脑部的美国许可 |
+| [光遗传学](/zh-cn/neurohacking/neuromodulation/optogenetics/) | 利用基因靶向光门控离子通道实现毫秒级神经调控 | 尚无上市批准；MCO-010 已进入美国 FDA BLA（2026 年 9 月）与日本 PMDA NDA（2026 年 10 月）审评 |
 
 
 本页不提供剂量、滴定方案、注射或植入操作、配制步骤，也不提供购买渠道。

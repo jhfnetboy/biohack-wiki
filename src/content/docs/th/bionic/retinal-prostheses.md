@@ -158,3 +158,4 @@ sidebar:
 - [ข้อมูลย้อนกลับทางประสาทสัมผัสสำหรับอวัยวะเทียม](/th/bionic/sensory-feedback/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)
 - [อุปกรณ์จอตาเทียม: Argus II, อุปกรณ์ฝังใต้จอตา และ PRIMA](/th/studies/retinal-prostheses/)
+- [ออปโตเจเนติกส์ (Optogenetics)](/th/neurohacking/neuromodulation/optogenetics/)
