@@ -154,3 +154,4 @@ sidebar:
 - [ส่วนต่อประสานประสาท](/th/neurohacking/bci/)
 - [นโยบายบรรณาธิการ](/th/policies/editorial/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)
+- [แขนขาหุ่นยนต์เสริม (Supernumerary robotic limbs)](/th/bionic/supernumerary-robotic-limbs/)

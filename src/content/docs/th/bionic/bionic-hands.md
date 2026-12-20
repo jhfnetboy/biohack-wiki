@@ -152,3 +152,4 @@ Belter et al. (2013) วิเคราะห์การออกแบบน�
 - [TMR และการยึดกระดูก](/th/bionic/tmr-osseointegration/)
 - [นโยบายบรรณาธิการ](/th/policies/editorial/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)
+- [แขนขาหุ่นยนต์เสริม (Supernumerary robotic limbs)](/th/bionic/supernumerary-robotic-limbs/)

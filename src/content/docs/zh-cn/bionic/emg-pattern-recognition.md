@@ -149,3 +149,4 @@ sidebar:
 - [神经接口](/zh-cn/neurohacking/bci/)
 - [编辑方针](/zh-cn/policies/editorial/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [额外机械肢（第三拇指）](/zh-cn/bionic/supernumerary-robotic-limbs/)

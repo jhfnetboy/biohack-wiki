@@ -148,3 +148,4 @@ Belter 等人（2013）分析了多款商用假手的手指设计、运动学、
 - [TMR 与骨整合](/zh-cn/bionic/tmr-osseointegration/)
 - [编辑方针](/zh-cn/policies/editorial/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [额外机械肢（第三拇指）](/zh-cn/bionic/supernumerary-robotic-limbs/)

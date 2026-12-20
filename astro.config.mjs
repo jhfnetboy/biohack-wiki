@@ -339,6 +339,7 @@ export default defineConfig({
 					link('Spinal cord stimulation', '脊髓刺激治疗瘫痪', 'การกระตุ้นไขสันหลัง', 'bionic/spinal-cord-stimulation-walking'),
 					link('Bionic pancreas', '仿生胰腺', 'ตับอ่อนเทียม', 'bionic/bionic-pancreas'),
 					link('Functional electrical stimulation', '功能性电刺激', 'การกระตุ้นไฟฟ้าเชิงหน้าที่', 'bionic/functional-electrical-stimulation'),
+					link('Supernumerary robotic limbs', '额外机械肢', 'แขนขาหุ่นยนต์เสริม', 'bionic/supernumerary-robotic-limbs'),
 				]),
 				section('Goals', '目标', 'เป้าหมาย', [
 					link('Overview', '概览', 'ภาพรวม', 'goals'),

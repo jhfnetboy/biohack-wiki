@@ -149,3 +149,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Neural interfaces](/neurohacking/bci/)
 - [Editorial policy](/policies/editorial/)
 - [Medical disclaimer](/disclaimer/)
+- [Supernumerary robotic limbs](/bionic/supernumerary-robotic-limbs/)

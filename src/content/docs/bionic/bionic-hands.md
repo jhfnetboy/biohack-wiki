@@ -148,3 +148,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [TMR and osseointegration](/bionic/tmr-osseointegration/)
 - [Editorial policy](/policies/editorial/)
 - [Medical disclaimer](/disclaimer/)
+- [Supernumerary robotic limbs](/bionic/supernumerary-robotic-limbs/)
