@@ -169,6 +169,7 @@ BIA 内置于家用秤、部分智能手表和诊所分析仪中。DXA 身体成
 - [抗阻训练](/zh-cn/lifestyle/resistance-training/)
 - [居家血液检测与生物标志物套餐](/zh-cn/quantified-self/home-blood-tests/)
 - [GLP-1 受体激动剂](/zh-cn/peptides/glp-1-agonists/)
+- [全身 MRI 筛查](/zh-cn/quantified-self/whole-body-mri/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 
 [^bw]: Bosy-Westphal A 等，Obes Facts 2008;1:319–324。

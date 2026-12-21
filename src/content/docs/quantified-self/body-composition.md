@@ -169,6 +169,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Resistance training](/lifestyle/resistance-training/)
 - [Home blood tests and biomarker panels](/quantified-self/home-blood-tests/)
 - [GLP-1 receptor agonists](/peptides/glp-1-agonists/)
+- [Whole-body MRI screening](/quantified-self/whole-body-mri/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 
 [^bw]: Bosy-Westphal A et al., Obes Facts 2008;1:319–324.

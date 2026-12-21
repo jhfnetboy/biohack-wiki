@@ -164,5 +164,6 @@ Schröder et al. (2025) รวม 26 การศึกษาที่เปร�
 - [ภาพรวมการวัดตนเอง](/th/quantified-self/)
 - [เครื่องวัดกลูโคสต่อเนื่อง](/th/quantified-self/cgm/)
 - [องค์ประกอบร่างกาย: DEXA เทียบกับ BIA](/th/quantified-self/body-composition/)
+- [การตรวจ MRI ทั้งร่างกาย (Whole-body MRI screening)](/th/quantified-self/whole-body-mri/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)

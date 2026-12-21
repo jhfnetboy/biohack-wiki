@@ -160,5 +160,6 @@ DTC 实验室检测由独立初创公司和远程医疗公司以订阅形式销�
 - [自我量化概览](/zh-cn/quantified-self/)
 - [连续血糖监测](/zh-cn/quantified-self/cgm/)
 - [身体成分：DEXA 与 BIA](/zh-cn/quantified-self/body-composition/)
+- [全身 MRI 筛查](/zh-cn/quantified-self/whole-body-mri/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)

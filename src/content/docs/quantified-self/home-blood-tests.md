@@ -160,5 +160,6 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Quantified self overview](/quantified-self/)
 - [Continuous glucose monitors](/quantified-self/cgm/)
 - [Body composition: DEXA vs BIA](/quantified-self/body-composition/)
+- [Whole-body MRI screening](/quantified-self/whole-body-mri/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)

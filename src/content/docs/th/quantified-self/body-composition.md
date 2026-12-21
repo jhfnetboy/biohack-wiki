@@ -173,6 +173,7 @@ BIA มีอยู่ในเครื่องชั่งที่บ้า�
 - [การฝึกแรงต้าน](/th/lifestyle/resistance-training/)
 - [ชุดตรวจเลือดที่บ้านและแผงตัวบ่งชี้ทางชีวภาพ](/th/quantified-self/home-blood-tests/)
 - [GLP-1 receptor agonists](/th/peptides/glp-1-agonists/)
+- [การตรวจ MRI ทั้งร่างกาย (Whole-body MRI screening)](/th/quantified-self/whole-body-mri/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
 
 [^bw]: Bosy-Westphal A et al., Obes Facts 2008;1:319–324.
