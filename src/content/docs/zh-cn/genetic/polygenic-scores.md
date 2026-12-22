@@ -187,3 +187,4 @@ FDA 于 **2013 年 11 月 22 日**发出警告信，命令 23andMe 停止在未�
 - [线粒体置换治疗](/zh-cn/genetic/mitochondrial-replacement-therapy/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [药物基因组学](/zh-cn/genetic/pharmacogenomics/)

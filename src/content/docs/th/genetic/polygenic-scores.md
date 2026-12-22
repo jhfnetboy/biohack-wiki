@@ -192,3 +192,4 @@ PRS ระยะแรกส่วนใหญ่ฝึกในกลุ่ม�
 - [การบำบัดทดแทนไมโทคอนเดรีย](/th/genetic/mitochondrial-replacement-therapy/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)
+- [เภสัชพันธุศาสตร์ (Pharmacogenomics)](/th/genetic/pharmacogenomics/)

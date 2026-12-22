@@ -76,3 +76,4 @@ sidebar:
 - [表观遗传时钟（细胞领域规范页面）](/zh-cn/cellular/epigenetic-clocks/)
 - [Horvath 2013 表观遗传时钟（研究深度解读）](/zh-cn/studies/horvath-2013-epigenetic-clock/)
 - [遗传领域概览](/zh-cn/genetic/)
+- [药物基因组学](/zh-cn/genetic/pharmacogenomics/)

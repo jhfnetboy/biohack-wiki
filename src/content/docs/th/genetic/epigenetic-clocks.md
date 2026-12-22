@@ -80,3 +80,4 @@ sidebar:
 - [นาฬิกาเอพิเจเนติก (หน้า Cellular หลัก)](/th/cellular/epigenetic-clocks/)
 - [นาฬิกาเอพิเจเนติก Horvath 2013 (เจาะลึกการศึกษา)](/th/studies/horvath-2013-epigenetic-clock/)
 - [ภาพรวมโดเมนพันธุกรรม](/th/genetic/)
+- [เภสัชพันธุศาสตร์ (Pharmacogenomics)](/th/genetic/pharmacogenomics/)

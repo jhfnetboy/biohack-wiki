@@ -76,3 +76,4 @@ Why the genetic domain still links here:
 - [Epigenetic clocks (canonical Cellular page)](/cellular/epigenetic-clocks/)
 - [Horvath 2013 epigenetic clock (study deep dive)](/studies/horvath-2013-epigenetic-clock/)
 - [Genetic domain overview](/genetic/)
+- [Pharmacogenomics](/genetic/pharmacogenomics/)

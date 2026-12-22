@@ -190,3 +190,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Mitochondrial replacement therapy](/genetic/mitochondrial-replacement-therapy/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)
+- [Pharmacogenomics](/genetic/pharmacogenomics/)
