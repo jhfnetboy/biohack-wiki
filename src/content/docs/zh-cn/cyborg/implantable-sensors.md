@@ -131,6 +131,7 @@ Circadia 类实验传感器缺乏上述准确性试验与器械批准。见 [Gri
 ## 另见
 
 - [Senseonics（Eversense）](/zh-cn/companies/senseonics/)
+- [智能隐形眼镜](/zh-cn/cyborg/smart-contact-lenses/)
 - [Grinder 植入物](/zh-cn/cyborg/grinder-implants/)
 - [赛博格概览](/zh-cn/cyborg/)
 - [医疗免责声明](/zh-cn/disclaimer/)

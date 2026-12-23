@@ -138,6 +138,7 @@ Circadia 1.0 ของ Grindhouse (2013) เป็นการทดลองอ
 
 - [Senseonics](/th/companies/senseonics/)
 - [เครื่องวัดกลูโคสต่อเนื่อง](/th/quantified-self/cgm/)
+- [คอนแทคเลนส์อัจฉริยะ (Smart contact lenses)](/th/cyborg/smart-contact-lenses/)
 - [สิ่งฝัง Grinder](/th/cyborg/grinder-implants/)
 - [ภาพรวมไซบอร์ก](/th/cyborg/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)

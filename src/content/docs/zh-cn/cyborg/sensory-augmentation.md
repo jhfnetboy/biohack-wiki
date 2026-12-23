@@ -129,6 +129,7 @@ Alfaro 等用 **fMRI**、**DTI** 与 **¹H-MRS** 将该长期 Eyeborg 使用者�
 - [磁体植入](/zh-cn/cyborg/magnet-implants/)
 - [磨床植入](/zh-cn/cyborg/grinder-implants/)
 - [人工耳蜗](/zh-cn/cyborg/cochlear-implants/)
+- [智能隐形眼镜](/zh-cn/cyborg/smart-contact-lenses/)
 - [赛博格伦理与同意](/zh-cn/cyborg/cyborg-ethics/)
 - [赛博格史](/zh-cn/cyborg/cyborg-history/)
 - [医疗免责声明](/zh-cn/disclaimer/)

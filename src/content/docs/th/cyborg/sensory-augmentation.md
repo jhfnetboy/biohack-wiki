@@ -131,6 +131,7 @@ Alfaro et al. เปรียบเทียบผู้ใช้ Eyeborg ระ
 - [สิ่งฝังแม่เหล็ก](/th/cyborg/magnet-implants/)
 - [สิ่งฝัง Grinder](/th/cyborg/grinder-implants/)
 - [ประสาทหูเทียม](/th/cyborg/cochlear-implants/)
+- [คอนแทคเลนส์อัจฉริยะ (Smart contact lenses)](/th/cyborg/smart-contact-lenses/)
 - [จริยธรรมไซบอร์กและความยินยอม](/th/cyborg/cyborg-ethics/)
 - [ประวัติไซบอร์ก](/th/cyborg/cyborg-history/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)

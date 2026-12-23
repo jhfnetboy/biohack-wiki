@@ -319,6 +319,7 @@ export default defineConfig({
 						link('Sensory augmentation', '感官增强', 'เสริมประสาทสัมผัส', 'cyborg/sensory-augmentation'),
 					]),
 					link('Cochlear implants (boundary)', '人工耳蜗（边界）', 'ประสาทหูเทียม', 'cyborg/cochlear-implants'),
+					link('Smart contact lenses', '智能隐形眼镜', 'คอนแทคเลนส์อัจฉริยะ', 'cyborg/smart-contact-lenses'),
 				]),
 				section('Bionics', '仿生', 'ไบโอนิก', [
 					link('Overview', '概览', 'ภาพรวม', 'bionic'),

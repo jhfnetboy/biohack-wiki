@@ -129,6 +129,7 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Magnet implants](/cyborg/magnet-implants/)
 - [Grinder implants](/cyborg/grinder-implants/)
 - [Cochlear implants](/cyborg/cochlear-implants/)
+- [Smart contact lenses](/cyborg/smart-contact-lenses/)
 - [Cyborg ethics and consent](/cyborg/cyborg-ethics/)
 - [Cyborg history](/cyborg/cyborg-history/)
 - [Medical disclaimer](/disclaimer/)

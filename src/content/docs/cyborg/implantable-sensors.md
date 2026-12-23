@@ -134,6 +134,7 @@ This page does not give doses, titration schedules, injection or implantation te
 
 - [Senseonics](/companies/senseonics/)
 - [Continuous glucose monitors](/quantified-self/cgm/)
+- [Smart contact lenses](/cyborg/smart-contact-lenses/)
 - [Grinder implants](/cyborg/grinder-implants/)
 - [Cyborg overview](/cyborg/)
 - [Medical disclaimer](/disclaimer/)
