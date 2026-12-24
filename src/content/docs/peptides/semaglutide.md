@@ -143,6 +143,7 @@ This page does not give doses, titration schedules, injection technique, prepara
 
 - [GLP-1 agonist overview](/peptides/glp-1-agonists/)
 - [Tirzepatide](/peptides/tirzepatide/)
+- [Orforglipron (Foundayo)](/peptides/orforglipron/)
 - [Retatrutide](/peptides/retatrutide/)
 - [Cagrilintide](/peptides/cagrilintide/)
 - [Mazdutide](/peptides/mazdutide/)

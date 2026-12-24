@@ -143,6 +143,7 @@ compoundClass:
 
 - [GLP-1 激动剂概览](/zh-cn/peptides/glp-1-agonists/)
 - [替尔泊肽](/zh-cn/peptides/tirzepatide/)
+- [Orforglipron（Foundayo）](/zh-cn/peptides/orforglipron/)
 - [Retatrutide](/zh-cn/peptides/retatrutide/)
 - [Cagrilintide](/zh-cn/peptides/cagrilintide/)
 - [Mazdutide](/zh-cn/peptides/mazdutide/)

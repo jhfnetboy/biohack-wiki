@@ -102,7 +102,7 @@ compoundClass:
 | เรทาทรูไทด์ (Retatrutide) | GIP + GLP-1 + กลูคากอน | อยู่ระหว่างการวิจัย | [เรทาทรูไทด์](/th/peptides/retatrutide/) |
 | มาซดูไทด์ (Mazdutide) | GLP-1 + กลูคากอน | ได้รับอนุมัติในจีน (มิ.ย. 2025); ไม่ได้รับอนุมัติจาก FDA | [มาซดูไทด์](/th/peptides/mazdutide/) |
 | เซอร์โวดูไทด์ (Survodutide) | GLP-1 + กลูคากอน | อยู่ระหว่างการวิจัย | [เซอร์โวดูไทด์](/th/peptides/survodutide/) |
-| ออร์ฟอร์กลิพรอน (Orforglipron, Foundayo) | GLP-1 (ยาเม็ดโมเลกุลเล็ก ไม่ใช่เปปไทด์) | FDA อนุมัติสำหรับการจัดการน้ำหนัก (เมษายน 2026) และเบาหวานชนิดที่ 2 (11 ธันวาคม 2026)[^orfo] | ยังไม่มีหน้าในวิกินี้ |
+| ออร์ฟอร์กลิพรอน (Orforglipron, Foundayo) | GLP-1 (ยาเม็ดโมเลกุลเล็ก ไม่ใช่เปปไทด์) | FDA อนุมัติสำหรับการจัดการน้ำหนัก (เมษายน 2026) และเบาหวานชนิดที่ 2 (11 ธันวาคม 2026)[^orfo] | [ออร์ฟอร์กลิพรอน (Orforglipron, Foundayo)](/th/peptides/orforglipron/) |
 | มาริเดบาร์ต คาฟรากลูไทด์ (Maridebart cafraglutide, MariTide) | เปปไทด์กระตุ้น GLP-1 ที่เชื่อมกับแอนติบอดีต้าน GIPR[^apc] | อยู่ระหว่างการวิจัย ลงทะเบียนการทดลองระยะที่ 3 ในเบาหวานชนิดที่ 2 สองรายการเมื่อ 10 ธันวาคม 2026[^mt] | [MariTide](/th/peptides/maritide/) |
 
 ## สิ่งที่หลักฐานสนับสนุน
@@ -149,6 +149,7 @@ compoundClass:
 - [เซอร์โวดูไทด์](/th/peptides/survodutide/)
 - [Novo Nordisk](/th/companies/novo-nordisk/)
 - [มาริเดบาร์ต คาฟรากลูไทด์ (MariTide)](/th/peptides/maritide/)
+- [ออร์ฟอร์กลิพรอน (Orforglipron, Foundayo)](/th/peptides/orforglipron/)
 - [Eli Lilly](/th/companies/eli-lilly/)
 - [Import Alert 66-80](/th/regulation/import-alert-66-80/)
 - [หมายเหตุการติดฉลากสำหรับใช้ในงานวิจัย](/th/regulation/research-use-peptides-us/)

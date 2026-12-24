@@ -147,6 +147,7 @@ compoundClass:
 
 - [ภาพรวมตัวกระตุ้น GLP-1](/th/peptides/glp-1-agonists/)
 - [ทิร์เซพาไทด์](/th/peptides/tirzepatide/)
+- [ออร์ฟอร์กลิพรอน (Orforglipron, Foundayo)](/th/peptides/orforglipron/)
 - [เรทาทรูไทด์](/th/peptides/retatrutide/)
 - [คาจริลินไทด์](/th/peptides/cagrilintide/)
 - [มาซดูไทด์](/th/peptides/mazdutide/)

@@ -98,7 +98,7 @@ GLP-1 receptor agonists are injectable (and some oral) peptide drugs that copy t
 | Retatrutide | GIP + GLP-1 + glucagon | Investigational | [Retatrutide](/peptides/retatrutide/) |
 | Mazdutide | GLP-1 + glucagon | Approved in China (June 2025); not FDA-approved | [Mazdutide](/peptides/mazdutide/) |
 | Survodutide | GLP-1 + glucagon | Investigational | [Survodutide](/peptides/survodutide/) |
-| Orforglipron (Foundayo) | GLP-1 (small-molecule, non-peptide pill) | FDA-approved for weight management (April 2026) and for type 2 diabetes (11 December 2026)[^orfo] | Not profiled on this wiki |
+| Orforglipron (Foundayo) | GLP-1 (small-molecule, non-peptide pill) | FDA-approved for weight management (April 2026) and for type 2 diabetes (11 December 2026)[^orfo] | [Orforglipron (Foundayo)](/peptides/orforglipron/) |
 | Maridebart cafraglutide (MariTide) | GLP-1 agonist peptide conjugated to a GIPR-antagonist antibody[^apc] | Investigational; two phase 3 type 2 diabetes trials registered 10 December 2026[^mt] | [MariTide](/peptides/maritide/) |
 
 ## What the evidence supports
@@ -145,6 +145,7 @@ This page does not give doses, titration schedules, injection technique, prepara
 - [Survodutide](/peptides/survodutide/)
 - [Novo Nordisk](/companies/novo-nordisk/)
 - [MariTide (maridebart cafraglutide)](/peptides/maritide/)
+- [Orforglipron (Foundayo)](/peptides/orforglipron/)
 - [Eli Lilly](/companies/eli-lilly/)
 - [Import Alert 66-80](/regulation/import-alert-66-80/)
 - [Research-use labeling notes](/regulation/research-use-peptides-us/)
