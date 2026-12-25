@@ -142,3 +142,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Nutrition basics](/lifestyle/nutrition-basics/)
 - [Sedentary behaviour and sitting breaks](/lifestyle/sedentary-behaviour/)
 - [Tai chi](/lifestyle/tai-chi/)
+- [Blood flow restriction (BFR) training](/lifestyle/blood-flow-restriction/)

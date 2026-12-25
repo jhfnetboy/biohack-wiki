@@ -142,3 +142,4 @@ sidebar:
 - [营养基础](/zh-cn/lifestyle/nutrition-basics/)
 - [久坐行为与打断久坐](/zh-cn/lifestyle/sedentary-behaviour/)
 - [太极](/zh-cn/lifestyle/tai-chi/)
+- [血流限制训练（BFR）](/zh-cn/lifestyle/blood-flow-restriction/)

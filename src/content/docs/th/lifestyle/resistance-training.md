@@ -146,3 +146,4 @@ sidebar:
 - [พื้นฐานโภชนาการ](/th/lifestyle/nutrition-basics/)
 - [พฤติกรรมนั่งนิ่งและการพักจากการนั่ง](/th/lifestyle/sedentary-behaviour/)
 - [ไทชิ](/th/lifestyle/tai-chi/)
+- [การฝึกจำกัดการไหลเวียนเลือด (BFR)](/th/lifestyle/blood-flow-restriction/)
