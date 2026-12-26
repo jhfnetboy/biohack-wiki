@@ -149,3 +149,4 @@ Andreux 等（2019）报告健康久坐老年人口服尿石素 A 的首次人�
 - [NAD+ 前体](/zh-cn/biochemical/longevity-compounds/nad-precursors/)
 - [衰老细胞清除剂](/zh-cn/biochemical/longevity-compounds/senolytics/)
 - [长寿化合物索引](/zh-cn/biochemical/longevity-compounds/)
+- [线粒体移植](/zh-cn/cellular/mitochondrial-transplantation/)

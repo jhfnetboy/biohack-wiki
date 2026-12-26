@@ -333,6 +333,7 @@ sidebar:
 - [衰老的标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
 - [亚精胺](/zh-cn/biochemical/longevity-compounds/spermidine/)
 - [尿石素 A](/zh-cn/biochemical/longevity-compounds/urolithin-a/)
+- [线粒体移植](/zh-cn/cellular/mitochondrial-transplantation/)
 - [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/)
 - [模拟禁食饮食](/zh-cn/lifestyle/fasting-mimicking-diet/)
 - [限时进食](/zh-cn/lifestyle/time-restricted-eating/)

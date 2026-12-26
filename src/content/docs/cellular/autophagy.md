@@ -333,6 +333,7 @@ This page gives no fasting lengths, supplement or drug amounts, regimens or purc
 - [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
 - [Spermidine](/biochemical/longevity-compounds/spermidine/)
 - [Urolithin A](/biochemical/longevity-compounds/urolithin-a/)
+- [Mitochondrial transplantation](/cellular/mitochondrial-transplantation/)
 - [Rapamycin](/biochemical/longevity-compounds/rapamycin/)
 - [Fasting-mimicking diet](/lifestyle/fasting-mimicking-diet/)
 - [Time-restricted eating](/lifestyle/time-restricted-eating/)

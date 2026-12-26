@@ -154,3 +154,4 @@ Andreux et al. (2019) รายงานการทดลองครั้ง�
 - [สารตั้งต้น NAD+](/th/biochemical/longevity-compounds/nad-precursors/)
 - [ซีโนไลติก](/th/biochemical/longevity-compounds/senolytics/)
 - [ดัชนีสารยืดอายุ](/th/biochemical/longevity-compounds/)
+- [การปลูกถ่ายไมโทคอนเดรีย (Mitochondrial transplantation)](/th/cellular/mitochondrial-transplantation/)
