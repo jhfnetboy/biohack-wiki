@@ -328,6 +328,7 @@ Fasano（2011）提出连蛋白（zonulin，一种能松开紧密连接的蛋白
 - [消费级微生物组检测](/zh-cn/microbiome/microbiome-testing/)
 - [疾病中的微生物组](/zh-cn/microbiome/microbiome-and-disease/)
 - [运动与肠道微生物组](/zh-cn/microbiome/exercise-and-microbiome/)
+- [小肠细菌过度生长（SIBO）](/zh-cn/microbiome/sibo/)
 - [Larazotide](/zh-cn/peptides/larazotide/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 

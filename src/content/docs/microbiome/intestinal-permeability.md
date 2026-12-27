@@ -327,6 +327,7 @@ This page gives no supplement amounts, diet plans, test choices or purchase guid
 - [Consumer microbiome tests](/microbiome/microbiome-testing/)
 - [The microbiome in disease](/microbiome/microbiome-and-disease/)
 - [Exercise and the gut microbiome](/microbiome/exercise-and-microbiome/)
+- [Small intestinal bacterial overgrowth (SIBO)](/microbiome/sibo/)
 - [Larazotide](/peptides/larazotide/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 

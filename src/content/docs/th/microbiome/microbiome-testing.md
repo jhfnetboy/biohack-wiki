@@ -159,4 +159,5 @@ sidebar:
 - [โพรไบโอติก: หลักฐาน](/th/microbiome/probiotics/)
 - [โภชนาการเฉพาะบุคคลและการตอบสนองของน้ำตาลในเลือด](/th/microbiome/personalized-nutrition/)
 - [การซึมผ่านของลำไส้ ("ลำไส้รั่ว") และการตรวจโซนูลิน](/th/microbiome/intestinal-permeability/)
+- [ภาวะแบคทีเรียเจริญเกินในลำไส้เล็ก (SIBO) และการตรวจลมหายใจ](/th/microbiome/sibo/)
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)

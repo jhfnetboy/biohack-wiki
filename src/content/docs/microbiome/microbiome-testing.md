@@ -155,4 +155,5 @@ This page interprets no personal result, names no provider, and recommends no di
 - [Probiotics: the evidence](/microbiome/probiotics/)
 - [Personalized nutrition and glycemic response](/microbiome/personalized-nutrition/)
 - [Intestinal permeability ("leaky gut") and zonulin tests](/microbiome/intestinal-permeability/)
+- [Small intestinal bacterial overgrowth (SIBO) and breath tests](/microbiome/sibo/)
 - [Evidence and safety](/overview/evidence-and-safety/)

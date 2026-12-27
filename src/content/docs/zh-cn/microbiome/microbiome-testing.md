@@ -155,4 +155,5 @@ sidebar:
 - [益生菌：证据](/zh-cn/microbiome/probiotics/)
 - [个性化营养与血糖反应](/zh-cn/microbiome/personalized-nutrition/)
 - [肠道通透性（“肠漏”）与连蛋白检测](/zh-cn/microbiome/intestinal-permeability/)
+- [小肠细菌过度生长（SIBO）与呼气试验](/zh-cn/microbiome/sibo/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
