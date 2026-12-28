@@ -316,3 +316,4 @@ sidebar:
 - [雷帕霉素](/zh-cn/biochemical/longevity-compounds/rapamycin/)
 - [NIA 干预测试计划（ITP）](/zh-cn/goals/longevity/nia-itp/)
 - [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
+- [麦角硫因](/zh-cn/biochemical/longevity-compounds/ergothioneine/)

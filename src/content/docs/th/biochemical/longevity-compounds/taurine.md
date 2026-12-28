@@ -141,3 +141,4 @@ Singh et al. (2023) วัดทอรีนในกระแสเลือด
 - [สารตั้งต้น NAD+](/th/biochemical/longevity-compounds/nad-precursors/)
 - [เครื่องหมายของความชรา](/th/goals/longevity/hallmarks-of-aging/)
 - [ดัชนีสารยืดอายุ](/th/biochemical/longevity-compounds/)
+- [เออร์โกไธโอนีน (Ergothioneine)](/th/biochemical/longevity-compounds/ergothioneine/)

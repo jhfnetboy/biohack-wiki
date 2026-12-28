@@ -56,6 +56,7 @@ sidebar:
 | [17α-雌二醇（ITP）](/zh-cn/biochemical/longevity-compounds/17a-estradiol/) | 雄性偏倚小鼠寿命 | D ITP |
 | [锂（痴呆 / 衰老假说）](/zh-cn/biochemical/longevity-compounds/lithium/) | 痕量水流行病学 + 微剂量预试验 | C 流行病学；非长寿处方 |
 | [白藜芦醇](/zh-cn/biochemical/longevity-compounds/resveratrol/) | 二苯乙烯多酚；ITP 阴性、InCHIANTI 与人体 RCT | B：ITP 小鼠阴性；人体标志物结果分化 |
+| [麦角硫因](/zh-cn/biochemical/longevity-compounds/ergothioneine/) | 蘑菇来源的硫酮；“长寿维生素”候选；队列、小型试验、小鼠寿命 | B：观察性死亡率/痴呆关联；认知 RCT 主要结局阴性 |
 
 ## 起源：简要时间线
 

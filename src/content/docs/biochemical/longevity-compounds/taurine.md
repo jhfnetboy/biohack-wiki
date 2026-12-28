@@ -137,3 +137,4 @@ No doses or energy-drink advice. Not medical advice.
 - [NAD+ precursors](/biochemical/longevity-compounds/nad-precursors/)
 - [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
 - [Longevity compounds index](/biochemical/longevity-compounds/)
+- [Ergothioneine](/biochemical/longevity-compounds/ergothioneine/)

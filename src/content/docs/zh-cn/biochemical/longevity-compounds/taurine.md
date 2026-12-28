@@ -136,3 +136,4 @@ Singh 等（2023）跨年龄测量循环牛磺酸，再在小鼠与猴中测试�
 - [NAD+ 前体](/zh-cn/biochemical/longevity-compounds/nad-precursors/)
 - [衰老标志](/zh-cn/goals/longevity/hallmarks-of-aging/)
 - [长寿化合物索引](/zh-cn/biochemical/longevity-compounds/)
+- [麦角硫因](/zh-cn/biochemical/longevity-compounds/ergothioneine/)

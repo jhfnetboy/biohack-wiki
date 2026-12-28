@@ -315,3 +315,4 @@ This page does not provide intake amounts, dosing schedules, formulation compari
 - [Rapamycin](/biochemical/longevity-compounds/rapamycin/)
 - [NIA Interventions Testing Program (ITP)](/goals/longevity/nia-itp/)
 - [Hallmarks of aging](/goals/longevity/hallmarks-of-aging/)
+- [Ergothioneine](/biochemical/longevity-compounds/ergothioneine/)

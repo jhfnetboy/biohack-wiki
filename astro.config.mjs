@@ -257,6 +257,7 @@ export default defineConfig({
 						link('17α-Estradiol (ITP)', '17α-雌二醇', '17α-เอสตราไดออล', 'biochemical/longevity-compounds/17a-estradiol'),
 						link('Lithium (hypotheses)', '锂假说', 'ลิเธียม', 'biochemical/longevity-compounds/lithium'),
 						link('Resveratrol', '白藜芦醇', 'เรสเวอราทรอล', 'biochemical/longevity-compounds/resveratrol'),
+						link('Ergothioneine', '麦角硫因', 'เออร์โกไธโอนีน', 'biochemical/longevity-compounds/ergothioneine'),
 					]),
 				]),
 				group('Peptides', '肽', 'เปปไทด์', 'peptides'),

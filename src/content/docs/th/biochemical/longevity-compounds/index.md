@@ -61,6 +61,7 @@ sidebar:
 | [17α-Estradiol (ITP)](/th/biochemical/longevity-compounds/17a-estradiol/) | อายุขัยของหนูที่เอนเอียงไปทางเพศผู้ | D ITP |
 | [ลิเทียม (สมมติฐานสมองเสื่อม / ความชรา)](/th/biochemical/longevity-compounds/lithium/) | ระบาดวิทยาของลิเทียมปริมาณน้อยในน้ำ + การศึกษานำร่องปริมาณน้อย | C ระบาดวิทยา; ไม่ใช่ยาอายุยืน |
 | [เรสเวอราทรอล (Resveratrol)](/th/biochemical/longevity-compounds/resveratrol/) | สติลบีนโพลีฟีนอล; ผล ITP, InCHIANTI และ RCT ในมนุษย์ | B: หนู ITP ไม่ยืดอายุ; ตัวชี้วัดในมนุษย์ผสมผสาน |
+| [เออร์โกไธโอนีน (Ergothioneine)](/th/biochemical/longevity-compounds/ergothioneine/) | ไทโอนจากเห็ด; ผู้สมัคร "วิตามินอายุยืน"; โคฮอร์ต การทดลองขนาดเล็ก อายุขัยหนู | B: ความสัมพันธ์เชิงสังเกตกับอัตราการตาย/ภาวะสมองเสื่อม; ผลลัพธ์หลักของ RCT ด้าน cognition เป็นกลาง |
 
 ## จุดเริ่มต้น: ลำดับเวลาโดยย่อ
 

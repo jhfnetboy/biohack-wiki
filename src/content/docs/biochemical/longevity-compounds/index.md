@@ -57,6 +57,7 @@ Small molecules studied for slowing aging — that are not peptides — are file
 | [17α-Estradiol (ITP)](/biochemical/longevity-compounds/17a-estradiol/) | Male-biased mouse lifespan | D ITP |
 | [Lithium (dementia / aging hypotheses)](/biochemical/longevity-compounds/lithium/) | Trace water epi + microdose pilots | C epi; not a longevity Rx |
 | [Resveratrol](/biochemical/longevity-compounds/resveratrol/) | Stilbene polyphenol; ITP nulls, InCHIANTI, RCTs | B: ITP mouse null; mixed human markers |
+| [Ergothioneine](/biochemical/longevity-compounds/ergothioneine/) | Mushroom-derived thione; "longevity vitamin" candidate; cohorts, small trials, mouse lifespan | B: observational mortality/dementia associations; cognition RCT primary outcome null |
 
 ## Origins: a short timeline
 
