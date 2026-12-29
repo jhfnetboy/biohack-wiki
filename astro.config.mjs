@@ -288,6 +288,7 @@ export default defineConfig({
 						link('Closed-loop DBS for depression', '用于抑郁症的闭环脑深部刺激', 'DBS แบบวงปิดสำหรับภาวะซึมเศร้า', 'neurohacking/neuromodulation/closed-loop-dbs-depression'),
 						link('Sleep closed-loop stimulation', '睡眠闭环刺激', 'การกระตุ้นแบบวงปิดระหว่างการนอนหลับ', 'neurohacking/neuromodulation/sleep-closed-loop-stimulation'),
 						link('Optogenetics', '光遗传学', 'ออปโตเจเนติกส์', 'neurohacking/neuromodulation/optogenetics'),
+						link('Gamma sensory stimulation (40 Hz)', '伽马感官刺激（40 Hz）', 'การกระตุ้นประสาทรับความรู้สึกแบบแกมมา (40 Hz)', 'neurohacking/neuromodulation/gamma-sensory-stimulation'),
 					]),
 					section('Non-invasive', '非侵入式神经技术', 'เทคโนโลยีประสาทแบบไม่ผ่าตัด', [
 						link('Overview', '概览', 'ภาพรวม', 'neurohacking/noninvasive'),

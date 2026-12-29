@@ -82,6 +82,7 @@ Stimulation parameters and do-it-yourself electrical devices are not specified.
 | [Focused ultrasound](/neurohacking/neuromodulation/focused-ultrasound/) | Ultrasound used to modulate or lesion brain tissue | PMA P150038 approved 11 July 2016 (openFDA) |
 | [tACS, tRNS and TI](/neurohacking/neuromodulation/tacs-trns/) | Alternating, random-noise and temporal-interference currents | No US clearance found for brain use |
 | [Optogenetics](/neurohacking/neuromodulation/optogenetics/) | Genetically targeted light-gated ion channels for millisecond neural control | No approval yet; US FDA BLA (Sep 2026) and Japan PMDA NDA (Oct 2026) under review for MCO-010 |
+| [Gamma sensory stimulation (40 Hz)](/neurohacking/neuromodulation/gamma-sensory-stimulation/) | Rhythmic light and sound studied mainly in Alzheimer's disease | Spectris investigational; HOPE pivotal trial missed its primary endpoint |
 
 
 This page does not give doses, titration schedules, injection or implantation technique, preparation steps, or places to purchase a product.
