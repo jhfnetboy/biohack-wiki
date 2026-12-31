@@ -196,6 +196,7 @@ export default defineConfig({
 					link('Wearable illness detection', '可穿戴设备疾病检测', 'อุปกรณ์สวมใส่ตรวจจับการเจ็บป่วย', 'quantified-self/wearable-illness-detection'),
 					link('Wearable activity-tracker interventions', '可穿戴活动追踪器干预', 'การแทรกแซงด้วยอุปกรณ์ติดตามกิจกรรมแบบสวมใส่', 'quantified-self/wearable-activity-interventions'),
 					link('Whole-body MRI screening', '全身 MRI 筛查', 'การตรวจ MRI ทั้งร่างกาย', 'quantified-self/whole-body-mri'),
+					link('Multi-cancer early detection blood tests', '多癌种早期检测血液筛查', 'การตรวจเลือดเพื่อคัดกรองมะเร็งหลายชนิดระยะเริ่มต้น', 'quantified-self/multi-cancer-early-detection'),
 				]),
 				group('Environmental Signals', '环境信号', 'สัญญาณสิ่งแวดล้อม', 'lifestyle'),
 				section('Biochemical', '生化小分子', 'ชีวเคมีโมเลกุลเล็ก', [
