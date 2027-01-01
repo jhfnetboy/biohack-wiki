@@ -154,4 +154,5 @@ Punja 等（2014）将 48 名轮班护生随机至红景天（n=24）或安慰�
 
 - [皮质醇与肾上腺疲劳](/zh-cn/biochemical/hormones/adrenal-fatigue/)
 - [假马齿苋](/zh-cn/biochemical/nootropics/bacopa/)
+- [南非醉茄](/zh-cn/biochemical/nootropics/ashwagandha/)
 - [认知增强索引](/zh-cn/biochemical/nootropics/)

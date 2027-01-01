@@ -157,4 +157,5 @@ Punja et al. (2014) สุ่มนักศึกษาพยาบาลที
 
 - [คอร์ติซอลและ 'ภาวะต่อมหมวกไตล้า'](/th/biochemical/hormones/adrenal-fatigue/)
 - [พรมมิ (Bacopa monnieri)](/th/biochemical/nootropics/bacopa/)
+- [Ashwagandha](/th/biochemical/nootropics/ashwagandha/)
 - [โนออทรอปิกส์](/th/biochemical/nootropics/)

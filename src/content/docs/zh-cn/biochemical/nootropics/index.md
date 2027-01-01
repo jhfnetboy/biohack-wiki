@@ -49,6 +49,7 @@ sidebar:
 | [胞磷胆碱（CDP-胆碱）](/zh-cn/biochemical/nootropics/citicoline/) | 痴呆荟萃 + ICTUS 卒中无效 | B：认知荟萃质量低；卒中 RCT 阴性 |
 | [猴头菇](/zh-cn/biochemical/nootropics/lions-mane/) | Mori MCI；年轻成人预试验 | C：小型 RCT 结果混杂 |
 | [红景天](/zh-cn/biochemical/nootropics/rhodiola/) | 疲劳适应原综述 | C：混杂；Punja 2014 疲劳恶化 |
+| [南非醉茄](/zh-cn/biochemical/nootropics/ashwagandha/) | 阿育吠陀减压助眠草药；肝损伤与激素信号 | A（低确定性）：压力/焦虑荟萃分析；丹麦禁售，欧盟/英国/TGA 警示 |
 
 ## 起源：简要时间线
 

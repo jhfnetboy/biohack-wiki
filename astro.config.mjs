@@ -242,6 +242,7 @@ export default defineConfig({
 						link('Citicoline', '胞磷胆碱', 'ซิติโคลีน', 'biochemical/nootropics/citicoline'),
 						link('Lion\'s mane', '猴头菇', 'เห็ดแผงคอยักษ์', 'biochemical/nootropics/lions-mane'),
 						link('Rhodiola', '红景天', 'โรดิโอลา', 'biochemical/nootropics/rhodiola'),
+						link('Ashwagandha', '南非醉茄', 'อัชวกันธา', 'biochemical/nootropics/ashwagandha'),
 					]),
 					section('Longevity compounds', '长寿化合物', 'สารประกอบเพื่ออายุยืน', [
 						link('Overview', '概览', 'ภาพรวม', 'biochemical/longevity-compounds'),

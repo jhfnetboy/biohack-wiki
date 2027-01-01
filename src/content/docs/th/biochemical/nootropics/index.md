@@ -53,6 +53,7 @@ sidebar:
 | [Citicoline (CDP-choline)](/th/biochemical/nootropics/citicoline/) | เมตาวิเคราะห์สมองเสื่อม + ICTUS โรคหลอดเลือดสมองไม่เกิดประโยชน์ | B: เมตาวิเคราะห์การรู้คิดคุณภาพต่ำ; RCT โรคหลอดเลือดสมองเป็นลบ |
 | [Lion's mane](/th/biochemical/nootropics/lions-mane/) | การทดลอง MCI ของ Mori; การศึกษานำร่องในผู้ใหญ่ตอนต้น | C: RCT ขนาดเล็กผลผสมกัน |
 | [Rhodiola rosea](/th/biochemical/nootropics/rhodiola/) | บทปริทัศน์ adaptogen ต่อความเหนื่อยล้า | C: ผลผสมกัน; Punja 2014 ความเหนื่อยล้าแย่ลง |
+| [Ashwagandha](/th/biochemical/nootropics/ashwagandha/) | สมุนไพรอายุรเวทสำหรับความเครียดและการนอน สัญญาณด้านตับและฮอร์โมน | A (ความแน่นอนต่ำ): เมตาวิเคราะห์ความเครียด/ความวิตกกังวล; เดนมาร์กห้ามขาย, คำเตือน EU/UK/TGA |
 
 ## จุดเริ่มต้น: ลำดับเวลาโดยย่อ
 

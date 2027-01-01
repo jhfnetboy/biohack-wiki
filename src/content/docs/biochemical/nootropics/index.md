@@ -49,6 +49,7 @@ sidebar:
 | [Citicoline (CDP-choline)](/biochemical/nootropics/citicoline/) | Dementia metas + ICTUS stroke futility | B: cognition metas low-quality; stroke RCT negative |
 | [Lion's mane](/biochemical/nootropics/lions-mane/) | Mori MCI trial; young-adult pilots | C: mixed small RCTs |
 | [Rhodiola rosea](/biochemical/nootropics/rhodiola/) | Fatigue adaptogen reviews | C: mixed; Punja 2014 worsened fatigue |
+| [Ashwagandha](/biochemical/nootropics/ashwagandha/) | Ayurvedic stress and sleep herb; liver-injury and hormone signals | A (low certainty): stress/anxiety metas; Denmark ban, EU/UK/TGA warnings |
 
 ## Origins: a short timeline
 

@@ -154,4 +154,5 @@ No doses, "cortisol reset" protocols, or brand rankings.
 
 - [Cortisol and adrenal fatigue](/biochemical/hormones/adrenal-fatigue/)
 - [Bacopa monnieri](/biochemical/nootropics/bacopa/)
+- [Ashwagandha](/biochemical/nootropics/ashwagandha/)
 - [Nootropics index](/biochemical/nootropics/)
