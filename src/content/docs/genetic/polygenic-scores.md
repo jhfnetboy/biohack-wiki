@@ -191,3 +191,4 @@ This page does not give doses, titration schedules, injection or implantation te
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)
 - [Pharmacogenomics](/genetic/pharmacogenomics/)
+- [APOE gene and apolipoprotein E](/genetic/apoe/)

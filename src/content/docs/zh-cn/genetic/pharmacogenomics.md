@@ -368,3 +368,4 @@ Swen 等（2023）开展了 PREPARE 研究，这是一项开放标签、有对�
 - [表观遗传时钟](/zh-cn/genetic/epigenetic-clocks/)
 - [证据与安全](/zh-cn/overview/evidence-and-safety/)
 - [医疗免责声明](/zh-cn/disclaimer/)
+- [APOE 基因与载脂蛋白 E](/zh-cn/genetic/apoe/)

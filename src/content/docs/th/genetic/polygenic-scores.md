@@ -193,3 +193,4 @@ PRS ระยะแรกส่วนใหญ่ฝึกในกลุ่ม�
 - [หลักฐานและความปลอดภัย](/th/overview/evidence-and-safety/)
 - [ข้อจำกัดความรับผิดทางการแพทย์](/th/disclaimer/)
 - [เภสัชพันธุศาสตร์ (Pharmacogenomics)](/th/genetic/pharmacogenomics/)
+- [ยีน APOE และอะพอลิโพโปรตีน E](/th/genetic/apoe/)

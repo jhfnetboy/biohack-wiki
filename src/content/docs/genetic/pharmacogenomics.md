@@ -368,3 +368,4 @@ This page does not provide dosing, medication-change instructions, test selectio
 - [Epigenetic clocks](/genetic/epigenetic-clocks/)
 - [Evidence and safety](/overview/evidence-and-safety/)
 - [Medical disclaimer](/disclaimer/)
+- [APOE gene and apolipoprotein E](/genetic/apoe/)
